@@ -1,15 +1,5 @@
 [
   {
-    "id": "7decc41a02f11c2a",
-    "title": "Ripple’s Alderoty doubts Elizabeth Warren will ‘set crypto policy in this country,’ backs durable agency rules",
-    "source": "The Block (机构与政策)",
-    "sent_at": "2026-11-20T01:46:52.713622+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "3677314d011cbdb9",
     "title": "‘Fall now, rally later’ – Ripple CEO sees crypto rebound after Anthropic IPO",
     "source": "AMBCrypto (技术与链上)",
@@ -5160,6 +5150,16 @@
     "tokens": [
       "BTC",
       "OP"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "0d84c40f2251522d",
+    "title": "Zcash 4200% Price Rally Faces Reality Check as November Selloff Erases Major Gains",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-11-28T23:46:22.955940+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "zh-CN"
   }
