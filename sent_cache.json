@@ -1,15 +1,5 @@
 [
   {
-    "id": "fb3b3190ef9f9a70",
-    "title": "Ethena:USDe 铸造与赎回始终采用白名单机制,防止非法资金及受制裁实体直接参与",
-    "source": "吴说区块链 (中文深度)",
-    "sent_at": "2026-11-20T00:31:28.183980+00:00",
-    "tokens": [
-      "ENA"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "7632fb2ab5842b17",
     "title": "Ripple’s Brad Garlinghouse Says Crypto Markets Could Rebound After Anthropic Goes Public",
     "source": "ZyCrypto (新币与空投)",
@@ -5158,6 +5148,16 @@
     "sent_at": "2026-11-28T21:03:58.690357+00:00",
     "tokens": [
       "BNB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "640c6ab2d0915288",
+    "title": "88.24%验证者支持,XRPL两项修正案进入激活窗口",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-11-28T21:43:54.618392+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
