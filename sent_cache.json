@@ -1,16 +1,5 @@
 [
   {
-    "id": "97f5ed9da2aff4fa",
-    "title": "XRP and Solana ETF Plans Abruptly Scrapped After Yearlong Wait",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-20T00:04:07.882238+00:00",
-    "tokens": [
-      "XRP",
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "fb3b3190ef9f9a70",
     "title": "Ethena:USDe 铸造与赎回始终采用白名单机制,防止非法资金及受制裁实体直接参与",
     "source": "吴说区块链 (中文深度)",
@@ -5158,6 +5147,16 @@
     "sent_at": "2026-11-28T18:44:31.445216+00:00",
     "tokens": [
       "XRP",
+      "BNB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "7d5ad3ab5d34de39",
+    "title": "BNB 跌破 550 美元,24 小时跌幅 0.64%",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-11-28T21:03:58.690357+00:00",
+    "tokens": [
       "BNB"
     ],
     "lang": "en"
