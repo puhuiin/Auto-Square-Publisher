@@ -1,15 +1,5 @@
 [
   {
-    "id": "7632fb2ab5842b17",
-    "title": "Ripple’s Brad Garlinghouse Says Crypto Markets Could Rebound After Anthropic Goes Public",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-11-20T01:05:11.685904+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "c21bfbc27ad13e8a",
     "title": "XRP Has an Institutional Edge, But Garlinghouse Believes Wall Street Is Pulling Liquidity Away",
     "source": "CryptoNews (全球快讯)",
@@ -5160,5 +5150,16 @@
       "XRP"
     ],
     "lang": "en"
+  },
+  {
+    "id": "e7ede687de537e4b",
+    "title": "Claude AI Could Be Censoring and Sabotaging Your Work",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-11-28T22:04:08.407753+00:00",
+    "tokens": [
+      "ADA",
+      "BNB"
+    ],
+    "lang": "zh-CN"
   }
 ]
