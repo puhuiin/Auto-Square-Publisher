@@ -1,15 +1,5 @@
 [
   {
-    "id": "c21bfbc27ad13e8a",
-    "title": "XRP Has an Institutional Edge, But Garlinghouse Believes Wall Street Is Pulling Liquidity Away",
-    "source": "CryptoNews (全球快讯)",
-    "sent_at": "2026-11-20T01:28:36.090676+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "7decc41a02f11c2a",
     "title": "Ripple’s Alderoty doubts Elizabeth Warren will ‘set crypto policy in this country,’ backs durable agency rules",
     "source": "The Block (机构与政策)",
@@ -5159,6 +5149,17 @@
     "tokens": [
       "ADA",
       "BNB"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "e94cbcb8b3943d31",
+    "title": "Liquid Network黑客将20枚BTC连续拆分为四笔约5枚",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-11-28T23:04:19.267482+00:00",
+    "tokens": [
+      "BTC",
+      "OP"
     ],
     "lang": "zh-CN"
   }
