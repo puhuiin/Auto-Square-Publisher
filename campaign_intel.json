@@ -18,16 +18,16 @@
   "strategy_guidance": "优先围绕 THE BIG BINANCE BONANZA 的黑五/感恩节窗口追贴，按“活动冲刺—阶段复盘—可抄作业清单”的节奏输出，并把 Binance Blockchain Week、Sub-Affiliate、USDT Simple Earn 等无明确倒计时活动做成系列互动帖，引导读者参与评论/互动拿奖励。日常快讯可挂接 Spot Trading Tournament Season 12 的 $BNB 奖励、bStocks/Convert 与 TradFi 合约/期权上线背景，用产品解读+活动入口承接 #Write2Earn 与交易返佣话题，但不要暗示参加活动会带来交易收益。",
   "last_updated": "2026-11-29T07:03:59.170685Z",
   "_feed_health": {
-    "Watcher.Guru (快讯)": {
-      "fails": 3,
-      "parked_until": "2026-11-17T10:23:31.478522+00:00",
-      "last_fail": "2026-11-29T16:20:57.920890+00:00"
-    },
     "Bitcoinist (比特币向)": {
       "reset_at": "2026-11-29T16:03:29.376379+00:00",
       "last_fail": "2026-11-29T16:20:57.518867+00:00",
       "fails": 3,
       "parked_until": "2026-11-27T13:43:41.931378+00:00"
+    },
+    "Watcher.Guru (快讯)": {
+      "fails": 3,
+      "parked_until": "2026-11-17T10:23:31.478522+00:00",
+      "last_fail": "2026-11-29T16:20:57.920890+00:00"
     },
     "吴说区块链 (中文深度)": {
       "fails": 3,
@@ -35,8 +35,8 @@
       "last_fail": "2026-11-29T16:20:58.341231+00:00"
     },
     "ZyCrypto (新币与空投)": {
-      "reset_at": "2026-11-29T16:20:57.422780+00:00",
       "fails": 1,
+      "reset_at": "2026-11-29T16:20:57.422780+00:00",
       "last_fail": "2026-11-29T12:03:39.013209+00:00"
     }
   },
