@@ -1,15 +1,5 @@
 [
   {
-    "id": "dc83ac1c2fc4f644",
-    "title": "GRAM crypto tests KEY support – Why a drop below $0.98 matters",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-11-20T09:44:22.990600+00:00",
-    "tokens": [
-      "GRAM"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "bd392bdb5c2b0c36",
     "title": "Pulsar Enables USDT Deposits on TRON, Expanding Access to Everyday Stablecoin Payments",
     "source": "NewsBTC (比特币与山寨)",
@@ -5163,6 +5153,17 @@
     "sent_at": "2026-11-29T12:24:17.612049+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "a4dc9dacc2076c47",
+    "title": "Grayscale’s Hyperliquid Staking ETF marks HYPE’s second birthday as the largest fund of its kind",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-11-29T12:43:55.348688+00:00",
+    "tokens": [
+      "HYPE",
+      "BNB"
     ],
     "lang": "zh-TW"
   }
