@@ -11090,6 +11090,54 @@ class TestRunMainSemantics(unittest.TestCase):
         finally:
             self._teardown(patches, tmpdir)
 
+    def _r914_run(self, in_window, double_on):
+        """LOW_HOUR_CAP 已用满（9/5），高浏览窗=false ⇒ 只靠"目标窗豁免"才能发。"""
+        tmpdir, paths = self._iso_files()
+        cand = dict(self._candidate(), impact_score=40, base_impact_score=40)
+        patches = self._base_patches(tmpdir, paths, dry=False, max_posts="1",
+                                     candidates=[cand])
+        pub = MagicMock()
+        pub.publish.return_value = True
+        pub._publish_parked.return_value = False
+        sq = patch.object(m, "SquarePublisher", return_value=pub)
+        sq.start()
+        patches.append(sq)
+        cs = patch.object(m.CacheManager, "count_since_in_window", return_value=9)
+        cs.start()
+        patches.append(cs)
+        try:
+            with patch.object(m, "_in_zh_target_window", return_value=in_window), \
+                 patch.object(m, "_in_low_hour_pref_window", return_value=False), \
+                 patch.object(m, "_in_zh_output_hours", return_value=True), \
+                 patch.object(m, "LOW_HOUR_CAP", 5), \
+                 patch.object(m, "ZH_OFFWIN_CAP", 0), \
+                 patch.object(m, "ZH_WINDOW_DOUBLE_PER_RUN", 1 if double_on else 0), \
+                 patch.object(m, "MIN_POST_GAP_MIN", 0), \
+                 patch.object(m, "MAX_DAILY_POSTS", 60):
+                try:
+                    m._run_main()
+                except SystemExit:
+                    pass
+            return pub.publish.called
+        finally:
+            self._teardown(patches, tmpdir)
+
+    def test_r914_target_window_exempt_from_low_hour_cap(self):
+        """★ 中文窗内（北京 08–10）：即便低流量子配额已用满，也必须放行。
+
+        否则窗口前 3 轮（08–09 不属"高浏览窗 09–12"）被静默 ⇒ 容量 12 掉到 6，
+        且症状与"供给不足"一样。
+        """
+        self.assertTrue(self._r914_run(in_window=True, double_on=True))
+
+    def test_r914_outside_window_still_capped(self):
+        """窗外保持原样：低流量子配额照旧拦截（不得顺手放开）"""
+        self.assertFalse(self._r914_run(in_window=False, double_on=True))
+
+    def test_r914_no_experiment_no_exemption(self):
+        """实验未开（double=0）时豁免不生效——行为逐条不变"""
+        self.assertFalse(self._r914_run(in_window=True, double_on=False))
+
     def test_r912_window_six_ticks_reach_full_capacity(self):
         """★ 供给充足 ⇒ 6 轮 × 2 篇 = **12 篇**全发得出去（没有任何一轮被门砍掉）"""
         self.assertEqual(self._r912_run_six_ticks(relax=True), 12)

@@ -12437,7 +12437,17 @@ def _run_main():
             #   （原为 06-12）。两处若不一致就会漂移（R643 教训），
             #   ⇒ 06-09 实测中位 53（全时段最低），不该算高浏览窗。
             _in_pref = _in_low_hour_pref_window()
-            if not _in_pref:
+            # ★ R914：中文目标窗（北京 08–10）与「高浏览窗 09–12」只**部分**重叠
+            #   ⇒ 08–09 那段会被判成"低流量小时"。若此时还开着「一轮两篇」实验，
+            #   窗口前 3 轮（UTC 00:00/00:20/00:40）就会被低流量子配额静默，
+            #   容量 12 直掉到 6 —— 症状和"供给不足"一模一样（R908 同型陷阱）。
+            #   ⇒ 实验开启时，目标窗内的轮次不参与低流量子配额（额度本就该花在这里）。
+            #   ⚠️ 只在 `ZH_WINDOW_DOUBLE_PER_RUN > 0` 时豁免：实验未开时行为逐条不变。
+            _zh_win_exempt = (ZH_WINDOW_DOUBLE_PER_RUN > 0 and _in_zh_target_window())
+            if _zh_win_exempt:
+                logger.info("★ 中文目标窗内：本轮跳过低流量子配额闸门（R914，"
+                            "额度该花在窗口）")
+            if not _in_pref and not _zh_win_exempt:
                 low_hour_sent = cache_mgr.count_since_in_window(24, False)
                 if low_hour_sent >= LOW_HOUR_CAP:
                     low_hour_blocked = True
