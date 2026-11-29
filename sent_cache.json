@@ -1,15 +1,5 @@
 [
   {
-    "id": "3df0eaebc7299e95",
-    "title": "Ethereum Price Analysis: Is ETH About to Explode or Crash Below $1.7K?",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-11-20T04:24:27.508316+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "0ca930670f0ead86",
     "title": "Sky’s USDS Circulating Supply Falls 39% in One Day",
     "source": "The Defiant (DeFi 深度)",
@@ -5159,6 +5149,17 @@
     "sent_at": "2026-11-29T02:44:36.135696+00:00",
     "tokens": [
       "INJ",
+      "BNB"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "8e8f02897a07a44b",
+    "title": "AllianceDAO联创:标普500指数或将冲破8000点,但这可能是本轮牛市最后一涨",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-11-29T03:44:25.045329+00:00",
+    "tokens": [
+      "BTC",
       "BNB"
     ],
     "lang": "zh-TW"
