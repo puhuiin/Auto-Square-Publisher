@@ -1,15 +1,5 @@
 [
   {
-    "id": "bd392bdb5c2b0c36",
-    "title": "Pulsar Enables USDT Deposits on TRON, Expanding Access to Everyday Stablecoin Payments",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-11-20T10:03:58.276237+00:00",
-    "tokens": [
-      "TRX"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "c423a8de501411c8",
     "title": "DeFi 能否真正为真实世界的贷款风险定价?",
     "source": "深潮TechFlow (中文/简体)",
@@ -5163,6 +5153,17 @@
     "sent_at": "2026-11-29T12:43:55.348688+00:00",
     "tokens": [
       "HYPE",
+      "BNB"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "2fe1848318d4fd4a",
+    "title": "XRP Ledger Suffers 73% On-Chain Collapse: Is Price Retracement Next?",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-11-29T13:03:52.925452+00:00",
+    "tokens": [
+      "XRP",
       "BNB"
     ],
     "lang": "zh-TW"
