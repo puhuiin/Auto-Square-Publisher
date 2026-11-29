@@ -11001,6 +11001,59 @@ class TestRunMainSemantics(unittest.TestCase):
     #   验收方式：上线后第一条 run_summary 必须带 `no_token_top_kind/_title`。
     #   报表侧的渲染另有单测（TestR904NoTokenSample）。
 
+    def test_r908_window_relaxes_early_gap_gate(self):
+        """★ 窗口内 10 分钟前才发过，也必须继续跑（否则一轮两篇会把下一轮砍掉）。
+
+        算术：一轮两篇时第 2 篇落在 T+2.5~5.5min，下一 cron 在 T+20
+        ⇒ 距上一篇仅 14.5~17.5min < 15min 门 ⇒ 约一半窗口轮次被"取数前"那道门砍掉。
+        R888 只放宽了循环内那道门（R886 同族：漏了循环外这道）。
+        """
+        tmpdir, paths = self._iso_files()
+        cand = dict(self._candidate(), impact_score=40, base_impact_score=40)
+        patches = self._base_patches(tmpdir, paths, dry=False, max_posts="2",
+                                     candidates=[cand])
+        pub = MagicMock()
+        pub.publish.return_value = True
+        pub._publish_parked.return_value = False
+        sq = patch.object(m, "SquarePublisher", return_value=pub)
+        sq.start()
+        patches.append(sq)
+        try:
+            self._cache_minutes_ago(paths, 10)          # 距上一篇 10 分钟
+            with patch.object(m, "_in_zh_target_window", return_value=True), \
+                 patch.object(m, "ZH_WINDOW_DOUBLE_PER_RUN", 1), \
+                 patch.object(m, "ZH_WINDOW_GAP_MIN", 0), \
+                 patch.object(m, "MIN_POST_GAP_MIN", 15), \
+                 patch.object(m, "MAX_DAILY_POSTS", 60):
+                m._run_main()
+            self.assertTrue(pub.publish.called,
+                            "窗口内 10 分钟间隔不该被挡（否则第 2 轮会丢）")
+        finally:
+            self._teardown(patches, tmpdir)
+
+    def test_r908_outside_window_gap_gate_keeps_15min(self):
+        """窗外必须保持原样：10 分钟前发过 ⇒ 仍被挡"""
+        tmpdir, paths = self._iso_files()
+        cand = dict(self._candidate(), impact_score=40, base_impact_score=40)
+        patches = self._base_patches(tmpdir, paths, dry=False, max_posts="2",
+                                     candidates=[cand])
+        pub = MagicMock()
+        pub.publish.return_value = True
+        pub._publish_parked.return_value = False
+        sq = patch.object(m, "SquarePublisher", return_value=pub)
+        sq.start()
+        patches.append(sq)
+        try:
+            self._cache_minutes_ago(paths, 10)
+            with patch.object(m, "_in_zh_target_window", return_value=False), \
+                 patch.object(m, "ZH_WINDOW_DOUBLE_PER_RUN", 1), \
+                 patch.object(m, "MIN_POST_GAP_MIN", 15), \
+                 patch.object(m, "MAX_DAILY_POSTS", 60):
+                m._run_main()
+            self.assertFalse(pub.publish.called, "窗外必须保持 15min 节奏")
+        finally:
+            self._teardown(patches, tmpdir)
+
     def test_published_row_carries_base_impact_score(self):
         """R617：发布回执必须落 base_impact_score（准入分）。
 

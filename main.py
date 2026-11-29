@@ -12658,8 +12658,15 @@ def _run_main():
     #   "同轮内第 2 篇"的间隔（R237 场景），两处口径相同。
     if MIN_POST_GAP_MIN > 0:
         _gap_early = cache_mgr.minutes_since_last_sent()
-        if _gap_early is not None and _gap_early < MIN_POST_GAP_MIN:
-            logger.info(f"⏱️ 距上一篇仅 {_gap_early:.0f} 分钟（< {MIN_POST_GAP_MIN}min），"
+        # ★ R908：窗口内必须**同样放宽**这道"取数前"的门。
+        #   为什么（算术必然）：一轮两篇时第 2 篇落在 T+2.5~5.5min，
+        #   下一 cron 在 T+20 ⇒ 距上一篇 14.5~17.5min，**约一半轮次会被 15min 门砍掉**，
+        #   窗口容量 6 轮实际只剩 3~4 轮。R888 只放宽了循环内那道门（R886 同族：漏了另一处）。
+        _floor_early = MIN_POST_GAP_MIN
+        if ZH_WINDOW_DOUBLE_PER_RUN > 0 and _in_zh_target_window():
+            _floor_early = min(_floor_early, ZH_WINDOW_GAP_MIN)
+        if _gap_early is not None and _gap_early < _floor_early:
+            logger.info(f"⏱️ 距上一篇仅 {_gap_early:.0f} 分钟（< {_floor_early}min），"
                         f"本轮提前退出（跳过抓取，省一轮 RSS 与排序开销）")
             # ★ R714：`gap_early_exit` 让「间隔挡」在遥测里可区分——否则报表看到
             #   published=0 无法判断是配额满、间隔挡、还是真没稿。
