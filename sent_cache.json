@@ -1,16 +1,5 @@
 [
   {
-    "id": "844cd1ef89c6ea40",
-    "title": "TechFlow 情报局:Anthropic 上市首日涨 17% 市值破 1.7 万亿,AMD 遭做空暴跌 8% 拖垮芯片股",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-20T14:09:00.274681+00:00",
-    "tokens": [
-      "USDC",
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "4637856bf132e5b0",
     "title": "为什么在加密行业赚钱变得越来越难?",
     "source": "深潮TechFlow (中文/简体)",
@@ -5167,6 +5156,16 @@
     "title": "XRP's Ugly November Comes With a Rise to $21 Billion in Spot Trading",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
     "sent_at": "2026-11-29T16:39:31.416392+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "c7b2058e18bb9d2d",
+    "title": "Ripple (XRP) Price Analysis: Will $0.92 Support Hold or Trigger Another Drop Crash?",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-11-29T17:04:24.799712+00:00",
     "tokens": [
       "XRP"
     ],
