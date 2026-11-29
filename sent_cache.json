@@ -1,15 +1,5 @@
 [
   {
-    "id": "24440b0bcb6b14ab",
-    "title": "SEC Freezes Assets in $560 Million Crypto Trading Ponzi Scheme",
-    "source": "Bitcoin Magazine (比特币核心)",
-    "sent_at": "2026-11-21T02:24:10.324220+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "1c8142a6d6a7d67e",
     "title": "ARK Invest 連續第二日增持 Anthropic,六隻 ETF 合計買入約 70.6 萬股",
     "source": "深潮TechFlow (中文/繁体)",
@@ -5170,6 +5160,16 @@
     "sent_at": "2026-11-29T23:23:59.324228+00:00",
     "tokens": [
       "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "9d8c1eb79984ea11",
+    "title": "BlackRock’s ETF Sell-Off Could Be Keeping Bitcoin Price Below $60,000",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-11-29T23:43:59.729481+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-CN"
   }
