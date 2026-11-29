@@ -1,15 +1,5 @@
 [
   {
-    "id": "54b520cbe79d9c25",
-    "title": "Galaxy Research:机构 Q3 增持美国比特币 ETF 折合 49,229 枚 BTC,总持仓升至 356,491 枚创新高",
-    "source": "吴说区块链 (中文深度)",
-    "sent_at": "2026-11-20T04:04:23.530332+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "3df0eaebc7299e95",
     "title": "Ethereum Price Analysis: Is ETH About to Explode or Crash Below $1.7K?",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5159,6 +5149,17 @@
     "sent_at": "2026-11-29T02:24:37.945656+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "b7dc42ee563b9612",
+    "title": "Injective goes live on o1 Exchange, putting INJ in front of 400,000 beta users",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-11-29T02:44:36.135696+00:00",
+    "tokens": [
+      "INJ",
+      "BNB"
     ],
     "lang": "zh-TW"
   }
