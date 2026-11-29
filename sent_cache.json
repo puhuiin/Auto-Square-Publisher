@@ -1,15 +1,5 @@
 [
   {
-    "id": "dd7556e680c1b756",
-    "title": "為什麼在加密行業賺錢變得越來越難?",
-    "source": "深潮TechFlow (中文/繁体)",
-    "sent_at": "2026-11-20T15:08:33.981609+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "4e29c6419aa9eebb",
     "title": "Why is crypto down today? $582M in BTC ETF outflows, AI rotation, and more",
     "source": "AMBCrypto (技术与链上)",
@@ -5168,6 +5158,16 @@
     "sent_at": "2026-11-29T17:24:07.063519+00:00",
     "tokens": [
       "WLFI"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "294c6ae092fb7542",
+    "title": "Bitcoin Lightning fix targets funds routing nodes could lose after a crash",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-11-29T17:43:56.140600+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
