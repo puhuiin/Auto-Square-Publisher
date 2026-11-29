@@ -1,15 +1,5 @@
 [
   {
-    "id": "06ceb21077a68325",
-    "title": "调查人员因传票权限顾虑而退缩,CFTC执法人员曾调查特朗普迷因币",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-21T00:46:33.987547+00:00",
-    "tokens": [
-      "TRUMP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "58ffde2af6a56b8a",
     "title": "ARK 申请撤回 ARK CoinDesk 20 Crypto ETF 注册文件",
     "source": "吴说区块链 (中文深度)",
@@ -5168,6 +5158,16 @@
     "sent_at": "2026-11-29T19:04:20.856415+00:00",
     "tokens": [
       "HYPE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "dd9b350c4108597f",
+    "title": "XRP Ledger could switch on lending as early as Dec. 11. Which loans would use XRP?",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-11-29T19:24:49.499342+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
