@@ -162,6 +162,47 @@ def window_capacity(days, quota=QUOTA):
     return out
 
 
+def window_readout(rows, days, now_hour=None):
+    """★ R910：**窗口专项读数**——窗内数据在 `WINDOW[1]:00Z` 即闭合。
+
+    与整日判读分开：整日要等 23 时后（R903 防半天日误判），但**窗口**只需要跨过 02:00Z。
+    返回 {day: {...}}，只含"窗口已闭合"的日子（`now_hour` 是当前已到的小时）。
+    """
+    out = {}
+    for d in sorted(days):
+        # 该日已到的小时：今天用 now_hour，往日视为走完
+        reached = now_hour if d == max(days) else WINDOW[1]
+        if reached is None or reached < WINDOW[1]:
+            continue                      # 窗口还没闭合 ⇒ 不读
+        agg = {"win_zh": days[d]["win_zh"], "rounds": 0, "with_cand": 0,
+               "published": 0, "gate": 0, "supply": 0,
+               "slots": collections.Counter()}
+        for k, v in days[d]["slots"].items():
+            if 0 <= int(k.split(":")[0]) < WINDOW[1]:
+                agg["slots"][k] = v
+        for r in rows:
+            if str(r.get("ts", ""))[:10] != d or r.get("outcome") != "run_summary":
+                continue
+            if not (WINDOW[0] <= _hour(r) < WINDOW[1]):
+                continue
+            agg["rounds"] += 1
+            if (r.get("candidates") or 0) > 0:
+                agg["with_cand"] += 1
+            agg["published"] += r.get("published") or 0
+            if r.get("zh_window_blocked") is True:
+                agg["gate"] += 1
+            elif (r.get("published") or 0) == 0:
+                s24 = r.get("sent_24h") or 0
+                if s24 < (r.get("max_daily_posts") or 60) and (
+                        (r.get("candidates") or 0) == 0
+                        or (r.get("skipped_token_limit") or 0) > 0):
+                    agg["supply"] += 1
+        agg["per_round"] = (agg["published"] / float(agg["with_cand"])
+                            if agg["with_cand"] else None)
+        out[d] = agg
+    return out
+
+
 def report(rows, since=None, base_days=7):
     pubs = published(rows)
     if not pubs:
@@ -169,6 +210,10 @@ def report(rows, since=None, base_days=7):
     cut = since or str(pubs[-1].get("ts", ""))[:10]
     cut_d = dt.date.fromisoformat(cut[:10])
     b_from = str(cut_d - dt.timedelta(days=base_days))
+    # ★ R910：当前已到的小时（取全量行，不只 published；run_summary 更密）
+    _now_hour = max((_hour(r) for r in rows
+                     if str(r.get("ts", ""))[:10] == str(pubs[-1].get("ts", ""))[:10]),
+                    default=None)
     base_all, _ = summarize(pubs, b_from)
     base = {d: v for d, v in base_all.items() if d < cut[:10]}
     treat_all, _ = summarize(pubs, cut[:10])
@@ -182,6 +227,32 @@ def report(rows, since=None, base_days=7):
 
     L = ["【开闸后即时体检】只读；窗 = UTC %02d–%02d ｜ 开闸日 %s ｜ 基线 %s~（%d 天）"
          % (WINDOW[0], WINDOW[1], cut[:10], b_from, len(base))]
+
+    # ★ R910：窗口专项读数（窗 02:00Z 闭合即可读，不必等整日）
+    _wr_days = window_readout(rows, treat_all, _now_hour)
+    # ⚠️ **开闸当日的窗口在开闸之前就已过去**（本例 07:50Z 开闸，当日 00–02Z 属基线）
+    #    ⇒ 该日窗口读数是 0，读它会误判"闸门没生效"。首个处置窗口在次日。
+    _wr_days = {d: v for d, v in _wr_days.items() if d > cut[:10]}
+    if not _wr_days:
+        L.append("  ── 窗口专项：开闸日 %s 的窗口在开闸前已过 ⇒ 首个处置窗口在次日 00–02Z ──"
+                 % cut[:10])
+    if _wr_days:
+        L.append("  ── 窗口专项（窗内 02:00Z 即闭合，不等整日）──")
+        for d, v in sorted(_wr_days.items()):
+            _pr = ("%.2f" % v["per_round"]) if v["per_round"] is not None else "-"
+            L.append("  %s：窗内 zh **%d 篇** ｜ 轮次 %d（有候选 %d）｜ 窗内发布 %d 篇"
+                     " ｜ 每有效轮 %s 篇" % (d, v["win_zh"], v["rounds"],
+                                          v["with_cand"], v["published"], _pr))
+            if v["slots"]:
+                L.append("      槽分布 %s ｜ 空转：闸门 %d / 供给 %d"
+                         % (dict(sorted(v["slots"].items())), v["gate"], v["supply"]))
+            # 预期带：容量推算 14~20，供给上限 10
+            if v["win_zh"] >= 8:
+                L.append("      ↳ 对照预期（~10，供给上限 5 轮×2）⇒ **达标**")
+            elif v["win_zh"] >= 5:
+                L.append("      ↳ 对照预期（~10）⇒ **偏低**，看下方空转归因与每有效轮读数")
+            else:
+                L.append("      ↳ 对照预期（~10）⇒ **明显偏低**，先查 gap_early_exit / candidates / 夹具")
     if partial:
         L.append("  ⏳ %s 尚未走完（数据到 %02d 时）⇒ **不计入处置统计**" % (partial, last_hour))
     if not treat:

@@ -10602,6 +10602,55 @@ class TestR894ZhWindowWatch(unittest.TestCase):
         self.assertIn("跌破护栏", out)
         self.assertIn("回滚", out)
 
+    # ─────────── R910：窗口专项读数 ───────────
+    @staticmethod
+    def _days():
+        from datetime import datetime as d_, timedelta as td_, timezone as tz_
+        today = d_.now(tz_.utc).date()
+        return {"today": str(today),
+                "open": str(today - td_(days=1)),      # 开闸日（其窗口在开闸前已过）
+                "base": [str(today - td_(days=k)) for k in (5, 4, 3)]}
+
+    def test_window_readout_reads_closed_window_of_partial_day(self):
+        """★ 核心回归：整日还没走完，但**窗口已闭合**⇒ 必须读出来。
+
+        旧行为：`treat` 剔掉半天日后直接 early-return，明早 03:00Z 跑只有
+        "等次日再看"，关键的首个窗口读数完全拿不到。
+        """
+        w, D = self._w(), self._days()
+        rows = []
+        for d in D["base"]:
+            for i in range(40):
+                rows.append(self._pub("%sT%02d:00:00+00:00" % (d, i % 24)))
+        # 处置日（=今天）窗口内 4 篇 + 窗外若干；数据只到 03 时
+        for h, mm in ((0, 5), (0, 12), (1, 3), (1, 40)):
+            rows.append(self._pub("%sT%02d:%02d:00+00:00" % (D["today"], h, mm)))
+        for h in (3, 5, 9):
+            rows.append({"outcome": "run_summary", "ts": "%sT%02d:00:00+00:00" % (D["today"], h),
+                         "published": 1, "candidates": 3, "sent_24h": 30})
+        out = "\n".join(w.report(rows, since=D["open"]))
+        self.assertIn("窗口专项", out, "窗口已闭合就必须给出专项读数")
+        self.assertIn("窗内 zh **4 篇**", out)
+        self.assertIn("每有效轮", out)
+
+    def test_window_not_closed_no_readout(self):
+        """窗口还没闭合（只到 01 时）⇒ 不许提前给读数"""
+        w, D = self._w(), self._days()
+        days = {D["today"]: {"win_zh": 3, "total": 3, "slots": {"00:00": 3}}}
+        got = w.window_readout([], days, now_hour=1)
+        self.assertEqual(got, {})
+
+    def test_open_day_window_excluded_and_no_zero_alarm(self):
+        """开闸日窗口在开闸前已过 ⇒ 不得读出 0 篇（否则误判"闸门没生效"）"""
+        w, D = self._w(), self._days()
+        rows = [self._pub("%sT00:10:00+00:00" % D["open"])]      # 开闸日窗口内那条属基线
+        for h in (8, 9, 10):                                     # 开闸后才开始发
+            rows.append({"outcome": "run_summary", "ts": "%sT%02d:00:00+00:00" % (D["open"], h),
+                         "published": 1, "candidates": 3, "sent_24h": 30})
+        out = "\n".join(w.report(rows, since=D["open"]))
+        self.assertIn("开闸前已过", out)
+        self.assertNotIn("窗内 zh **0 篇**", out, "不得把开闸日窗口读成 0")
+
 
 class TestR895TextSkeleton(unittest.TestCase):
     """★ 正文骨架：段数集中度 / CTA / 推广——**结构层**的观测面。
