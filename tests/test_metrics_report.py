@@ -10202,7 +10202,9 @@ class TestR883ZhWindowPrereg(unittest.TestCase):
     def _days(self, zw, n, start_from_treat=True):
         from datetime import date, timedelta
         base = date.fromisoformat(zw.ZW_FROM_DATE)
-        return [str(base + timedelta(days=i)) for i in range(n)]
+        # ★ R915：处置日从**开闸日次日**起算（开闸当日的窗口在开闸前已过）
+        off = 1 if start_from_treat else 0
+        return [str(base + timedelta(days=off + i)) for i in range(n)]
 
     def _day_rows(self, d, win_n, out_n, en_hours, win_vpd=12.0, out_vpd=1.5):
         rows, pubs = [], []
@@ -10250,6 +10252,55 @@ class TestR883ZhWindowPrereg(unittest.TestCase):
         res = zw.evaluate(joined, pubs)
         self.assertTrue(res["rollback"])
         self.assertIn("回滚", res["verdict"])
+
+    # ─────────── R915：开闸日不算处置观察 / 容量按配置 ───────────
+    def test_r915_gate_day_excluded_from_window_rows(self):
+        """★ 开闸日（窗口在开闸前已过）不得出现在处置行里。
+
+        旧行为：11-29 被当成处置日，窗内篇数必然是基线水平（5~6），
+        把「机制·窗内 zh 帖/天」整体往下拉 —— 与 R910 修的是同一个坑。
+        """
+        zw = self._zw()
+        joined, pubs = [], []
+        j, p = self._day_rows(zw.ZW_GATE_DAY, 6, 44, (15, 17, 19, 21))
+        joined += j
+        pubs += p
+        for d in self._days(zw, 3):
+            j, p = self._day_rows(d, 12, 44, (15, 17, 19, 21))
+            joined += j
+            pubs += p
+        res = zw.evaluate(joined, pubs)
+        days = [r["day"] for r in res["rows"]]
+        self.assertNotIn(zw.ZW_GATE_DAY, days, "开闸日不得计入窗口机制读数")
+        self.assertEqual(len(days), 3)
+        self.assertEqual(res["win_posts_med"], 12, "机制读数只能用开闸后的日子")
+
+    def test_r915_gate_day_still_counts_for_volume_guardrail(self):
+        """开闸日的**产量**是真实的 ⇒ 必须留在总量护栏里（剔掉等于放宽回滚线）"""
+        zw = self._zw()
+        joined, pubs = [], []
+        j, p = self._day_rows(zw.ZW_GATE_DAY, 1, 4, ())          # 当天只发 5 篇
+        joined += j
+        pubs += p
+        d = self._days(zw, 1)[0]
+        j, p = self._day_rows(d, 12, 48, (15, 17, 19, 21, 23))    # 次日 60 篇
+        joined += j
+        pubs += p
+        res = zw.evaluate(joined, pubs)
+        self.assertEqual(res["total_med"], 35,
+                         "总量中位必须把开闸日算进去（5 与 65 的中位）")
+
+    def test_r915_capacity_uses_configured_per_run_cap(self):
+        """容量自检不能只按"历史每槽 1 篇"推 6 篇 —— 已开一轮两篇，按配置应是 12"""
+        zw = self._zw()
+        pubs = [self._pub("2026-11-25", 0, "zh-CN"),
+                self._pub("2026-11-25", 1, "zh-CN"),
+                self._pub("2026-11-25", 2, "zh-CN")]
+        cap = zw.slot_capacity(pubs, zw.ZW_WINDOW_UTC)
+        self.assertEqual(cap["max_per_slot"], 1, "历史实测只发过 1 篇/槽")
+        self.assertEqual(cap["capacity"], 6)
+        self.assertEqual(cap["config_per_slot"], 2)
+        self.assertEqual(cap["capacity_config"], 12, "按每轮上限 2 ⇒ 容量 12")
 
     def test_confounds_cover_subsets(self):
         """★ 拆解必须覆盖 全部/去长文/去当天首发 三个子样本（少一个就会漏掉一类假象）"""
@@ -10331,10 +10382,17 @@ class TestR883ZhWindowPrereg(unittest.TestCase):
         self.assertEqual(cap["capacity"], 12)
 
     def test_slot_capacity_flags_impossible_config(self):
-        """容量 < 机制门槛时，渲染必须明确喊停（不是提示，是 🚫）"""
+        """容量 < 机制门槛时，渲染必须明确喊停（不是提示，是 🚫）
+
+        ★ R915：容量现在按**当前配置**（`ZH_WINDOW_MAX_PER_RUN`）算：
+          只开「窗外限量」不开「一轮两篇」⇒ 配置容量 1×6=6 < 10 ⇒ 必须 🚫。
+          （实验已开一轮两篇时不该再喊停，另有正例守着。）
+        """
         zw = self._zw()
         pub = [{"outcome": "binance_published", "ts": "2026-11-23T00:05:00+00:00"},
                {"outcome": "binance_published", "ts": "2026-11-23T01:05:00+00:00"}]
+        os.environ["ZH_WINDOW_MAX_PER_RUN"] = "1"
+        self.addCleanup(os.environ.pop, "ZH_WINDOW_MAX_PER_RUN", None)
         res = {"baseline_days": [], "treatment_days": [], "base_win_posts_med": None,
                "base_total_med": None, "rows": [], "valid": 0, "wins_better": 0,
                "p": 1.0, "win_posts_med": None, "total_med": None, "win_med_pool": None,

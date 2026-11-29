@@ -26,9 +26,12 @@
   **R869 已正式通过**（有效日 8、8/8 同向、p=0.0039、合并中位 26.73 vs 2.60 = 10.28×；
   只看首发 6.9×；年龄匹配口径 9.23×→10.38× 稳定）。⇒ 本实验（S1）是**据此启动的干预臂**，
   与 R869 的前置观测不重叠：R869 已结案，本实验只看处置期（≥2026-11-29）。
-  ★ 开闸参数：`ZH_OFFWIN_CAP=23` + `ZH_WINDOW_DOUBLE_PER_RUN=1`
-    （cap 由配额恒等式导出：60 − en24.5 − W10 = 25；W 受**窗口供给**约束：只有 5.0 轮/天有候选
-      ⇒ 一轮两篇也只放得出 10 篇/天，不是 12。日均构成取最近 5 个完整日。）
+  ★ 开闸参数（线上实际）：`ZH_OFFWIN_CAP=25` + `ZH_WINDOW_DOUBLE_PER_RUN=1`
+    （cap 由配额恒等式导出：60 − en24.5 − W10 ≈ 25；日均构成取最近 5 个完整日。）
+  ★★ R912 仿真实测把两个数分开了（此前混用）：
+    · **容量 = 6 轮 × 2 = 12 篇/天**（供给充足时真发得满）；
+    · **供给决定的预期 ≈ 9~10 篇/天**（各轮有候选率 54/64/72/90/86/87% ⇒ ≈4.5 轮）。
+    ⇒ 门槛「窗内 ≥10」**贴着供给上限**：判读时先看"每有效轮篇数"，别把供给不足读成机制失效。
 
 ★ 口径（两类数字必须分开算，否则会假触发回滚）
   · **vpd**（浏览）用 `profit_report.join_stats`，且只收曝光 ∈ **[24,72]h**：
@@ -53,6 +56,10 @@ import profit_report as pr  # noqa: E402  ← 口径唯一实现
 
 # ---- 预注册常量（先写死，再看数据）----
 ZW_FROM_DATE = "2026-11-29"          # 处置期起点 = 实际开闸日（此前无任何处置数据）
+# ★ R915：**开闸当日的窗口不算处置观察**——开闸 07:50Z 时，当天的 00–02Z 窗口已经跑完，
+#   它必然是基线水平（5~6 篇），计入会把「机制·窗内 zh 帖/天」整体往下拉。
+#   首个真正的处置窗口 = 2026-11-30 00:00Z。本行写定于 2026-11-29 19:30Z（**早于任何处置数据**）。
+ZW_GATE_DAY = "2026-11-29"
 ZW_WINDOW_UTC = (0, 2)               # 目标窗（UTC，左闭右开）= 北京 08–10
 ZW_LANGS = ("zh-CN", "zh-TW")
 ZW_BASELINE_FROM = "2026-11-17"      # 基线臂（与 R869 确认样本同区间）
@@ -191,8 +198,20 @@ def slot_capacity(pub_rows, utc_window):
     max_per_slot = max(slots.values()) if slots else 0
     hours = max(1, utc_window[1] - utc_window[0])
     slots_per_day = hours * (60 // SLOT_MINUTES)
+    # ★ R915：`max_per_slot` 是**历史实测**。实验开启后它会是 2 ⇒ 容量 12。
+    #   在还没有处置数据时，若按历史 1 篇推"容量 6 < 门槛 10"会打出假警报
+    #   （那是"只开窗外限量、不开一轮两篇"时代的事）。⇒ 另给一个"按当前配置"的容量。
+    import os as _os
+    try:
+        _cap_run = int(_os.getenv("ZH_WINDOW_MAX_PER_RUN", "2") or 2)
+    except ValueError:
+        _cap_run = 2
+    config_per_slot = max(max_per_slot, min(_cap_run, 2))
     return {"max_per_slot": max_per_slot, "slots_per_day": slots_per_day,
-            "capacity": max_per_slot * slots_per_day if max_per_slot else slots_per_day}
+            "capacity": max_per_slot * slots_per_day if max_per_slot else slots_per_day,
+            "config_per_slot": config_per_slot,
+            "capacity_config": config_per_slot * slots_per_day,
+            "supply_rounds": 0.0}
 
 
 def hour_profile_tvd(rows_a, rows_b):
@@ -241,7 +260,10 @@ def evaluate(joined, pub_rows):
     days = collect(joined, pub_rows)
     all_days = sorted(days)
     base_days = [d for d in all_days if ZW_BASELINE_FROM <= d <= ZW_BASELINE_TO]
-    treat_days = [d for d in all_days if d >= ZW_FROM_DATE]
+    # ★ R915：开闸日只保留"总量/en 分布"这类全日口径，**窗口机制与 vpd 不比**——
+    #   那天的窗口在开闸前就已过去（见 ZW_GATE_DAY 注释）。用 ALL 口径算总量才不丢样本。
+    treat_all = [d for d in all_days if d >= ZW_FROM_DATE]
+    treat_days = [d for d in treat_all if d != ZW_GATE_DAY]
 
     base_win_posts = _med([len(days[d]["win_pub"]) for d in base_days]) if base_days else None
     base_total = _med([len(days[d]["pub"]) for d in base_days]) if base_days else None
@@ -264,14 +286,16 @@ def evaluate(joined, pub_rows):
                      "valid": ok, "better": bool(better)})
 
     win_posts_med = _med([len(days[d]["win_pub"]) for d in treat_days]) if treat_days else None
-    total_med = _med([len(days[d]["pub"]) for d in treat_days]) if treat_days else None
+    # ⚠️ 总量/护栏用 **treat_all**：开闸日虽不算窗口观察，但那天的产量是真的，
+    #   把它从"总量护栏"里剔掉等于给自己放宽回滚线（那是移动球门）。
+    total_med = _med([len(days[d]["pub"]) for d in treat_all]) if treat_all else None
     win_med_pool, out_med_pool = _med(win_vpds), _med(out_vpds)
     ratio = (win_med_pool / out_med_pool) if (win_med_pool is not None
                                              and out_med_pool) else None
     p = sign_test_p(wins_better, valid)
 
     base_en = [m for d in base_days for m in days[d]["pub"] if m.get("lang") == "en"]
-    treat_en = [m for d in treat_days for m in days[d]["pub"] if m.get("lang") == "en"]
+    treat_en = [m for d in treat_all for m in days[d]["pub"] if m.get("lang") == "en"]
     en_tvd = hour_profile_tvd(base_en, treat_en) if (base_en and treat_en) else None
 
     checks = {
@@ -287,7 +311,7 @@ def evaluate(joined, pub_rows):
     rollback = ((total_med is not None and total_med < ZW_ROLLBACK_TOTAL_BELOW)
                 or (win_posts_med is not None and win_posts_med < ZW_ROLLBACK_WINDOW_BELOW)
                 or (ratio is not None and ratio < ZW_ROLLBACK_RATIO_BELOW))
-    if not treat_days:
+    if not treat_all:
         verdict = "未开闸 / 无处置样本"
     elif rollback:
         verdict = "回滚（关闸，设回 0）"
@@ -327,15 +351,22 @@ def render(res):
     # ★ 前提自检（比任何读数都先打）：容量够不着门槛时，实验根本不可能通过
     cap = res.get("capacity") or {}
     if cap:
-        _c = cap.get("capacity") or 0
-        L.append("  前提自检：每 20 分钟槽最多 **%s 篇** × 窗内 %s 槽 ⇒ 窗口容量 **%s 篇/天**"
-                 "（机制门槛 %.0f）"
-                 % (cap.get("max_per_slot"), cap.get("slots_per_day"), _c,
-                    ZW_MIN_WINDOW_POSTS))
-        if _c < ZW_MIN_WINDOW_POSTS:
+        _c_hist = cap.get("capacity") or 0
+        _c_cfg = cap.get("capacity_config") or 0
+        L.append("  前提自检：历史实测每槽最多 **%s 篇** ⇒ 容量 %s 篇/天 ｜ "
+                 "按当前配置（每轮上限 %s）⇒ 容量 **%s 篇/天**（机制门槛 %.0f）"
+                 % (cap.get("max_per_slot"), _c_hist, cap.get("config_per_slot"),
+                    _c_cfg, ZW_MIN_WINDOW_POSTS))
+        if _c_cfg < ZW_MIN_WINDOW_POSTS:
             L.append("     🚫 **容量不足 ⇒ 本实验在这套配置下不可能通过**："
                      "只开 `ZH_OFFWIN_CAP` 会「窗外减量、窗口不增」= 净损失。"
                      "必须先开 `ZH_WINDOW_DOUBLE_PER_RUN=1`（或把窗口放宽到 ≥4 小时）。")
+        else:
+            # ★ R915：容量够 ≠ 能达到。供给只有 ~4.5 轮/天有候选 ⇒ 上限 ≈9~10。
+            L.append("     ⚠️ 容量够但**门槛贴着供给上限**：窗口只有 6 轮，历史有候选率 54~90%"
+                     "（≈4.5 轮）⇒ 供给决定的预期 ≈**9~10 篇/天**。"
+                     "门槛 10 处于**临界**：若机制项落在 8~9，先看每有效轮篇数与空转归因，"
+                     "**不要**据此认定闸门没生效。")
 
     # 混淆拆解**永远先打**（没有处置样本时也要看：它是判据可信度的前置检查）
     cf = res.get("confounds") or []
@@ -370,8 +401,9 @@ def render(res):
 
     if not res["rows"]:
         L.append("")
-        L.append("  处置期（≥%s）**还没有样本** ⇒ 闸门已在跑（`ZH_OFFWIN_CAP=32`），"
-                 "每 2 天导出一次再来跑。" % ZW_FROM_DATE)
+        L.append("  处置期（≥%s，开闸日 %s 的窗口不计）**还没有样本** ⇒ "
+                 "闸门已在跑（`ZH_OFFWIN_CAP=25` + `ZH_WINDOW_DOUBLE_PER_RUN=1`），"
+                 "每 2 天导出一次再来跑。" % (ZW_FROM_DATE, ZW_GATE_DAY))
         return "\n".join(L)
 
     L.append("")
