@@ -1,17 +1,5 @@
 [
   {
-    "id": "0ca930670f0ead86",
-    "title": "Sky’s USDS Circulating Supply Falls 39% in One Day",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-11-20T04:44:21.554317+00:00",
-    "tokens": [
-      "USDS",
-      "USDC",
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "eb888ac88b542915",
     "title": "VanEck 将终止 Gemini 为其三只加密货币 ETF 提供托管及清算服务",
     "source": "吴说区块链 (中文深度)",
@@ -5163,5 +5151,15 @@
       "BNB"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "d0e5236001e95fbc",
+    "title": "某新创建地址从币安提取5000枚ZEC,价值362万美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-11-29T04:04:03.476443+00:00",
+    "tokens": [
+      "ZEC"
+    ],
+    "lang": "zh-CN"
   }
 ]
