@@ -1,15 +1,5 @@
 [
   {
-    "id": "23bc1e28315ca1fc",
-    "title": "Bitcoin’s Current Drawdown Ahead of Anthropic IPO Mirrors SpaceX Listing — Why a $90K Rebound Could Be Coming by February",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-11-20T03:28:42.138411+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "54b520cbe79d9c25",
     "title": "Galaxy Research:机构 Q3 增持美国比特币 ETF 折合 49,229 枚 BTC,总持仓升至 356,491 枚创新高",
     "source": "吴说区块链 (中文深度)",
@@ -5159,6 +5149,16 @@
     "sent_at": "2026-11-29T01:44:26.504130+00:00",
     "tokens": [
       "LINK"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "03ee564ed80595c9",
+    "title": "XRP Ledger Lending Upgrade Surpasses 80% Validator Support, Paving the Way for Native XRP Lending by December 11",
+    "source": "ZyCrypto (新币与空投)",
+    "sent_at": "2026-11-29T02:24:37.945656+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "zh-TW"
   }
