@@ -11031,6 +11031,80 @@ class TestRunMainSemantics(unittest.TestCase):
         finally:
             self._teardown(patches, tmpdir)
 
+    def _r912_run_six_ticks(self, relax, per_tick_supply=None):
+        """跑 6 轮（00:00/00:20/…/01:40），返回总发布篇数。
+
+        `relax=True` 模拟**窗口内放宽**（ZH_WINDOW_DOUBLE_PER_RUN=1 + gap 下限 0）；
+        `relax=False` 为对照：同样的间隔但按窗外 15min 门 ⇒ 第 2 轮起全被挡。
+        """
+        tmpdir, paths = self._iso_files()
+        patches = self._base_patches(tmpdir, paths, dry=False, max_posts="2",
+                                     candidates=[])
+        pub = MagicMock()
+        pub.publish.return_value = True
+        pub._publish_parked.return_value = False
+        sq = patch.object(m, "SquarePublisher", return_value=pub)
+        sq.start()
+        patches.append(sq)
+
+        # 每轮给两条**全新**候选（同 id 会被去重挡掉，仿真就假了）
+        counter = {"n": 0}
+        supply = per_tick_supply or [True] * 6
+
+        def _fetch(*a, **k):
+            i = counter["n"]
+            if i >= len(supply) or not supply[i]:
+                return []
+            return [dict(self._candidate(), id="s%d-a" % i,
+                         title="Alpha slot%d ETF inflow hits record" % i,
+                         impact_score=40, base_impact_score=40),
+                    dict(self._candidate(), id="s%d-b" % i,
+                         title="Beta slot%d halts withdrawals after exploit" % i,
+                         impact_score=39, base_impact_score=39)]
+        m.NewsFetcher.return_value.fetch_candidates.side_effect = _fetch
+
+        # 间隔：首轮 60min（窗外上一篇），之后每轮 14min（上一轮第 2 篇在 +6min 落下）
+        gap = {"v": 60.0}
+        gp = patch.object(m.CacheManager, "minutes_since_last_sent",
+                          side_effect=lambda *a, **k: gap["v"])
+        gp.start()
+        patches.append(gp)
+
+        try:
+            with patch.object(m, "_in_zh_target_window", return_value=relax), \
+                 patch.object(m, "MIN_POST_GAP_MIN", 15), \
+                 patch.object(m, "ZH_WINDOW_GAP_MIN", 0), \
+                 patch.object(m, "ZH_WINDOW_MAX_PER_RUN", 2), \
+                 patch.object(m, "ZH_WINDOW_DOUBLE_PER_RUN", 1 if relax else 0), \
+                 patch.object(m, "ZH_OFFWIN_CAP", 0), \
+                 patch.object(m, "MAX_DAILY_POSTS", 60), \
+                 patch.object(m, "OBSERVE_ON_SATURATED", False):
+                for i in range(6):
+                    counter["n"] = i
+                    gap["v"] = 60.0 if i == 0 else 14.0
+                    try:
+                        m._run_main()
+                    except SystemExit:
+                        pass
+            return pub.publish.call_count
+        finally:
+            self._teardown(patches, tmpdir)
+
+    def test_r912_window_six_ticks_reach_full_capacity(self):
+        """★ 供给充足 ⇒ 6 轮 × 2 篇 = **12 篇**全发得出去（没有任何一轮被门砍掉）"""
+        self.assertEqual(self._r912_run_six_ticks(relax=True), 12)
+
+    def test_r912_one_empty_round_costs_two_posts(self):
+        """★ 明天最可能的形状：某轮没有候选 ⇒ 只少那 2 篇（10 篇），**不是整轮崩掉**。"""
+        self.assertEqual(
+            self._r912_run_six_ticks(relax=True,
+                                    per_tick_supply=[False, True, True, True, True, True]),
+            10)
+
+    def test_r912_without_relaxation_gap_kills_later_rounds(self):
+        """对照：不放宽 ⇒ 14min 间隔撞 15min 门，第 2 轮起全被挡 ⇒ 只剩首轮 2 篇。"""
+        self.assertEqual(self._r912_run_six_ticks(relax=False), 2)
+
     def test_r908_outside_window_gap_gate_keeps_15min(self):
         """窗外必须保持原样：10 分钟前发过 ⇒ 仍被挡"""
         tmpdir, paths = self._iso_files()
