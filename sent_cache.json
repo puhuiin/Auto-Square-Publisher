@@ -1,15 +1,5 @@
 [
   {
-    "id": "54a6d8558f709c3b",
-    "title": "Whale Alert:Tether Treasury 于今日销毁 40 亿枚 USDT",
-    "source": "吴说区块链 (中文深度)",
-    "sent_at": "2026-11-20T02:23:58.117759+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "85df538ba28ae3c9",
     "title": "OmenX announces $2 million in funding from Informed Ventures and launches on-demand 30-second Bitcoin predictions",
     "source": "NewsBTC (比特币与山寨)",
@@ -5159,6 +5149,17 @@
     "sent_at": "2026-11-29T00:24:10.234614+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "2fb2e11eec347847",
+    "title": "Peter Schiff:目前看不到买入比特币和以太坊的理由",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-11-29T00:43:54.541604+00:00",
+    "tokens": [
+      "BTC",
+      "ETH"
     ],
     "lang": "zh-CN"
   }
