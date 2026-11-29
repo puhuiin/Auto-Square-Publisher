@@ -1,15 +1,5 @@
 [
   {
-    "id": "7743e4a94289691a",
-    "title": "XRP Ledger Breaks Vote Stall on Bank-Style Lending: What It Unlocks for XRP Holders",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-20T11:04:02.059577+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "a4d2f8db842601f0",
     "title": "Was Anthropic’s IPO the Real Reason Behind Bitcoin’s November Crash?",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5167,5 +5157,15 @@
       "XRP"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "4720f833b3246ed5",
+    "title": "Franklin Templeton to add Hyperliquid’s HYPE to its crypto index ETF from Dec. 1",
+    "source": "CryptoNews (全球快讯)",
+    "sent_at": "2026-11-29T14:04:06.013781+00:00",
+    "tokens": [
+      "HYPE"
+    ],
+    "lang": "en"
   }
 ]
