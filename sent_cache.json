@@ -1,17 +1,5 @@
 [
   {
-    "id": "6c6459fbdf759be4",
-    "title": "SKY 代币月跌超 40%,Sky 紧急启动 525 万美元回购",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-20T06:23:58.955863+00:00",
-    "tokens": [
-      "SKY",
-      "USDS",
-      "UNI"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "c6e1e3a55ec17305",
     "title": "Shiba Inu (SHIB) Price History Readies Early Christmas Gift for Sellers",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5159,6 +5147,18 @@
     "sent_at": "2026-11-29T06:23:53.565820+00:00",
     "tokens": [
       "WLFI",
+      "BNB"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "24aac141db0e6ae1",
+    "title": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
+    "source": "The Block (机构与政策)",
+    "sent_at": "2026-11-29T07:04:59.371199+00:00",
+    "tokens": [
+      "WLFI",
+      "USD1",
       "BNB"
     ],
     "lang": "zh-CN"
