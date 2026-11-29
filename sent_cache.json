@@ -1,15 +1,5 @@
 [
   {
-    "id": "58ffde2af6a56b8a",
-    "title": "ARK 申请撤回 ARK CoinDesk 20 Crypto ETF 注册文件",
-    "source": "吴说区块链 (中文深度)",
-    "sent_at": "2026-11-21T01:04:30.642072+00:00",
-    "tokens": [
-      "ARK"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "4e8566db11a872ff",
     "title": "Kobeissi Letter 新文:45 天蒸发 6 万亿美元,这是「泡沫」还是机会?",
     "source": "深潮TechFlow (中文/简体)",
@@ -5168,6 +5158,18 @@
     "sent_at": "2026-11-29T19:24:49.499342+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "1debcbfca8ddfa6f",
+    "title": "Trump Crypto News: World Liberty Financial Sells $20 Million in Ethereum Assets, Data Shows",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-11-29T19:44:18.855079+00:00",
+    "tokens": [
+      "USDC",
+      "USD1",
+      "ETH"
     ],
     "lang": "en"
   }
