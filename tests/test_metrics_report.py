@@ -10946,6 +10946,48 @@ class TestR904NoTokenSample(unittest.TestCase):
         self.assertNotIn("无标的样本", out)
 
 
+class TestR905SupplyDominant(unittest.TestCase):
+    """★ 闸门稳态下"有阻断"是正常的（24↔25 = 每老化一篇放一篇）。
+
+    若仍按"有阻断 ⇒ 回滚"，任何低产日都会被判死。判据必须是**谁主导**。
+    """
+
+    @staticmethod
+    def _w():
+        import importlib.util
+        spec = importlib.util.spec_from_file_location(
+            "zh_window_watch_r905",
+            os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                         "scripts", "zh_window_watch.py"))
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        return mod
+
+    @staticmethod
+    def _d(offset):
+        from datetime import datetime as _dt, timedelta as _td, timezone as _tz
+        return str(_dt.now(_tz.utc).date() + _td(days=offset))
+
+    def test_supply_dominant_with_some_gate_blocks(self):
+        w = self._w()
+        day = self._d(-2)
+        rows = [{"outcome": "binance_published", "ts": "%sT%02d:10:00+00:00" % (day, i % 23),
+                 "lang": "zh-CN"} for i in range(6)]
+        rows.append({"outcome": "binance_published", "ts": "%sT23:50:00+00:00" % day,
+                     "lang": "zh-CN"})
+        # 2 轮闸门阻断 + 6 轮供给空转 ⇒ 供给主导
+        rows += [{"outcome": "run_summary", "ts": "%sT%02d:00:00+00:00" % (day, h),
+                  "published": 0, "zh_window_cap": 25, "zh_window_blocked": True}
+                 for h in (0, 1)]
+        rows += [{"outcome": "run_summary", "ts": "%sT%02d:00:00+00:00" % (day, h),
+                  "published": 0, "zh_window_cap": 25, "zh_window_blocked": False,
+                  "candidates": 80, "skipped_token_limit": 30, "sent_24h": 50,
+                  "max_daily_posts": 60} for h in range(3, 15, 2)]
+        out = "\n".join(w.report(rows, since=day))
+        self.assertIn("供给主导", out)
+        self.assertNotIn("建议回滚", out)
+
+
 class TestR850Preregistration(unittest.TestCase):
     """★★ R850：**守卫式重试**的预注册判据（先写判据，部署等 R848 的 ③ 窗口关掉）。
 

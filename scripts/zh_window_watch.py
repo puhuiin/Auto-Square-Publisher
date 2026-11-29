@@ -185,10 +185,12 @@ def report(rows, since=None, base_days=7):
                  "cap 压缩窗外后**次日起**应升到 ~12。**别用首日读数判失效**。")
     verdicts = []
     if t_tot is not None and t_tot < TOTAL_FLOOR:
-        if _idle["gate"] == 0 and _idle["supply"] >= 3:
-            verdicts.append("🟡 总量低（%s < %d）但**闸门零阻断**、且 %d 轮是供给/限流空转"
-                            "⇒ **先别回滚**，查 candidates 与 token_limit_blocked_by"
-                            % (t_tot, TOTAL_FLOOR, _idle["supply"]))
+        # ★ R905：按**主导方**判——闸门稳态下"有阻断"是正常的（每老化一篇放一篇），
+        #   不能因此把任何低产日判成故障。
+        if _idle["supply"] > _idle["gate"]:
+            verdicts.append("🟡 总量低（%s < %d）但**供给/限流空转 %d 轮 > 闸门 %d 轮**"
+                            "⇒ 供给主导，**先别回滚**；查 candidates 与 token_limit_blocked_by"
+                            % (t_tot, TOTAL_FLOOR, _idle["supply"], _idle["gate"]))
         else:
             verdicts.append("🔴 总量跌破护栏（%s < %d，闸门 %d 轮）⇒ **建议回滚**（两个变量设 0）"
                             % (t_tot, TOTAL_FLOOR, _idle["gate"]))
