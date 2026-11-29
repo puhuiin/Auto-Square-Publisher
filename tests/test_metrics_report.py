@@ -10640,6 +10640,27 @@ class TestR894ZhWindowWatch(unittest.TestCase):
         got = w.window_readout([], days, now_hour=1)
         self.assertEqual(got, {})
 
+    def test_zero_rounds_points_at_trigger_not_candidates(self):
+        """★ R911：窗内 0 轮 ⇒ 必须指向"workflow 没触发"，而不是让人查候选/文案。
+
+        为什么锁：明早首个窗口若一轮没跑（workflow 被禁用/停用），旧文案会打出
+        "明显偏低 ⇒ 查 gap_early_exit / candidates"，把人带偏一整天。
+        """
+        w, D = self._w(), self._days()
+        rows = []
+        for d in D["base"]:
+            for i in range(40):
+                rows.append(self._pub("%sT%02d:00:00+00:00" % (d, i % 24)))
+        # 处置日（今天）：窗口内**没有任何 run_summary**，只有窗外几轮
+        for h in (3, 5, 9):
+            rows.append({"outcome": "run_summary", "ts": "%sT%02d:00:00+00:00" % (D["today"], h),
+                         "published": 1, "candidates": 3, "sent_24h": 30})
+        rows.append(self._pub("%sT05:00:00+00:00" % D["today"]))
+        out = "\n".join(w.report(rows, since=D["open"]))
+        self.assertIn("轮都没跑", out)
+        self.assertIn("workflow", out)
+        self.assertNotIn("明显偏低", out)
+
     def test_open_day_window_excluded_and_no_zero_alarm(self):
         """开闸日窗口在开闸前已过 ⇒ 不得读出 0 篇（否则误判"闸门没生效"）"""
         w, D = self._w(), self._days()

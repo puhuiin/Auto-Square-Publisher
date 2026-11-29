@@ -247,7 +247,11 @@ def report(rows, since=None, base_days=7):
                 L.append("      槽分布 %s ｜ 空转：闸门 %d / 供给 %d"
                          % (dict(sorted(v["slots"].items())), v["gate"], v["supply"]))
             # 预期带：容量推算 14~20，供给上限 10
-            if v["win_zh"] >= 8:
+            if v["rounds"] == 0:
+                # ★ R911：窗内**一轮都没跑** ≠ 候选不足。先查触发，别去查文案/候选。
+                L.append("      ↳ 窗内**一轮都没跑**（rounds=0）⇒ 先查 workflow 是否触发/被禁用、"
+                         "cron 是否还在，**不是候选或文案问题**")
+            elif v["win_zh"] >= 8:
                 L.append("      ↳ 对照预期（~10，供给上限 5 轮×2）⇒ **达标**")
             elif v["win_zh"] >= 5:
                 L.append("      ↳ 对照预期（~10）⇒ **偏低**，看下方空转归因与每有效轮读数")
