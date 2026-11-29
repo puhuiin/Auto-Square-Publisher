@@ -10839,6 +10839,45 @@ class TestR899ConvergenceHint(unittest.TestCase):
         self.assertNotIn("收敛提示", out)
 
 
+class TestR902WindowSupply(unittest.TestCase):
+    """★ 窗口容量还受供给约束：只有 ~5 轮/天有候选 ⇒ 一轮两篇也只 10 篇/天。
+
+    实测窗内 142 轮/21 天，其中 36 轮 `candidates=0`（抓取为空）。
+    忽略这条会把容量算成 12、把 cap 算成 23（少放 2 篇）。
+    """
+
+    @staticmethod
+    def _mod():
+        import importlib.util
+        spec = importlib.util.spec_from_file_location(
+            "slot_scenarios_r902",
+            os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                         "scripts", "slot_scenarios.py"))
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        return mod
+
+    def _vpd(self):
+        return {0: 10.0, 1: 10.0, 5: 2.0, 6: 2.0, 7: 2.0, 8: 2.0}, {14: 1.0, 15: 1.0}
+
+    def test_supply_caps_window_and_derives_cap(self):
+        m = self._mod()
+        zh, en = self._vpd()
+        # zh 40 / en 10 / 窗口只有 5 个有效轮 ⇒ W=10；
+        # 窗外 zh = min(配额余量 60-10-10=40, 日产量余量 40-10=30) = 30
+        sc = m.scenarios(zh, en, 40.0, 10.0, win_rounds=5.0)
+        key = [k for k in sc if k.startswith("S1")][0]
+        self.assertIn("W=10", key)
+        self.assertIn("cap=30", key)
+
+    def test_supply_none_falls_back_to_slot_capacity(self):
+        m = self._mod()
+        zh, en = self._vpd()
+        sc = m.scenarios(zh, en, 35.0, 24.0)
+        key = [k for k in sc if k.startswith("S1")][0]
+        self.assertIn("W=12", key)       # 无供给信息时退回 2 篇/槽 × 6 槽
+
+
 class TestR850Preregistration(unittest.TestCase):
     """★★ R850：**守卫式重试**的预注册判据（先写判据，部署等 R848 的 ③ 窗口关掉）。
 

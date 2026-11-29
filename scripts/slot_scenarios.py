@@ -72,7 +72,7 @@ def daily_count(metrics, lang_set, recent_days=5):
     return st.median(vals) if vals else None
 
 
-def scenarios(zh_vpd, en_vpd, zh_per_day, en_per_day):
+def scenarios(zh_vpd, en_vpd, zh_per_day, en_per_day, win_rounds=None):
     zh_h = [h for h in ZH_HOURS if h in zh_vpd]
     en_h = [h for h in EN_HOURS if h in en_vpd]
     rest = [h for h in zh_h if h not in range(*WINDOW)]
@@ -90,7 +90,10 @@ def scenarios(zh_vpd, en_vpd, zh_per_day, en_per_day):
     # S1：窗内一轮两篇。★ 容量必须由**配额恒等式**导出，不能只看 zh 日产量：
     #     zh_out + W + en ≤ MAX_DAILY  ⇒  cap = MAX - en - W
     #   （旧式 `cap = zh_per_day - W` 忽略了 en，把 cap 高估 3 篇、收益高估 ~6pp。）
-    win_cap = 2 * (wid * 3)                          # 每槽 2 篇 × 窗内槽数
+    # ★ 窗口容量 = min(每槽 2 篇 × 槽数, 2 × **有候选的轮次/天**)
+    #   为什么要有后者：实测窗内 25% 的轮次 candidates=0（抓取为空），那些轮一篇也发不出。
+    _slot_cap = 2 * (wid * 3)
+    win_cap = _slot_cap if not win_rounds else min(_slot_cap, 2 * win_rounds)
     win_posts = max(0.0, min(win_cap, MAX_DAILY - en_per_day, zh_per_day))
     # cap 同时受两个约束：① 配额恒等式（zh_out + W + en ≤ MAX）；② 实际日产量（不能凭空多写）
     zh_out = max(0.0, min(MAX_DAILY - en_per_day - win_posts, zh_per_day - win_posts))
@@ -131,15 +134,24 @@ def main(argv=None):
     zh = [r for r in joined if r["meta"].get("lang") in ("zh-CN", "zh-TW")]
     en = [r for r in joined if r["meta"].get("lang") == "en"]
     zv, ev = hourly_vpd(zh), hourly_vpd(en)
+    # ★ 窗口"有候选"的轮次/天（供给约束）
+    _win = [m for m in metrics if m.get("outcome") == "run_summary"
+            and int(str(m.get("ts", ""))[11:13] or 0) in range(*WINDOW)]
+    _days = len({str(m.get("ts", ""))[:10] for m in _win})
+    _prod = sum(1 for m in _win if (m.get("candidates") or 0) > 0)
+    win_rounds = (_prod / float(_days)) if _days else None
     zd, ed = daily_count(metrics, {"zh-CN", "zh-TW"}), daily_count(metrics, {"en"})
 
     print("样本：zh n=%d ｜ en n=%d（曝光 24~72h）" % (len(zh), len(en)))
     print("日均发布（窗口内中位）：zh %s ｜ en %s" % (zd, ed))
+    if win_rounds:
+        print("窗口供给：有候选的轮次 %.1f/天 ⇒ 一轮两篇也只放得出 **%.0f 篇/天**"
+              % (win_rounds, 2 * win_rounds))
     if not zv or not ev or not zd or not ed:
         print("数据不足，无法测算")
         return 1
 
-    sc = scenarios(zv, ev, float(zd), float(ed))
+    sc = scenarios(zv, ev, float(zd), float(ed), win_rounds=win_rounds)
     base = sc["S0 现状（zh 均摊）"]
     print("\n%-30s %10s %9s" % ("方案", "日均浏览", "相对现状"))
     for name, v in sc.items():
