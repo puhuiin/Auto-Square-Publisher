@@ -1,15 +1,5 @@
 [
   {
-    "id": "e7f2e8f787354919",
-    "title": "Solana’s Next Upgrade Could Break Existing Apps As Developers Face New Warning",
-    "source": "Bitcoinist (比特币向)",
-    "sent_at": "2026-11-20T10:44:05.252484+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "7743e4a94289691a",
     "title": "XRP Ledger Breaks Vote Stall on Bank-Style Lending: What It Unlocks for XRP Holders",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5167,5 +5157,15 @@
       "ETH"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "433718b32a96bf1d",
+    "title": "XRP Privacy Amendment Races Toward Last-Minute 2026 Activation",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-11-29T13:44:04.963268+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-CN"
   }
 ]
