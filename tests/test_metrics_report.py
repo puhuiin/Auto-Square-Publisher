@@ -10988,6 +10988,49 @@ class TestR905SupplyDominant(unittest.TestCase):
         self.assertNotIn("建议回滚", out)
 
 
+class TestR906WindowRoundUtil(unittest.TestCase):
+    """★ 窗口轮次利用率：`发布 / 有候选的轮` —— "一轮两篇"生效与否的直接读数。
+
+    为什么分子分母要分开：10 篇只可能来自"有候选的轮 × 2"；
+    窗口轮次本来就少（周末抓取空）时，机制再完美也只出 6~8 篇。
+    不拆开就会把"供给不足"读成"机制没生效"。
+    """
+
+    @staticmethod
+    def _w():
+        import importlib.util
+        spec = importlib.util.spec_from_file_location(
+            "zh_window_watch_r906",
+            os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                         "scripts", "zh_window_watch.py"))
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        return mod
+
+    def _run(self, ts, pub=0, cand=80):
+        return {"outcome": "run_summary", "ts": ts, "published": pub, "candidates": cand}
+
+    def test_counts_only_window_rounds(self):
+        w = self._w()
+        d = "2026-11-30"
+        rows = [self._run("%sT00:%02d:00+00:00" % (d, m), pub=2) for m in (0, 20, 40)]
+        rows += [self._run("%sT15:00:00+00:00" % d, pub=1)]          # 窗外，不计
+        rows += [self._run("%sT01:00:00+00:00" % d, pub=0, cand=0)]  # 无候选
+        u = w.window_rounds(rows, {d})
+        self.assertEqual(u["rounds"], 4)
+        self.assertEqual(u["with_cand"], 3)
+        self.assertEqual(u["published"], 6)
+        self.assertAlmostEqual(u["per_round"], 2.0)
+
+    def test_zero_candidates_gives_none_ratio(self):
+        w = self._w()
+        d = "2026-11-30"
+        rows = [self._run("%sT00:%02d:00+00:00" % (d, m), pub=0, cand=0) for m in (0, 20)]
+        u = w.window_rounds(rows, {d})
+        self.assertEqual(u["with_cand"], 0)
+        self.assertIsNone(u["per_round"])
+
+
 class TestR850Preregistration(unittest.TestCase):
     """★★ R850：**守卫式重试**的预注册判据（先写判据，部署等 R848 的 ③ 窗口关掉）。
 

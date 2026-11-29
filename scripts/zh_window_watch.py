@@ -114,6 +114,27 @@ def idle_breakdown(rows, since):
     return {"gate": gate, "supply": supply}
 
 
+def window_rounds(rows, days):
+    """★ 窗口轮次利用：{轮次, 有候选, 发布, 每有效轮篇数}。
+
+    分子（发布）/ 分母（有候选的轮）必须分开报——否则"供给少"会被读成"机制没生效"。
+    """
+    n = cand = pub = 0
+    for r in rows:
+        if r.get("outcome") != "run_summary":
+            continue
+        if str(r.get("ts", ""))[:10] not in days:
+            continue
+        if not (WINDOW[0] <= _hour(r) < WINDOW[1]):
+            continue
+        n += 1
+        if (r.get("candidates") or 0) > 0:
+            cand += 1
+        pub += r.get("published") or 0
+    return {"rounds": n, "with_cand": cand, "published": pub,
+            "per_round": (pub / float(cand)) if cand else None}
+
+
 def report(rows, since=None, base_days=7):
     pubs = published(rows)
     if not pubs:
@@ -147,6 +168,13 @@ def report(rows, since=None, base_days=7):
 
     L.append("  窗内 zh 帖/天：基线 %s → 处置 %s" % (b_win, t_win))
     L.append("  总发布/天：   基线 %s → 处置 %s（护栏 ≥%d）" % (b_tot, t_tot, TOTAL_FLOOR))
+
+    # ★ R906：窗口轮次利用率（"一轮两篇"是否生效的**直接**读数）
+    _wr = window_rounds(rows, set(treat))
+    if _wr["rounds"]:
+        L.append("  窗内轮次 %d（有候选 %d）｜ 发布 %d 篇 ｜ 每有效轮 %s 篇（上限 2）"
+                 % (_wr["rounds"], _wr["with_cand"], _wr["published"],
+                    ("%.2f" % _wr["per_round"]) if _wr["per_round"] is not None else "-"))
 
     slot_cnt = collections.Counter()
     for v in treat.values():
