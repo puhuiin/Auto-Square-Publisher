@@ -1,15 +1,5 @@
 [
   {
-    "id": "4637856bf132e5b0",
-    "title": "为什么在加密行业赚钱变得越来越难?",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-20T14:31:30.786172+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "dd7556e680c1b756",
     "title": "為什麼在加密行業賺錢變得越來越難?",
     "source": "深潮TechFlow (中文/繁体)",
@@ -5168,6 +5158,16 @@
     "sent_at": "2026-11-29T17:04:24.799712+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "047ae57abb863513",
+    "title": "World Liberty Financial’s WLFI token crashes over 63% in a week",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-11-29T17:24:07.063519+00:00",
+    "tokens": [
+      "WLFI"
     ],
     "lang": "en"
   }
