@@ -1,15 +1,5 @@
 [
   {
-    "id": "44f56c3aff584b20",
-    "title": "300% Dogecoin (DOGE) Drop: Explaining How It Is Possible",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-20T12:04:04.425333+00:00",
-    "tokens": [
-      "DOGE"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "21acf3f74b53773a",
     "title": "分析:比特币、黄金波动率同步攀升,美股VIX本月上涨52%",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5167,6 +5157,16 @@
     "tokens": [
       "BTC",
       "BNB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "9fc69b6ffae86579",
+    "title": "'AI Is Not Magic': Satoshi Ally Adam Back Dismisses AI Threat to Bitcoin (BTC)",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-11-29T15:04:30.431263+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
