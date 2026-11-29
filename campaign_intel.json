@@ -20,35 +20,35 @@
   "_feed_health": {
     "Bitcoinist (比特币向)": {
       "last_fail": "2026-11-29T16:20:57.518867+00:00",
-      "reset_at": "2026-11-29T16:03:29.376379+00:00",
+      "fails": 3,
       "parked_until": "2026-11-27T13:43:41.931378+00:00",
-      "fails": 3
+      "reset_at": "2026-11-29T16:38:51.577825+00:00"
+    },
+    "Watcher.Guru (快讯)": {
+      "last_fail": "2026-11-29T16:38:52.175845+00:00",
+      "fails": 3,
+      "parked_until": "2026-11-17T10:23:31.478522+00:00"
     },
     "ZyCrypto (新币与空投)": {
       "last_fail": "2026-11-29T12:03:39.013209+00:00",
-      "reset_at": "2026-11-29T16:20:57.422780+00:00",
-      "fails": 1
+      "fails": 1,
+      "reset_at": "2026-11-29T16:38:51.507277+00:00"
     },
     "吴说区块链 (中文深度)": {
-      "last_fail": "2026-11-29T16:20:58.341231+00:00",
-      "parked_until": "2026-11-24T07:46:04.867856+00:00",
-      "fails": 3
-    },
-    "Watcher.Guru (快讯)": {
-      "last_fail": "2026-11-29T16:20:57.920890+00:00",
-      "parked_until": "2026-11-17T10:23:31.478522+00:00",
-      "fails": 3
+      "last_fail": "2026-11-29T16:38:52.968143+00:00",
+      "fails": 3,
+      "parked_until": "2026-11-24T07:46:04.867856+00:00"
     }
   },
   "_fallback_image": {
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
-    "date": "2026-10-18"
+    "date": "2026-10-18",
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-11-29",
   "_publish_park": {},
   "_intel_refresh_fail": {},
-  "_img_rot": 1423,
+  "_img_rot": 1424,
   "_alert_state": {},
   "_risk_blocked": {
     "59c9313a0d31229b": "2026-10-15T02:05:13.455146+00:00"
