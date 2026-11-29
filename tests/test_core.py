@@ -11054,6 +11054,24 @@ class TestRunMainSemantics(unittest.TestCase):
         finally:
             self._teardown(patches, tmpdir)
 
+    def test_r909_lang_day_window_has_single_source(self):
+        """★ 语种时段（北京 06–22）必须**两处都读同一对常量**，不许出现字面量。
+
+        背景：同一语义两处判定已经咬过三次（R886 语种闸门、R908 取数前间隔门、
+        R888 只改循环内）。这里的两个读点是 `pick_output_lang().is_day` 与
+        `_in_zh_output_hours()`——都必须是 `LANG_DAY_START/END` 表达式。
+        """
+        import os
+        src = open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                                "main.py"), encoding="utf-8").read()
+        self.assertIn("is_day = LANG_DAY_START <= now_bj_hour < LANG_DAY_END", src,
+                      "pick_output_lang 必须读常量，不许写字面量")
+        self.assertIn("return LANG_DAY_START <= _bj_hour_now(now) < LANG_DAY_END", src,
+                      "闸门的时段判定必须读同一对常量")
+        # 反向：不许出现"6 <= ... < 22"这类字面量
+        self.assertNotRegex(src, r"6\s*<=\s*[\w.\[\]]+\s*<\s*22")
+        self.assertNotRegex(src, r"9\s*<=\s*[\w.\[\]]+\s*<\s*12")
+
     def test_published_row_carries_base_impact_score(self):
         """R617：发布回执必须落 base_impact_score（准入分）。
 
