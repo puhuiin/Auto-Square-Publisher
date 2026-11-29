@@ -1,15 +1,5 @@
 [
   {
-    "id": "21acf3f74b53773a",
-    "title": "分析:比特币、黄金波动率同步攀升,美股VIX本月上涨52%",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-20T12:23:58.603959+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "a9892e88f28527e6",
     "title": "Ark buys $90 million worth of Anthropic shares on debut, trims Ethereum and Solana staking ETF holdings",
     "source": "The Block (机构与政策)",
@@ -5167,6 +5157,17 @@
     "sent_at": "2026-11-29T15:04:30.431263+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "b41f0dadf8643084",
+    "title": "Samsung Wallet Supports USDC on Both Solana and Sui",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-11-29T15:21:50.418685+00:00",
+    "tokens": [
+      "USDC",
+      "SOL"
     ],
     "lang": "en"
   }
