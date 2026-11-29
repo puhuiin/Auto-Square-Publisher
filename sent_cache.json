@@ -1,17 +1,5 @@
 [
   {
-    "id": "eb888ac88b542915",
-    "title": "VanEck 将终止 Gemini 为其三只加密货币 ETF 提供托管及清算服务",
-    "source": "吴说区块链 (中文深度)",
-    "sent_at": "2026-11-20T05:03:49.867548+00:00",
-    "tokens": [
-      "BTC",
-      "ETH",
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "0b7340e321765168",
     "title": "Institutions pile back into US Bitcoin ETFs in Q3 after selling streak",
     "source": "Cointelegraph (全球综合快讯)",
@@ -5159,6 +5147,17 @@
     "sent_at": "2026-11-29T04:04:03.476443+00:00",
     "tokens": [
       "ZEC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "e9abac1c0ef30475",
+    "title": "'Huge for XRP': XRPL Exec Signals Utility Shift as Two Features Near Launch",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-11-29T04:23:45.401889+00:00",
+    "tokens": [
+      "XRP",
+      "BNB"
     ],
     "lang": "zh-CN"
   }
