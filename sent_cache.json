@@ -1,15 +1,5 @@
 [
   {
-    "id": "0a5c6a614b1787a0",
-    "title": "Binance Hackers Move Nearly $600M in Ethereum Through THORChain",
-    "source": "Bitcoinist (比特币向)",
-    "sent_at": "2026-11-20T16:46:12.650216+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "b9555aa2df36993c",
     "title": "约8.6亿美元ETH遭转移,涉币安盗窃案黑客4天转出48.8万枚",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5170,6 +5160,16 @@
     "tokens": [
       "ETH",
       "BNB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "0a63baa99ea7862b",
+    "title": "Why Are 21 Cryptography Experts Preparing for an Encryption Crisis?",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-11-29T18:44:14.872143+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
