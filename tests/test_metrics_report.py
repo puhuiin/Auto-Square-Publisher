@@ -10821,8 +10821,9 @@ class TestR899ConvergenceHint(unittest.TestCase):
         for off in (-5, -4):                            # 基线
             for i in range(10):
                 rows.append(self._pub("%sT%02d:00:00+00:00" % (self._d(off), i)))
-        for i in range(10):                             # 处置仅 1 天
+        for i in range(10):                             # 处置仅 1 天（必须走完）
             rows.append(self._pub("%sT%02d:00:00+00:00" % (self._d(-1), i)))
+        rows.append(self._pub("%sT23:50:00+00:00" % self._d(-1)))
         out = "\n".join(w.report(rows, since=self._d(-1)))
         self.assertIn("收敛提示", out)
         self.assertIn("别用首日读数判失效", out)
@@ -10831,51 +10832,81 @@ class TestR899ConvergenceHint(unittest.TestCase):
         w = self._w()
         rows = []
         for i in range(10):
-            rows.append(self._pub("%sT%02d:00:00+00:00" % (self._d(-8), i)))
-        for off in (-4, -3, -2, -1):                    # 处置已 4 天
+            rows.append(self._pub("%sT%02d:00:00+00:00" % (self._d(-9), i)))
+        for off in (-4, -3, -2, -1):                    # 处置已 4 天，每天都走完
             for i in range(10):
                 rows.append(self._pub("%sT%02d:00:00+00:00" % (self._d(off), i)))
+            rows.append(self._pub("%sT23:50:00+00:00" % self._d(off)))
         out = "\n".join(w.report(rows, since=self._d(-4)))
         self.assertNotIn("收敛提示", out)
 
 
-class TestR902WindowSupply(unittest.TestCase):
-    """★ 窗口容量还受供给约束：只有 ~5 轮/天有候选 ⇒ 一轮两篇也只 10 篇/天。
+class TestR903WatchIdleAttribution(unittest.TestCase):
+    """★ 体检两条防误杀：① 半天日不算；② 低产要分清"闸门"还是"供给/限流"。
 
-    实测窗内 142 轮/21 天，其中 36 轮 `candidates=0`（抓取为空）。
-    忽略这条会把容量算成 12、把 cap 算成 23（少放 2 篇）。
+    实况（2026-11-29 08:30，开闸首日/周六）：只发 12 篇，旧版直接打 🔴「建议回滚」，
+    但闸门零阻断，是 `no_token≈50 + BTC 限流≈30` 把候选掏空了。差点白扔一个实验。
     """
 
     @staticmethod
-    def _mod():
+    def _w():
         import importlib.util
         spec = importlib.util.spec_from_file_location(
-            "slot_scenarios_r902",
+            "zh_window_watch_r903",
             os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
-                         "scripts", "slot_scenarios.py"))
+                         "scripts", "zh_window_watch.py"))
         mod = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(mod)
         return mod
 
-    def _vpd(self):
-        return {0: 10.0, 1: 10.0, 5: 2.0, 6: 2.0, 7: 2.0, 8: 2.0}, {14: 1.0, 15: 1.0}
+    @staticmethod
+    def _d(offset):
+        from datetime import datetime as _dt, timedelta as _td, timezone as _tz
+        return str(_dt.now(_tz.utc).date() + _td(days=offset))
 
-    def test_supply_caps_window_and_derives_cap(self):
-        m = self._mod()
-        zh, en = self._vpd()
-        # zh 40 / en 10 / 窗口只有 5 个有效轮 ⇒ W=10；
-        # 窗外 zh = min(配额余量 60-10-10=40, 日产量余量 40-10=30) = 30
-        sc = m.scenarios(zh, en, 40.0, 10.0, win_rounds=5.0)
-        key = [k for k in sc if k.startswith("S1")][0]
-        self.assertIn("W=10", key)
-        self.assertIn("cap=30", key)
+    def _pub(self, ts, lang="zh-CN"):
+        return {"outcome": "binance_published", "ts": ts, "lang": lang}
 
-    def test_supply_none_falls_back_to_slot_capacity(self):
-        m = self._mod()
-        zh, en = self._vpd()
-        sc = m.scenarios(zh, en, 35.0, 24.0)
-        key = [k for k in sc if k.startswith("S1")][0]
-        self.assertIn("W=12", key)       # 无供给信息时退回 2 篇/槽 × 6 槽
+    def _run(self, ts, pub=0, cap=25, blocked=False, cand=80, tl=30, s24=50):
+        return {"outcome": "run_summary", "ts": ts, "published": pub,
+                "zh_window_cap": cap, "zh_window_blocked": blocked,
+                "candidates": cand, "skipped_token_limit": tl,
+                "sent_24h": s24, "max_daily_posts": 60}
+
+    def _full_day(self, offset, n_pub):
+        """构造一个**走完的**自然日（含 23 时，避免被判成半天）。"""
+        day = self._d(offset)
+        rows = [self._pub("%sT%02d:10:00+00:00" % (day, i % 23)) for i in range(n_pub)]
+        rows.append(self._pub("%sT23:50:00+00:00" % day))
+        return rows
+
+    def test_partial_day_is_excluded(self):
+        w = self._w()
+        rows = self._full_day(-3, 10)
+        rows += [self._pub("%sT0%d:00:00+00:00" % (self._d(-1), i)) for i in range(3)]
+        out = "\n".join(w.report(rows, since=self._d(-1)))
+        self.assertIn("尚未走完", out)
+        self.assertNotIn("建议回滚", out)
+        self.assertIn("等次日再看", out)
+
+    def test_supply_idle_is_not_rollback(self):
+        w = self._w()
+        day = self._d(-2)
+        rows = self._full_day(-2, 6)
+        rows += [self._run("%sT%02d:00:00+00:00" % (day, h), pub=0) for h in range(0, 24, 3)]
+        out = "\n".join(w.report(rows, since=day))
+        self.assertIn("供给/限流", out)
+        if "总量低" in out:
+            self.assertNotIn("建议回滚", out)
+
+    def test_gate_idle_still_flags_rollback(self):
+        w = self._w()
+        day = self._d(-2)
+        rows = self._full_day(-2, 3)
+        rows += [self._run("%sT%02d:00:00+00:00" % (day, h), pub=0, blocked=True,
+                           cand=0, tl=0) for h in range(0, 24, 2)]
+        out = "\n".join(w.report(rows, since=day))
+        self.assertIn("建议回滚", out)
 
 
 class TestR850Preregistration(unittest.TestCase):

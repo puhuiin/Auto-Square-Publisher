@@ -87,23 +87,57 @@ def _med(v):
     return st.median(v) if v else None
 
 
+def idle_breakdown(rows, since):
+    """★ 处置期空转归因：**闸门** vs **供给/限流**。
+
+    返回 {"gate": n, "supply": n}：
+      · gate   = 该轮被中文窗闸门静默（`zh_window_blocked`）
+      · supply = 配额未满却 0 产出，且候选为空或全被单币限流挡掉
+    为什么要分：周末/低供给时段的低产不是干预造成的，混在一起会误判"该回滚"。
+    """
+    gate = supply = 0
+    for r in rows:
+        if r.get("outcome") != "run_summary":
+            continue
+        if str(r.get("ts", ""))[:10] < since:
+            continue
+        if r.get("zh_window_blocked") is True:
+            gate += 1
+            continue
+        if (r.get("published") or 0) > 0:
+            continue
+        s24 = r.get("sent_24h") or 0
+        if s24 >= (r.get("max_daily_posts") or 60):
+            continue                      # 配额满 ⇒ 正常静默
+        if (r.get("candidates") or 0) == 0 or (r.get("skipped_token_limit") or 0) > 0:
+            supply += 1
+    return {"gate": gate, "supply": supply}
+
+
 def report(rows, since=None, base_days=7):
     pubs = published(rows)
     if not pubs:
         return ["没有 published 行，无法体检"]
     cut = since or str(pubs[-1].get("ts", ""))[:10]
-    # 基线窗口：开闸日前 N 个自然日
     cut_d = dt.date.fromisoformat(cut[:10])
     b_from = str(cut_d - dt.timedelta(days=base_days))
-    base, _ = summarize(pubs, b_from)
-    base = {d: v for d, v in base.items() if d < cut[:10]}
-    treat, en_t = summarize(pubs, cut[:10])
+    base_all, _ = summarize(pubs, b_from)
+    base = {d: v for d, v in base_all.items() if d < cut[:10]}
+    treat_all, _ = summarize(pubs, cut[:10])
+
+    # ★ R903：**尚未走完的最后一天不计入**（否则半天数据会被读成"崩盘"）
+    last_day = max((str(r.get("ts", ""))[:10] for r in pubs), default=None)
+    last_hour = max((_hour(r) for r in pubs
+                     if str(r.get("ts", ""))[:10] == last_day), default=0)
+    partial = last_day if (last_day and last_hour < 23) else None
+    treat = {d: v for d, v in treat_all.items() if d != partial}
 
     L = ["【开闸后即时体检】只读；窗 = UTC %02d–%02d ｜ 开闸日 %s ｜ 基线 %s~（%d 天）"
          % (WINDOW[0], WINDOW[1], cut[:10], b_from, len(base))]
-
+    if partial:
+        L.append("  ⏳ %s 尚未走完（数据到 %02d 时）⇒ **不计入处置统计**" % (partial, last_hour))
     if not treat:
-        L.append("  处置期还没有完整日数据（最早一天可能未走完）⇒ 稍后再看。")
+        L.append("  处置期还没有**完整日** ⇒ 等次日再看（别用半天数据判失效）")
         return L
 
     b_win = _med([v["win_zh"] for v in base.values()]) if base else None
@@ -114,43 +148,50 @@ def report(rows, since=None, base_days=7):
     L.append("  窗内 zh 帖/天：基线 %s → 处置 %s" % (b_win, t_win))
     L.append("  总发布/天：   基线 %s → 处置 %s（护栏 ≥%d）" % (b_tot, t_tot, TOTAL_FLOOR))
 
-    # 每槽篇数分布（看"一轮两篇"到底有没有发生）
     slot_cnt = collections.Counter()
     for v in treat.values():
         slot_cnt.update(v["slots"].values())
-    L.append("  每 20 分钟槽的篇数分布（处置期）：%s"
-             % dict(sorted(slot_cnt.items())))
+    L.append("  每 20 分钟槽的篇数分布（处置期）：%s" % dict(sorted(slot_cnt.items())))
 
-    # en 小时分布漂移
-    base_en, _ = summarize(pubs, b_from)
-    en_b = collections.Counter()
-    for r in pubs:
-        d = str(r.get("ts", ""))[:10]
-        if d and b_from <= d < cut[:10] and _lang(r) == "en" and _hour(r) in EN_HOURS:
-            en_b[_hour(r) // 3] += 1
-    def _share(c):
+    # en 小时分布漂移（只算完整处置日）
+    def _en_prof(days):
+        c = collections.Counter()
+        for r in pubs:
+            d = str(r.get("ts", ""))[:10]
+            if d in days and _lang(r) == "en" and _hour(r) in EN_HOURS:
+                c[_hour(r) // 3] += 1
         t = sum(c.values())
-        return {k: v / t for k, v in c.items()} if t else {}
-    pb, pt = _share(en_b), _share(en_t)
+        return {k: v / float(t) for k, v in c.items()} if t else {}
+    pb = _en_prof(set(base))
+    pt = _en_prof(set(treat))
     tvd = 0.5 * sum(abs(pb.get(k, 0.0) - pt.get(k, 0.0)) for k in set(pb) | set(pt))
     L.append("  en 小时分布漂移 TVD = %.2f（≤0.25 为正常）" % tvd)
 
-    # 拦截计数（闸门是否在工作）
     blocked = sum(1 for r in rows if r.get("zh_window_blocked") is True)
     caps = [r.get("zh_window_cap") for r in rows if r.get("zh_window_cap") is not None]
     L.append("  闸门：zh_window_blocked 行 %d ｜ 最近 cap = %s"
              % (blocked, caps[-1] if caps else "未设"))
 
-    # 判读（只报"有没有跑歪"，不做显著性）
+    # ★ R903：空转归因（闸门 vs 供给/限流）
+    _idle = idle_breakdown([r for r in rows
+                            if str(r.get("ts", ""))[:10] != partial], cut[:10])
+    if _idle["gate"] or _idle["supply"]:
+        L.append("  空转归因：闸门 %d 轮 ｜ 供给/限流 %d 轮" % (_idle["gate"], _idle["supply"]))
+
     L.append("")
-    verdicts = []
-    if t_tot is not None and t_tot < TOTAL_FLOOR:
-        verdicts.append("🔴 总量跌破护栏（%s < %d）⇒ **建议回滚**（两个变量设 0）" % (t_tot, TOTAL_FLOOR))
     # ★ R899：收敛提示——首日不涨是机制决定的，不是失效
     if len(treat) <= 3:
         L.append("  ↳ 收敛提示：闸门生效**首日**窗内篇数≈基线（滚动 24h 无余量，窗口轮被配额挡住）；"
                  "cap 压缩窗外后**次日起**应升到 ~12。**别用首日读数判失效**。")
-
+    verdicts = []
+    if t_tot is not None and t_tot < TOTAL_FLOOR:
+        if _idle["gate"] == 0 and _idle["supply"] >= 3:
+            verdicts.append("🟡 总量低（%s < %d）但**闸门零阻断**、且 %d 轮是供给/限流空转"
+                            "⇒ **先别回滚**，查 candidates 与 token_limit_blocked_by"
+                            % (t_tot, TOTAL_FLOOR, _idle["supply"]))
+        else:
+            verdicts.append("🔴 总量跌破护栏（%s < %d，闸门 %d 轮）⇒ **建议回滚**（两个变量设 0）"
+                            % (t_tot, TOTAL_FLOOR, _idle["gate"]))
     if b_win is not None and t_win is not None and t_win <= b_win:
         verdicts.append("🟡 窗内 zh 没有增加（%s → %s）⇒ 闸门/双篇可能没生效，先查 cap 与间隔门"
                         % (b_win, t_win))
