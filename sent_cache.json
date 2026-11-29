@@ -1,15 +1,5 @@
 [
   {
-    "id": "d679909b461348c3",
-    "title": "Shiba Inu Whales Ramp Up Exchange Outflows by 30% as SHIB Transactions Top 1 Billion Tokens",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-11-21T01:43:46.741579+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "ab54a4f76776eea0",
     "title": "XRP Price Prediction: $1 Wall Breaks, What’s Next?",
     "source": "CryptoNews (全球快讯)",
@@ -5172,5 +5162,15 @@
       "DOGE"
     ],
     "lang": "en"
+  },
+  {
+    "id": "d671d0db768bd650",
+    "title": "Nvidia CEO Jensen Huang expected to skip public events at GTC DC 2026",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-11-29T22:43:54.563864+00:00",
+    "tokens": [
+      "GTC"
+    ],
+    "lang": "zh-CN"
   }
 ]
