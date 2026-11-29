@@ -1,15 +1,5 @@
 [
   {
-    "id": "a4d2f8db842601f0",
-    "title": "Was Anthropic’s IPO the Real Reason Behind Bitcoin’s November Crash?",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-11-20T11:24:01.260792+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "a63c8eb0394b2290",
     "title": "2027年加密市场十大预测:比特币有望再创新高,预测市场年交易量或突破1万亿美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5165,6 +5155,17 @@
     "sent_at": "2026-11-29T14:04:06.013781+00:00",
     "tokens": [
       "HYPE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "8e1bf09ba23465bb",
+    "title": "Ethereum Whale Exits 11,106 ETH Stake, But $25 Million Loss Raises Questions",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-11-29T14:23:53.241235+00:00",
+    "tokens": [
+      "ETH",
+      "BNB"
     ],
     "lang": "en"
   }
