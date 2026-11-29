@@ -1,15 +1,5 @@
 [
   {
-    "id": "7b16273488fdd07c",
-    "title": "Bitcoin Price Crashes Below $62K: What Should You Do?",
-    "source": "CryptoNews (全球快讯)",
-    "sent_at": "2026-11-20T16:06:16.048778+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "0a5c6a614b1787a0",
     "title": "Binance Hackers Move Nearly $600M in Ethereum Through THORChain",
     "source": "Bitcoinist (比特币向)",
@@ -5168,6 +5158,17 @@
     "sent_at": "2026-11-29T18:04:01.892686+00:00",
     "tokens": [
       "XRP",
+      "BNB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "853d6d71b93e594e",
+    "title": "某巨鲸向Kraken关联钱包路由器转移5000枚ETH,可能用于卖出",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-11-29T18:23:54.700946+00:00",
+    "tokens": [
+      "ETH",
       "BNB"
     ],
     "lang": "en"
