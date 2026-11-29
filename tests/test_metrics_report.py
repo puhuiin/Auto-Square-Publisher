@@ -10909,6 +10909,43 @@ class TestR903WatchIdleAttribution(unittest.TestCase):
         self.assertIn("建议回滚", out)
 
 
+class TestR904NoTokenSample(unittest.TestCase):
+    """★ 无标的候选要有**样本**：只有计数时，"内容本来没标的"与"解析漏了"判不了。
+
+    实况（2026-11-29 周六）：`skipped_no_token/candidates` 达 **31%**（平时 5~12%），
+    但 run_summary 一条样本都没有 ⇒ 无法决定要不要修解析。
+    """
+
+    @staticmethod
+    def _mr():
+        import importlib.util
+        spec = importlib.util.spec_from_file_location(
+            "metrics_report_r904",
+            os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                         "scripts", "metrics_report.py"))
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        return mod
+
+    def test_report_prints_sample(self):
+        mr = self._mr()
+        rows = [{"outcome": "run_summary", "ts": "2026-11-29T09:00:00+00:00",
+                 "candidates": 80, "published": 0, "skipped_no_token": 40,
+                 "no_token_top_kind": "no_tokens",
+                 "no_token_top_title": "Fed minutes show split on rate path",
+                 "no_token_top_source": "CoinDesk"}]
+        out = mr.render_text(mr.summarize(rows), rows)
+        self.assertIn("无标的样本", out)
+        self.assertIn("Fed minutes", out)
+
+    def test_silent_when_no_sample(self):
+        mr = self._mr()
+        rows = [{"outcome": "run_summary", "ts": "2026-11-29T09:00:00+00:00",
+                 "candidates": 80, "published": 1}]
+        out = mr.render_text(mr.summarize(rows), rows)
+        self.assertNotIn("无标的样本", out)
+
+
 class TestR850Preregistration(unittest.TestCase):
     """★★ R850：**守卫式重试**的预注册判据（先写判据，部署等 R848 的 ③ 窗口关掉）。
 

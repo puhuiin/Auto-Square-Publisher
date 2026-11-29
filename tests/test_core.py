@@ -10994,6 +10994,13 @@ class TestRunMainSemantics(unittest.TestCase):
         finally:
             self._teardown(patches, tmpdir)
 
+    # ★ R904：no_token 样本的**接线**改由生产验证，不在此做集成用例。
+    #   原因：夹具里"无标的候选"会在进入循环前被更早的过滤吃掉（实测
+    #   `unprocessed=1` 且所有 skip 计数为 0），走不到 no_token 分支；
+    #   为造这条路径去改夹具过滤链，代价大于收益（该分支只在 2 处、各 3 行）。
+    #   验收方式：上线后第一条 run_summary 必须带 `no_token_top_kind/_title`。
+    #   报表侧的渲染另有单测（TestR904NoTokenSample）。
+
     def test_published_row_carries_base_impact_score(self):
         """R617：发布回执必须落 base_impact_score（准入分）。
 

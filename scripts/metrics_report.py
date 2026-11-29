@@ -1511,6 +1511,9 @@ def summarize(rows):
         "low_hour_sent_last": None, "low_hour_bj_hours": collections.Counter(),
         "candidates": 0, "published": 0, "unprocessed": 0,
         "skips": collections.Counter(), "last_trending": "",
+        # ★ R904：无标的首样本（取窗口内最近一条有值的行）
+        "no_token_top_title": None, "no_token_top_kind": None,
+        "no_token_top_source": None,
         "token_limit_bypass": 0,  # R215：限流高影响放行计数（拦截的另一半）
         # R216：门槛校准两端顶分（窗口内最大，None=窗口内没有该类候选）
         "token_limit_capped_top": None, "token_limit_bypass_top": None,
@@ -2168,6 +2171,11 @@ def summarize(rows):
             _el = _num(r.get("run_elapsed_sec"))
             if _el is not None:
                 runs_tmp["elapsed"].append(_el)
+            # ★ R904：无标的首样本（最近一条有值的即可）
+            if r.get("no_token_top_title"):
+                runs_tmp["no_token_top_title"] = r.get("no_token_top_title")
+                runs_tmp["no_token_top_kind"] = r.get("no_token_top_kind")
+                runs_tmp["no_token_top_source"] = r.get("no_token_top_source")
             quota_blocked = r.get("quota_blocked") is True
             hours_blocked = r.get("active_hours_blocked") is True
             # ★ R884：**让额轮不是饱和**。两个子配额闸门（低窗 / 中文窗）为了不被
@@ -3600,6 +3608,12 @@ def render_text(s, rows=None):
             if runs.get("avg_quota_wait_sec") is not None:
                 parts.append(f"配额追赶等待 {runs['avg_quota_wait_sec']}s")
             lines.append(f"  耗时构成（均值）: {' · '.join(parts)}")
+        # ★ R904：无标的候选的**样本**——只有计数时判不了"内容如此"还是"解析漏了"
+        if runs.get("no_token_top_title"):
+            lines.append("  🕳️ 无标的样本「%s」（%s，%s）"
+                         % (str(runs["no_token_top_title"])[:48],
+                            runs.get("no_token_top_kind") or "?",
+                            runs.get("no_token_top_source") or "?"))
         if runs.get("skips"):
             lines.append(f"  跳过分布 {runs['skips']}")
         # R215：放行是限流决策的另一半——只看拦截会把"限流正常"误读成"疯狂拦截"

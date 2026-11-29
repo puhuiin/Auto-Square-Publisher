@@ -12819,6 +12819,9 @@ def _run_main():
 
     # 6. 执行发帖循环
     posted_count = 0
+    # ★ R904：首条"无可用标的"候选（只留一条，避免 run_summary 膨胀）。
+    #   用途：区分"内容本来就没有标的"与"解析漏了"——今天 no_token 达 31%，但一条样本都没有。
+    no_token_top = None
     posted_records: List[Dict[str, Any]] = []  # 供运行报告输出
     consecutive_llm_failures = 0  # 模型池熔断计数：连续失败说明全池不可用，提前止损
     consecutive_publish_failures = 0  # 发布链路熔断：币安侧持续故障时不再空烧 LLM
@@ -12962,6 +12965,9 @@ def _run_main():
             if not detected_tokens:
                 logger.info(f"本条新闻未识别到任何币安真实交易标的，缺乏 Write2Earn 挂件抓手，跳过: {title}")
                 skip_counts["no_token"] += 1
+                if no_token_top is None:
+                    no_token_top = {"kind": "no_tokens", "title": str(title)[:80],
+                                    "source": str(source)[:24], "tokens": []}
                 continue
 
             # R586：识别到的标的全是 FORCE_STRIP 稳定币/非交易词（USDC/USDT…）时同样跳过。
@@ -12973,6 +12979,10 @@ def _run_main():
             if all(t.upper() in _strip for t in detected_tokens):
                 logger.info(f"识别标的 {detected_tokens} 全为稳定币/非交易词，无可挂件的 Write2Earn 抓手，跳过: {title}")
                 skip_counts["no_token"] += 1
+                if no_token_top is None:
+                    no_token_top = {"kind": "only_stripped", "title": str(title)[:80],
+                                    "source": str(source)[:24],
+                                    "tokens": list(detected_tokens)[:4]}
                 continue
 
             # 单代币 24h 限流：BTC 热点刷屏会拉低账号垂直度画像
@@ -14017,6 +14027,11 @@ def _run_main():
         "unprocessed": unprocessed,
         "skipped_batch_dup": skip_counts["batch_dup"],
         "skipped_no_token": skip_counts["no_token"],
+        # ★ R904：无标的候选的**样本**（判读"内容如此"vs"解析漏了"的唯一入口）
+        "no_token_top_kind": (no_token_top or {}).get("kind"),
+        "no_token_top_title": (no_token_top or {}).get("title"),
+        "no_token_top_source": (no_token_top or {}).get("source"),
+        "no_token_top_tokens": (no_token_top or {}).get("tokens"),
         "skipped_token_limit": skip_counts["token_limit"],
         "skipped_risk_blocked": skip_counts["risk_blocked"],
         "skipped_parked": skip_counts["parked"],
