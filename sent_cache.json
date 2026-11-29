@@ -1,15 +1,5 @@
 [
   {
-    "id": "85df538ba28ae3c9",
-    "title": "OmenX announces $2 million in funding from Informed Ventures and launches on-demand 30-second Bitcoin predictions",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-11-20T02:46:40.752627+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "45f42b8c2f08c235",
     "title": "Is poor demand the reason behind Roundhill ditching XRP, Solana income ETF plans?",
     "source": "AMBCrypto (技术与链上)",
@@ -5160,6 +5150,16 @@
     "tokens": [
       "BTC",
       "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "000c9a79fc10d12e",
+    "title": "283 Billion SHIB in 24 Hours: Shiba Inu Bulls Make Massive Comeback",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-11-29T01:06:16.693033+00:00",
+    "tokens": [
+      "SHIB"
     ],
     "lang": "zh-CN"
   }
