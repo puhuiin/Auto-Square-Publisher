@@ -1,15 +1,5 @@
 [
   {
-    "id": "7cdae7e0b267a48e",
-    "title": "SEC Charges Eight Colorado Firms in $37 Million Fake Crypto Platform Scam",
-    "source": "Bitcoin Magazine (比特币核心)",
-    "sent_at": "2026-11-20T07:04:00.985786+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "8dd82e4b4d36b903",
     "title": "HTX Research 最新研报解读未来六个月加密市场:杠杆出清之后,BTC 能否企稳取决于新的买方",
     "source": "深潮TechFlow (中文/简体)",
@@ -5160,6 +5150,17 @@
     "sent_at": "2026-11-29T09:44:00.063254+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "362eecde55b4e220",
+    "title": "Shiba Inu (SHIB) Faces Critical $300 Million Milestone as Exchange Reserves Plunge",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-11-29T10:03:00.732204+00:00",
+    "tokens": [
+      "SHIB",
+      "BNB"
     ],
     "lang": "zh-CN"
   }
