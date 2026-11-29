@@ -11031,6 +11031,43 @@ class TestR906WindowRoundUtil(unittest.TestCase):
         self.assertIsNone(u["per_round"])
 
 
+class TestR907WindowCapacity(unittest.TestCase):
+    """★ 窗内容量由**昨日**决定：`昨日窗内篇数 + (60 − 昨日总发布)`。
+
+    这一条让人分清：容量够但没发满（机制/供给问题） vs 容量本身只 4~6（昨天配额打满）。
+    实测（11-28）：昨日窗内 4 + 松量 0 = 容量 4，实际也是 4 ⇒ 不是当天坏了。
+    """
+
+    @staticmethod
+    def _w():
+        import importlib.util
+        spec = importlib.util.spec_from_file_location(
+            "zh_window_watch_r907",
+            os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                         "scripts", "zh_window_watch.py"))
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        return mod
+
+    def test_capacity_formula(self):
+        w = self._w()
+        days = {"2026-11-28": {"win_zh": 4, "total": 60},
+                "2026-11-29": {"win_zh": 9, "total": 58}}
+        out = w.window_capacity(days)
+        self.assertIsNone(out[0][1])        # 没有前一天 ⇒ 不推算
+        # 11-29 的容量来自 11-28：4 + (60-60) = 4
+        self.assertEqual(out[1][1], 4)
+        self.assertEqual(out[1][2], 4)      # 昨日窗内
+        self.assertEqual(out[1][4], 9)      # 实际
+
+    def test_capacity_with_slack(self):
+        w = self._w()
+        days = {"2026-11-28": {"win_zh": 5, "total": 45},
+                "2026-11-29": {"win_zh": 10, "total": 55}}
+        out = w.window_capacity(days)
+        self.assertEqual(out[1][1], 5 + 15)   # 松量 15 ⇒ 容量 20（受供给实际只到 10）
+
+
 class TestR850Preregistration(unittest.TestCase):
     """★★ R850：**守卫式重试**的预注册判据（先写判据，部署等 R848 的 ③ 窗口关掉）。
 

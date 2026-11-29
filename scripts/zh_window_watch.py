@@ -135,6 +135,33 @@ def window_rounds(rows, days):
             "per_round": (pub / float(cand)) if cand else None}
 
 
+QUOTA = 60          # 与生产 MAX_DAILY_POSTS 一致（滚动 24h）
+
+
+def window_capacity(days, quota=QUOTA):
+    """★ 逐日推算窗口容量：**前一天**的 `窗内篇数 + (quota − 总发布)`。
+
+    返回 [(day, capacity, y_win, y_total, actual_win)]，按日升序。
+    没有"前一天"数据的日 capacity=None。
+    """
+    def _prev(day):
+        try:
+            return str(dt.date.fromisoformat(day) - dt.timedelta(days=1))
+        except ValueError:
+            return None
+
+    out = []
+    for d in sorted(days):
+        p = _prev(d)
+        prev = days.get(p) if p else None
+        if prev is None:
+            out.append((d, None, None, None, days[d]["win_zh"]))
+            continue
+        cap = prev["win_zh"] + max(0, quota - prev["total"])
+        out.append((d, cap, prev["win_zh"], prev["total"], days[d]["win_zh"]))
+    return out
+
+
 def report(rows, since=None, base_days=7):
     pubs = published(rows)
     if not pubs:
@@ -199,6 +226,14 @@ def report(rows, since=None, base_days=7):
     caps = [r.get("zh_window_cap") for r in rows if r.get("zh_window_cap") is not None]
     L.append("  闸门：zh_window_blocked 行 %d ｜ 最近 cap = %s"
              % (blocked, caps[-1] if caps else "未设"))
+
+    # ★ R907：窗内容量推算（由**昨日**决定，别把"昨天配额打满"读成"今天坏了"）
+    _caps = window_capacity({**base, **treat})
+    _last = [c for c in _caps if c[0] in treat and c[1] is not None]
+    if _last:
+        _d, _cap, _yw, _yt, _aw = _last[-1]
+        L.append("  窗内容量推算（%s）：昨日窗内 %d + 昨日松量 %d = **%d 篇** ｜ 实际 %d 篇"
+                 % (_d, _yw, max(0, QUOTA - _yt), _cap, _aw))
 
     # ★ R903：空转归因（闸门 vs 供给/限流）
     _idle = idle_breakdown([r for r in rows
