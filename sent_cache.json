@@ -1,16 +1,5 @@
 [
   {
-    "id": "d3ad8a17ef882f98",
-    "title": "Shiba Inu (SHIB) Stands Just $10 Million Short of Flipping Barry Silbert’s Favorite AI Token",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-20T13:26:35.494833+00:00",
-    "tokens": [
-      "SHIB",
-      "TAO"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "61ade86030c688cd",
     "title": "研究人员:比特币钱包签名漏洞可在数秒内遭机器人利用",
     "source": "深潮TechFlow (中文/简体)",
@@ -5168,6 +5157,17 @@
     "tokens": [
       "XRP",
       "SOL",
+      "BNB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "80798f46f0b49500",
+    "title": "Shiba Inu Dev Dispels Ryoshi Rumors, Says More Beyond Exit",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-11-29T16:21:32.543165+00:00",
+    "tokens": [
+      "SHIB",
       "BNB"
     ],
     "lang": "en"
