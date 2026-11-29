@@ -246,17 +246,36 @@ def report(rows, since=None, base_days=7):
             if v["slots"]:
                 L.append("      槽分布 %s ｜ 空转：闸门 %d / 供给 %d"
                          % (dict(sorted(v["slots"].items())), v["gate"], v["supply"]))
-            # 预期带：容量推算 14~20，供给上限 10
+            # ★ R913：**容量**与**供给预期**是两个数，必须分开说
+            #   · 容量 = 窗内有候选的轮数 × 每轮上限 2（R912 仿真实测：6 轮全有候选 ⇒ 12 篇）
+            #   · 供给预期 = 6 轮 × 有候选率(54~90%) × 2 ≈ **9~10 篇**
+            _cap = v["rounds"] * 2
             if v["rounds"] == 0:
                 # ★ R911：窗内**一轮都没跑** ≠ 候选不足。先查触发，别去查文案/候选。
                 L.append("      ↳ 窗内**一轮都没跑**（rounds=0）⇒ 先查 workflow 是否触发/被禁用、"
                          "cron 是否还在，**不是候选或文案问题**")
-            elif v["win_zh"] >= 8:
-                L.append("      ↳ 对照预期（~10，供给上限 5 轮×2）⇒ **达标**")
-            elif v["win_zh"] >= 5:
-                L.append("      ↳ 对照预期（~10）⇒ **偏低**，看下方空转归因与每有效轮读数")
             else:
-                L.append("      ↳ 对照预期（~10）⇒ **明显偏低**，先查 gap_early_exit / candidates / 夹具")
+                L.append("      ↳ 容量 %d 篇（%d 轮×2）｜ 供给预期 ~9~10 篇（有候选率 54~90%%）"
+                         % (_cap, v["rounds"]))
+                if v["win_zh"] >= _cap:
+                    L.append("      ↳ **满容量**（%d/%d = 每轮都发满 2 篇）"
+                             "⇒ 机制完全生效，别再动间隔门/上限" % (v["win_zh"], _cap))
+                    if _cap < 10:
+                        L.append("         ⚠️ 但窗内只有 **%d 轮**（有候选 %d）⇒ 篇数少是"
+                                 "**供给/排程**造成的，**不是机制问题**"
+                                 % (v["rounds"], v["with_cand"]))
+                elif v["win_zh"] >= _cap - 2 and _cap >= 8:
+                    L.append("      ↳ 逼近容量（%d/%d）⇒ **达标**，差额先看供给（有候选轮 %d/%d）"
+                             % (v["win_zh"], _cap, v["with_cand"], v["rounds"]))
+                elif v["win_zh"] >= 8:
+                    L.append("      ↳ **达标**（≥8）；距容量 %d 还差 %d 篇，先看供给、不急着动参数"
+                             % (_cap, _cap - v["win_zh"]))
+                elif v["win_zh"] >= 5:
+                    L.append("      ↳ **偏低**（%d/%d）：先看每有效轮篇数——≈2 说明供给/轮次少，"
+                             "<1.5 才疑机制" % (v["win_zh"], _cap))
+                else:
+                    L.append("      ↳ **明显偏低**（%d/%d）：先查 gap_early_exit / candidates / 夹具"
+                             % (v["win_zh"], _cap))
     if partial:
         L.append("  ⏳ %s 尚未走完（数据到 %02d 时）⇒ **不计入处置统计**" % (partial, last_hour))
     if not treat:

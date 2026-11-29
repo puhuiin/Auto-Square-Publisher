@@ -10640,6 +10640,74 @@ class TestR894ZhWindowWatch(unittest.TestCase):
         got = w.window_readout([], days, now_hour=1)
         self.assertEqual(got, {})
 
+    # ─────────── R913：容量 vs 供给预期必须分开读 ───────────
+    @staticmethod
+    def _r913_days():
+        from datetime import datetime as d_, timedelta as td_, timezone as tz_
+        t = d_.now(tz_.utc).date()
+        return {"treat": str(t - td_(days=1)), "open": str(t - td_(days=2)),
+                "base": [str(t - td_(days=k)) for k in (6, 5, 4)]}
+
+    def _r913_rows(self, rounds, win_posts, with_cand=None):
+        """造一个**完整**处置日：`rounds` 个窗内轮次、`win_posts` 篇窗内 zh。
+
+        轮次行按 00:00/00:20… 排；多余篇数都堆在 00:00 槽（不影响本组断言）。
+        """
+        D = self._r913_days()
+        rows = []
+        for d in D["base"]:
+            for i in range(40):
+                rows.append(self._pub("%sT%02d:00:00+00:00" % (d, i % 24)))
+        # ⚠️ 篇数必须**真落在窗内**：每槽最多 2 篇、每槽 10 分钟错开
+        #   （旧写法 i*20 分钟会让第 7 篇起跑到 03 时 ⇒ 窗外，读数变 0，夹具假失败）
+        for i in range(win_posts):
+            hh, mm = i // 6, (i % 6) * 10
+            rows.append(self._pub("%sT%02d:%02d:00+00:00" % (D["treat"], hh, mm)))
+        _wc = rounds if with_cand is None else with_cand
+        _per = (win_posts // rounds) if rounds else 0
+        for i in range(rounds):
+            rows.append({"outcome": "run_summary",
+                         "ts": "%sT%02d:%02d:00+00:00" % (D["treat"], (i * 20) // 60, (i * 20) % 60),
+                         "published": _per, "candidates": 3 if i < _wc else 0,
+                         "sent_24h": 20})
+        rows.append({"outcome": "run_summary", "ts": D["treat"] + "T23:00:00+00:00",
+                     "published": 1, "candidates": 3, "sent_24h": 20})
+        return rows, D
+
+    def test_r913_full_capacity_label(self):
+        """6 轮 12 篇 ⇒ **满容量**（旧文案只会说"达标"，读不出机制已全生效）"""
+        w = self._w()
+        rows, D = self._r913_rows(6, 12)
+        out = "\n".join(w.report(rows, since=D["open"]))
+        self.assertIn("满容量", out)
+        self.assertIn("12/12", out)
+        self.assertIn("别再动间隔门", out)
+
+    def test_r913_near_capacity(self):
+        w = self._w()
+        rows, D = self._r913_rows(6, 11)
+        out = "\n".join(w.report(rows, since=D["open"]))
+        self.assertIn("逼近容量", out)
+
+    def test_r913_low_rounds_full_is_not_low(self):
+        """★ 关键反例：只跑 3 轮但 3 轮都发满（6/6）⇒ **满容量**，且必须点明是供给/排程少。
+
+        旧分支会落到"偏低"⇒ 误导去放宽间隔门（把已经对的参数改坏）。
+        """
+        w = self._w()
+        rows, D = self._r913_rows(3, 6)
+        out = "\n".join(w.report(rows, since=D["open"]))
+        self.assertIn("满容量", out)
+        self.assertIn("供给/排程", out)
+        self.assertNotIn("**偏低**", out)
+
+    def test_r913_low_when_far_from_capacity(self):
+        w = self._w()
+        rows, D = self._r913_rows(6, 5)
+        out = "\n".join(w.report(rows, since=D["open"]))
+        self.assertIn("偏低", out)
+        self.assertIn("每有效轮", out)
+
     def test_zero_rounds_points_at_trigger_not_candidates(self):
         """★ R911：窗内 0 轮 ⇒ 必须指向"workflow 没触发"，而不是让人查候选/文案。
 
