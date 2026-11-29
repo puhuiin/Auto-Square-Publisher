@@ -18,26 +18,26 @@
   "strategy_guidance": "优先围绕 THE BIG BINANCE BONANZA 的黑五/感恩节窗口追贴，按“活动冲刺—阶段复盘—可抄作业清单”的节奏输出，并把 Binance Blockchain Week、Sub-Affiliate、USDT Simple Earn 等无明确倒计时活动做成系列互动帖，引导读者参与评论/互动拿奖励。日常快讯可挂接 Spot Trading Tournament Season 12 的 $BNB 奖励、bStocks/Convert 与 TradFi 合约/期权上线背景，用产品解读+活动入口承接 #Write2Earn 与交易返佣话题，但不要暗示参加活动会带来交易收益。",
   "last_updated": "2026-11-29T07:03:59.170685Z",
   "_feed_health": {
-    "Bitcoinist (比特币向)": {
-      "reset_at": "2026-11-29T11:23:51.554918+00:00",
-      "parked_until": "2026-11-27T13:43:41.931378+00:00",
-      "last_fail": "2026-11-29T11:03:29.654034+00:00",
-      "fails": 3
-    },
     "Watcher.Guru (快讯)": {
+      "fails": 3,
       "parked_until": "2026-11-17T10:23:31.478522+00:00",
-      "last_fail": "2026-11-29T11:23:51.931000+00:00",
-      "fails": 3
+      "last_fail": "2026-11-29T11:43:29.398829+00:00"
     },
-    "CryptoPotato (山寨币/Meme热点)": {
-      "reset_at": "2026-11-29T11:23:51.457427+00:00",
-      "last_fail": "2026-11-29T07:43:29.566961+00:00",
-      "fails": 1
+    "Bitcoinist (比特币向)": {
+      "fails": 3,
+      "parked_until": "2026-11-27T13:43:41.931378+00:00",
+      "reset_at": "2026-11-29T11:23:51.554918+00:00",
+      "last_fail": "2026-11-29T11:43:29.136421+00:00"
     },
     "吴说区块链 (中文深度)": {
+      "fails": 3,
       "parked_until": "2026-11-24T07:46:04.867856+00:00",
-      "last_fail": "2026-11-29T11:23:52.506162+00:00",
-      "fails": 3
+      "last_fail": "2026-11-29T11:43:30.367956+00:00"
+    },
+    "CryptoPotato (山寨币/Meme热点)": {
+      "fails": 1,
+      "reset_at": "2026-11-29T11:43:28.890291+00:00",
+      "last_fail": "2026-11-29T07:43:29.566961+00:00"
     }
   },
   "_fallback_image": {
@@ -48,7 +48,7 @@
   "_article_sent_date": "2026-11-29",
   "_publish_park": {},
   "_intel_refresh_fail": {},
-  "_img_rot": 1415,
+  "_img_rot": 1416,
   "_alert_state": {},
   "_risk_blocked": {
     "59c9313a0d31229b": "2026-10-15T02:05:13.455146+00:00"
