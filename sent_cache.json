@@ -1,15 +1,5 @@
 [
   {
-    "id": "4e29c6419aa9eebb",
-    "title": "Why is crypto down today? $582M in BTC ETF outflows, AI rotation, and more",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-11-20T15:45:42.443974+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "7b16273488fdd07c",
     "title": "Bitcoin Price Crashes Below $62K: What Should You Do?",
     "source": "CryptoNews (全球快讯)",
@@ -5168,6 +5158,17 @@
     "sent_at": "2026-11-29T17:43:56.140600+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "86e1d7036ae5613f",
+    "title": "XRPL LendingProtocolV1_1扩展借贷协议与单一资产金库功能,新增封闭式金库及收付实现制会计",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-11-29T18:04:01.892686+00:00",
+    "tokens": [
+      "XRP",
+      "BNB"
     ],
     "lang": "en"
   }
