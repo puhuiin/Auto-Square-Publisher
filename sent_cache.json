@@ -1,17 +1,5 @@
 [
   {
-    "id": "e605a6d8a2d06aca",
-    "title": "Cathie Wood Bets $91M on Anthropic IPO While Paring Crypto Exposure",
-    "source": "Decrypt (Web3/AI/Meme)",
-    "sent_at": "2026-11-21T07:04:28.499678+00:00",
-    "tokens": [
-      "ETH",
-      "SOL",
-      "USDC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "f7178b9dd10e560a",
     "title": "持仓半年、价值6179万美元多仓遭清算,某巨鲸亏损1117万美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5169,6 +5157,16 @@
     "tokens": [
       "GTC",
       "BTC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "aa4bde215f962d7d",
+    "title": "Solana’s $300B valuation bet: Can tokenized stocks deliver Hougan’s five-year target?",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-11-30T02:44:04.577895+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "zh-TW"
   }
