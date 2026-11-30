@@ -1,15 +1,5 @@
 [
   {
-    "id": "5b2664af0a6acd8f",
-    "title": "观点:比特币或在经历周期性“黑天鹅”二次冲击,真正洗盘尚未到来",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-21T16:24:25.704019+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "b2622b31d7ce8116",
     "title": "Ethereum Price Analysis: Did ETH Hit Its Macro Bottom After a 30% Monthly Drop?",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5165,6 +5155,16 @@
     "sent_at": "2026-11-30T16:23:59.073167+00:00",
     "tokens": [
       "STX"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "4aeced0eb800c6ea",
+    "title": "Galaxy-led investors agree to buy $103 million in SKY to replenish stUSDS pool",
+    "source": "The Block (机构与政策)",
+    "sent_at": "2026-11-30T16:44:06.587347+00:00",
+    "tokens": [
+      "SKY"
     ],
     "lang": "en"
   }
