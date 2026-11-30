@@ -1,15 +1,5 @@
 [
   {
-    "id": "f1c7efac0d0c8983",
-    "title": "Ether treasury firm BTCS warns SEC its $54 million Aave loan could be liquidated",
-    "source": "CoinDesk (权威宏观与机构)",
-    "sent_at": "2026-11-21T14:04:22.018870+00:00",
-    "tokens": [
-      "AAVE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "dde75ca5bf1ab447",
     "title": "吴说每日精选加密新闻 + 吴说每周精选:新闻 Top10 与热门文章",
     "source": "吴说区块链 (中文深度)",
@@ -5164,6 +5154,18 @@
     "sent_at": "2026-11-30T14:04:10.591758+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "eacae40e43d5ef70",
+    "title": "WLF 自救夜:WLFI 抵押、Dolomite 借款、USD1 承压,谁在为关联仓位买单?",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-11-30T14:24:25.629769+00:00",
+    "tokens": [
+      "WLFI",
+      "USD1",
+      "ETH"
     ],
     "lang": "en"
   }
