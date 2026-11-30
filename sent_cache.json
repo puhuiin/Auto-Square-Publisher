@@ -1,16 +1,5 @@
 [
   {
-    "id": "9206c4cd35842196",
-    "title": "Chainflip黑客已将赃款兑换为2910枚ETH并转入Tornado Cash",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-21T13:04:01.008248+00:00",
-    "tokens": [
-      "ETH",
-      "USDC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "7f79ebaffaa3de62",
     "title": "Solana Is Building A Quantum Shield Without Giving Up Its Speed, Even As SOL Trades Near $69",
     "source": "Bitcoinist (比特币向)",
@@ -5163,6 +5152,18 @@
     "sent_at": "2026-11-30T13:04:04.003462+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "924046dee2c8d1df",
+    "title": "Ansem被盗钱包兑换8748.59万枚ANSEM,价值约220万美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-11-30T13:24:10.604341+00:00",
+    "tokens": [
+      "SOL",
+      "USDC",
+      "ARB"
     ],
     "lang": "zh-TW"
   }
