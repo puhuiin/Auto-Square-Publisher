@@ -1,15 +1,5 @@
 [
   {
-    "id": "c44fd4fb12a95723",
-    "title": "彭博:BTC忠实投资者因市场暴跌导致热情消退,资金转向AI股票与预测市场",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-21T14:44:19.252012+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "7a59d98609361acf",
     "title": "Dragonfly 合伙人 Haseeb:当年 0.4 美金没投 Solana,现在押注 Ethena 和 Zcash",
     "source": "吴说区块链 (中文深度)",
@@ -5167,6 +5157,16 @@
     "tokens": [
       "BTC",
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "01eb65e2a29626ea",
+    "title": "Solana Stablecoin Senders Jump 80%, Average Tracked Supply Rises 0.3%",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-11-30T15:04:04.108128+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "en"
   }
