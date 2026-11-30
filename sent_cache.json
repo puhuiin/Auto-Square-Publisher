@@ -1,15 +1,5 @@
 [
   {
-    "id": "1a2bf4493e50d708",
-    "title": "星球早讯",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-22T01:42:26.435607+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "e23f58e3068acf92",
     "title": "3 Altcoins Defy the Market Crash as Bitcoin Hits a Two-Year Low",
     "source": "BeInCrypto (山寨与行情)",
@@ -5168,6 +5158,17 @@
     "sent_at": "2026-11-30T21:03:56.198689+00:00",
     "tokens": [
       "ZEC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "b0ca60ba6f6a12fb",
+    "title": "Galaxy-Led SKY Deal Closes, Easing stUSDS Squeeze",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-11-30T21:23:58.154043+00:00",
+    "tokens": [
+      "SKY",
+      "USDS"
     ],
     "lang": "en"
   }
