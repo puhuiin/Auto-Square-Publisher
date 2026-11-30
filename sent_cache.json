@@ -1,26 +1,5 @@
 [
   {
-    "id": "1c8142a6d6a7d67e",
-    "title": "ARK Invest 連續第二日增持 Anthropic,六隻 ETF 合計買入約 70.6 萬股",
-    "source": "深潮TechFlow (中文/繁体)",
-    "sent_at": "2026-11-21T02:44:00.534597+00:00",
-    "tokens": [
-      "ARK",
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
-    "id": "f6720fb82d1a1eed",
-    "title": "女股神連兩日掃貨 Anthropic!單日狂買 70.5 萬股 ANT,反手拋售 13.5 萬股輝達與加密 ETF",
-    "source": "BlockTempo (动区动趋中文/台湾繁体)",
-    "sent_at": "2026-11-21T03:05:18.706328+00:00",
-    "tokens": [
-      "ARK"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "7399fb12a8cdd68a",
     "title": "主要 Meme 市场 24 小时成交约 1.44 亿美元,环比下降 36.2%,Arc 增幅最高",
     "source": "吴说区块链 (中文深度)",
@@ -5170,6 +5149,26 @@
     "sent_at": "2026-11-29T23:43:59.729481+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "cd60dbc872e8b18a",
+    "title": "Zcash proposal would close an older privacy pool to deposits and keep withdrawals open",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-11-30T00:03:48.858710+00:00",
+    "tokens": [
+      "ZEC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "3b9d122eccf28aba",
+    "title": "Aptos accepts AIP-137 to enable post-quantum signatures for accounts",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-11-30T00:07:15.914568+00:00",
+    "tokens": [
+      "APT"
     ],
     "lang": "zh-CN"
   }
