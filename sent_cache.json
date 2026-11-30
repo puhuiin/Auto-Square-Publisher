@@ -1,15 +1,5 @@
 [
   {
-    "id": "3d3d5a4b5417998b",
-    "title": "Cyber investigating suspected $1 million bridge exploit as Upbit, Bithumb freeze transfers",
-    "source": "The Block (机构与政策)",
-    "sent_at": "2026-11-21T19:04:13.821244+00:00",
-    "tokens": [
-      "CYBER"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "92b7f24761a8a2ab",
     "title": "XRP Could Plunge to $0.78 First Before Staging an Explosive Rally to $18 — Analyst Explains Why",
     "source": "ZyCrypto (新币与空投)",
@@ -5166,6 +5156,16 @@
     "tokens": [
       "ETH",
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "b9c045361c96c4d3",
+    "title": "TD Cowen expects Democrats to investigate World Liberty Financial after WLFI token crash",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-11-30T18:24:01.372875+00:00",
+    "tokens": [
+      "WLFI"
     ],
     "lang": "en"
   }
