@@ -1,15 +1,5 @@
 [
   {
-    "id": "02bc65062c9f378b",
-    "title": "$1 SHIB Sent to Dead Wallets in Shiba Inu Burn Lag",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-21T15:23:55.770907+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "7c98dd0c284c5a90",
     "title": "XRP Price Could Have Its Worst Month in Recent History",
     "source": "BeInCrypto (山寨与行情)",
@@ -5166,6 +5156,16 @@
     "tokens": [
       "SKY",
       "USDS"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "23a8c4518054b6e5",
+    "title": "Galaxy-Led Group to Buy 3.2 Billion SKY Tokens to Help Repay stUSDS Loan",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-11-30T15:44:09.054357+00:00",
+    "tokens": [
+      "SKY"
     ],
     "lang": "en"
   }
