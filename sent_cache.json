@@ -1,16 +1,5 @@
 [
   {
-    "id": "b2622b31d7ce8116",
-    "title": "Ethereum Price Analysis: Did ETH Hit Its Macro Bottom After a 30% Monthly Drop?",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-11-21T16:45:05.089093+00:00",
-    "tokens": [
-      "ETH",
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "3944f66013108587",
     "title": "Cardano Lifeline? 3.96 Million ADA Buy Wall Emerges on Binance",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5165,6 +5154,16 @@
     "sent_at": "2026-11-30T16:44:06.587347+00:00",
     "tokens": [
       "SKY"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "d77f91dff4481806",
+    "title": "Trump’s WLFI hits fresh lows of 21% amid Justin Sun’s insider fraud allegations and depeg fears",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-11-30T17:03:59.317123+00:00",
+    "tokens": [
+      "WLFI"
     ],
     "lang": "en"
   }
