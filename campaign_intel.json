@@ -17,30 +17,30 @@
   "strategy_guidance": "当前标题无明示“最后X天/倒计时”的截止信号，最值得优先追的是今日 bStocks 新交易对上线与 THE BIG BINANCE BONANZA 的 Black Friday/Thanksgiving 节点，采用“活动冲刺+新交易对复盘/抄作业”角度做短平快跟进。次条结合 Spot Trading Tournament Season 12、Futures TradFi 永续合约与 Binance Pay 地区活动，把日常快讯改写成活动入口型内容，引导读者参与评论/互动拿 Write to Earn 奖励并关注平台返佣机制。所有导流只强调活动资讯、互动奖励与产品动态，不把活动导流写成收益暗示。",
   "last_updated": "2026-11-30T07:44:16.857122Z",
   "_feed_health": {
-    "深潮TechFlow (中文/繁体)": {
-      "last_fail": "2026-11-30T06:43:52.728972+00:00",
-      "reset_at": "2026-11-30T11:43:47.155090+00:00",
-      "fails": 2
-    },
     "吴说区块链 (中文深度)": {
-      "last_fail": "2026-11-30T11:43:44.276236+00:00",
-      "parked_until": "2026-11-24T07:46:04.867856+00:00",
-      "fails": 3
+      "last_fail": "2026-11-30T12:03:33.530707+00:00",
+      "fails": 3,
+      "parked_until": "2026-11-24T07:46:04.867856+00:00"
     },
     "深潮TechFlow (中文/简体)": {
+      "reset_at": "2026-11-30T12:03:32.593680+00:00",
       "last_fail": "2026-11-30T06:43:52.694065+00:00",
-      "reset_at": "2026-11-30T11:43:43.725554+00:00",
+      "fails": 2
+    },
+    "深潮TechFlow (中文/繁体)": {
+      "reset_at": "2026-11-30T12:03:35.163002+00:00",
+      "last_fail": "2026-11-30T06:43:52.728972+00:00",
       "fails": 2
     },
     "Watcher.Guru (快讯)": {
-      "last_fail": "2026-11-30T11:43:43.813662+00:00",
-      "parked_until": "2026-11-17T10:23:31.478522+00:00",
-      "fails": 3
+      "last_fail": "2026-11-30T12:03:32.241635+00:00",
+      "fails": 3,
+      "parked_until": "2026-11-17T10:23:31.478522+00:00"
     }
   },
   "_fallback_image": {
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
-    "date": "2026-10-18"
+    "date": "2026-10-18",
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-11-30",
