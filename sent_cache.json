@@ -1,16 +1,5 @@
 [
   {
-    "id": "e23f58e3068acf92",
-    "title": "3 Altcoins Defy the Market Crash as Bitcoin Hits a Two-Year Low",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-11-22T02:45:07.937469+00:00",
-    "tokens": [
-      "BNB",
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "89c2c0bd942768d4",
     "title": "Fluidkey 披露 160 万美元被盗事件原因:黑客利用日志系统漏洞窃取会话令牌",
     "source": "吴说区块链 (中文深度)",
@@ -5171,5 +5160,16 @@
       "USDS"
     ],
     "lang": "en"
+  },
+  {
+    "id": "91756add33a51d4f",
+    "title": "Sky’s stUSDS Pool Shows $25.5M Available for Withdrawals",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-11-30T22:04:32.778922+00:00",
+    "tokens": [
+      "USDS",
+      "SKY"
+    ],
+    "lang": "zh-CN"
   }
 ]
