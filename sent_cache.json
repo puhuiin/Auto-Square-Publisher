@@ -1,15 +1,5 @@
 [
   {
-    "id": "7f79ebaffaa3de62",
-    "title": "Solana Is Building A Quantum Shield Without Giving Up Its Speed, Even As SOL Trades Near $69",
-    "source": "Bitcoinist (比特币向)",
-    "sent_at": "2026-11-21T13:24:09.079358+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "ee7ce1112b841077",
     "title": "XRP’s Volatility Puts $0.7 Retest in View: Kalshi",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5164,6 +5154,16 @@
       "SOL",
       "USDC",
       "ARB"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "51026067af96c910",
+    "title": "Shiba Inu (SHIB) Blasts Grok-Themed Meme Coin: Main Crypto News This Morning",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-11-30T13:44:08.263601+00:00",
+    "tokens": [
+      "SHIB"
     ],
     "lang": "zh-TW"
   }
