@@ -1,15 +1,5 @@
 [
   {
-    "id": "c3852b68a9331da9",
-    "title": "XRP on Track to Post Worst ETF Month Ever",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-21T10:04:09.974676+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "5657205470032d28",
     "title": "Solana’s 2027 roadmap promises faster growth, but the market wants proof",
     "source": "AMBCrypto (技术与链上)",
@@ -5165,6 +5155,16 @@
     "sent_at": "2026-11-30T10:04:11.157042+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "cf6df8dd4a986e68",
+    "title": "56% of Bitcoin Supply Is Underwater. What Happens Near $47,500?",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-11-30T10:23:47.126104+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-CN"
   }
