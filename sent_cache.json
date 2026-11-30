@@ -1,17 +1,5 @@
 [
   {
-    "id": "3d9c6b2b215b1a2d",
-    "title": "1.01亿美元未平仓头寸,Wintermute过去24小时亏损93.35万美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-21T18:24:06.912445+00:00",
-    "tokens": [
-      "SOL",
-      "DOGE",
-      "LDO"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "6336c32cb5fbb2fb",
     "title": "Cyber bridge exploit mints 5.21 million CYBER tokens, Upbit and Bithumb freeze transfers",
     "source": "Crypto Briefing (深度与研报)",
@@ -5166,6 +5154,17 @@
       "SOL",
       "USDC",
       "USD1"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "7c9971524e5be923",
+    "title": "USDC Treasury mints 250 million USDC on Solana as Circle’s pattern continues",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-11-30T17:43:56.386906+00:00",
+    "tokens": [
+      "USDC",
+      "SOL"
     ],
     "lang": "en"
   }
