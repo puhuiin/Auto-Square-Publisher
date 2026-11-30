@@ -1,15 +1,5 @@
 [
   {
-    "id": "b40a2a4257f2b5a4",
-    "title": "The Largest Hyperliquid Treasury Is One Bad Day From the Red",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-11-21T07:43:57.696778+00:00",
-    "tokens": [
-      "HYPE"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "1ac0e7e1212ee9aa",
     "title": "Chainflip以太坊金库遭攻击,约486万美元资产被盗",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5164,6 +5154,16 @@
     "sent_at": "2026-11-30T03:04:03.201260+00:00",
     "tokens": [
       "ADA"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "d9fb7f1e6eebea3f",
+    "title": "Cathie Wood:比特币具备反脆弱性,加密行业或比银行更能应对AI黑客",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-11-30T04:03:54.908886+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-TW"
   }
