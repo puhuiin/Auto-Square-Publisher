@@ -1,15 +1,5 @@
 [
   {
-    "id": "8df43f00d437859f",
-    "title": "算力目标翻倍、交易计算成本降80%,Solana公布2027路线图",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-21T20:04:21.276613+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "4682212e0e291283",
     "title": "Dogecoin (DOGE) Flashes a Major Bullish Signal: Big Rebound Ahead?",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5167,6 +5157,16 @@
     "tokens": [
       "USDC",
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "dd60c2b3c9893d5d",
+    "title": "What Awaits XRP Wallets If the Musk-Fueled AI Encryption Rumor Is Real",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-11-30T19:03:59.661030+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
