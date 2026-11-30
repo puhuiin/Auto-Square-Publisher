@@ -1,15 +1,5 @@
 [
   {
-    "id": "029644f2e95e7915",
-    "title": "VanEck ends Gemini deal for 3 crypto ETFs – What’s next for VSOL?",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-11-21T09:04:36.442265+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "442aa44a21fffd86",
     "title": "Forward Industries关联地址向币安充值4050枚ETH,若卖出将亏损827万美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5167,5 +5157,16 @@
       "BTC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "c3cf4c91fc9fcf3b",
+    "title": "Ripple Veteran Pokes Fun at Claim About Breaking Bitcoin’s Cryptography",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-11-30T06:44:33.231390+00:00",
+    "tokens": [
+      "XRP",
+      "BTC"
+    ],
+    "lang": "zh-CN"
   }
 ]
