@@ -19,24 +19,24 @@
   "_feed_health": {
     "吴说区块链 (中文深度)": {
       "fails": 3,
-      "last_fail": "2026-11-30T18:23:34.179855+00:00",
-      "parked_until": "2026-11-24T07:46:04.867856+00:00"
+      "parked_until": "2026-11-24T07:46:04.867856+00:00",
+      "last_fail": "2026-11-30T18:43:39.150887+00:00"
     },
     "Watcher.Guru (快讯)": {
       "fails": 3,
-      "last_fail": "2026-11-30T18:23:32.818258+00:00",
-      "parked_until": "2026-11-17T10:23:31.478522+00:00"
+      "parked_until": "2026-11-17T10:23:31.478522+00:00",
+      "last_fail": "2026-11-30T18:43:38.005275+00:00"
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-11-30",
   "_publish_park": {},
   "_intel_refresh_fail": {},
-  "_img_rot": 1447,
+  "_img_rot": 1448,
   "_alert_state": {},
   "_risk_blocked": {
     "59c9313a0d31229b": "2026-10-15T02:05:13.455146+00:00"
