@@ -1,16 +1,5 @@
 [
   {
-    "id": "89c2c0bd942768d4",
-    "title": "Fluidkey 披露 160 万美元被盗事件原因:黑客利用日志系统漏洞窃取会话令牌",
-    "source": "吴说区块链 (中文深度)",
-    "sent_at": "2026-11-22T03:04:11.597774+00:00",
-    "tokens": [
-      "BNB",
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "6f2d6145e32d4abc",
     "title": "Quantum-Proofing Crypto Could Come at a Staggering Cost",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5169,6 +5158,16 @@
     "tokens": [
       "USDS",
       "SKY"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "88168e016351f10d",
+    "title": "XRP Cafe’s 19,400 XRP hack left NFT creators chasing proof of payment",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-11-30T23:03:50.914811+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "zh-CN"
   }
