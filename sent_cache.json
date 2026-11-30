@@ -1,15 +1,5 @@
 [
   {
-    "id": "ee7ce1112b841077",
-    "title": "XRP’s Volatility Puts $0.7 Retest in View: Kalshi",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-21T13:44:10.819354+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "f1c7efac0d0c8983",
     "title": "Ether treasury firm BTCS warns SEC its $54 million Aave loan could be liquidated",
     "source": "CoinDesk (权威宏观与机构)",
@@ -5166,5 +5156,15 @@
       "SHIB"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "fb6efa8f5f492c4f",
+    "title": "Will Flare’s FXRP update change how holders get their XRP back?",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-11-30T14:04:10.591758+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "en"
   }
 ]
