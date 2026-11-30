@@ -1,15 +1,5 @@
 [
   {
-    "id": "8fce87736887539d",
-    "title": "XRP Major 2026 Death Cross Completes After 1-Year Wait, What Comes Next?",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-22T01:04:00.198551+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "1a2bf4493e50d708",
     "title": "星球早讯",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5168,6 +5158,16 @@
     "tokens": [
       "RLUSD",
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "f827069bd7573fb2",
+    "title": "Up by 6.5%, can Zcash defend $700-level on price charts?",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-11-30T21:03:56.198689+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "en"
   }
