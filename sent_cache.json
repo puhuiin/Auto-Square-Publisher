@@ -1,15 +1,5 @@
 [
   {
-    "id": "5657205470032d28",
-    "title": "Solana’s 2027 roadmap promises faster growth, but the market wants proof",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-11-21T10:24:00.899498+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "953d4e739406b120",
     "title": "OnchainLens:交易者 MK4 过去 24 小时获利约 168 万美元",
     "source": "深潮TechFlow (中文/简体)",
@@ -5165,6 +5155,16 @@
     "sent_at": "2026-11-30T10:23:47.126104+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "c2b17ddf6793e532",
+    "title": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
+    "source": "Decrypt (Web3/AI/Meme)",
+    "sent_at": "2026-11-30T10:43:50.856699+00:00",
+    "tokens": [
+      "WLFI"
     ],
     "lang": "zh-CN"
   }
