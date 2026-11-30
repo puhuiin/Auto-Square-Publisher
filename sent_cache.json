@@ -1,16 +1,5 @@
 [
   {
-    "id": "1ac0e7e1212ee9aa",
-    "title": "Chainflip以太坊金库遭攻击,约486万美元资产被盗",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-21T08:04:01.078618+00:00",
-    "tokens": [
-      "ETH",
-      "USDC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "cc21685861d4290b",
     "title": "Bitwise ETF clients sell $5M in XRP amid cautious market sentiment",
     "source": "Crypto Briefing (深度与研报)",
@@ -5166,5 +5155,15 @@
       "BTC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "3cb4a72a0ed74756",
+    "title": "Zcash Price Hits $769 After $8.9 Million in Short Liquidations",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-11-30T04:44:11.373409+00:00",
+    "tokens": [
+      "ZEC"
+    ],
+    "lang": "zh-CN"
   }
 ]
