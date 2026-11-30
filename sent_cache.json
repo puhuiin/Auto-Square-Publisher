@@ -1,15 +1,5 @@
 [
   {
-    "id": "cc21685861d4290b",
-    "title": "Bitwise ETF clients sell $5M in XRP amid cautious market sentiment",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-11-21T08:24:38.107020+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "827ecdcd8113fa5e",
     "title": "Why TRUMP memecoin faces THESE risks ahead of Donald Trump’s exclusive dinner",
     "source": "AMBCrypto (技术与链上)",
@@ -5163,6 +5153,18 @@
     "sent_at": "2026-11-30T04:44:11.373409+00:00",
     "tokens": [
       "ZEC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "99744084e7ee1aba",
+    "title": "ETH 暴跌 27%,这三个 DeFi 项目反而在增长",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-11-30T05:04:15.062909+00:00",
+    "tokens": [
+      "ETH",
+      "BNB",
+      "AAVE"
     ],
     "lang": "zh-CN"
   }
