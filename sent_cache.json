@@ -1,15 +1,5 @@
 [
   {
-    "id": "2cdca90749129ab9",
-    "title": "What Happened the Last Time XRP Fell 28% in a Month",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-21T12:44:11.031341+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "9206c4cd35842196",
     "title": "Chainflip黑客已将赃款兑换为2910枚ETH并转入Tornado Cash",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5163,6 +5153,16 @@
     "sent_at": "2026-11-30T12:43:55.266160+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "d6d24a65ae5c31dd",
+    "title": "XRP Leverage Drops to Two-Year Low Ahead of Ripple's 1 Billion XRP Unlock",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-11-30T13:04:04.003462+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "zh-TW"
   }
