@@ -1,15 +1,5 @@
 [
   {
-    "id": "66ac6415b4e6ebbf",
-    "title": "Just 18 Billion SHIB: Shiba Inu Netflow Signals Market Ease",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-21T22:03:59.187381+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "96de886d76a48250",
     "title": "ARK withdraws two proposed CoinDesk 20 crypto ETFs from SEC consideration",
     "source": "Crypto Briefing (深度与研报)",
@@ -5167,6 +5157,16 @@
     "sent_at": "2026-11-30T19:44:07.300531+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "02ad1f0935d7c917",
+    "title": "Trump’s WLFI down by 21% after Justin Sun’s insider fraud allegations, depeg fears",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-11-30T20:04:44.050784+00:00",
+    "tokens": [
+      "WLFI"
     ],
     "lang": "en"
   }
