@@ -3,7 +3,7 @@
     "#Write2Earn",
     "#BinanceSquare",
     "#TradingTournament",
-    "#Futures",
+    "#BinancePay",
     "#BinanceBonanza"
   ],
   "incentivized_tokens": [
@@ -13,28 +13,28 @@
     "$NIGHT",
     "$SPCXB"
   ],
-  "strategy_guidance": "把每日快讯与当期 Binance 官方活动绑定：当前最紧迫的是 Black Friday/Thanksgiving 主题的 Big Binance Bonanza 季节性窗口，优先用活动冲刺、规则复盘和抄作业式清单切入，并同步拆解 Spot Trading Tournament Season 12 的 BNB 奖励参与路径；新 bStocks/TradFi 永续合约上线仅作背景解读，不把活动参与写成交易收益。引导读者通过评论与互动参与 Write2Earn 拿奖励，再在合规前提下附现货/合约返佣入口，标题突出活动名与 #TradingTournament/#BinanceBonanza 以获取曝光。注意发帖侧不得暗示参加活动会带来交易收益。",
-  "last_updated": "2026-11-30T20:04:16.514140Z",
+  "strategy_guidance": "当前标题未见明确倒计时，优先围绕 12 月 Affiliate Dual-Star、December Referral Tournament 和 THE BIG BINANCE BONANZA 的活动节奏做快讯拆解，并自然串联 Spot Trading Tournament、Binance Convert 与 Binance Pay 的产品体验。发帖角度以规则解读、活动复盘和“抄作业”式参与路径为主，引导读者参与评论/互动拿 Write2Earn 奖励，同时为现货/合约产品导流并提升交易返佣转化；不要用任何收益承诺措辞，也不要暗示参加活动会带来交易收益。若后续官方标题出现截止/倒计时/限时/最后X天/即将结束信号，立即优先追该活动，用活动冲刺或复盘角度高频跟贴。",
+  "last_updated": "2026-12-01T08:24:06.559503Z",
   "_feed_health": {
-    "Watcher.Guru (快讯)": {
-      "last_fail": "2026-12-01T07:43:32.011192+00:00",
-      "fails": 3,
-      "parked_until": "2026-11-17T10:23:31.478522+00:00"
-    },
     "NewsBTC (比特币与山寨)": {
-      "last_fail": "2026-12-01T03:23:49.214187+00:00",
       "fails": 1,
-      "reset_at": "2026-12-01T07:43:31.762496+00:00"
+      "reset_at": "2026-12-01T07:43:31.762496+00:00",
+      "last_fail": "2026-12-01T03:23:49.214187+00:00"
     },
     "吴说区块链 (中文深度)": {
-      "last_fail": "2026-12-01T07:43:33.085443+00:00",
+      "parked_until": "2026-11-24T07:46:04.867856+00:00",
       "fails": 3,
-      "parked_until": "2026-11-24T07:46:04.867856+00:00"
+      "last_fail": "2026-12-01T07:43:33.085443+00:00"
+    },
+    "Watcher.Guru (快讯)": {
+      "parked_until": "2026-11-17T10:23:31.478522+00:00",
+      "fails": 3,
+      "last_fail": "2026-12-01T07:43:32.011192+00:00"
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-12-01",
