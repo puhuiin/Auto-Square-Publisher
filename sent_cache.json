@@ -1,16 +1,5 @@
 [
   {
-    "id": "67cd608f7fbe0e90",
-    "title": "XRP’s institutional adoption story has a catch that investors may be overlooking",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-11-22T18:04:25.763668+00:00",
-    "tokens": [
-      "XRP",
-      "RLUSD"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "4077cbb3311fa9c9",
     "title": "XRP Dumps to Key Zone: Is This the ‘Painful Opportunity’ Bulls Were Waiting For?",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5169,6 +5158,16 @@
     "sent_at": "2026-12-01T14:24:11.753885+00:00",
     "tokens": [
       "SHIB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "a0fb45ca0352876b",
+    "title": "Binance uses crypto dust to freeze $6.5B in stolen bitcoin",
+    "source": "Protos (隐私与合规)",
+    "sent_at": "2026-12-01T14:43:56.023578+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
