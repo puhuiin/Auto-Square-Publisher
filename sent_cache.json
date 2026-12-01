@@ -1,26 +1,5 @@
 [
   {
-    "id": "299a8e25ca0d6c9a",
-    "title": "Elon Musk’s Grok AI Predicts ETH Vs SOL For 2027: Who Wins?",
-    "source": "CryptoNews (全球快讯)",
-    "sent_at": "2026-11-22T09:43:57.461339+00:00",
-    "tokens": [
-      "ETH",
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
-    "id": "f7ac2bd6d9881180",
-    "title": "CLAUDIA市值突破1200万美元创历史新高,24小时涨幅95.32%",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-22T10:00:41.657402+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "fd07ece5e96c70d3",
     "title": "Shiba Inu Team Makes Key GitHub Clarification for ShibaSwap, Shibarium",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5168,6 +5147,27 @@
     "sent_at": "2026-12-01T01:28:09.180609+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "893839eda68371fe",
+    "title": "比特币暂时安全,但紧迫感来临:Anthropic 格密码论文全解读",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-01T01:44:20.747308+00:00",
+    "tokens": [
+      "BTC",
+      "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "85ab040e5b09dbe9",
+    "title": "美国 ZEC 现货 ETF 单日总净流入 165.34 万美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-01T01:47:08.580995+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "zh-CN"
   }
