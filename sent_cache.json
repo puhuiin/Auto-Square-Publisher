@@ -1,15 +1,5 @@
 [
   {
-    "id": "c6d8c9572c0a5132",
-    "title": "Chainflip users face frozen withdrawals after $4.86 million vanishes from Ethereum vault",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-11-22T18:44:15.175684+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "ed028604d37cfd72",
     "title": "速度更快、成本更低且更稳健,Solana基金会称Alpenglow将于10月中旬升级",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5168,6 +5158,16 @@
     "sent_at": "2026-12-01T15:03:59.600073+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "3adeb9478addef8d",
+    "title": "WLFI 联创:已偿还全部剩余头寸债务",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-01T15:23:49.357159+00:00",
+    "tokens": [
+      "WLFI"
     ],
     "lang": "en"
   }
