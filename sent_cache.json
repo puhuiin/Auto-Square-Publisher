@@ -1,28 +1,5 @@
 [
   {
-    "id": "397ebd5cb4e39ea5",
-    "title": "Popular Commentator Slams Cardano as a ‘Largely Failed Blockchain’ as Solana Leaves ADA in the Dust on Adoption Metrics",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-11-22T06:03:56.425372+00:00",
-    "tokens": [
-      "ADA",
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "c09e6179ce641604",
-    "title": "South Korean exchanges halt CYBER transfers amid suspected bridge exploit",
-    "source": "Cointelegraph (全球综合快讯)",
-    "sent_at": "2026-11-22T07:40:28.972948+00:00",
-    "tokens": [
-      "CYBER",
-      "SOL",
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "db5f64706ede0ba9",
     "title": "XRP Ledger Loses 60% of Users",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5170,6 +5147,27 @@
     "sent_at": "2026-12-01T00:46:39.219283+00:00",
     "tokens": [
       "TAO"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "29bf119979ff36da",
+    "title": "FDIC主席敦促国会明确未投保存款保险的稳定币发行银行倒闭后的处置机制",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-01T01:04:37.642506+00:00",
+    "tokens": [
+      "USD1",
+      "ENA"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "9ed6e577d8c18d99",
+    "title": "Important Cardano News and ADA Price Update: November 30",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-01T01:08:33.971061+00:00",
+    "tokens": [
+      "ADA"
     ],
     "lang": "zh-CN"
   }
