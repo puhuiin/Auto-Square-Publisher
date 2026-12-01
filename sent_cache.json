@@ -1,15 +1,5 @@
 [
   {
-    "id": "3b6773ad6da73916",
-    "title": "Solana’s new memory checks could make some older app transactions fail",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-11-23T04:04:03.236435+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "39ab45508658860a",
     "title": "Bithumb halts CYBER deposits and withdrawals while trading stays open",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5168,6 +5158,16 @@
     "tokens": [
       "USDC",
       "SOL"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "386dc06805c4b8b3",
+    "title": "Winklevoss Brothers Go All-In on Zcash Mining",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-01T23:46:21.810366+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "zh-CN"
   }

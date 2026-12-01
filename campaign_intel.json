@@ -17,26 +17,26 @@
   "strategy_guidance": "优先追 THE BIG BINANCE BONANZA 的黑五/感恩节主题尾程，按“活动冲刺+复盘+抄作业”角度日更，引导读者参与评论/互动拿奖励，不暗示交易收益。日常快讯可绑定 bStocks 新增交易对/抵押资产与零挂单费促销，导流 Spot/Convert 活动；同时用 $USDT Simple Earn/Hold U 新手任务和 Spot Trading Tournament Season 12/11 的 $BNB/$NIGHT 凭证奖励做组合选题，提升 Write to Earn 互动曝光。所有导流话术只讲活动热度与互动奖励，不写收益承诺。",
   "last_updated": "2026-12-01T20:44:11.275761Z",
   "_feed_health": {
-    "吴说区块链 (中文深度)": {
-      "parked_until": "2026-11-24T07:46:04.867856+00:00",
-      "fails": 3,
-      "last_fail": "2026-12-01T23:23:35.607146+00:00"
-    },
     "Watcher.Guru (快讯)": {
-      "parked_until": "2026-11-17T10:23:31.478522+00:00",
+      "last_fail": "2026-12-01T23:46:00.916396+00:00",
       "fails": 3,
-      "last_fail": "2026-12-01T23:23:34.686844+00:00"
+      "parked_until": "2026-11-17T10:23:31.478522+00:00"
+    },
+    "吴说区块链 (中文深度)": {
+      "last_fail": "2026-12-01T23:46:02.360772+00:00",
+      "fails": 3,
+      "parked_until": "2026-11-24T07:46:04.867856+00:00"
     }
   },
   "_fallback_image": {
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
-    "date": "2026-10-18"
+    "date": "2026-10-18",
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-12-01",
   "_publish_park": {},
   "_intel_refresh_fail": {},
-  "_img_rot": 1483,
+  "_img_rot": 1484,
   "_alert_state": {},
   "_risk_blocked": {
     "59c9313a0d31229b": "2026-10-15T02:05:13.455146+00:00"
