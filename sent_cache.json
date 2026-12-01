@@ -1,15 +1,5 @@
 [
   {
-    "id": "9b033d39393c4736",
-    "title": "3 Token Unlocks to Watch in the Final Week of November 2026",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-11-23T03:01:58.951843+00:00",
-    "tokens": [
-      "XPL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "0ff3db1933a1c710",
     "title": "HYPE现货ETF上周净流出1533.99万美元,连续七周净流出",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5168,5 +5158,15 @@
       "XRP"
     ],
     "lang": "en"
+  },
+  {
+    "id": "5f18ac2a2ccf6590",
+    "title": "Cypherpunk brings Zcash mining home with $8M data center deal",
+    "source": "Cointelegraph (全球综合快讯)",
+    "sent_at": "2026-12-01T22:04:00.294277+00:00",
+    "tokens": [
+      "ZEC"
+    ],
+    "lang": "zh-TW"
   }
 ]
