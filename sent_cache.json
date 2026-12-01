@@ -1,15 +1,5 @@
 [
   {
-    "id": "2053af8b0e48ffc8",
-    "title": "Fusionist Urges ACE Trading Pause After Exploit Alert",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-11-22T20:24:09.881099+00:00",
-    "tokens": [
-      "ACE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "f97b980221d8f62c",
     "title": "Sunrise 代币化股票周末日均交易额升至超 5200 万美元",
     "source": "深潮TechFlow (中文/简体)",
@@ -5169,6 +5159,16 @@
     "sent_at": "2026-12-01T16:44:13.870133+00:00",
     "tokens": [
       "HYPE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "82d8d53397979b77",
+    "title": "Tether Ranks Behind Paxos and Ripple in Institutional Stablecoin Index",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-12-01T17:03:59.630640+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
