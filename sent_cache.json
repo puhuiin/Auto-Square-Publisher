@@ -1,17 +1,5 @@
 [
   {
-    "id": "16bd5d6d6c7d050e",
-    "title": "一周热门项目动态:以太坊 Glamsterdam 升级推迟、Solana2027 路线图、首笔代币化股票链上分红等(1115–1121)",
-    "source": "吴说区块链 (中文深度)",
-    "sent_at": "2026-11-22T11:02:29.155750+00:00",
-    "tokens": [
-      "USDC",
-      "ETH",
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "c0a426a4ad5aecae",
     "title": "IOSG:矿企转向 AI 数据中心,电力接口取代比特币成为核心资产",
     "source": "吴说区块链 (中文深度)",
@@ -5169,6 +5157,16 @@
     "tokens": [
       "BTC",
       "ETH"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "138b1cc8a8e82e8b",
+    "title": "Why Is Bitcoin Dropping? A Nearly 24% Rout and $5.78B in ETF Outflows",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-01T03:04:05.695908+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-TW"
   }
