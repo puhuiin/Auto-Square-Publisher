@@ -16,25 +16,25 @@
   "strategy_guidance": "当前标题未见明确倒计时，优先围绕 12 月 Affiliate Dual-Star、December Referral Tournament 和 THE BIG BINANCE BONANZA 的活动节奏做快讯拆解，并自然串联 Spot Trading Tournament、Binance Convert 与 Binance Pay 的产品体验。发帖角度以规则解读、活动复盘和“抄作业”式参与路径为主，引导读者参与评论/互动拿 Write2Earn 奖励，同时为现货/合约产品导流并提升交易返佣转化；不要用任何收益承诺措辞，也不要暗示参加活动会带来交易收益。若后续官方标题出现截止/倒计时/限时/最后X天/即将结束信号，立即优先追该活动，用活动冲刺或复盘角度高频跟贴。",
   "last_updated": "2026-12-01T08:24:06.559503Z",
   "_feed_health": {
-    "Watcher.Guru (快讯)": {
-      "parked_until": "2026-11-17T10:23:31.478522+00:00",
-      "last_fail": "2026-12-01T17:43:31.592097+00:00",
-      "fails": 3
-    },
-    "Bitcoinist (比特币向)": {
-      "last_fail": "2026-12-01T17:23:39.923359+00:00",
-      "fails": 1,
-      "reset_at": "2026-12-01T17:43:31.125154+00:00"
-    },
     "吴说区块链 (中文深度)": {
       "parked_until": "2026-11-24T07:46:04.867856+00:00",
-      "last_fail": "2026-12-01T17:43:33.159498+00:00",
-      "fails": 3
+      "fails": 3,
+      "last_fail": "2026-12-01T18:03:44.577143+00:00"
+    },
+    "Bitcoinist (比特币向)": {
+      "fails": 1,
+      "last_fail": "2026-12-01T17:23:39.923359+00:00",
+      "reset_at": "2026-12-01T18:03:43.557848+00:00"
+    },
+    "Watcher.Guru (快讯)": {
+      "parked_until": "2026-11-17T10:23:31.478522+00:00",
+      "fails": 3,
+      "last_fail": "2026-12-01T18:03:43.844307+00:00"
     }
   },
   "_fallback_image": {
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
-    "date": "2026-10-18"
+    "date": "2026-10-18",
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-12-01",

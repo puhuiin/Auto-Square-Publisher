@@ -1,16 +1,5 @@
 [
   {
-    "id": "6f8717a72d6b2aaa",
-    "title": "XRP Ledger trial settled 213,000 paid AI requests in 6,324 transactions",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-11-22T21:23:54.906708+00:00",
-    "tokens": [
-      "XRP",
-      "RLUSD"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "eed64d95f33a40cd",
     "title": "Imperial 披露 11 月交易额突破 1.4 亿美元",
     "source": "深潮TechFlow (中文/简体)",
@@ -5169,6 +5158,16 @@
     "sent_at": "2026-12-01T17:43:59.555160+00:00",
     "tokens": [
       "DOGE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "8021a2c4659c25bc",
+    "title": "Solana launches weeklong hackathon for perps and prediction markets with $51K prize pool",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-01T18:04:01.349165+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "en"
   }
