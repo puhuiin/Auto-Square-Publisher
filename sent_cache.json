@@ -1,15 +1,5 @@
 [
   {
-    "id": "9a05eb5a60d411c1",
-    "title": "Bitcoin Price Recovered Above $60,000 – Will This Hold?",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-11-22T17:04:08.441107+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "5bc0e7a223c93075",
     "title": "以太坊生态 Meme 币 PEI 市值短时突破 1000 万美元,近 1 小时上涨约 24.2%",
     "source": "深潮TechFlow (中文/简体)",
@@ -5169,6 +5159,16 @@
     "tokens": [
       "USDC",
       "AAVE"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "7d69a6290fbe69a4",
+    "title": "Solana Meme Coin Creator Made $2 Million. Buyers Paid the Price",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-12-01T13:43:53.853801+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "zh-TW"
   }
