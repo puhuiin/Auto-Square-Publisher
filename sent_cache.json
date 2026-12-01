@@ -1,15 +1,5 @@
 [
   {
-    "id": "eed64d95f33a40cd",
-    "title": "Imperial 披露 11 月交易额突破 1.4 亿美元",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-22T22:23:49.914348+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "5d39da9ce30c2106",
     "title": "Fusionist 遭攻击损失约 200 万美元,ACE 跨链桥资产被清空",
     "source": "深潮TechFlow (中文/简体)",
@@ -5166,6 +5156,16 @@
     "title": "Solana launches weeklong hackathon for perps and prediction markets with $51K prize pool",
     "source": "Crypto Briefing (深度与研报)",
     "sent_at": "2026-12-01T18:04:01.349165+00:00",
+    "tokens": [
+      "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "c09273d7c8f6dbe4",
+    "title": "Solana Price Before 2027? 34% of Traders Bet on $60 Potential",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-01T18:24:09.370496+00:00",
     "tokens": [
       "SOL"
     ],
