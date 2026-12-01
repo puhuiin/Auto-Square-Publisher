@@ -1,15 +1,5 @@
 [
   {
-    "id": "f97b980221d8f62c",
-    "title": "Sunrise 代币化股票周末日均交易额升至超 5200 万美元",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-22T20:43:56.807974+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "1e83cf47c1f55cd6",
     "title": "Trump to host second memecoin dinner tonight with TRUMP down 99% from peak",
     "source": "The Block (机构与政策)",
@@ -5169,6 +5159,16 @@
     "sent_at": "2026-12-01T17:03:59.630640+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "31dcb18acf6eba86",
+    "title": "PEPE Whale Moves 1.06 Trillion Tokens After $26M in Paper Gains Vanish",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-01T17:23:56.806843+00:00",
+    "tokens": [
+      "PEPE"
     ],
     "lang": "en"
   }
