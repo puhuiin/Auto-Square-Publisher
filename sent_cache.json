@@ -1,15 +1,5 @@
 [
   {
-    "id": "4077cbb3311fa9c9",
-    "title": "XRP Dumps to Key Zone: Is This the ‘Painful Opportunity’ Bulls Were Waiting For?",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-11-22T18:24:34.023288+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "c6d8c9572c0a5132",
     "title": "Chainflip users face frozen withdrawals after $4.86 million vanishes from Ethereum vault",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5168,6 +5158,16 @@
     "sent_at": "2026-12-01T14:43:56.023578+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "f75bc01e9e6ad9e3",
+    "title": "20 Solana Meme Coins, One Wallet and a Reported $2 Million Profit",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-01T15:03:59.600073+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "en"
   }
