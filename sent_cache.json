@@ -1,15 +1,5 @@
 [
   {
-    "id": "d8ed1f1f9a4aa058",
-    "title": "Anthropic Token Debuts on Solana With $135M in Reported Trading Volume",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-11-22T14:03:58.979998+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "f725f063b489e5e8",
     "title": "特朗普再办 TRUMP 代币持有者晚宴,参与热情大幅下降",
     "source": "吴说区块链 (中文深度)",
@@ -5167,6 +5157,16 @@
     "sent_at": "2026-12-01T10:24:13.803242+00:00",
     "tokens": [
       "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "cf419887d50499b5",
+    "title": "Elon Musk’s Grok AI Predicts a Wild 5x Bull Case for SHIB: Could This Happen?",
+    "source": "CryptoNews (全球快讯)",
+    "sent_at": "2026-12-01T10:44:11.514463+00:00",
+    "tokens": [
+      "SHIB"
     ],
     "lang": "zh-CN"
   }
