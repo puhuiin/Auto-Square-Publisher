@@ -1,15 +1,5 @@
 [
   {
-    "id": "0efefabd73664c1b",
-    "title": "预测市场认为比特币年内触及5.5万美元概率为56%",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-22T16:44:32.521213+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "9a05eb5a60d411c1",
     "title": "Bitcoin Price Recovered Above $60,000 – Will This Hold?",
     "source": "BeInCrypto (山寨与行情)",
@@ -5168,6 +5158,17 @@
       "BNB",
       "SOL",
       "ARB"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "ca7cea077f52ad15",
+    "title": "美元只是美元,但股票代币却有三重面孔:拆解代币化美股进军 DeFi 的真正瓶颈",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-01T13:24:12.040676+00:00",
+    "tokens": [
+      "USDC",
+      "AAVE"
     ],
     "lang": "zh-TW"
   }
