@@ -1,15 +1,5 @@
 [
   {
-    "id": "0816413f2bb580f3",
-    "title": "报告:特朗普晚宴榜单逾半钱包从限制美国用户的交易所获取代币",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-23T01:04:23.397496+00:00",
-    "tokens": [
-      "TRUMP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "6c383fe648d67f49",
     "title": "美股、黄金、比特币罕见同跌超 3%:上一次还是 2020 年疫情熔断,杠杆风险仍未出清",
     "source": "深潮TechFlow (中文/简体)",
@@ -5164,6 +5154,16 @@
     "tokens": [
       "OP",
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "e27f47f333267ca0",
+    "title": "Nvidia unveils Vera RTX PRO Server for enterprise AI workloads at GTC event",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-01T20:03:50.415075+00:00",
+    "tokens": [
+      "GTC"
     ],
     "lang": "en"
   }
