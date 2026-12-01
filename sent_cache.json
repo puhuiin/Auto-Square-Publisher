@@ -1,17 +1,5 @@
 [
   {
-    "id": "59673d63afb48273",
-    "title": "Ripple USD (RLUSD) Breaks Into Global Top Five Stablecoins as Supply Hits New ATH",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-22T16:03:55.644011+00:00",
-    "tokens": [
-      "RLUSD",
-      "USDC",
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "4b7aad4dcc2ed02d",
     "title": "XRP on Track for Worst November in History as December Data Points to Smaller Losses",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5168,6 +5156,16 @@
     "sent_at": "2026-12-01T12:24:17.190303+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "ea9ef873d1f687cc",
+    "title": "Shiba Inu's (SHIB) New Gaming Burn Model Hits a Shibarium Bridge Bottleneck",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-01T12:44:07.039777+00:00",
+    "tokens": [
+      "SHIB"
     ],
     "lang": "zh-TW"
   }
