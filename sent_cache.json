@@ -1,15 +1,5 @@
 [
   {
-    "id": "fd07ece5e96c70d3",
-    "title": "Shiba Inu Team Makes Key GitHub Clarification for ShibaSwap, Shibarium",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-22T10:24:00.291226+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "a15c80e73c422353",
     "title": "All of Shiba Inu's (SHIB) Five-Year Rally Comes Down to One 2021 Price",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5170,5 +5160,15 @@
       "ZEC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "a8e96925c935b074",
+    "title": "Charles Hoskinson Declares Cardano a Success, Says ADA Is Ready to Outgrow His Original Vision",
+    "source": "ZyCrypto (新币与空投)",
+    "sent_at": "2026-12-01T02:04:49.707504+00:00",
+    "tokens": [
+      "ADA"
+    ],
+    "lang": "zh-TW"
   }
 ]
