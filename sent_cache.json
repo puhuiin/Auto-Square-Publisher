@@ -1,15 +1,5 @@
 [
   {
-    "id": "287d95735089a16d",
-    "title": "Solana主网改用1.0版本,基金会取得CoinGecko多数股权",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-22T20:04:04.636274+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "2053af8b0e48ffc8",
     "title": "Fusionist Urges ACE Trading Pause After Exploit Alert",
     "source": "The Defiant (DeFi 深度)",
@@ -5169,6 +5159,16 @@
     "tokens": [
       "WLFI",
       "TRUMP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "3163a7c0268dd99b",
+    "title": "Fidelity confirms Hyperliquid Fund trust filing, stays quiet on spot HYPE ETF plans",
+    "source": "The Block (机构与政策)",
+    "sent_at": "2026-12-01T16:44:13.870133+00:00",
+    "tokens": [
+      "HYPE"
     ],
     "lang": "en"
   }
