@@ -1,16 +1,5 @@
 [
   {
-    "id": "f5ca2c23084e4979",
-    "title": "Dogecoin Price Retests Support That Sparked 184% And 760% Rallies, Is A Rebound Next?",
-    "source": "Bitcoinist (比特币向)",
-    "sent_at": "2026-11-22T15:04:28.985681+00:00",
-    "tokens": [
-      "DOGE",
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "b49d1cd46281d965",
     "title": "Three XRP Features Race for Last-Minute 2026 Activation: What Remains",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5171,5 +5160,15 @@
       "ETH"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "653da1c03538a2ec",
+    "title": "币安65亿美元冻结令文件托管于bnbstatic.com,涉及约2.35万个地址",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-01T11:43:54.268877+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
   }
 ]
