@@ -1,15 +1,5 @@
 [
   {
-    "id": "4e803a8c9b1776d8",
-    "title": "本周比特币市场关注 PCE 数据及 66 亿美元期权到期",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-22T12:00:09.829778+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "88f0f1f3ce39bf57",
     "title": "3 Events That Could Shake Bitcoin Prices During Thanksgiving Week",
     "source": "BeInCrypto (山寨与行情)",
@@ -5170,5 +5160,16 @@
       "ACH"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "d634a3a78f8b4d66",
+    "title": "纳斯达克期货再涨近 1%,加密市场却还在等一个真相",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-01T05:03:43.589395+00:00",
+    "tokens": [
+      "BTC",
+      "ETH"
+    ],
+    "lang": "zh-CN"
   }
 ]
