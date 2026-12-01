@@ -1,25 +1,5 @@
 [
   {
-    "id": "af538844228e6455",
-    "title": "Cysic Bridge Exploit Minted 10 Million Tokens on BNB",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-11-22T04:23:53.472513+00:00",
-    "tokens": [
-      "BNB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "5efa1587dd15a38f",
-    "title": "彭博社:加密市场持续下跌,部分投资者转向 AI 股票及预测市场",
-    "source": "吴说区块链 (中文深度)",
-    "sent_at": "2026-11-22T05:04:23.571107+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "dc4f88bef1fb3326",
     "title": "BTC短时跌破59000 USDT,24H涨幅收窄至 4.79%",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5166,6 +5146,28 @@
     "source": "Cointelegraph (全球综合快讯)",
     "sent_at": "2026-12-01T00:04:36.965851+00:00",
     "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "529c3f96fa5cf9a7",
+    "title": "方程式创始人:亏损约10% 卖出腾讯和GRAM,转而买入谷歌",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-01T00:24:06.174243+00:00",
+    "tokens": [
+      "GRAM"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "3f1446642db93ba4",
+    "title": "Monero (XMR), Gram (GRAM) and ChainLink (LINK) Price Analysis for November 30: Unusual Turn of Events on Crypto Market",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-01T00:28:18.204342+00:00",
+    "tokens": [
+      "GRAM",
+      "LINK",
       "BTC"
     ],
     "lang": "zh-CN"
