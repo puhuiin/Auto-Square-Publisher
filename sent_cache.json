@@ -1,15 +1,5 @@
 [
   {
-    "id": "51b4640460be49ab",
-    "title": "684 Billion SHIB Tokens Move in Just One Day: Shiba Inu Activity Spikes",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-22T12:43:51.474108+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "9496f8ed693b9980",
     "title": "某鲸鱼从币安提取190万枚ZRO,价值约224万美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5171,5 +5161,15 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "c303cbb5e31c93ac",
+    "title": "BlackRock Crypto Chief Says AI Buildout Is Weighing on Bitcoin",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-12-01T06:04:04.549109+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
   }
 ]
