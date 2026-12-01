@@ -1,15 +1,5 @@
 [
   {
-    "id": "08d8cac6840c8e75",
-    "title": "Blockaid:Fusionist 遭攻击,约 104 万美元 USDT 被提取",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-22T19:24:34.450609+00:00",
-    "tokens": [
-      "ACE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "a89c27ee502ef2ba",
     "title": "Hoskinson Weighs In on Cardano (ADA) Price Collapse",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5168,6 +5158,16 @@
     "sent_at": "2026-12-01T15:43:58.527810+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "e9ecc0901f82e97f",
+    "title": "TRUMP 突破 1 美元,24 小时涨超 46%",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-01T16:03:58.461823+00:00",
+    "tokens": [
+      "TRUMP"
     ],
     "lang": "en"
   }
