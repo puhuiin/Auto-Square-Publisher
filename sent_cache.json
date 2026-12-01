@@ -1,15 +1,5 @@
 [
   {
-    "id": "3dfb3b76740b19fb",
-    "title": "以太坊生態 Meme 幣 zc 市值短時突破 1000 萬美元,近 1 小時上漲約 16.7%",
-    "source": "深潮TechFlow (中文/繁体)",
-    "sent_at": "2026-11-23T03:44:04.491538+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "3b6773ad6da73916",
     "title": "Solana’s new memory checks could make some older app transactions fail",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5167,6 +5157,17 @@
     "tokens": [
       "WLFI",
       "BNB"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "87f6e7e200ba0ff3",
+    "title": "USDC Treasury mints 250M USDC on Solana, boosting liquidity",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-01T23:23:49.780656+00:00",
+    "tokens": [
+      "USDC",
+      "SOL"
     ],
     "lang": "zh-CN"
   }
