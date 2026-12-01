@@ -1,16 +1,5 @@
 [
   {
-    "id": "5d39da9ce30c2106",
-    "title": "Fusionist 遭攻击损失约 200 万美元,ACE 跨链桥资产被清空",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-22T23:23:54.185779+00:00",
-    "tokens": [
-      "ACE",
-      "BNB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "3ffa99ff8143d25e",
     "title": "Fusionist’s ACE bridge exploited, leading to $4M loss",
     "source": "Crypto Briefing (深度与研报)",
@@ -5168,6 +5157,16 @@
     "sent_at": "2026-12-01T18:24:09.370496+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "f9e1a54e69eed50b",
+    "title": "Bitcoin ETF downside hedge demand hits record high as puts swamp calls",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-01T18:43:55.050886+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
