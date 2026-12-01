@@ -1,25 +1,5 @@
 [
   {
-    "id": "db5f64706ede0ba9",
-    "title": "XRP Ledger Loses 60% of Users",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-22T09:03:49.975393+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "a142a41e5e6257a9",
-    "title": "Hyperliquid 近 7 日收入约 2122 万美元,环比增长 15.51%",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-22T09:23:43.313432+00:00",
-    "tokens": [
-      "HYPE"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "299a8e25ca0d6c9a",
     "title": "Elon Musk’s Grok AI Predicts ETH Vs SOL For 2027: Who Wins?",
     "source": "CryptoNews (全球快讯)",
@@ -5168,6 +5148,26 @@
     "sent_at": "2026-12-01T01:08:33.971061+00:00",
     "tokens": [
       "ADA"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "05c1dd18f251ce8e",
+    "title": "投资者累计亏损超56亿美元,特朗普家族加密项目为其创造超20亿美元收入",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-01T01:24:17.426764+00:00",
+    "tokens": [
+      "WLFI"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "ed30685f48c50342",
+    "title": "XRP Completes Death Cross After 25% Drop as November Ends: Will Slide Continue?",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-01T01:28:09.180609+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "zh-CN"
   }
