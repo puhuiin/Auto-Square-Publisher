@@ -1,15 +1,5 @@
 [
   {
-    "id": "ed028604d37cfd72",
-    "title": "速度更快、成本更低且更稳健,Solana基金会称Alpenglow将于10月中旬升级",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-22T19:04:08.618694+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "08d8cac6840c8e75",
     "title": "Blockaid:Fusionist 遭攻击,约 104 万美元 USDT 被提取",
     "source": "深潮TechFlow (中文/简体)",
@@ -5168,6 +5158,16 @@
     "sent_at": "2026-12-01T15:23:49.357159+00:00",
     "tokens": [
       "WLFI"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "b13db3e5e3a5466b",
+    "title": "Tether 投资比特币借贷平台 Debifi,推动多签贷款服务接入银行",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-01T15:43:58.527810+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
