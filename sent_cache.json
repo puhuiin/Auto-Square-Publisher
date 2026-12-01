@@ -1,15 +1,5 @@
 [
   {
-    "id": "3ffa99ff8143d25e",
-    "title": "Fusionist’s ACE bridge exploited, leading to $4M loss",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-11-22T23:43:43.857188+00:00",
-    "tokens": [
-      "ACE"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "c37fc78b658bbb39",
     "title": "本周 SOON、MON、XPL 等代币将迎来大额代币解锁",
     "source": "深潮TechFlow (中文/简体)",
@@ -5165,6 +5155,16 @@
     "title": "Bitcoin ETF downside hedge demand hits record high as puts swamp calls",
     "source": "Crypto Briefing (深度与研报)",
     "sent_at": "2026-12-01T18:43:55.050886+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "dd505878672b9c32",
+    "title": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack",
+    "source": "The Block (机构与政策)",
+    "sent_at": "2026-12-01T19:04:10.250685+00:00",
     "tokens": [
       "BTC"
     ],
