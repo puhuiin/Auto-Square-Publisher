@@ -1,17 +1,5 @@
 [
   {
-    "id": "b584ece0cc2ddcdd",
-    "title": "XRP, Hyperliquid (HYPE) and Dogecoin (DOGE) Price Analysis for November 23: Altcoin Prices Are Bouncing, Finally",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-23T00:29:14.566493+00:00",
-    "tokens": [
-      "XRP",
-      "HYPE",
-      "DOGE"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "0816413f2bb580f3",
     "title": "报告:特朗普晚宴榜单逾半钱包从限制美国用户的交易所获取代币",
     "source": "深潮TechFlow (中文/简体)",
@@ -5164,6 +5152,17 @@
     "source": "BeInCrypto (山寨与行情)",
     "sent_at": "2026-12-01T19:23:57.870325+00:00",
     "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "d21c055cb78a029c",
+    "title": "币安获阿布扎比法院两项命令,全球冻结令金额上限65亿美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-01T19:43:54.345153+00:00",
+    "tokens": [
+      "OP",
       "BTC"
     ],
     "lang": "en"
