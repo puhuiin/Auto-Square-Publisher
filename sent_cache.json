@@ -1,25 +1,5 @@
 [
   {
-    "id": "dc4f88bef1fb3326",
-    "title": "BTC短时跌破59000 USDT,24H涨幅收窄至 4.79%",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-22T05:24:15.953332+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "f5011a31f546fa79",
-    "title": "Bitcoin’s $61K Liquidity Trap Could Set the Stage for an Explosive $87K Rally Despite $3.4B in Whale Selling",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-11-22T05:43:54.897039+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "397ebd5cb4e39ea5",
     "title": "Popular Commentator Slams Cardano as a ‘Largely Failed Blockchain’ as Solana Leaves ADA in the Dust on Adoption Metrics",
     "source": "ZyCrypto (新币与空投)",
@@ -5169,6 +5149,27 @@
       "GRAM",
       "LINK",
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "35675351bb62008c",
+    "title": "加密早报:SpaceX 与 Tesla 合并谈判接近达成协议,韩国通过加密货币征税延期两年方案",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-01T00:44:14.677537+00:00",
+    "tokens": [
+      "BTC",
+      "USDC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "963e992b8e6bfc77",
+    "title": "Bittensor price prediction — For how long can TAO bulls defend multi-month lows?",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-01T00:46:39.219283+00:00",
+    "tokens": [
+      "TAO"
     ],
     "lang": "zh-CN"
   }
