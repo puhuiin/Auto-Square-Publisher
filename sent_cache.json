@@ -1,15 +1,5 @@
 [
   {
-    "id": "9d724afd526aaa7e",
-    "title": "代币化美股背后的隐形巨头:Alpaca 掌控近九成底层股票,Binance、Coinbase、Ondo 都在用它",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-23T10:04:03.050889+00:00",
-    "tokens": [
-      "ONDO"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "020723ac44513f7f",
     "title": "QCP Capital:比特币面临下行风险,美联储议息会议为下个关键节点",
     "source": "吴说区块链 (中文深度)",
@@ -5177,5 +5167,17 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "08292bbf812158a0",
+    "title": "加密市场涨跌互现,ANTBELIEVERS涨超2%,AI 板块跌超2%",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-02T02:24:23.180857+00:00",
+    "tokens": [
+      "BNB",
+      "SKY",
+      "SYRUP"
+    ],
+    "lang": "zh-TW"
   }
 ]
