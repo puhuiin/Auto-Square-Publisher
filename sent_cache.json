@@ -1,15 +1,5 @@
 [
   {
-    "id": "3b81593d1ef6d236",
-    "title": "Another XRP Record Ahead? Ripple CEO Predicts XRP Demand Surge as Inflation-Stricken Markets Seek Alternatives to Fiat",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-11-23T21:43:57.075867+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "715891331deb0e36",
     "title": "Grayscale’s new 2x leveraged Zcash ETF takes 13% opening day tumble",
     "source": "The Block (机构与政策)",
@@ -5168,6 +5158,17 @@
     "source": "Odaily星球日报 (中文快讯)",
     "sent_at": "2026-12-02T19:44:07.741724+00:00",
     "tokens": [
+      "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "3a5213191262c0a9",
+    "title": "Peter Schiff Suggests Solana as Bitcoin Alternative as BTC’s Scarcity Advantage Comes into Question",
+    "source": "ZyCrypto (新币与空投)",
+    "sent_at": "2026-12-02T20:04:06.445594+00:00",
+    "tokens": [
+      "BTC",
       "SOL"
     ],
     "lang": "en"
