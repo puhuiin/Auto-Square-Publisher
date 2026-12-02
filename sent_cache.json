@@ -1,15 +1,5 @@
 [
   {
-    "id": "c7cf188e758017b3",
-    "title": "Solana Price Prediction 2030: Is $2,000 SOL Still on the Table After a 75% Crash?",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-11-24T00:24:06.008048+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "abd3376e5bd55a0e",
     "title": "XRP's Activity Is Recovering, Monero (XMR) Grows on Privacy Demand and Dogecoin's (DOGE) Price Recovery Attempt: Crypto Market Review",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5171,6 +5161,17 @@
     "sent_at": "2026-12-02T21:04:02.353805+00:00",
     "tokens": [
       "DOGE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "0014606cfd881331",
+    "title": "Solana:贝莱德首次发布涵盖 Solana 的研究",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-02T21:35:20.171374+00:00",
+    "tokens": [
+      "SOL",
+      "MMT"
     ],
     "lang": "en"
   }
