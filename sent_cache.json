@@ -1,27 +1,5 @@
 [
   {
-    "id": "8e1a71205e088d08",
-    "title": "Arbitrum 单季收入暴涨 200%,Robinhood Chain 百日贡献超 500 万美元",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-23T06:23:47.035510+00:00",
-    "tokens": [
-      "ARB",
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "9dfb1c1c165d138c",
-    "title": "Fusionist ACE Bridge Exploit: $5.7M Loss Estimate, Bithumb Freezes Trading",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-11-23T07:43:56.145292+00:00",
-    "tokens": [
-      "ACE",
-      "BNB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "dd87d230f1478dd4",
     "title": "Trump’s Meme Coin Dinner Exposes a 94% Collapse in Holder Commitments",
     "source": "NewsBTC (比特币与山寨)",
@@ -5174,5 +5152,27 @@
       "ZEC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "4ff4d9f042df062d",
+    "title": "World Liberty Financial clears remaining Dolomite loan debt as WLFI token rebounds 33%",
+    "source": "The Block (机构与政策)",
+    "sent_at": "2026-12-02T01:24:28.753660+00:00",
+    "tokens": [
+      "WLFI",
+      "USD1"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "46087a2149483ae4",
+    "title": "Dogecoin Price Falls Back Below $0.06 After 27% Spot Volume Jump",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-02T01:26:33.726056+00:00",
+    "tokens": [
+      "DOGE",
+      "BTC"
+    ],
+    "lang": "zh-TW"
   }
 ]
