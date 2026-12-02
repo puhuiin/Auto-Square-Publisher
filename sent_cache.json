@@ -1,16 +1,5 @@
 [
   {
-    "id": "f3506edc7b178713",
-    "title": "至少2.47亿美元币安被盗资金已被朝鲜黑客转入比特币混币交易",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-23T21:03:56.546415+00:00",
-    "tokens": [
-      "ETH",
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "e67ecfd2aea7d1e8",
     "title": "US seeks to recover $1.1B in crypto stolen in North Korea-linked Binance hack",
     "source": "Cointelegraph (全球综合快讯)",
@@ -5170,6 +5159,17 @@
     "sent_at": "2026-12-02T19:03:48.848640+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "218f64a3a29a0dd7",
+    "title": "Exploit Pulls 138 Million APE From ApeCoin’s LayerZero Bridge",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-02T19:23:59.349556+00:00",
+    "tokens": [
+      "ETH",
+      "APE"
     ],
     "lang": "en"
   }
