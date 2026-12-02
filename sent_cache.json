@@ -1,16 +1,5 @@
 [
   {
-    "id": "e7bccb2fe0e75e4e",
-    "title": "易理华:若美股尚未完成回调,加密市场中期趋势仍未逆转",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-23T13:45:11.830994+00:00",
-    "tokens": [
-      "BTC",
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "baaebde07807078d",
     "title": "New PEPE Whale Scoops $10.5 Million: Is Someone Buying the Dip?",
     "source": "BeInCrypto (山寨与行情)",
@@ -5179,6 +5168,18 @@
     "sent_at": "2026-12-02T10:44:09.432295+00:00",
     "tokens": [
       "ONDO"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "f3a104fbb887022c",
+    "title": "美股休市,链上借贷不停:如何对冲股票代币的周末清算风险?",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-02T11:04:27.397836+00:00",
+    "tokens": [
+      "USDC",
+      "AAVE",
+      "LINK"
     ],
     "lang": "zh-CN"
   }
