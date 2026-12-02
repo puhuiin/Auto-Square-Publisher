@@ -18,24 +18,24 @@
   "last_updated": "2026-12-02T09:04:13.548567Z",
   "_feed_health": {
     "Watcher.Guru (快讯)": {
-      "last_fail": "2026-12-02T13:23:34.280974+00:00",
       "fails": 3,
+      "last_fail": "2026-12-02T13:43:45.483294+00:00",
       "parked_until": "2026-11-17T10:23:31.478522+00:00"
     },
     "吴说区块链 (中文深度)": {
-      "last_fail": "2026-12-02T13:23:35.886718+00:00",
       "fails": 3,
+      "last_fail": "2026-12-02T13:43:46.422844+00:00",
       "parked_until": "2026-11-24T07:46:04.867856+00:00"
     },
     "Decrypt (Web3/AI/Meme)": {
+      "fails": 2,
       "last_fail": "2026-12-02T08:03:49.410398+00:00",
-      "reset_at": "2026-12-02T13:23:33.698636+00:00",
-      "fails": 2
+      "reset_at": "2026-12-02T13:43:44.710096+00:00"
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-12-02",
