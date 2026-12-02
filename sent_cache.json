@@ -1,16 +1,5 @@
 [
   {
-    "id": "ab6432989d8d2a1a",
-    "title": "USDC Treasury mints 250M USDC on Solana, boosting liquidity potential",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-11-23T19:24:13.427322+00:00",
-    "tokens": [
-      "USDC",
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "199590ecbcfb7752",
     "title": "Shiba Inu Dev Flags Security Concerns as Pump.Fun Migration Asks Users for Private Keys",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5172,6 +5161,16 @@
     "sent_at": "2026-12-02T16:34:27.724014+00:00",
     "tokens": [
       "ADA"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "2a5f60a9a5e7c519",
+    "title": "Z.AI’s GLM-5.4 (Max) ranks #15 on Code Arena, tops open-source models",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-02T16:50:00.133810+00:00",
+    "tokens": [
+      "GLM"
     ],
     "lang": "en"
   }
