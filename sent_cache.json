@@ -1,16 +1,5 @@
 [
   {
-    "id": "096e87609f7acd40",
-    "title": "Cyber Bridge Hack Followed LayerZero's Support Exit",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-11-23T20:03:57.942625+00:00",
-    "tokens": [
-      "CYBER",
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "8b8d10a650081420",
     "title": "Bitwise:Solana 前三季度代币化股票交易量达 134 亿美元",
     "source": "深潮TechFlow (中文/简体)",
@@ -5172,6 +5161,16 @@
     "tokens": [
       "XLM",
       "BNB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "2683a5fdaa41c37b",
+    "title": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
+    "source": "Decrypt (Web3/AI/Meme)",
+    "sent_at": "2026-12-02T17:53:22.089185+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
