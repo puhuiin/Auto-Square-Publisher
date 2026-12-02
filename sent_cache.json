@@ -1,15 +1,5 @@
 [
   {
-    "id": "e2c4eb9e66bf8e88",
-    "title": "XRP Briefly Tops $1 as Short Squeeze Hits 578% Liquidation Imbalance",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-23T17:43:48.353752+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "e45306a15063a6b3",
     "title": "XRP Price Plunges 25%, but Dom Kwok’s $1,000 Calls Remain in Play",
     "source": "CryptoNews (全球快讯)",
@@ -5172,6 +5162,16 @@
     "sent_at": "2026-12-02T14:44:12.394026+00:00",
     "tokens": [
       "SPK"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "66370ea4a737c4ac",
+    "title": "15亿美元Bybit黑客事件后,THORChain重开ETH交易,关联联合创始人钱包节点投出6票",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-02T15:03:58.534341+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "en"
   }
