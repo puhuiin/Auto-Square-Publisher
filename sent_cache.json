@@ -1,16 +1,5 @@
 [
   {
-    "id": "1bcb2f2ef79565c0",
-    "title": "35.2 亿美元反超 Ondo,富兰克林登顶代币化美债市场:周末流动性如何成为竞争新壁垒?",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-24T01:46:40.055303+00:00",
-    "tokens": [
-      "ONDO",
-      "XLM"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "d2084e54fba16b3a",
     "title": "诉状不再允许修改,法院驳回Pearl针对Coinbase的TerraUSD集体诉讼",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5169,6 +5158,16 @@
     "sent_at": "2026-12-02T22:43:56.881317+00:00",
     "tokens": [
       "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "3416884359f77d2f",
+    "title": "Fed rate decision and lending protocol delay could trigger XRP’s next big move",
+    "source": "CoinJournal (山寨异动)",
+    "sent_at": "2026-12-02T23:43:57.330247+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "zh-CN"
   }
