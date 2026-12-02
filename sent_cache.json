@@ -1,15 +1,5 @@
 [
   {
-    "id": "62c5dc2ec1c169a4",
-    "title": "Mysterious XRP Ledger Metric Spikes 3,062.1%: What Does This Function Do?",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-23T12:19:46.589364+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "2eb67e6dfb229a55",
     "title": "Bitcoin hedges could expire an hour before ETF trading resumes on Black Friday",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5177,5 +5167,17 @@
       "ZEC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "886c56146c6a6880",
+    "title": "1.05 亿存款只剩 0.22 美元,特朗普家族的稳定币池子借给了谁?",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-02T06:24:02.192860+00:00",
+    "tokens": [
+      "USD1",
+      "WLFI",
+      "BNB"
+    ],
+    "lang": "zh-TW"
   }
 ]
