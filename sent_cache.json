@@ -1,15 +1,5 @@
 [
   {
-    "id": "715891331deb0e36",
-    "title": "Grayscale’s new 2x leveraged Zcash ETF takes 13% opening day tumble",
-    "source": "The Block (机构与政策)",
-    "sent_at": "2026-11-23T22:43:58.468188+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "4db646ffb36a40df",
     "title": "TRUMP memecoin loses 99% as gala demand collapses: What changed in one year?",
     "source": "AMBCrypto (技术与链上)",
@@ -5170,6 +5160,17 @@
     "tokens": [
       "BTC",
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "f7f51613729395a9",
+    "title": "Shiba Inu and PEPE Join Coinbase 50 ETP: Just $48 per $10,000",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-02T20:24:08.702088+00:00",
+    "tokens": [
+      "PEPE",
+      "SHIB"
     ],
     "lang": "en"
   }
