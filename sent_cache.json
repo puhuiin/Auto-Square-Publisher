@@ -1,15 +1,5 @@
 [
   {
-    "id": "6a574c5c72024970",
-    "title": "女股神不玩了!ARK Invest 撤回兩檔加密 ETF 申請",
-    "source": "BlockTempo (动区动趋中文/台湾繁体)",
-    "sent_at": "2026-11-23T18:44:01.804246+00:00",
-    "tokens": [
-      "ARK"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "96c959a2b6363068",
     "title": "Trump Invokes China at Meme Coin Dinner to Justify His Crypto Involvement",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5172,6 +5162,16 @@
     "sent_at": "2026-12-02T15:43:51.549174+00:00",
     "tokens": [
       "STX"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "8239fd6c26def7fa",
+    "title": "攻击者在CTC Chain铸造10亿枚无抵押USD1并跨链转出约3.3万美元USDT.C",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-02T16:06:01.147216+00:00",
+    "tokens": [
+      "USD1"
     ],
     "lang": "en"
   }
