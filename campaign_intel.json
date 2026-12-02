@@ -17,25 +17,20 @@
   "strategy_guidance": "优先追 THE BIG BINANCE BONANZA 的黑五/感恩节主题尾程，按“活动冲刺+复盘+抄作业”角度日更，引导读者参与评论/互动拿奖励，不暗示交易收益。日常快讯可绑定 bStocks 新增交易对/抵押资产与零挂单费促销，导流 Spot/Convert 活动；同时用 $USDT Simple Earn/Hold U 新手任务和 Spot Trading Tournament Season 12/11 的 $BNB/$NIGHT 凭证奖励做组合选题，提升 Write to Earn 互动曝光。所有导流话术只讲活动热度与互动奖励，不写收益承诺。",
   "last_updated": "2026-12-01T20:44:11.275761Z",
   "_feed_health": {
+    "吴说区块链 (中文深度)": {
+      "last_fail": "2026-12-02T08:03:34.626699+00:00",
+      "parked_until": "2026-11-24T07:46:04.867856+00:00",
+      "fails": 3
+    },
     "Decrypt (Web3/AI/Meme)": {
+      "last_fail": "2026-12-02T08:03:49.410398+00:00",
       "reset_at": "2026-12-02T07:23:30.345048+00:00",
-      "fails": 2,
-      "last_fail": "2026-12-02T08:03:49.410398+00:00"
+      "fails": 2
     },
     "Watcher.Guru (快讯)": {
+      "last_fail": "2026-12-02T08:03:33.660163+00:00",
       "parked_until": "2026-11-17T10:23:31.478522+00:00",
-      "fails": 3,
-      "last_fail": "2026-12-02T08:03:33.660163+00:00"
-    },
-    "吴说区块链 (中文深度)": {
-      "parked_until": "2026-11-24T07:46:04.867856+00:00",
-      "fails": 3,
-      "last_fail": "2026-12-02T08:03:34.626699+00:00"
-    },
-    "CoinJournal (山寨异动)": {
-      "parked_until": "2026-12-02T08:24:03.642182+00:00",
-      "fails": 3,
-      "last_fail": "2026-12-02T02:24:03.642182+00:00"
+      "fails": 3
     }
   },
   "_fallback_image": {
