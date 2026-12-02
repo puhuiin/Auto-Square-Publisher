@@ -1,16 +1,5 @@
 [
   {
-    "id": "abd3376e5bd55a0e",
-    "title": "XRP's Activity Is Recovering, Monero (XMR) Grows on Privacy Demand and Dogecoin's (DOGE) Price Recovery Attempt: Crypto Market Review",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-24T00:44:06.670223+00:00",
-    "tokens": [
-      "XRP",
-      "DOGE"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "feaab2dbcda508a8",
     "title": "Chainflip金库约1260万美元资产被转出,初步指向第三方网络库漏洞",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5174,5 +5163,15 @@
       "MMT"
     ],
     "lang": "en"
+  },
+  {
+    "id": "8d739d99690b8cbe",
+    "title": "Ethena’s 40.63 Million ENA Unlock: USDe Is 35% Below Buyback Trigger",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-02T22:04:05.116002+00:00",
+    "tokens": [
+      "ENA"
+    ],
+    "lang": "zh-TW"
   }
 ]
