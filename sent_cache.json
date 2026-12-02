@@ -1,25 +1,5 @@
 [
   {
-    "id": "4bc10dbbf68d8124",
-    "title": "暴跌之后,为什么机构仍在持续加仓比特币 ETF?",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-23T05:26:35.812272+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "e0faa95a77989bbf",
-    "title": "特朗普 Meme 币暴跌 98%,第三场晚宴遇冷:有人「白嫖」入席还倒赚 6 美元",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-23T06:03:53.593691+00:00",
-    "tokens": [
-      "TRUMP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "8e1a71205e088d08",
     "title": "Arbitrum 单季收入暴涨 200%,Robinhood Chain 百日贡献超 500 万美元",
     "source": "深潮TechFlow (中文/简体)",
@@ -5170,6 +5150,28 @@
     "tokens": [
       "USD1",
       "WLFI"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "f07ca9c898661117",
+    "title": "加密早报:伯克希尔宣布巴菲特去世,Vitalik称加密行业亟需格密码替代方案",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-02T01:04:05.678825+00:00",
+    "tokens": [
+      "TRUMP",
+      "WLFI",
+      "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "b4417a315f775dad",
+    "title": "Zcash Groups Back Lockbox to Redirect Grants Funding",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-02T01:07:32.486167+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "zh-CN"
   }
