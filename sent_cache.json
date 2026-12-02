@@ -1,15 +1,5 @@
 [
   {
-    "id": "2eb67e6dfb229a55",
-    "title": "Bitcoin hedges could expire an hour before ETF trading resumes on Black Friday",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-11-23T12:43:49.766372+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "038d3d666d1cec42",
     "title": "加密新银行的盈利困局:刷卡返现越多越亏钱,谁能靠稳定币生息与本地清算突围?",
     "source": "深潮TechFlow (中文/简体)",
@@ -5179,5 +5169,16 @@
       "BNB"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "4492311644dc5918",
+    "title": "Solana — WLFI sells 18K SOL as its $32M Dolomite loan raises fresh concerns",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-02T07:23:51.364642+00:00",
+    "tokens": [
+      "WLFI",
+      "SOL"
+    ],
+    "lang": "zh-CN"
   }
 ]
