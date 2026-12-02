@@ -1,17 +1,5 @@
 [
   {
-    "id": "feaab2dbcda508a8",
-    "title": "Chainflip金库约1260万美元资产被转出,初步指向第三方网络库漏洞",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-24T01:06:34.196841+00:00",
-    "tokens": [
-      "ETH",
-      "USDC",
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "9516b3c8d4812168",
     "title": "PEPE whale adds 667B to its 2.5T stack in 5 days – But this bet can backfire",
     "source": "AMBCrypto (技术与链上)",
@@ -5171,6 +5159,16 @@
     "sent_at": "2026-12-02T22:04:05.116002+00:00",
     "tokens": [
       "ENA"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "15ac6cbec2e5f5f9",
+    "title": "BlackRock publishes first research report on smart contract blockchains featuring Solana",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-02T22:23:50.776095+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "zh-TW"
   }
