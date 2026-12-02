@@ -1,15 +1,5 @@
 [
   {
-    "id": "ff0f8466b9f9e7f1",
-    "title": "Solana hits record $1.8 billion in weekly tokenized equities trading",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-11-23T11:04:10.547794+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "2ca9b9a221b4442f",
     "title": "HYPE and ENA Catch the Bid, but ZEC Misses Crypto Bounce",
     "source": "CryptoNews (全球快讯)",
@@ -5178,6 +5168,16 @@
     "sent_at": "2026-12-02T03:23:56.391907+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "50348c6f4600d7fc",
+    "title": "Binance Hack: $27.8 Million in USD1 Moves, Recovery Unconfirmed",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-02T03:44:12.525595+00:00",
+    "tokens": [
+      "USD1"
     ],
     "lang": "zh-TW"
   }
