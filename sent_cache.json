@@ -1,26 +1,5 @@
 [
   {
-    "id": "dd87d230f1478dd4",
-    "title": "Trump’s Meme Coin Dinner Exposes a 94% Collapse in Holder Commitments",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-11-23T09:24:05.925494+00:00",
-    "tokens": [
-      "TRUMP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "4c5de582c7d42efb",
-    "title": "Ark buys $146 million in Anthropic shares last week, trims Ethereum and Solana Staking ETF holdings",
-    "source": "The Block (机构与政策)",
-    "sent_at": "2026-11-23T09:43:44.196081+00:00",
-    "tokens": [
-      "ETH",
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "9d724afd526aaa7e",
     "title": "代币化美股背后的隐形巨头:Alpaca 掌控近九成底层股票,Binance、Coinbase、Ondo 都在用它",
     "source": "深潮TechFlow (中文/简体)",
@@ -5174,5 +5153,29 @@
       "BTC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "6d1b241acc5d75c3",
+    "title": "美股强势反弹,比特币为何掉队?12 月加息前的跨资产市场复盘",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-02T01:44:37.268110+00:00",
+    "tokens": [
+      "WLFI",
+      "USD1",
+      "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "8734950c28635038",
+    "title": "美股強勢反彈,比特幣為何掉隊?12 月加息前的跨資產市場覆盤",
+    "source": "深潮TechFlow (中文/繁体)",
+    "sent_at": "2026-12-02T01:47:45.835918+00:00",
+    "tokens": [
+      "WLFI",
+      "USD1",
+      "BTC"
+    ],
+    "lang": "zh-CN"
   }
 ]
