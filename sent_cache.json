@@ -1,15 +1,5 @@
 [
   {
-    "id": "199590ecbcfb7752",
-    "title": "Shiba Inu Dev Flags Security Concerns as Pump.Fun Migration Asks Users for Private Keys",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-23T19:43:59.247637+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "096e87609f7acd40",
     "title": "Cyber Bridge Hack Followed LayerZero's Support Exit",
     "source": "The Defiant (DeFi 深度)",
@@ -5171,6 +5161,17 @@
     "sent_at": "2026-12-02T16:50:00.133810+00:00",
     "tokens": [
       "GLM"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "c4d270b5256d171c",
+    "title": "Stellar (XLM) Beats Rivals With $1 Billion Tokenized Fund Gain",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-02T17:25:39.296898+00:00",
+    "tokens": [
+      "XLM",
+      "BNB"
     ],
     "lang": "en"
   }
