@@ -1,15 +1,5 @@
 [
   {
-    "id": "9516b3c8d4812168",
-    "title": "PEPE whale adds 667B to its 2.5T stack in 5 days – But this bet can backfire",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-11-24T01:27:29.670011+00:00",
-    "tokens": [
-      "PEPE"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "1bcb2f2ef79565c0",
     "title": "35.2 亿美元反超 Ondo,富兰克林登顶代币化美债市场:周末流动性如何成为竞争新壁垒?",
     "source": "深潮TechFlow (中文/简体)",
@@ -5171,5 +5161,15 @@
       "SOL"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "bebb45ec43b4da00",
+    "title": "Ethereum sees $30M whale withdrawal – But 2 signals challenge ETH bulls",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-02T22:43:56.881317+00:00",
+    "tokens": [
+      "ETH"
+    ],
+    "lang": "zh-CN"
   }
 ]
