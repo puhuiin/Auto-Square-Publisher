@@ -1,15 +1,5 @@
 [
   {
-    "id": "38a54a636755a990",
-    "title": "Decrypt 联合创始人:已集成永续合约和代币兑换功能",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-24T00:03:57.810037+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "c7cf188e758017b3",
     "title": "Solana Price Prediction 2030: Is $2,000 SOL Still on the Table After a 75% Crash?",
     "source": "NewsBTC (比特币与山寨)",
@@ -5171,6 +5161,16 @@
     "sent_at": "2026-12-02T20:43:59.369319+00:00",
     "tokens": [
       "GRAM"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "d2bd0f7fa0872dcb",
+    "title": "Perplexity AI Predicts a Monster Dogecoin Rally to $0.85: Could This Happen?",
+    "source": "CryptoNews (全球快讯)",
+    "sent_at": "2026-12-02T21:04:02.353805+00:00",
+    "tokens": [
+      "DOGE"
     ],
     "lang": "en"
   }
