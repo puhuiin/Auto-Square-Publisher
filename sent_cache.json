@@ -1,15 +1,5 @@
 [
   {
-    "id": "7e22b105aef24276",
-    "title": "Bitrue AI Finds XRP Echoes November 2022, Before Its Rally the Next Year",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-11-23T14:46:17.178692+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "5a8e74f6a8163b98",
     "title": "Shiba Inu (SHIB) Santa Rally Hopes Meet a Grinch: Four Red Decembers in Five",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5180,5 +5170,15 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "36a47145f16c804a",
+    "title": "The Hidden Cost of Poor Swap Execution for Crypto Platforms",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-12-02T12:03:49.303948+00:00",
+    "tokens": [
+      "SOL"
+    ],
+    "lang": "zh-TW"
   }
 ]
