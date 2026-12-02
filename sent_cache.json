@@ -1,15 +1,5 @@
 [
   {
-    "id": "baaebde07807078d",
-    "title": "New PEPE Whale Scoops $10.5 Million: Is Someone Buying the Dip?",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-11-23T14:03:52.307378+00:00",
-    "tokens": [
-      "PEPE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "620c23e861f32585",
     "title": "XRP, BTC, SHIB Surge as Nvidia Reinstates Huang",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5180,6 +5170,16 @@
       "USDC",
       "AAVE",
       "LINK"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "370743571eadb042",
+    "title": "Bitwise CIO:比特币的长期收益,究竟来自哪里?",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-02T11:24:00.352025+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-CN"
   }
