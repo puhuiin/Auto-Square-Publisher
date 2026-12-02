@@ -1,17 +1,5 @@
 [
   {
-    "id": "d9518d1119ee66c6",
-    "title": "Butter Capital Launches Multichain USDC and USDT Staking Powered by 8 Model Butter Cortex AI",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-11-23T16:44:13.958809+00:00",
-    "tokens": [
-      "USDC",
-      "BNB",
-      "ARB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "afbb83ee4020fc40",
     "title": "灰度首只 Zcash 两倍杠杆 ETF ZECX 在纽交所 Arca 上市",
     "source": "吴说区块链 (中文深度)",
@@ -5176,5 +5164,15 @@
       "MON"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "40d45c8419489b1f",
+    "title": "Metaplanet 注资 2100 枚比特币,借道纳斯达克打造第二财库",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-02T14:04:18.351442+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
   }
 ]
