@@ -1,15 +1,5 @@
 [
   {
-    "id": "780fa08f3b5ac74a",
-    "title": "Nansen 创始人曝 ACI 创始人做空 AAVE 浮盈 24.65 万美元",
-    "source": "吴说区块链 (中文深度)",
-    "sent_at": "2026-11-23T05:06:37.834313+00:00",
-    "tokens": [
-      "AAVE"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "4bc10dbbf68d8124",
     "title": "暴跌之后,为什么机构仍在持续加仓比特币 ETF?",
     "source": "深潮TechFlow (中文/简体)",
@@ -5169,6 +5159,17 @@
       "ZEC",
       "HYPE",
       "ADA"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "3b81d18db7da1da4",
+    "title": "USD1发行方WLFI将2782.4万枚USD1从黑客钱包转回币安",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-02T00:44:12.141047+00:00",
+    "tokens": [
+      "USD1",
+      "WLFI"
     ],
     "lang": "zh-CN"
   }
