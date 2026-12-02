@@ -17,31 +17,31 @@
   "strategy_guidance": "围绕未截止的 Spot Trading Tournament Season 13、12月 Referral/Affiliate 双星计划、Team Up/Go Live、Binance Pay 假日购、MON 上线与 bStocks 更新做快讯和规则拆解，标题优先采用“活动冲刺/规则复盘/抄作业清单”角度，正文引导读者到官方活动页参与评论互动拿奖励。日常行情快讯可衔接现货、Convert、Simple Earn、P2P 等产品说明，并提示读者查看官方返佣与邀请规则，但不得暗示参加活动会带来交易收益。新币 MON 和 bStocks 抵押/交易对更新适合作为背景快讯，持续追当期活动热度，不要追已过期的 Alpha 赛事。",
   "last_updated": "2026-12-02T09:04:13.548567Z",
   "_feed_health": {
-    "Watcher.Guru (快讯)": {
-      "parked_until": "2026-11-17T10:23:31.478522+00:00",
-      "last_fail": "2026-12-02T12:03:33.767462+00:00",
-      "fails": 3
-    },
     "Decrypt (Web3/AI/Meme)": {
-      "reset_at": "2026-12-02T12:03:33.166977+00:00",
-      "last_fail": "2026-12-02T08:03:49.410398+00:00",
-      "fails": 2
+      "fails": 2,
+      "reset_at": "2026-12-02T12:23:31.821613+00:00",
+      "last_fail": "2026-12-02T08:03:49.410398+00:00"
     },
     "吴说区块链 (中文深度)": {
       "parked_until": "2026-11-24T07:46:04.867856+00:00",
-      "last_fail": "2026-12-02T12:03:34.732866+00:00",
-      "fails": 3
+      "fails": 3,
+      "last_fail": "2026-12-02T12:23:33.519241+00:00"
+    },
+    "Watcher.Guru (快讯)": {
+      "parked_until": "2026-11-17T10:23:31.478522+00:00",
+      "fails": 3,
+      "last_fail": "2026-12-02T12:23:32.527053+00:00"
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-12-02",
   "_publish_park": {},
   "_intel_refresh_fail": {},
-  "_img_rot": 1492,
+  "_img_rot": 1493,
   "_alert_state": {},
   "_risk_blocked": {
     "59c9313a0d31229b": "2026-10-15T02:05:13.455146+00:00"

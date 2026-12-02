@@ -1,15 +1,5 @@
 [
   {
-    "id": "5a8e74f6a8163b98",
-    "title": "Shiba Inu (SHIB) Santa Rally Hopes Meet a Grinch: Four Red Decembers in Five",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-23T15:04:08.379296+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "ba1f976787bd151a",
     "title": "增发 1.77 亿只拿 2960 万买币,Saylor 砸 2.12 亿救急破发优先股",
     "source": "深潮TechFlow (中文/简体)",
@@ -5180,5 +5170,15 @@
       "SOL"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "2abb51206783553a",
+    "title": "Is Shiba Inu (SHIB) Perfectly Balanced? Exchange Inflows and Outflows Reach Equilibrium",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-02T12:23:45.739866+00:00",
+    "tokens": [
+      "SHIB"
+    ],
+    "lang": "zh-CN"
   }
 ]
