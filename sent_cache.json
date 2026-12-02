@@ -1,17 +1,5 @@
 [
   {
-    "id": "2ca9b9a221b4442f",
-    "title": "HYPE and ENA Catch the Bid, but ZEC Misses Crypto Bounce",
-    "source": "CryptoNews (全球快讯)",
-    "sent_at": "2026-11-23T11:24:03.657628+00:00",
-    "tokens": [
-      "HYPE",
-      "ENA",
-      "ZEC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "8657ef557de6ce70",
     "title": "韩国加密钱包DCENT将关闭手机端应用服务,此前黑客攻击致资产被盗",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5178,6 +5166,16 @@
     "sent_at": "2026-12-02T03:44:12.525595+00:00",
     "tokens": [
       "USD1"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "a116d4d5b3f7006f",
+    "title": "Bitcoin Demand Is 331,000 BTC in the Red Despite Rising Whale Balances",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-02T04:24:18.965374+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-TW"
   }
