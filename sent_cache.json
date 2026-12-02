@@ -1,18 +1,5 @@
 [
   {
-    "id": "4f1ebaf8a05cba5a",
-    "title": "Solana Flips Bitcoin and XRP in Weekly ETF Performance",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-23T16:03:53.945109+00:00",
-    "tokens": [
-      "XRP",
-      "SOL",
-      "BTC",
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "a2920ffa43024982",
     "title": "OnchainLens:一用户称两个钱包损失超 60 万美元",
     "source": "深潮TechFlow (中文/简体)",
@@ -5177,6 +5164,16 @@
     "sent_at": "2026-12-02T13:03:52.705148+00:00",
     "tokens": [
       "USDC",
+      "SOL"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "de7bc90014ab51b1",
+    "title": "Solana Mobile has burned 2.9 million SKR since its buy-and-burn launch",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-02T13:24:05.653164+00:00",
+    "tokens": [
       "SOL"
     ],
     "lang": "zh-TW"
