@@ -1,15 +1,5 @@
 [
   {
-    "id": "31cd9998ba86b644",
-    "title": "9,293 Ether moves between wallets tied to the 2026 Binance hack",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-11-23T18:23:55.686901+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "6a574c5c72024970",
     "title": "女股神不玩了!ARK Invest 撤回兩檔加密 ETF 申請",
     "source": "BlockTempo (动区动趋中文/台湾繁体)",
@@ -5172,6 +5162,16 @@
     "sent_at": "2026-12-02T15:24:28.666801+00:00",
     "tokens": [
       "MON"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "d9b7ee468e800122",
+    "title": "美股盘中存储板块回升,希捷与美光转涨,英伟达跌超3%",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-02T15:43:51.549174+00:00",
+    "tokens": [
+      "STX"
     ],
     "lang": "en"
   }
