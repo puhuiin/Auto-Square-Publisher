@@ -1,15 +1,5 @@
 [
   {
-    "id": "8d7b3c89537a2851",
-    "title": "QCP:比特币持续复苏需科技股和机构资金流改善",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-23T10:44:02.955500+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "ff0f8466b9f9e7f1",
     "title": "Solana hits record $1.8 billion in weekly tokenized equities trading",
     "source": "Crypto Briefing (深度与研报)",
@@ -5178,6 +5168,16 @@
     "tokens": [
       "BIGTIME",
       "ONDO"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "093119f118c5e422",
+    "title": "Solana上Warren市值短时触及300万美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-02T03:23:56.391907+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "zh-TW"
   }
