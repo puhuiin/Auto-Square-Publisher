@@ -1,16 +1,5 @@
 [
   {
-    "id": "ba1f976787bd151a",
-    "title": "增发 1.77 亿只拿 2960 万买币,Saylor 砸 2.12 亿救急破发优先股",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-23T15:24:01.929750+00:00",
-    "tokens": [
-      "STRK",
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "594a2d1fe332b921",
     "title": "Grayscale Launches ZECX, a Leveraged Zcash-Focused ETF",
     "source": "The Defiant (DeFi 深度)",
@@ -5180,5 +5169,15 @@
       "SHIB"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "7d371719057da438",
+    "title": "XRP Profit-Taking Surges to a Five-Week High: Is a Drop Below $0.90 Next?",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-12-02T12:43:54.699532+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-TW"
   }
 ]
