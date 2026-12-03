@@ -1,15 +1,5 @@
 [
   {
-    "id": "070afae74eb45cdb",
-    "title": "Two Signals Are Lining Up Against Zcash Heading Into December",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-11-24T08:03:46.986891+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "687556a37263a483",
     "title": "Sky 陷创始人债务风波:Acier 创始人建议以七五折回购 Rune 持仓,直指 DAO 治理失衡",
     "source": "深潮TechFlow (中文/简体)",
@@ -5171,5 +5161,18 @@
       "ONDO"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "9c0d5fec6b26626f",
+    "title": "加密市场普遍下跌,SocialFi 板块领跌超3%,ANTHATERS逆势小幅上涨",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-03T02:44:24.640291+00:00",
+    "tokens": [
+      "GRAM",
+      "CHZ",
+      "HYPE",
+      "MMT"
+    ],
+    "lang": "zh-TW"
   }
 ]
