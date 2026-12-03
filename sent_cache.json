@@ -1,17 +1,5 @@
 [
   {
-    "id": "b0177b09bd0b078d",
-    "title": "拯救大兵 MakerDAO",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-24T11:04:35.879159+00:00",
-    "tokens": [
-      "SKY",
-      "USDS",
-      "ETH"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "1a82bc65c4365675",
     "title": "Ansem 确认 Pump 钱包被盗,疑因 Bullpen 账户遭未授权访问",
     "source": "深潮TechFlow (中文/简体)",
@@ -5176,5 +5164,15 @@
       "AAVE"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "c394b18a689cab89",
+    "title": "Hyperliquid: Can HYPE hit $100 as Fidelity filing meets $80M revenue?",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-03T05:43:56.845166+00:00",
+    "tokens": [
+      "HYPE"
+    ],
+    "lang": "zh-CN"
   }
 ]
