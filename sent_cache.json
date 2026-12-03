@@ -1,15 +1,5 @@
 [
   {
-    "id": "ca7e6753dfb7a27c",
-    "title": "SOL突破70 USDT,24H跌幅收窄至2.82%",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-24T23:03:46.147760+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "194751ba23eeb28e",
     "title": "BNB 跌破 550 美元,24 小时跌幅 1.39%",
     "source": "深潮TechFlow (中文/简体)",
@@ -5176,6 +5166,16 @@
     "sent_at": "2026-12-03T20:23:52.967788+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "3aa4f2bf197dca3c",
+    "title": "Bron adds Sui support with in-app SUI staking and swaps",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-03T20:43:57.397107+00:00",
+    "tokens": [
+      "SUI"
     ],
     "lang": "en"
   }
