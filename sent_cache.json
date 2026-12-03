@@ -1,15 +1,5 @@
 [
   {
-    "id": "7b60ab65ca1a6aa4",
-    "title": "270 Million XRP Moves From Uphold to Three Wallets in Three Transfers",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-24T13:04:23.946476+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "67e82dc76381ccfe",
     "title": "Bitcoin Loses $60,000 And Gold Offers No Protection During Its Worst Selloff Since 1982",
     "source": "NewsBTC (比特币与山寨)",
@@ -5174,6 +5164,16 @@
     "sent_at": "2026-12-03T11:03:46.466139+00:00",
     "tokens": [
       "SHIB"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "57b06b7e27bc0f5c",
+    "title": "Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto",
+    "source": "Decrypt (Web3/AI/Meme)",
+    "sent_at": "2026-12-03T11:24:00.824549+00:00",
+    "tokens": [
+      "ALGO"
     ],
     "lang": "zh-CN"
   }
