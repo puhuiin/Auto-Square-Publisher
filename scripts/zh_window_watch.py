@@ -162,6 +162,25 @@ def window_capacity(days, quota=QUOTA):
     return out
 
 
+def setting_sent24(day):
+    """占位：真实序列在 window_readout 里填（避免多一次遍历时漏掉 day 绑定）。"""
+    return []
+
+
+def quota_room(v):
+    """该日窗内配额余量（= 60 − sent_24h 中位）。无数据返回 None。"""
+    if not v or not v.get("sent24"):
+        return None
+    s24 = sorted(v["sent24"])
+    return QUOTA - s24[len(s24) // 2]
+
+
+def is_quota_bound(v):
+    """篇数是否被滚动 24h 配额封顶（余量 < 容量）。"""
+    room = quota_room(v)
+    return room is not None and v.get("rounds") and room < v["rounds"] * 2
+
+
 def window_readout(rows, days, now_hour=None):
     """★ R910：**窗口专项读数**——窗内数据在 `WINDOW[1]:00Z` 即闭合。
 
@@ -175,7 +194,8 @@ def window_readout(rows, days, now_hour=None):
         if reached is None or reached < WINDOW[1]:
             continue                      # 窗口还没闭合 ⇒ 不读
         agg = {"win_zh": days[d]["win_zh"], "rounds": 0, "with_cand": 0,
-               "published": 0, "gate": 0, "supply": 0,
+               "published": 0, "gate": 0, "supply": 0, "quota": 0,
+               "sent24": setting_sent24(d),
                "slots": collections.Counter()}
         for k, v in days[d]["slots"].items():
             if 0 <= int(k.split(":")[0]) < WINDOW[1]:
@@ -186,11 +206,17 @@ def window_readout(rows, days, now_hour=None):
             if not (WINDOW[0] <= _hour(r) < WINDOW[1]):
                 continue
             agg["rounds"] += 1
+            if r.get("sent_24h") is not None:
+                agg["sent24"].append(int(r.get("sent_24h")))
             if (r.get("candidates") or 0) > 0:
                 agg["with_cand"] += 1
             agg["published"] += r.get("published") or 0
             if r.get("zh_window_blocked") is True:
                 agg["gate"] += 1
+            elif r.get("quota_blocked") is True:
+                # ★ R916：**配额饱和**单独计数——它与"闸门挡"在遥测里都带 quota_blocked，
+                #   只能靠 zh_window_blocked 区分（R905 的教训：不区分就归因错）。
+                agg["quota"] += 1
             elif (r.get("published") or 0) == 0:
                 s24 = r.get("sent_24h") or 0
                 if s24 < (r.get("max_daily_posts") or 60) and (
@@ -244,8 +270,15 @@ def report(rows, since=None, base_days=7):
                      " ｜ 每有效轮 %s 篇" % (d, v["win_zh"], v["rounds"],
                                           v["with_cand"], v["published"], _pr))
             if v["slots"]:
-                L.append("      槽分布 %s ｜ 空转：闸门 %d / 供给 %d"
-                         % (dict(sorted(v["slots"].items())), v["gate"], v["supply"]))
+                L.append("      槽分布 %s ｜ 空转：闸门 %d / 配额 %d / 供给 %d"
+                         % (dict(sorted(v["slots"].items())),
+                            v["gate"], v.get("quota", 0), v["supply"]))
+            _quota_bound = is_quota_bound(v)
+            _room = quota_room(v)
+            if _room is not None:
+                _s24_med = QUOTA - _room
+                L.append("      配额余量：窗内 sent_24h 中位 **%d**（上限 %d）⇒ 余量 **%d 篇**"
+                         % (_s24_med, QUOTA, _room))
             # ★ R913：**容量**与**供给预期**是两个数，必须分开说
             #   · 容量 = 窗内有候选的轮数 × 每轮上限 2（R912 仿真实测：6 轮全有候选 ⇒ 12 篇）
             #   · 供给预期 = 6 轮 × 有候选率(54~90%) × 2 ≈ **9~10 篇**
@@ -254,6 +287,13 @@ def report(rows, since=None, base_days=7):
                 # ★ R911：窗内**一轮都没跑** ≠ 候选不足。先查触发，别去查文案/候选。
                 L.append("      ↳ 窗内**一轮都没跑**（rounds=0）⇒ 先查 workflow 是否触发/被禁用、"
                          "cron 是否还在，**不是候选或文案问题**")
+            elif _quota_bound:
+                # ★ R916：配额是**上位约束**——此时篇数少与服务机制无关，
+                #   不能再喊"明显偏低，先查 gap_early_exit / candidates"（会查错方向一整天）。
+                L.append("      ↳ ⚠️ **篇数被「滚动 24h 配额」封顶**（余量 %d < 容量 %d）："
+                         "不是供给、更不是闸门。首日属**启动动力学**（R899），"
+                         "看次日是否随配额腾挪上升。" % (_room, _cap))
+                L.append("      ↳ 机制判读就改看「每有效轮篇数」：≈2 说明一轮两篇已生效。")
             else:
                 L.append("      ↳ 容量 %d 篇（%d 轮×2）｜ 供给预期 ~9~10 篇（有候选率 54~90%%）"
                          % (_cap, v["rounds"]))
@@ -339,7 +379,7 @@ def report(rows, since=None, base_days=7):
     # ★ R899：收敛提示——首日不涨是机制决定的，不是失效
     if len(treat) <= 3:
         L.append("  ↳ 收敛提示：闸门生效**首日**窗内篇数≈基线（滚动 24h 无余量，窗口轮被配额挡住）；"
-                 "cap 压缩窗外后**次日起**应升到 ~12。**别用首日读数判失效**。")
+                 "cap 压缩窗外后**次日起**应升到 ~9~10（供给定的，容量 12）。**别用首日读数判失效**。")
     verdicts = []
     if t_tot is not None and t_tot < TOTAL_FLOOR:
         # ★ R905：按**主导方**判——闸门稳态下"有阻断"是正常的（每老化一篇放一篇），
@@ -352,8 +392,16 @@ def report(rows, since=None, base_days=7):
             verdicts.append("🔴 总量跌破护栏（%s < %d，闸门 %d 轮）⇒ **建议回滚**（两个变量设 0）"
                             % (t_tot, TOTAL_FLOOR, _idle["gate"]))
     if b_win is not None and t_win is not None and t_win <= b_win:
-        verdicts.append("🟡 窗内 zh 没有增加（%s → %s）⇒ 闸门/双篇可能没生效，先查 cap 与间隔门"
-                        % (b_win, t_win))
+        _qb = [d for d, v in (_wr_days or {}).items() if is_quota_bound(v)]
+        if _qb:
+            # ★ R916：配额饱和是**上位约束**，这时"窗内没增加"不能归因为闸门没生效。
+            verdicts.append(
+                "🟡 窗内 zh 没有增加（%s → %s），但 **%d/%d 天窗内配额余量为 0**"
+                "⇒ 先看配额腾挪（启动动力学，R899），**别急着查间隔门/cap**"
+                % (b_win, t_win, len(_qb), len(_wr_days)))
+        else:
+            verdicts.append("🟡 窗内 zh 没有增加（%s → %s）⇒ 闸门/双篇可能没生效，先查 cap 与间隔门"
+                            % (b_win, t_win))
     if tvd > 0.25:
         verdicts.append("🟡 en 分布漂移过大（TVD %.2f）⇒ 英文夜窗被影响，检查时段判定" % tvd)
     if not verdicts:

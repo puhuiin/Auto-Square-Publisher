@@ -10160,6 +10160,134 @@ class TestR881LowHourEraGuard(unittest.TestCase):
         self.assertIn("本窗口饱和 100%", out)
 
 
+class TestR917WindowDensity(unittest.TestCase):
+    """★★ R917：窗口**注意力总量**读数（观测；不参与预注册判定）。
+
+    ★ 为什么需要（2026-12-03 实测）：S1 把窗内篇数 4/天 → ~9.5/天，
+      而预注册只比「篇均 vpd 窗内 vs 窗外」⇒ **看不见稀释**：
+        11-27~28：窗内 8 篇 / 326 浏览 / 篇均 40.8
+        12-01~02：窗内 19 篇 / 415 浏览 / 篇均 21.8
+        ⇒ 总量 +27%，篇均 −47%；同槽第 2 篇只有第 1 篇的 **0.27×**（篇均 8.0 vs 29.9）。
+      • 只看篇均比值 ⇒ 以为窗口效应没变；
+      • 只看总量 ⇒ 以为翻倍带来翻倍。
+      两个读数缺一不可，而此前工具里一个都没有。
+
+    ★ 本组只钉口径：非本流水线剔除、曝光窗过滤、窗内/窗外切分、同槽第 1/2 分辨。
+    """
+
+    @staticmethod
+    def _wd():
+        spec = importlib.util.spec_from_file_location(
+            "window_density_r916",
+            os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                         "scripts", "window_density.py"))
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        return mod
+
+    def test_constants_match_prereg_window(self):
+        wd = self._wd()
+        self.assertEqual(wd.WINDOW, (0, 2), "窗口必须与 R883 预注册一致（00–02Z）")
+        self.assertEqual(wd.EXPOSURE, (24.0, 72.0), "曝光口径必须与预注册一致")
+
+    def _collect(self, as_of="2026-12-02T12:00:00+00:00"):
+        import datetime as dt
+        wd = self._wd()
+        stats = {"A": 100, "B": 10, "C": 5}
+        pub = {
+            "A": {"outcome": "binance_published", "content_id": "A",
+                  "ts": "2026-12-01T00:10:00+00:00", "lang": "zh-CN"},
+            "B": {"outcome": "binance_published", "content_id": "B",
+                  "ts": "2026-12-01T00:15:00+00:00", "lang": "zh-CN"},
+            "C": {"outcome": "binance_published", "content_id": "C",
+                  "ts": "2026-12-01T10:00:00+00:00", "lang": "zh-CN"},
+            # D 在遥测里但统计里没有（未联表）；E 有统计但无遥测（非本流水线）
+        }
+        stats["E"] = 999
+        rows = wd.collect(stats, pub, dt.datetime.fromisoformat(as_of))
+        return rows
+
+    def test_non_pipeline_and_unjoined_are_dropped(self):
+        rows = self._collect()
+        cids = sorted(r["ts"].strftime("%H:%M") for r in rows)
+        self.assertEqual(cids, ["00:10", "00:15", "10:00"],
+                         "有遥测无浏览 / 有浏览无遥测 的两个方向都必须剔除")
+
+    def test_exposure_window_filters_young_posts(self):
+        """★ 年轻帖必须被剔除：否则 vpd 分母小、读数虚高（本窗口踩过：age>=6h 时
+        得出"第 2 篇不比第 1 篇差"，收紧到 24h 后变成 0.27×）。"""
+        rows = self._collect(as_of="2026-12-02T20:00:00+00:00")  # A/B 年龄 ~44h、C 34h
+        self.assertEqual(len(rows), 3)
+        rows2 = self._collect(as_of="2026-12-01T04:00:00+00:00")  # A 仅 3.8h
+        self.assertEqual([r for r in rows2 if r["ts"].hour == 0], [],
+                         "曝光不足 24h 的帖不得进入统计")
+
+    def test_slot_first_vs_second(self):
+        import datetime as dt
+        wd = self._wd()
+        rows = self._collect()
+        win = [r for r in rows if wd.WINDOW[0] <= r["ts"].hour < wd.WINDOW[1]]
+        slots = {}
+        for x in win:
+            key = (x["ts"].strftime("%m-%d"),
+                   x["ts"].hour * 60 + x["ts"].minute // wd.SLOT_MIN * wd.SLOT_MIN)
+            slots.setdefault(key, []).append(x)
+        self.assertEqual(len(slots), 1, "A/B 同属 00:00 槽")
+        grp = sorted(list(slots.values())[0], key=lambda z: z["ts"])
+        self.assertEqual([g["views"] for g in grp], [100, 10],
+                         "同槽必须按时间排：第 1 篇 100、第 2 篇 10")
+
+    def test_main_runs_and_prints_totals(self):
+        """端到端：临时文件跑 main()，必须打印总量与同槽行（防脚本被改瞎不报错）。"""
+        import contextlib
+        wd = self._wd()
+        with tempfile.TemporaryDirectory() as td:
+            sp = os.path.join(td, "stats.jsonl")
+            mp = os.path.join(td, "metrics.jsonl")
+            with io.open(sp, "w", encoding="utf-8") as f:
+                for cid, v in (("A", 100), ("B", 10), ("C", 5)):
+                    f.write(json.dumps({"content_id": cid, "ts": "2026-12-01T00:10:00+00:00",
+                                        "views": v}, ensure_ascii=False) + "\n")
+            with io.open(mp, "w", encoding="utf-8") as f:
+                for cid, ts in (("A", "2026-12-01T00:10:00+00:00"),
+                                ("B", "2026-12-01T00:15:00+00:00"),
+                                ("C", "2026-12-01T10:00:00+00:00")):
+                    f.write(json.dumps({"outcome": "binance_published", "content_id": cid,
+                                        "ts": ts, "lang": "zh-CN"}, ensure_ascii=False) + "\n")
+            buf = io.StringIO()
+            with contextlib.redirect_stdout(buf):
+                rc = wd.main(["--stats", sp, "--metrics", mp,
+                              "--as-of", "2026-12-02T12:00:00Z"])
+        out = buf.getvalue()
+        self.assertEqual(rc, 0)
+        self.assertIn("窗口注意力总量", out)
+        self.assertIn("合计", out)
+        self.assertIn("n=2", out, "窗内应是 2 篇（A/B）")
+        # ★ 必须按**值**钉住同槽第 1/2 篇：只断言"有同槽行"时，把排序反过来
+        #   也不会变红（实测漏过）——那样"第 2 篇只有第 1 篇的 0.27×"这条
+        #   关键读数可以静默反转成 3.7×，正是本轮要防的误读。
+        line1 = [l for l in out.splitlines() if "第 1 篇" in l][0]
+        line2 = [l for l in out.splitlines() if "第 2+ 篇" in l][0]
+        self.assertIn("总   100", line1, "第 1 篇应是 A（100 浏览）")
+        self.assertIn("总    10", line2, "第 2 篇应是 B（10 浏览）")
+
+    def test_load_pub_ignores_non_published(self):
+        """★ 遥测里非 published 行（拒稿/失败）不得进联表——否则会给没发出去的
+        内容找一份浏览，凭空造出"低质高浏览"样本。"""
+        wd = self._wd()
+        with tempfile.TemporaryDirectory() as td:
+            mp = os.path.join(td, "metrics.jsonl")
+            with io.open(mp, "w", encoding="utf-8") as f:
+                for cid, outcome, ts in (
+                        ("A", "binance_published", "2026-12-01T00:10:00+00:00"),
+                        ("B", "llm_rejected", "2026-12-01T00:15:00+00:00"),
+                        ("C", "publish_failed", "2026-12-01T00:20:00+00:00")):
+                    f.write(json.dumps({"outcome": outcome, "content_id": cid,
+                                        "ts": ts}) + "\n")
+            pub = wd.load_pub(mp)
+        self.assertEqual(sorted(pub), ["A"], "只收 binance_published")
+
+
 class TestR883ZhWindowPrereg(unittest.TestCase):
     """★ R883：预注册常量与判定逻辑必须**写死且可复跑**（改常量 = 另开一轮）。"""
 
@@ -10731,6 +10859,67 @@ class TestR894ZhWindowWatch(unittest.TestCase):
         rows.append({"outcome": "run_summary", "ts": D["treat"] + "T23:00:00+00:00",
                      "published": 1, "candidates": 3, "sent_24h": 20})
         return rows, D
+
+    # ─────────── R916：配额余量（实测它才是真天花板） ───────────
+    def _r916_rows(self, sent24, win_posts=4, rounds=6):
+        D = self._r913_days()
+        rows = []
+        for d in D["base"]:
+            for i in range(40):
+                rows.append(self._pub("%sT%02d:00:00+00:00" % (d, i % 24)))
+        for i in range(win_posts):
+            rows.append(self._pub("%sT%02d:%02d:00+00:00" % (D["treat"], i // 6, (i % 6) * 10)))
+        for i in range(rounds):
+            rows.append({"outcome": "run_summary",
+                         "ts": "%sT%02d:%02d:00+00:00" % (D["treat"], (i * 20) // 60, (i * 20) % 60),
+                         "published": 0, "candidates": 3, "sent_24h": sent24,
+                         "max_daily_posts": 60,
+                         "quota_blocked": sent24 >= 60})
+        rows.append({"outcome": "run_summary", "ts": D["treat"] + "T23:00:00+00:00",
+                     "published": 1, "candidates": 3, "sent_24h": sent24})
+        # ★ R916 修复：报告把"最后一个发布小时 <23"的那天当**未走完**（R903），
+        #   而本夹具原本只在 00~01 时发帖 ⇒ 处置日永远被判未走完、结论区整段不执行
+        #   ⇒ `verdict_attributes_to_quota` 恒红（实测）。补一篇 23:30 的帖，
+        #   让该日具备完整日形态；它落在窗外，不影响窗内篇数。
+        rows.append(self._pub(D["treat"] + "T23:30:00+00:00"))
+        return rows, D
+
+    def test_r916_quota_bound_replaces_low_verdict(self):
+        """★ 实测：窗口内 sent_24h 中位就是 60/60（14 天里 9 天饱和）。
+
+        配额满时篇数少与机制无关，**不得**再喊"明显偏低，先查 gap_early_exit"——
+        那会把人带错方向一整天。
+        """
+        w = self._w()
+        rows, D = self._r916_rows(sent24=60)
+        out = "\n".join(w.report(rows, since=D["open"]))
+        self.assertIn("滚动 24h 配额", out)
+        self.assertIn("封顶", out)
+        self.assertNotIn("明显偏低", out)
+
+    def test_r916_quota_room_reported(self):
+        w = self._w()
+        rows, D = self._r916_rows(sent24=60)
+        out = "\n".join(w.report(rows, since=D["open"]))
+        self.assertIn("配额余量", out)
+        self.assertIn("余量 **0 篇**", out)
+
+    def test_r916_verdict_attributes_to_quota_not_gate(self):
+        """结论区：窗内没增加 + 配额饱和 ⇒ 归因写配额（启动动力学），不写"闸门没生效" """
+        w = self._w()
+        rows, D = self._r916_rows(sent24=60, win_posts=4)
+        out = "\n".join(w.report(rows, since=D["open"]))
+        self.assertIn("配额余量为 0", out)
+        self.assertNotIn("闸门/双篇可能没生效", out)
+
+    def test_r916_roomy_quota_keeps_normal_verdict(self):
+        """配额有余量时，原判定逻辑不变（不得顺手改坏）"""
+        w = self._w()
+        rows, D = self._r916_rows(sent24=20, win_posts=5)
+        out = "\n".join(w.report(rows, since=D["open"]))
+        self.assertIn("余量 **40 篇**", out)
+        self.assertNotIn("封顶", out)
+        self.assertIn("偏低", out)
 
     def test_r913_full_capacity_label(self):
         """6 轮 12 篇 ⇒ **满容量**（旧文案只会说"达标"，读不出机制已全生效）"""
