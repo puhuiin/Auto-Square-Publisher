@@ -1,15 +1,5 @@
 [
   {
-    "id": "405764c0709ae40a",
-    "title": "XRP Price is Showing a Historical Pattern That Led to a 200% Rally",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-11-24T14:23:59.183359+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "77a12b546e401b27",
     "title": "XRP Ledger DEX volume hits 4.51 million XRP a day in Q3 as big traders take over: Evernorth",
     "source": "The Block (机构与政策)",
@@ -5176,5 +5166,16 @@
       "ZEC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "db8d3f9f45a6f00e",
+    "title": "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks",
+    "source": "CoinDesk (权威宏观与机构)",
+    "sent_at": "2026-12-03T12:44:06.060778+00:00",
+    "tokens": [
+      "ZEC",
+      "BTC"
+    ],
+    "lang": "zh-TW"
   }
 ]
