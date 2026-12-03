@@ -1,15 +1,5 @@
 [
   {
-    "id": "5e18e7f7471d7468",
-    "title": "Bitcoin options traders pile into puts at a pace last seen in 2022",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-11-24T20:23:54.633822+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "6cd0bc8d72682914",
     "title": "INJ现已上线Base上的1inch,可直接兑换",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5174,6 +5164,17 @@
     "sent_at": "2026-12-03T18:23:55.687696+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "7f3d34430bc957e4",
+    "title": "Cardano’s Midnight Expands Cross-Chain Reach as NIGHT and ADA Secure Sony Exchange Listings in Japan",
+    "source": "ZyCrypto (新币与空投)",
+    "sent_at": "2026-12-03T18:43:58.254084+00:00",
+    "tokens": [
+      "NIGHT",
+      "ADA"
     ],
     "lang": "en"
   }
