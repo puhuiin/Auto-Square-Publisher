@@ -1,16 +1,5 @@
 [
   {
-    "id": "dd67ac42247d3f7f",
-    "title": "Lookonchain:Ansem疑似遭黑客攻击,黑客已转移215万USDC",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-24T10:04:15.238291+00:00",
-    "tokens": [
-      "USDC",
-      "ARB"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "88844dc3c373c821",
     "title": "Ansem 錢包疑似被盜,黑客已將 215 萬枚 USDC 轉移至 Arbitrum 地址",
     "source": "深潮TechFlow (中文/繁体)",
@@ -5173,6 +5162,18 @@
       "BTC",
       "ETH",
       "ZEC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "fcf8912afafd4290",
+    "title": "Flare 如何激活 XRP 的 DeFi 潜力?五大收益策略与生态项目一览",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-03T03:44:02.844395+00:00",
+    "tokens": [
+      "XRP",
+      "RLUSD",
+      "ETH"
     ],
     "lang": "zh-TW"
   }
