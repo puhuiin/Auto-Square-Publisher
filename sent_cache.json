@@ -1,17 +1,5 @@
 [
   {
-    "id": "51ea6d6ed82988b2",
-    "title": "Bitcoin, XRP Hit by $875 Million Squeeze After Nvidia Euphoria Fades: Main Crypto News This Morning",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-24T13:44:13.777373+00:00",
-    "tokens": [
-      "XRP",
-      "BTC",
-      "ETH"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "ff6b18a0d167b527",
     "title": "Bitcoin Price Slips to $60,000 as November ETF Outflows Hit Record",
     "source": "Bitcoin Magazine (比特币核心)",
@@ -5175,6 +5163,17 @@
     "tokens": [
       "BTC",
       "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "64a26e624b1026c1",
+    "title": "Arca 首席投资官:加密市场重回 2019 年,别再用上一轮周期的逻辑寻找投资机会",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-03T12:04:04.191485+00:00",
+    "tokens": [
+      "WLFI",
+      "BTC"
     ],
     "lang": "zh-CN"
   }
