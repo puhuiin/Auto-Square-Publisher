@@ -1,15 +1,5 @@
 [
   {
-    "id": "67e82dc76381ccfe",
-    "title": "Bitcoin Loses $60,000 And Gold Offers No Protection During Its Worst Selloff Since 1982",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-11-24T13:23:57.400327+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "51ea6d6ed82988b2",
     "title": "Bitcoin, XRP Hit by $875 Million Squeeze After Nvidia Euphoria Fades: Main Crypto News This Morning",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5174,6 +5164,17 @@
     "sent_at": "2026-12-03T11:24:00.824549+00:00",
     "tokens": [
       "ALGO"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "76505455b465350f",
+    "title": "星球晚讯",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-03T11:43:53.197675+00:00",
+    "tokens": [
+      "BTC",
+      "ETH"
     ],
     "lang": "zh-CN"
   }
