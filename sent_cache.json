@@ -1,15 +1,5 @@
 [
   {
-    "id": "c05d5a7f8228011d",
-    "title": "The “Dogecoin Millionaire” Shares Brutal Advices For Crypto Investors",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-11-24T15:23:56.082119+00:00",
-    "tokens": [
-      "DOGE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "710437bbda7a8a98",
     "title": "Bill Gates Microsoft Copilot AI Predicts a Historic Hyperliquid Rally",
     "source": "CryptoNews (全球快讯)",
@@ -5174,6 +5164,17 @@
     "sent_at": "2026-12-03T13:23:55.325767+00:00",
     "tokens": [
       "SHIB"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "c46204b287ff670a",
+    "title": "Shiba Inu (SHIB) Key Exchange Metric Goes Berserk, Up 132% Amid Market Downturn",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-03T13:44:03.692415+00:00",
+    "tokens": [
+      "SHIB",
+      "MON"
     ],
     "lang": "zh-TW"
   }
