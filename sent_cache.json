@@ -1,15 +1,5 @@
 [
   {
-    "id": "6cd0bc8d72682914",
-    "title": "INJ现已上线Base上的1inch,可直接兑换",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-24T20:43:52.252181+00:00",
-    "tokens": [
-      "INJ"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "25d95326dfa3282b",
     "title": "Litecoin MWEB activity jumps 4x as Canton Network plans cLTC – Breakout ahead IF...",
     "source": "AMBCrypto (技术与链上)",
@@ -5175,6 +5165,17 @@
     "tokens": [
       "NIGHT",
       "ADA"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "233996c5edf50c3f",
+    "title": "XRP slips below $0.85 for the first time since November 2024",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-03T19:04:03.903150+00:00",
+    "tokens": [
+      "XRP",
+      "BTC"
     ],
     "lang": "en"
   }
