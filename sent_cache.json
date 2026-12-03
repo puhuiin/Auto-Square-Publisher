@@ -1,15 +1,5 @@
 [
   {
-    "id": "25d95326dfa3282b",
-    "title": "Litecoin MWEB activity jumps 4x as Canton Network plans cLTC – Breakout ahead IF...",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-11-24T21:03:59.715116+00:00",
-    "tokens": [
-      "LTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "9c7371054b38e86c",
     "title": "André Dragosch:比特币估值处于低位,美联储或接近鹰派峰值",
     "source": "深潮TechFlow (中文/简体)",
@@ -5176,6 +5166,16 @@
     "tokens": [
       "XRP",
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "e3bdeea1f7fa0ce8",
+    "title": "XRPL operators abort on-chain lending at the eleventh hour",
+    "source": "Protos (隐私与合规)",
+    "sent_at": "2026-12-03T19:23:56.839086+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
