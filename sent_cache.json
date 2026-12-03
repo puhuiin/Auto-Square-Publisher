@@ -1,15 +1,5 @@
 [
   {
-    "id": "b1bea9a9edad3e99",
-    "title": "Ansem claims wallet hack after an 87 million ANSEM token dump, but on-chain data raises questions",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-11-24T21:44:20.363535+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "beba2d07b6c1b861",
     "title": "Claude AI Predicts a Ripple-Jensen Huang-Nvidia Collab: XRP to $30?",
     "source": "CryptoNews (全球快讯)",
@@ -5174,6 +5164,16 @@
     "title": "Zcash edges past Hyperliquid in market cap race",
     "source": "Crypto Briefing (深度与研报)",
     "sent_at": "2026-12-03T19:44:11.394526+00:00",
+    "tokens": [
+      "ZEC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "2f0c20a2473d7023",
+    "title": "硬件钱包签名约24秒,Zcash计划数周内部署抗量子系统",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-03T20:04:00.805479+00:00",
     "tokens": [
       "ZEC"
     ],
