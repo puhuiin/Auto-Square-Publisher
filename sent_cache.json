@@ -1,15 +1,5 @@
 [
   {
-    "id": "33de16f5789236e0",
-    "title": "链上数据平台 Nansen 推出新版移动应用",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-24T17:43:59.712969+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "e0918cdb17da44f8",
     "title": "1778.84枚BTC被盗,Coinkite公布COLDCARD五年安全漏洞复盘",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5176,6 +5166,16 @@
     "sent_at": "2026-12-03T15:43:57.692531+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "eefde1c9284f0a2c",
+    "title": "Spot Bitcoin ETFs trade over $4.5 billion in first hour as IBIT leads the rush",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-03T16:04:02.829239+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
