@@ -1,25 +1,5 @@
 [
   {
-    "id": "d2084e54fba16b3a",
-    "title": "诉状不再允许修改,法院驳回Pearl针对Coinbase的TerraUSD集体诉讼",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-24T02:09:35.561535+00:00",
-    "tokens": [
-      "LUNA"
-    ],
-    "lang": "zh-TW"
-  },
-  {
-    "id": "bb21d75d0dfee41b",
-    "title": "美国SOL现货ETF单日净流出382.80万美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-24T02:26:19.690282+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "49fb4b90d719f26d",
     "title": "某交易者平仓英伟达多头获利约 87.89 万美元",
     "source": "深潮TechFlow (中文/简体)",
@@ -5167,6 +5147,27 @@
     "source": "CoinJournal (山寨异动)",
     "sent_at": "2026-12-02T23:43:57.330247+00:00",
     "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "56d8de0064cd7407",
+    "title": "‘Our focus right now is with the regulators,’ Ripple’s Alderoty says as crypto recalibrates its Washington strategy",
+    "source": "The Block (机构与政策)",
+    "sent_at": "2026-12-03T00:03:54.674709+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "1e0a0a345ce810a9",
+    "title": "Ripple’s $139 million RLUSD move raises a bigger question about demand for XRP",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-03T00:06:56.885620+00:00",
+    "tokens": [
+      "RLUSD",
       "XRP"
     ],
     "lang": "zh-CN"
