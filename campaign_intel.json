@@ -17,15 +17,15 @@
   "strategy_guidance": "最紧迫的是 Binance Alpha 的 XDP 交易竞赛（标题日期 2026-12-02，按竞赛截止日理解，今日为最后窗口），发帖机器人应优先追贴，用“活动冲刺清单 + 规则复盘 + 抄作业式参与步骤”切入，并明确 Write2Earn 是评论与互动奖励、不是交易收益。日常快讯可绑定 Spot Trading Tournament Season 13（$MMT）、Monad（$MON）上线及 Earn/Convert/Margin 背景、12-03 TradFi 合约上线背景，以及 Team Up、Word of the Day 等 $BNB 与 $USDC 奖励活动，做“热点解读 + 活动入口 + 互动提问”组合。发帖角度保持活动导流与风险提示分离，引导读者参与评论/互动拿奖励、追当期活动热度，不暗示参加活动会带来交易收益。",
   "last_updated": "2026-12-02T21:34:53.293114Z",
   "_feed_health": {
-    "吴说区块链 (中文深度)": {
-      "parked_until": "2026-11-24T07:46:04.867856+00:00",
-      "fails": 3,
-      "last_fail": "2026-12-03T00:03:36.352818+00:00"
-    },
     "Watcher.Guru (快讯)": {
       "parked_until": "2026-11-17T10:23:31.478522+00:00",
       "fails": 3,
-      "last_fail": "2026-12-03T00:03:34.601003+00:00"
+      "last_fail": "2026-12-03T00:23:41.664196+00:00"
+    },
+    "吴说区块链 (中文深度)": {
+      "parked_until": "2026-11-24T07:46:04.867856+00:00",
+      "fails": 3,
+      "last_fail": "2026-12-03T00:23:42.608567+00:00"
     }
   },
   "_fallback_image": {
@@ -33,10 +33,10 @@
     "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
   "_llm_breaker": {},
-  "_article_sent_date": "2026-12-02",
+  "_article_sent_date": "2026-12-03",
   "_publish_park": {},
   "_intel_refresh_fail": {},
-  "_img_rot": 1501,
+  "_img_rot": 1503,
   "_alert_state": {},
   "_risk_blocked": {
     "59c9313a0d31229b": "2026-10-15T02:05:13.455146+00:00"

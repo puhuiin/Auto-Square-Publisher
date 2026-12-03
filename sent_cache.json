@@ -1,27 +1,5 @@
 [
   {
-    "id": "49fb4b90d719f26d",
-    "title": "某交易者平仓英伟达多头获利约 87.89 万美元",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-24T03:04:43.498671+00:00",
-    "tokens": [
-      "HYPE",
-      "ZEC",
-      "PUMP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "80c159cf5d413057",
-    "title": "Coinbase 赢下 UST 崩盘集体诉讼:法院认定平台已充分披露算法机制,无需为投资者亏损兜底",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-24T03:23:58.818521+00:00",
-    "tokens": [
-      "LUNA"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "5de70265f13c1bb2",
     "title": "China's Z.ai Says Its New AI Model Can Think Like One Four Times Its Size",
     "source": "Decrypt (Web3/AI/Meme)",
@@ -5169,6 +5147,28 @@
     "tokens": [
       "RLUSD",
       "XRP"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "480b22b12269ff17",
+    "title": "Coinbase Derivatives拟12月10日启动加密货币15分钟涨跌合约做市计划",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-03T00:24:20.716694+00:00",
+    "tokens": [
+      "BTC",
+      "ETH",
+      "SOL"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "98a5428af6ff98fc",
+    "title": "How WLFI’s 50% weekend wipeout could stall the CLARITY Act in Congress",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-03T00:28:23.672818+00:00",
+    "tokens": [
+      "WLFI"
     ],
     "lang": "zh-CN"
   }
