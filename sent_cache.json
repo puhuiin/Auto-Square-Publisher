@@ -1,16 +1,5 @@
 [
   {
-    "id": "687556a37263a483",
-    "title": "Sky 陷创始人债务风波:Acier 创始人建议以七五折回购 Rune 持仓,直指 DAO 治理失衡",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-24T09:26:50.325675+00:00",
-    "tokens": [
-      "SKY",
-      "AAVE"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "dd67ac42247d3f7f",
     "title": "Lookonchain:Ansem疑似遭黑客攻击,黑客已转移215万USDC",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5172,6 +5161,18 @@
       "CHZ",
       "HYPE",
       "MMT"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "b12e1f84b18b4ffb",
+    "title": "当 AI 成为加密头号威胁,比特币、以太坊与 Zcash 如何自救?",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-03T03:03:56.447656+00:00",
+    "tokens": [
+      "BTC",
+      "ETH",
+      "ZEC"
     ],
     "lang": "zh-TW"
   }
