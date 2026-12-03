@@ -1,15 +1,5 @@
 [
   {
-    "id": "ff6b18a0d167b527",
-    "title": "Bitcoin Price Slips to $60,000 as November ETF Outflows Hit Record",
-    "source": "Bitcoin Magazine (比特币核心)",
-    "sent_at": "2026-11-24T14:04:33.508483+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "405764c0709ae40a",
     "title": "XRP Price is Showing a Historical Pattern That Led to a 200% Rally",
     "source": "BeInCrypto (山寨与行情)",
@@ -5174,6 +5164,16 @@
     "tokens": [
       "WLFI",
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "3a746d1b5313749d",
+    "title": "Zcash developers unveil Bonsai, a quantum-resistant signature upgrade, as NSA urges faster shift",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-03T12:24:13.187539+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "zh-CN"
   }
