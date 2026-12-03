@@ -1,15 +1,5 @@
 [
   {
-    "id": "e2705049db9995eb",
-    "title": "估算:ARK 买入的 Anthropic 股票现浮亏约 2825 万美元",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-24T16:44:03.285925+00:00",
-    "tokens": [
-      "ARK"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "5e8dc0e217025ae5",
     "title": "Ripple’s $2.8 Billion Stablecoin Flips Telegram’s Gram After $1 Breakdown",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5177,6 +5167,16 @@
       "BTC",
       "SOL",
       "ZEC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "36689317a07159ae",
+    "title": "抗量子概念走强,Algorand(ALGO)24 小时涨超 24%",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-03T15:04:00.646770+00:00",
+    "tokens": [
+      "ALGO"
     ],
     "lang": "en"
   }
