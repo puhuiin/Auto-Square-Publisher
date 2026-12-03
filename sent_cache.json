@@ -1,27 +1,5 @@
 [
   {
-    "id": "4bb029d4b3b48b5d",
-    "title": "美国政府要“抢走”币安被盗的 11 亿美元?",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-24T05:04:43.936257+00:00",
-    "tokens": [
-      "USDC",
-      "BTC",
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "37b0b7f5739df3d8",
-    "title": "忘了提币?每月扣 5%:加密项目“体面退场”背后的隐形账单",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-24T05:23:50.636071+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "8acae639a3042271",
     "title": "Mark Zuckerberg Meta AI Predicts LINK Vs. AVAX: Which Goes Higher in 2027?",
     "source": "CryptoNews (全球快讯)",
@@ -5168,6 +5146,29 @@
     "sent_at": "2026-12-03T01:07:10.995713+00:00",
     "tokens": [
       "DOGE"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "b23a1f4237406222",
+    "title": "Arthur Hayes 最新长文:AI 泡沫破裂将倒逼美联储印钞,何时抄底加密资产?",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-03T01:24:06.550285+00:00",
+    "tokens": [
+      "ZEC",
+      "ENA",
+      "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "bbfe20e882fcac1b",
+    "title": "Yuga Labs 区块链副总裁通报:ApeChain 因原生收益漏洞暂停,1.38 亿枚 ApeCoin 已桥出",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-03T01:27:15.142409+00:00",
+    "tokens": [
+      "ETH",
+      "APE"
     ],
     "lang": "zh-CN"
   }
