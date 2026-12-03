@@ -1,15 +1,5 @@
 [
   {
-    "id": "d3ab858d43b48800",
-    "title": "Coldcard 发布钱包漏洞复盘,弱随机种子导致比特币被盗",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-24T16:24:39.898353+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "e2705049db9995eb",
     "title": "估算:ARK 买入的 Anthropic 股票现浮亏约 2825 万美元",
     "source": "深潮TechFlow (中文/简体)",
@@ -5175,6 +5165,18 @@
     "sent_at": "2026-12-03T14:23:59.124956+00:00",
     "tokens": [
       "BNB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "bebc48fbb52e64dd",
+    "title": "一文盘点主流公链抗量子升级进度:谁已上线,谁还在等待?",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-03T14:44:12.438548+00:00",
+    "tokens": [
+      "BTC",
+      "SOL",
+      "ZEC"
     ],
     "lang": "en"
   }
