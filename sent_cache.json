@@ -1,15 +1,5 @@
 [
   {
-    "id": "1e0606f8a75e7cc6",
-    "title": "链上交易平台 Rialto 完成 500 万美元种子轮融资",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-24T17:24:18.453182+00:00",
-    "tokens": [
-      "ARB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "33de16f5789236e0",
     "title": "链上数据平台 Nansen 推出新版移动应用",
     "source": "深潮TechFlow (中文/简体)",
@@ -5176,6 +5166,16 @@
     "sent_at": "2026-12-03T15:23:58.667598+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "51ab15f6bcd93c73",
+    "title": "Main XRP News: Ripple Moves Fast on New Crisis Plan; Price Echoes 2024; $2.58 Billion RWA Surge",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-03T15:43:57.692531+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
