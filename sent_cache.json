@@ -1,15 +1,5 @@
 [
   {
-    "id": "0c445cb0120dd2f0",
-    "title": "XRP Ledger Volume Per Account Up 437% as Trades Get Bigger",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-24T18:43:59.456863+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "8d2dbda3ec25f013",
     "title": "Gemini Announces Shielded Zcash Deposits Via Ironwood",
     "source": "The Defiant (DeFi 深度)",
@@ -5176,6 +5166,16 @@
     "sent_at": "2026-12-03T16:43:53.009946+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "c976f77d6f0250c6",
+    "title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
+    "source": "Decrypt (Web3/AI/Meme)",
+    "sent_at": "2026-12-03T17:03:57.888569+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }

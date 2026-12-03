@@ -17,25 +17,25 @@
   "strategy_guidance": "今天优先追 2026-12-03 的 Monad (MON) 上线与 Binance Futures TradFi USDⓈ-Margined 永续合约上线公告，用快讯+要点拆解切入，并挂接 #TradingTournament 与 #Futures 话题；同时围绕 Spot Trading Tournament Season 14 做参赛进度/复盘型内容，引导读者参与评论互动拿奖励，以提升 #Write2Earn 曝光与返佣转化。12 月的 Affiliate Dual-Star 与 Referral Tournament 属月度节奏，可做“月初冲刺/抄作业”角度持续跟帖，但不得暗示参与活动会带来交易收益。所有导流只强调活动热度、评论互动奖励与产品体验，避免收益承诺。",
   "last_updated": "2026-12-03T09:44:08.498724Z",
   "_feed_health": {
+    "Watcher.Guru (快讯)": {
+      "last_fail": "2026-12-03T17:03:36.650180+00:00",
+      "parked_until": "2026-11-17T10:23:31.478522+00:00",
+      "fails": 3
+    },
     "CryptoPotato (山寨币/Meme热点)": {
+      "reset_at": "2026-12-03T17:03:36.110779+00:00",
       "last_fail": "2026-12-03T15:43:36.929396+00:00",
-      "reset_at": "2026-12-03T16:43:29.421491+00:00",
       "fails": 1
     },
     "吴说区块链 (中文深度)": {
-      "last_fail": "2026-12-03T16:43:31.338956+00:00",
+      "last_fail": "2026-12-03T17:03:37.695641+00:00",
       "parked_until": "2026-11-24T07:46:04.867856+00:00",
-      "fails": 3
-    },
-    "Watcher.Guru (快讯)": {
-      "last_fail": "2026-12-03T16:43:29.846474+00:00",
-      "parked_until": "2026-11-17T10:23:31.478522+00:00",
       "fails": 3
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-12-03",
