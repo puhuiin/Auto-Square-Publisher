@@ -1,15 +1,5 @@
 [
   {
-    "id": "b4de075bbd2c45c1",
-    "title": "$9 Billion Wealth Manager Discloses XRP ETF Stake",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-24T19:23:57.497994+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "4e2228225eab2bd1",
     "title": "XRP, Cardano, Polygon Face Brutal Snub as Crypto Executive Exposes Why He’s Avoiding These Altcoins in 2026",
     "source": "ZyCrypto (新币与空投)",
@@ -5176,6 +5166,16 @@
     "sent_at": "2026-12-03T17:23:51.500178+00:00",
     "tokens": [
       "ZEC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "4ec94b5f8ae9ba7c",
+    "title": "Ripple Fast-Tracks XRP Ledger Quantum Protection After NSA Issues Urgent Cryptography Warning",
+    "source": "ZyCrypto (新币与空投)",
+    "sent_at": "2026-12-03T17:44:04.286949+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
