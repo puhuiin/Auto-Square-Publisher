@@ -1,15 +1,5 @@
 [
   {
-    "id": "8d2dbda3ec25f013",
-    "title": "Gemini Announces Shielded Zcash Deposits Via Ironwood",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-11-24T19:04:06.016011+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "b4de075bbd2c45c1",
     "title": "$9 Billion Wealth Manager Discloses XRP ETF Stake",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5176,6 +5166,16 @@
     "sent_at": "2026-12-03T17:03:57.888569+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "f8bd6821ac794e64",
+    "title": "Zcash Targets January for Quantum-Resistant Public Payments",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-03T17:23:51.500178+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "en"
   }
