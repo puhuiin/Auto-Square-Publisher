@@ -1,15 +1,5 @@
 [
   {
-    "id": "a0fde67ffb48f4b5",
-    "title": "Is LINK heading towards $5 as ETF outflows hit record $3.35 million?",
-    "source": "CoinJournal (山寨异动)",
-    "sent_at": "2026-11-25T00:44:00.852087+00:00",
-    "tokens": [
-      "LINK"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "a3852b1789dc7e50",
     "title": "加密早报:SpaceX 和特斯拉委派五名董事负责合并谈判,特朗普政府拟重启关税攻势",
     "source": "深潮TechFlow (中文/简体)",
@@ -5176,6 +5166,16 @@
     "sent_at": "2026-12-03T21:23:57.506867+00:00",
     "tokens": [
       "ALGO"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "f7486c8c2b08b366",
+    "title": "SOL突破70 USDT,24H跌幅收窄至3%",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-03T21:43:55.632717+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "en"
   }
