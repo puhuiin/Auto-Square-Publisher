@@ -1,15 +1,5 @@
 [
   {
-    "id": "9c7371054b38e86c",
-    "title": "André Dragosch:比特币估值处于低位,美联储或接近鹰派峰值",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-24T21:24:09.269435+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "b1bea9a9edad3e99",
     "title": "Ansem claims wallet hack after an 87 million ANSEM token dump, but on-chain data raises questions",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5176,6 +5166,16 @@
     "sent_at": "2026-12-03T19:23:56.839086+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "e13ac322072fef3a",
+    "title": "Zcash edges past Hyperliquid in market cap race",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-03T19:44:11.394526+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "en"
   }
