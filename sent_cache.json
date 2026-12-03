@@ -1,16 +1,5 @@
 [
   {
-    "id": "77a12b546e401b27",
-    "title": "XRP Ledger DEX volume hits 4.51 million XRP a day in Q3 as big traders take over: Evernorth",
-    "source": "The Block (机构与政策)",
-    "sent_at": "2026-11-24T14:44:16.194249+00:00",
-    "tokens": [
-      "XRP",
-      "RLUSD"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "59175485231ee832",
     "title": "Sky lender proposes buyback of up to $50M to fund stUSDS withdrawals",
     "source": "Cointelegraph (全球综合快讯)",
@@ -5175,6 +5164,16 @@
     "tokens": [
       "ZEC",
       "BTC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "f5409bf513c4c58c",
+    "title": "Solana’s Quantum Security Plan Targets March 2027: The Wallet Test",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-03T13:04:17.742190+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "zh-TW"
   }
