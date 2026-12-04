@@ -1,15 +1,5 @@
 [
   {
-    "id": "3c48d10c30322adc",
-    "title": "Sam Altman’s ChatGPT AI Predicts a Monster Quant Crypto Move",
-    "source": "CryptoNews (全球快讯)",
-    "sent_at": "2026-11-25T22:04:03.258581+00:00",
-    "tokens": [
-      "QNT"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "4f0e13ebe52ab24c",
     "title": "Zcash (ZEC) Plunges 25% in a Week: 2 Factors That Could Fuel a Rebound",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5180,6 +5170,16 @@
     "sent_at": "2026-12-04T21:23:52.497494+00:00",
     "tokens": [
       "BNB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "a07654367d234eb4",
+    "title": "富达申请推出追踪HYPE并纳入质押收益的基金,计划在纳斯达克上市",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-04T21:44:06.823200+00:00",
+    "tokens": [
+      "HYPE"
     ],
     "lang": "en"
   }
