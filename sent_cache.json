@@ -1,15 +1,5 @@
 [
   {
-    "id": "da634380584c0a4e",
-    "title": "143 噸黃金浮虧二十多億,泰達危險了嗎?",
-    "source": "深潮TechFlow (中文/繁体)",
-    "sent_at": "2026-11-25T15:43:58.341686+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "60fbb09ce0d9db0d",
     "title": "Zcash (ZEC) Holders Get Key Update as Gemini Adds Shielded Deposit Support",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5176,6 +5166,18 @@
     "source": "深潮TechFlow (中文/简体)",
     "sent_at": "2026-12-04T15:04:22.097672+00:00",
     "tokens": [
+      "BTC",
+      "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "8ce470cdc483e529",
+    "title": "深度拆解 21shares:如何将加密资产搬进券商账户,做出毛利率 87% 的生意?",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-04T15:24:06.073641+00:00",
+    "tokens": [
+      "SOL",
       "BTC",
       "ETH"
     ],
