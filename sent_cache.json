@@ -1,15 +1,5 @@
 [
   {
-    "id": "9e2c9e3746c4de92",
-    "title": "中心化 AI 遭遇信任危机,为何 Venice 逆势领跑?",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-25T02:44:21.508983+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "31064965a0c67c47",
     "title": "XRP’s shrinking exchange supply may be telling investors the wrong story",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5178,6 +5168,16 @@
     "sent_at": "2026-12-04T00:52:06.007410+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "5f2d0f722a75ca25",
+    "title": "美股潮向(12 月 4 日):费城半导体指数大涨 3.9% 重返万点,网络安全股飙升,道指终结七连涨",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-04T01:16:20.528193+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-CN"
   }
