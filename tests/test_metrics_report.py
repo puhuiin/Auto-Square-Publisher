@@ -5820,6 +5820,67 @@ class TestR918QuotaFromRunSummary(unittest.TestCase):
                          "12 篇时代的天花板数字不得再出现在 60 篇配额下")
 
 
+class TestR921MentionByLangRendered(unittest.TestCase):
+    """★★ R921：提及率必须**按语种渲染**——否则「近半 vs 远半」的差会被读成趋势。
+
+    ★ 现场（12-05 线上件）：面板打「近半 6/10（60%）· 远半 8/10（80%）」，
+      看起来像提及率掉了 20pp。按语种拆开才发现是**构成差**：
+        zh-CN 7/13（54%） · zh-TW 7/7（100%）
+      ——近半那 10 篇里 zh-CN 占比更高，而 zh-CN 本身就低于 zh-TW。
+      6 天大样本真值：zh-CN 70%(80/117) · zh-TW 67%(50/75) · en 92%(101/110)
+      ⇒ **整体并未下滑**，是小样本 + 语种构成在制造"趋势"（R803 同型）。
+
+    ★ `campaign_mention_by_lang` 从 R803 起就在**收集**，但**从未渲染**
+      （"指标建了不消费"，R780/R617 同族）⇒ 本轮补上消费面。
+    """
+
+    @staticmethod
+    def _pub(ts, lang, mention, full="正文内容 ABC 活动提法"):
+        return {"outcome": "binance_published", "ts": ts, "lang": lang,
+                "campaign_mention": mention, "final_text": full,
+                "final_preview": full[:60], "platforms": ["binance"]}
+
+    def _rows(self):
+        rows = []
+        # zh-CN 3 篇：2 提及 1 未提；zh-TW 2 篇：都提
+        for i, m in enumerate([True, True, False]):
+            rows.append(self._pub("2026-12-04T%02d:00:00+00:00" % (i + 1), "zh-CN", m))
+        for i, m in enumerate([True, True]):
+            rows.append(self._pub("2026-12-04T%02d:00:00+00:00" % (i + 6), "zh-TW", m))
+        return rows
+
+    def test_by_lang_line_shows_counts(self):
+        rows = self._rows()
+        text = mr.render_text(mr.summarize(rows), rows)
+        self.assertIn("提及按语种", text)
+        self.assertIn("zh-CN 2/3", text)
+        self.assertIn("zh-TW 2/2", text)
+
+    def test_small_bucket_triggers_caution(self):
+        """n<8 的分桶必须给"只作方向性观察"的告警（R725：小样本不驱动机制）。"""
+        rows = self._rows()
+        text = mr.render_text(mr.summarize(rows), rows)
+        self.assertIn("n<8", text)
+        self.assertIn("语种构成", text, "判读提示必须点明「先看构成」")
+        self.assertIn("整体下滑", text)
+
+    def test_single_language_skips_split(self):
+        """只有一种语种时不必重复——聚合行已经说明一切。"""
+        rows = [self._pub("2026-12-04T01:00:00+00:00", "zh-CN", True),
+                self._pub("2026-12-04T02:00:00+00:00", "zh-CN", False)]
+        text = mr.render_text(mr.summarize(rows), rows)
+        self.assertIn("正文活动提及率", text)
+        self.assertNotIn("提及按语种", text, "单语种不应再拆一行")
+
+    def test_unknown_lang_labelled_not_question_mark(self):
+        """缺 lang 的桶必须写「未知」，不能把 `?` 直接打给读者。"""
+        rows = [self._pub("2026-12-04T01:00:00+00:00", None, True),
+                self._pub("2026-12-04T02:00:00+00:00", "zh-CN", False)]
+        text = mr.render_text(mr.summarize(rows), rows)
+        self.assertIn("未知 1/1", text)
+        self.assertNotIn("? 1/1", text)
+
+
 class TestR920ReportWindowMatchesCode(unittest.TestCase):
     """★★ R920：报表里的「高浏览窗」必须与**代码实际窗口**一致（R823 家族的第三例）。
 

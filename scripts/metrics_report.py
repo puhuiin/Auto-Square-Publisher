@@ -4212,6 +4212,31 @@ def render_text(s, rows=None):
             else:
                 lines.append(f"  🎁 正文活动提及率: {_cmv}/{_cmcov} 篇"
                              f"（{_cmp:.0f}%，仅计有全文遥测的帖）")
+            # ★★ R921：**按语种拆开**（数据从 R803 起就在收，但一直没人渲染 =
+            #   "指标建了不消费"，R780/R617 同族）。
+            #   现场（12-05 线上件）：面板打「近半 6/10（60%）· 远半 8/10（80%）」，
+            #   看起来像"提及率掉了 20pp"；按语种拆开才发现是**构成差**：
+            #   zh-CN 7/13=54% ｜ zh-TW 7/7=100%（近半窗口里 zh-CN 占比更高）。
+            #   6 天大样本的真值：zh-CN 70%(80/117) · zh-TW 67%(50/75) · en 92%(101/110)
+            #   ⇒ 整体并未下滑，**是语种构成 + 小样本**在制造"趋势"（R803 同型）。
+            #   n<8 的分桶只报数不下判断（R725：小样本禁止驱动机制）。
+            _cml = q.get("campaign_mention_by_lang") or {}
+            if len(_cml) >= 2:
+                _parts, _min_cov = [], 10 ** 9
+                for _lg, _v in sorted(_cml.items(), key=lambda kv: -kv[1]["cov"]):
+                    _cov = _v.get("cov") or 0
+                    if not _cov:
+                        continue
+                    _min_cov = min(_min_cov, _cov)
+                    _pct = 100.0 * _v.get("hit", 0) / _cov
+                    _parts.append("%s %d/%d（%.0f%%）"
+                                  % ("未知" if _lg in ("?", "", None) else _lg,
+                                     _v.get("hit", 0), _cov, _pct))
+                if _parts:
+                    lines.append("  🎁 提及按语种: " + " · ".join(_parts))
+                    if _min_cov < 8:
+                        lines.append("     ↳ ⚠️ 有分桶 n<8：只作方向性观察；"
+                                     "「近半/远半」的差先看**语种构成**，再判是否整体下滑")
         elif q.get("campaign_mention_cov") == 0 and _cmv == 0:
             lines.append("  🎁 正文活动提及率: 无遥测数据"
                          "（窗口内帖子均早于 R759 上线，campaign_mention "
