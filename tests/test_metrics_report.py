@@ -5724,6 +5724,101 @@ class TestR655RollingWindowSelfLock(unittest.TestCase):
         self.assertTrue(occ is None or occ["last_slot_share"] is None)
 
 
+class TestR918QuotaFromRunSummary(unittest.TestCase):
+    """★★ R918：配额水位必须从**真正带该字段的行**读——生产里只有 `run_summary` 有。
+
+    ★ 现场（12-04 线上件，5000 行）：**1564 条 run_summary 全部 `max_daily_posts=60`**，
+      而面板打的是「58.0/**12**（483%）」。百分比 >100% 本身就是 bug 的自证。
+      根因：旧实现从**发布行**读 `max_daily_posts`，而发布行根本没这个字段
+      （它只写在 run_summary 上）⇒ 永远读到 None ⇒ 兜底 12。
+
+    ★ 为什么测试一直没抓到：R654/R655 的夹具 `_pub(..., maxp=12)` 把该字段
+      **塞在发布行上**——那是生产的**反面**。夹具形状与生产相反时，
+      "读错行"这类 bug 在测试里永远是绿的。
+
+    ★ 危害不只是显示：下面那句"提高配额线性增产 +33%/+67%"是按 12 算的；
+      在真实 60 下 +4/+8 篇只有 +7%/+13% ⇒ 面板等于**建议把产量砍到 1/4
+      却写成"增产"**（R843 同族：没有出处的数字会反过来指导错误决策）。
+    """
+
+    def _pub(self, hour_bj, ts):
+        """生产形态：发布行**没有** max_daily_posts。"""
+        return {"platforms": ["binance"], "outcome": "binance_published",
+                "ts": ts, "hour_bj": hour_bj, "content_id": ts,
+                "source": "S", "final_preview": "x"}
+
+    @staticmethod
+    def _rs(ts, maxp):
+        return {"outcome": "run_summary", "ts": ts, "published": 1,
+                "candidates": 50, "max_daily_posts": maxp, "sent_24h": 58}
+
+    def _rows(self, maxp=60, pre=11, pref_fields=False):
+        """pre 篇夜间填充（hour_bj=22）+ 1 篇高窗（hour_bj=8）+ 1 条 run_summary。
+
+        ⚠️ `pre` 要 ≥ `maxp`×0.8 才会触发"接近饱和"建议行；
+           天花板提示另需 `hour_pref_runs` 等字段（`pref_fields=True`）。
+        """
+        import datetime as _dt
+        base = _dt.datetime(2026, 10, 1, 0, 0, tzinfo=_dt.timezone.utc)
+        rows = []
+        for i in range(pre):
+            ts = (base + _dt.timedelta(minutes=20 * i)).strftime("%Y-%m-%dT%H:%M:%S+00:00")
+            rows.append(self._pub(22, ts))
+        rows.append(self._pub(8, "2026-10-01T23:00:00+00:00"))   # hour_bj=8 高窗
+        rs = self._rs("2026-10-01T23:10:00+00:00", maxp)
+        if pref_fields:
+            rs.update({"hour_pref_runs": 100, "hour_pref_shifted": 50,
+                       "hour_in_window_yes": 13, "hour_in_window_runs": 100})
+        rows.append(rs)
+        return rows
+
+    def test_max_comes_from_run_summary_not_delivery(self):
+        """★ 核心：发布行无字段时，仍必须取到 run_summary 的 60。"""
+        rows = self._rows(60)
+        occ = mr.summarize(rows)["quota_window_occupancy"]
+        self.assertEqual(occ["max"], 60, "配额必须来自 run_summary（生产唯一载体）")
+        self.assertEqual(occ["max_source"], "field")
+        text = mr.render_text(mr.summarize(rows), rows)
+        self.assertIn("/60", text)
+        self.assertNotIn("/12（", text, "不得再出现兜底的 12")
+
+    def test_fallback_is_labelled_not_silent(self):
+        """★ 读不到字段时，12 必须**带标注**，不能冒充真实配额。"""
+        rows = [self._pub(22, "2026-10-01T%02d:00:00+00:00" % h) for h in range(0, 11)]
+        rows.append(self._pub(8, "2026-10-01T23:00:00+00:00"))
+        occ = mr.summarize(rows)["quota_window_occupancy"]
+        self.assertEqual(occ["max"], 12)
+        self.assertEqual(occ["max_source"], "fallback")
+        text = mr.render_text(mr.summarize(rows), rows)
+        self.assertIn("按 12 兜底", text, "兜底值必须显式标注（R612：量不到 ≠ 量到 0）")
+
+    def test_advice_percentages_scale_with_quota(self):
+        """★ 百分比必须现算：60 篇配额下 +4/+8 篇是 +7%/+13%，不是 +33%/+67%。"""
+        r60 = self._rows(60, pre=50)
+        text60 = mr.render_text(mr.summarize(r60), r60)
+        self.assertIn("+7%", text60)
+        self.assertIn("+13%", text60)
+        self.assertNotIn("+33%", text60, "12 篇时代的口径不得再出现在 60 篇配额下")
+        r12 = self._rows(12, pre=11)
+        text12 = mr.render_text(mr.summarize(r12), r12)
+        self.assertIn("+33%", text12, "12 篇配额下仍应是 +33%（公式没被删掉）")
+
+    def test_zero_means_unlimited_not_cap_zero(self):
+        """★ `max_daily_posts=0` 是"不限额"（代码显式支持），不是"上限 0"。"""
+        rows = self._rows(0)
+        occ = mr.summarize(rows)["quota_window_occupancy"]
+        self.assertEqual(occ["max_source"], "fallback",
+                         "0 = 不限额 ⇒ 不能当配额上限用，须落回兜底并标注")
+
+    def test_ceiling_uses_current_quota(self):
+        """★ 天花板提示的篇数必须按当前配额：60 篇/天 ⇒ 窗内理论上限 ≈15 篇。"""
+        rows = self._rows(60, pref_fields=True)
+        text = mr.render_text(mr.summarize(rows), rows)
+        self.assertIn("60 篇/天最多约 15 篇", text)
+        self.assertNotIn("12 篇/天最多约 3 篇", text,
+                         "12 篇时代的天花板数字不得再出现在 60 篇配额下")
+
+
 class TestR656SupplyVsOutput(unittest.TestCase):
     """R656：★ 关键分界——"发不出"有两种完全不同的原因，必须按时段拆开。
 

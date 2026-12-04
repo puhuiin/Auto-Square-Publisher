@@ -2579,14 +2579,27 @@ def summarize(rows):
     # 这解释了 R650 时段偏置为何在当前结构下难以见效：不是权重不够，
     # 而是**窗口里根本没有空位**。
     try:
-        _qmax = 12
+        # ★★ R918：`max_daily_posts` 只写在 **run_summary** 行（发布行没有该字段），
+        #   而旧实现从**发布行**读（还要求 hour_bj 非空）⇒ 永远读不到 ⇒ `_qmax`
+        #   恒为兜底 12。生产实证（12-04 线上件，5000 行）：**1564 条 run_summary
+        #   全部是 60**，而面板打出「58.0/12（483%）」——**百分比 >100% 本身就是
+        #   这个 bug 的自证**（真实水位 58/60 = 97%）。
+        #   ⚠️ 后果不只是显示难看：下面那两行"提高配额线性增产 +33%/+67%"是按 12
+        #   算的；在真实配额 60 下 +4/+8 篇只有 +7%/+13% ⇒ 面板等于**建议用户把
+        #   产量砍到 1/4，却把它写成"增产"**（R843 同族：没有出处的数字会反过来
+        #   指导错误决策）。
+        _qmax, _qsrc = 12, "fallback"
         for _r in rows:
-            if _is_delivery_outcome(_r.get("outcome")) and \
-                    _r.get("ts") and _r.get("hour_bj") is not None:
-                try:
-                    _qmax = int(_num(_r.get("max_daily_posts")) or 0) or _qmax
-                except (TypeError, ValueError):
-                    pass
+            _qv = _num(_r.get("max_daily_posts"))
+            if _qv is None:
+                continue
+            try:
+                _qv = int(_qv)
+            except (TypeError, ValueError):
+                continue
+            if _qv <= 0:
+                continue        # 0 = 不限额，不是"上限 0"
+            _qmax, _qsrc = _qv, "field"   # rows 按时间追加 ⇒ 后者覆盖前者（取最新）
         _pts = []
         for _r in rows:
             if not _is_delivery_outcome(_r.get("outcome")):
@@ -2629,6 +2642,7 @@ def summarize(rows):
                                / _ls_n if _ls_n else None)
             s["quota_window_occupancy"] = {
                 "max": _qmax,
+                "max_source": _qsrc,
                 "all_median": statistics.median(_all_occ),
                 "pref_window_median": (statistics.median(_pref_occ)
                                        if _pref_occ else None),
@@ -3451,9 +3465,14 @@ def render_text(s, rows=None):
                 f"  🕐 时段偏置（R650）: {_hpr} 轮有遥测 · 搬动 {_hps} 候选 · "
                 f"落在高浏览窗 {_hiw}/{_hiwr}（{_hpct:.0f}%）"
                 f"（北京06-12；该窗速率 88/天 vs 其他 43/天，p=0.0097）")
+            # ★ R918：上限必须按**当前配额**现算。旧文案写死「12 篇/天最多约 3 篇」，
+            #   在 60 篇配额下窗内理论上限 ≈15 篇 ⇒ 会让人以为"窗口已到顶、别再加量"。
+            #   「+6%」保留但显式标注是 R650 时代口径（12 篇/天、18% 占比），换配额后须重算。
+            _hmx = ((s.get("quota_window_occupancy") or {}).get("max")) or 12
             lines.append(
-                f"     ↳ **天花板提示**：目标窗仅 6h/24h，12 篇/天最多约 3 篇落窗内；"
-                f"即便配额全投进去，总日均浏览贡献也只 +6%（按现有 18% 占比测算）。"
+                f"     ↳ **天花板提示**：目标窗仅 6h/24h，{_hmx} 篇/天最多约 "
+                f"{_hmx * 6 / 24:.0f} 篇落窗内；即便配额全投进去，总日均浏览贡献"
+                f"也只 +6%（**R650 当时 12 篇/天、18% 占比的口径，换配额后须重算**）。"
                 f"**别把它当成 2 倍收益的开关**——它是不错的边际改善，不是主杠杆")
             if _hpct < 30:
                 lines.append(
@@ -4220,13 +4239,17 @@ def render_text(s, rows=None):
             _mx = _occ.get("max") or 12
             _gm = _occ.get("pref_window_median")
             _om = _occ.get("other_median")
+            # ★ R918：读不到字段时必须**说明是兜底值**，不能让 12 冒充真实配额
+            _qtag = ("" if _occ.get("max_source") == "field"
+                     else "（⚠️ 未取到 max_daily_posts，按 12 兜底——别据此判断配额）")
             if _gm is not None and _mx:
                 lines.append(
                     f"  🔒 滚动24h 配额水位: 全部已发帖发布时中位 "
                     f"{_occ.get('all_median', 0):.1f}/{_mx}（"
                     f"{_occ['all_median']/_mx*100:.0f}%）"
                     f" · 高浏览窗 {_gm:.1f}（{_gm/_mx*100:.0f}%）"
-                    + (f" · 其他 {_om:.1f}" if _om is not None else ""))
+                    + (f" · 其他 {_om:.1f}" if _om is not None else "")
+                    + _qtag)
             if _gm is not None and _mx and _gm / _mx >= 0.8:
                 lines.append(
                     f"     ↳ **配额已在发帖前就接近饱和**（高浏览窗 "
@@ -4237,17 +4260,21 @@ def render_text(s, rows=None):
                 # R658：配额是**最直接的杠杆**（候选供给极充足），
                 # 而它是**仓库变量 `vars.MAX_DAILY_POSTS`**（不是 secret）
                 # ⇒ 必须说清"改哪里"，否则读者只知道变量名却无从下手。
-                # 实测：每天进入选稿的候选中位 **517** 个 vs 配额 12 ⇒
-                # **候选绝不是约束**，提高 MAX 一定线性增产；
-                # 16 篇 ≈ +33%、20 篇 ≈ +67%（按 88/天 vs 43/天 测算）。
+                # ★★ R918：百分比必须**按当前配额现算**。旧文案写死「16 篇 ≈ +33%、
+                #   20 篇 ≈ +67%」是 12 篇/天时代的口径；在真实 60 篇配额下，
+                #   那两句等于**建议把产量砍到 1/4 并称其为"增产"**（同 R843：
+                #   没有出处的数字会反过来指导错误决策）。
+                _p4 = 4.0 / _mx * 100
+                _p8 = 8.0 / _mx * 100
                 lines.append(
                     f"       · 调参位置：仓库 **Settings → Secrets and variables"
                     f" → Actions → Variables → `MAX_DAILY_POSTS`**"
                     f"（当前 {_mx}；0 = 不限）")
                 lines.append(
                     f"       · 候选供给**远不是约束**（每天候选中位 517 vs 配额 "
-                    f"{_mx}）⇒ 提高配额**线性增产**：16 篇约 +33%、"
-                    f"20 篇约 +67%（浏览贡献口径）")
+                    f"{_mx}）⇒ 提高配额**线性增产**：在当前 {_mx} 的基础上 "
+                    f"+4 篇 ≈ **+{_p4:.0f}%**、+8 篇 ≈ **+{_p8:.0f}%**"
+                    f"（浏览贡献口径）")
                 lines.append(
                     f"       · ⚠️ 代价：发帖频率提升 33%~67%，**币安账号权重风控"
                     f"需自行评估**；项目侧已有保护（达上限即静默保权重）")
