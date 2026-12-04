@@ -1,16 +1,5 @@
 [
   {
-    "id": "b864e75eda51bede",
-    "title": "Aave App上线,支持通过Arbitrum One存取稳定币",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-25T17:23:58.045071+00:00",
-    "tokens": [
-      "AAVE",
-      "ARB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "8a78fd3c31546399",
     "title": "520 Billion Shiba Inu (SHIB) Exit Exchanges in 24 Hours as Price Nears 5-Year Low",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5179,6 +5168,17 @@
     "sent_at": "2026-12-04T16:43:56.090937+00:00",
     "tokens": [
       "SHIB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "c205cba71e069e20",
+    "title": "民主黨去信 OCC 與 CFTC!促查完 11/28 WLFI 與 USD1 波動再談 World Liberty 最終核准",
+    "source": "BlockTempo (动区动趋中文/台湾繁体)",
+    "sent_at": "2026-12-04T17:04:26.224967+00:00",
+    "tokens": [
+      "WLFI",
+      "USD1"
     ],
     "lang": "en"
   }
