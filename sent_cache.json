@@ -1,15 +1,5 @@
 [
   {
-    "id": "452ce807cc024bba",
-    "title": "Charles Hoskinson Says One Viral App Could Bring Millions to Cardano as India Police Probe ADA-Linked Evidence",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-11-25T05:44:00.347150+00:00",
-    "tokens": [
-      "ADA"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "9756e8755482f9bb",
     "title": "币安钱包上线 Gacha 集换式卡牌盲盒功能,支持实物卡牌链上确权",
     "source": "深潮TechFlow (中文/简体)",
@@ -5175,5 +5165,15 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "69db33ef6de79ab6",
+    "title": "Starknet Price Pulls Back 23%: The Quantum Bet Behind STRK",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-04T04:04:17.885391+00:00",
+    "tokens": [
+      "STRK"
+    ],
+    "lang": "zh-TW"
   }
 ]
