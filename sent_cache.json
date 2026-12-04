@@ -1,16 +1,5 @@
 [
   {
-    "id": "31fb675502420b27",
-    "title": "Hyperliquid’s HYPE will join bitcoin, ether and more in Franklin Templeton’s crypto ETF",
-    "source": "The Block (机构与政策)",
-    "sent_at": "2026-11-25T17:04:54.555091+00:00",
-    "tokens": [
-      "HYPE",
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "b864e75eda51bede",
     "title": "Aave App上线,支持通过Arbitrum One存取稳定币",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5180,6 +5169,16 @@
     "sent_at": "2026-12-04T16:20:14.442176+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "0ca3e14cf2321f11",
+    "title": "Shiba Inu (SHIB) Clings to $2 Billion Floor: Four Things to Watch in December",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-04T16:43:56.090937+00:00",
+    "tokens": [
+      "SHIB"
     ],
     "lang": "en"
   }
