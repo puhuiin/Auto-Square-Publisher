@@ -1,15 +1,5 @@
 [
   {
-    "id": "a090beb1e2f05646",
-    "title": "Solana developers move to stop validators finishing work on blocks that already lost",
-    "source": "CoinDesk (权威宏观与机构)",
-    "sent_at": "2026-11-25T08:23:56.242365+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "3a9e503378b76e72",
     "title": "某巨鲸持有九个月后卖出1144.35枚ETH,亏损49.1万美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5178,5 +5168,16 @@
       "ETH"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "818be754ec680e4c",
+    "title": "AI 对加密算法的威胁:一场被误读的密码学危机",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-04T06:04:18.820422+00:00",
+    "tokens": [
+      "BTC",
+      "ETH"
+    ],
+    "lang": "zh-CN"
   }
 ]
