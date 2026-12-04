@@ -1,15 +1,5 @@
 [
   {
-    "id": "b7b2776bd5653847",
-    "title": "XRP Exchange Inflows Hit 4.61 Billion in 30 Days",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-25T16:24:04.945933+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "e12bca511859290b",
     "title": "巨鲸亏损超 800 万美元后再开 20 万枚 HYPE 多仓",
     "source": "深潮TechFlow (中文/简体)",
@@ -5178,6 +5168,16 @@
     "title": "48 小时蒸发 2000 亿美元,加密市场究竟在为怎样的技术风险定价?",
     "source": "深潮TechFlow (中文/简体)",
     "sent_at": "2026-12-04T15:44:26.960934+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "4d7a5be39624d449",
+    "title": "48 小時蒸發 2000 億美元,加密市場究竟在為怎樣的技術風險定價?",
+    "source": "深潮TechFlow (中文/繁体)",
+    "sent_at": "2026-12-04T16:04:02.231358+00:00",
     "tokens": [
       "BTC"
     ],
