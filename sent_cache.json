@@ -1,15 +1,5 @@
 [
   {
-    "id": "ac6a64f236fdebea",
-    "title": "Peter Brandt Warns Ethereum Could Crash Below $500 if One Key Level Breaks",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-11-25T11:49:03.303022+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "ecfe685fe7083a2e",
     "title": "‘Shibarium Is Ready Either Way’: SHIB Developer Teases Privacy Boost for Shiba Inu",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5177,6 +5167,16 @@
     "sent_at": "2026-12-04T11:04:05.993250+00:00",
     "tokens": [
       "XAUT"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "4c9add9def45b43c",
+    "title": "前 Mt. Gox CEO:三种硬件钱包恶意植入程序存在共同特征,或来自同一攻击者",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-04T11:44:27.269748+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-CN"
   }
