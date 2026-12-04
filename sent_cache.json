@@ -1,15 +1,5 @@
 [
   {
-    "id": "b1c57fd591e9ced9",
-    "title": "Hyperliquid (HYPE) Faces Risk of Another 15% Drop: Where is the Bottom?",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-11-25T20:23:55.498490+00:00",
-    "tokens": [
-      "HYPE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "e299176692776cfd",
     "title": "Veteran Analyst Sounds Alarm Over XRP Price Manipulation, But Sees a Monster Bull Run Coming — Here’s Why",
     "source": "ZyCrypto (新币与空投)",
@@ -5178,6 +5168,16 @@
     "title": "AI threat is ‘equally, if not more worrisome’ than quantum threat, Aptos CEO says",
     "source": "The Block (机构与政策)",
     "sent_at": "2026-12-04T19:43:57.187575+00:00",
+    "tokens": [
+      "APT"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "fc45b2896a312964",
+    "title": "Aptos CEO:AI 威胁可能比量子计算更令人担忧",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-04T20:04:30.420582+00:00",
     "tokens": [
       "APT"
     ],
