@@ -1,25 +1,5 @@
 [
   {
-    "id": "1dee1da82682195a",
-    "title": "Ethereum Foundation Says AI Is a More Urgent Threat Than Quantum Computing",
-    "source": "Decrypt (Web3/AI/Meme)",
-    "sent_at": "2026-11-25T01:24:00.512021+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "zh-TW"
-  },
-  {
-    "id": "802147a76065b7bb",
-    "title": "星球早讯",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-25T01:44:02.593239+00:00",
-    "tokens": [
-      "SKY"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "0709489ef3e1a24a",
     "title": "LayerZero 将于 11 月 30 日推出 ATLAS,并分阶段上线 Zero 区块链",
     "source": "深潮TechFlow (中文/简体)",
@@ -5178,5 +5158,27 @@
       "STRK"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "8a0946d8f06536b3",
+    "title": "Axelar提议停止23条链集成,涉及Sei、Scroll、Fantom等",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-04T00:23:59.234430+00:00",
+    "tokens": [
+      "TIA",
+      "MON"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "5c8629517a26e1ab",
+    "title": "Starknet L1仅负责资产持有与转移,隐私和扩展能力由上层L2承接",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-04T00:28:16.284439+00:00",
+    "tokens": [
+      "ZK",
+      "STRK"
+    ],
+    "lang": "zh-CN"
   }
 ]
