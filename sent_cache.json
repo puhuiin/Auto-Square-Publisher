@@ -1,15 +1,5 @@
 [
   {
-    "id": "e12bca511859290b",
-    "title": "巨鲸亏损超 800 万美元后再开 20 万枚 HYPE 多仓",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-25T16:44:00.102244+00:00",
-    "tokens": [
-      "HYPE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "31fb675502420b27",
     "title": "Hyperliquid’s HYPE will join bitcoin, ether and more in Franklin Templeton’s crypto ETF",
     "source": "The Block (机构与政策)",
@@ -5178,6 +5168,16 @@
     "title": "48 小時蒸發 2000 億美元,加密市場究竟在為怎樣的技術風險定價?",
     "source": "深潮TechFlow (中文/繁体)",
     "sent_at": "2026-12-04T16:04:02.231358+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "ab4537571c4d5f26",
+    "title": "Tether CEO:中本聪钱包不应被冻结,可做量子计算威胁预警指标",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-04T16:20:14.442176+00:00",
     "tokens": [
       "BTC"
     ],
