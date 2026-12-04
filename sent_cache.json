@@ -1,15 +1,5 @@
 [
   {
-    "id": "2ad15de29f408ae0",
-    "title": "Bitcoin Could Take an NFT-Style Hit and Crash to $10,000 According to Bloomberg Analyst",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-11-25T21:43:58.280156+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "3c48d10c30322adc",
     "title": "Sam Altman’s ChatGPT AI Predicts a Monster Quant Crypto Move",
     "source": "CryptoNews (全球快讯)",
@@ -5180,6 +5170,16 @@
     "sent_at": "2026-12-04T21:04:03.201617+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "04c34a6133dac81c",
+    "title": "BNB Chain targets post-quantum testnet rollout within 4 to 8 weeks",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-04T21:23:52.497494+00:00",
+    "tokens": [
+      "BNB"
     ],
     "lang": "en"
   }
