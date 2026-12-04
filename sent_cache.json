@@ -1,15 +1,5 @@
 [
   {
-    "id": "ef8731bb738fba59",
-    "title": "Bitwise XRP ETF Averages $14 Million in Daily Trading in Year One",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-25T06:46:30.429477+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "a090beb1e2f05646",
     "title": "Solana developers move to stop validators finishing work on blocks that already lost",
     "source": "CoinDesk (权威宏观与机构)",
@@ -5177,5 +5167,16 @@
       "ETH"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "277a47a870cbcd13",
+    "title": "伯恩斯坦研报解读:量子焦虑未破比特币周期,2027 年仍看 15万美元",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-04T05:04:21.695937+00:00",
+    "tokens": [
+      "BTC",
+      "ETH"
+    ],
+    "lang": "zh-TW"
   }
 ]
