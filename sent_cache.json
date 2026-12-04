@@ -1,15 +1,5 @@
 [
   {
-    "id": "3d0abb43eaf6959b",
-    "title": "消息称 Fidelity 向 SEC 申请推出 Chainlink ETF",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-25T19:04:10.717407+00:00",
-    "tokens": [
-      "LINK"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "85fd77cc48a60b82",
     "title": "CoinShares flags $20 billion AI ETF haul as Bitcoin funds draw almost nothing",
     "source": "Crypto Briefing (深度与研报)",
@@ -5180,6 +5170,16 @@
     "sent_at": "2026-12-04T18:24:10.846770+00:00",
     "tokens": [
       "XLM"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "71d2278871d77d0f",
+    "title": "Lyn Alden:反对为维持币价冻结中本聪比特币",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-04T18:43:56.310802+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
