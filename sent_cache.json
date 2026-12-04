@@ -1,15 +1,5 @@
 [
   {
-    "id": "9756e8755482f9bb",
-    "title": "币安钱包上线 Gacha 集换式卡牌盲盒功能,支持实物卡牌链上确权",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-25T06:04:41.332668+00:00",
-    "tokens": [
-      "BNB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "951b95b9246a0381",
     "title": "OpenVault完成200万美元种子轮融资,HorizonArc Ventures领投",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5173,6 +5163,17 @@
     "sent_at": "2026-12-04T04:04:17.885391+00:00",
     "tokens": [
       "STRK"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "e7599ac3e3ee8c08",
+    "title": "Charles Hoskinson:中本聪的比特币将被盗",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-04T04:24:01.139132+00:00",
+    "tokens": [
+      "BTC",
+      "ADA"
     ],
     "lang": "zh-TW"
   }
