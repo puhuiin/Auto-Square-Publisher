@@ -1,15 +1,5 @@
 [
   {
-    "id": "44040309994df3af",
-    "title": "Chainlink slipped despite Fidelity news: What could stop LINK’s slide?",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-11-25T21:04:06.107578+00:00",
-    "tokens": [
-      "LINK"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "bcef1512240a9679",
     "title": "Ripple’s latest banking partnership opens another route to XRP adoption in Turkey",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5180,6 +5170,16 @@
     "sent_at": "2026-12-04T20:24:24.857746+00:00",
     "tokens": [
       "BNB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "85b395a34ab83080",
+    "title": "Fidelity 据报申请推出支持质押的 HYPE 现货 ETP",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-04T20:44:31.591912+00:00",
+    "tokens": [
+      "HYPE"
     ],
     "lang": "en"
   }
