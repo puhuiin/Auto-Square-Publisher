@@ -1,25 +1,5 @@
 [
   {
-    "id": "0709489ef3e1a24a",
-    "title": "LayerZero 将于 11 月 30 日推出 ATLAS,并分阶段上线 Zero 区块链",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-25T02:03:57.800228+00:00",
-    "tokens": [
-      "ZK"
-    ],
-    "lang": "zh-TW"
-  },
-  {
-    "id": "754760600b68e56e",
-    "title": "Bitwise SOL估值研报:熊市情景32美元;基准情景155美元;牛市情景442美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-25T02:23:58.037433+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "9e2c9e3746c4de92",
     "title": "中心化 AI 遭遇信任危机,为何 Venice 逆势领跑?",
     "source": "深潮TechFlow (中文/简体)",
@@ -5178,6 +5158,26 @@
     "tokens": [
       "ZK",
       "STRK"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "85f7151e4b157608",
+    "title": "美国 ZEC 现货 ETF 单日总净流入 1184.05 万美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-04T00:49:44.590810+00:00",
+    "tokens": [
+      "ZEC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "74a9eb79d0f6a21e",
+    "title": "Ripple Makes Quantum Safety for XRP a 2027 Priority",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-04T00:52:06.007410+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "zh-CN"
   }
