@@ -1,15 +1,5 @@
 [
   {
-    "id": "ecfe685fe7083a2e",
-    "title": "‘Shibarium Is Ready Either Way’: SHIB Developer Teases Privacy Boost for Shiba Inu",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-25T12:24:38.096956+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "8cd811d86c89d181",
     "title": "代币化美股半年吸金 24 亿美元,抵押借贷如何打开 DeFi 新市场?",
     "source": "深潮TechFlow (中文/简体)",
@@ -5177,6 +5167,16 @@
     "sent_at": "2026-12-04T11:44:27.269748+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "2489db34060658e9",
+    "title": "XRP Posts First ETF Inflow of December Despite Price Crash",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-04T12:04:14.232992+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "zh-CN"
   }
