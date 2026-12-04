@@ -1,16 +1,5 @@
 [
   {
-    "id": "bd4b89d32c1de439",
-    "title": "Bullpen正式版2FA漏洞致19个账户遭入侵,Ansem称49% ANSEM供应量安全",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-25T05:24:06.202253+00:00",
-    "tokens": [
-      "USDC",
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "452ce807cc024bba",
     "title": "Charles Hoskinson Says One Viral App Could Bring Millions to Cardano as India Police Probe ADA-Linked Evidence",
     "source": "ZyCrypto (新币与空投)",
@@ -5176,5 +5165,15 @@
       "SHIB"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "5b4c5bd178223c6a",
+    "title": "比特币量子恐慌是否过度?市值前 100 加密项目抗量子进度一览",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-04T03:43:59.794637+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
   }
 ]

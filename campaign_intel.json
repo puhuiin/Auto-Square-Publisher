@@ -17,20 +17,20 @@
   "strategy_guidance": "优先追踪今日 $MON 上线与 TradFi 合约发布的即时快讯，结合现货交易赛（Season 11-14）制作行情解析帖，引导用户参与互动以获取 Write to Earn 奖励。针对“Big Binance Bonanza”年终大促进行活动冲刺提醒，利用节日热度引导读者通过参与交易和社区分享来瓜分 USDC 奖池。",
   "last_updated": "2026-12-03T22:04:37.799160Z",
   "_feed_health": {
-    "吴说区块链 (中文深度)": {
-      "parked_until": "2026-11-24T07:46:04.867856+00:00",
-      "fails": 3,
-      "last_fail": "2026-12-04T03:23:33.471385+00:00"
-    },
     "Watcher.Guru (快讯)": {
-      "parked_until": "2026-11-17T10:23:31.478522+00:00",
       "fails": 3,
-      "last_fail": "2026-12-04T03:23:32.454436+00:00"
+      "last_fail": "2026-12-04T03:43:41.481774+00:00",
+      "parked_until": "2026-11-17T10:23:31.478522+00:00"
+    },
+    "吴说区块链 (中文深度)": {
+      "fails": 3,
+      "last_fail": "2026-12-04T03:43:42.607062+00:00",
+      "parked_until": "2026-11-24T07:46:04.867856+00:00"
     }
   },
   "_fallback_image": {
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
-    "date": "2026-10-18"
+    "date": "2026-10-18",
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-12-04",
