@@ -1,15 +1,5 @@
 [
   {
-    "id": "85fd77cc48a60b82",
-    "title": "CoinShares flags $20 billion AI ETF haul as Bitcoin funds draw almost nothing",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-11-25T19:24:03.575871+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "e0ca655c67a88962",
     "title": "Fidelity files for spot Chainlink ETF with planned Nasdaq listing",
     "source": "The Block (机构与政策)",
@@ -5178,6 +5168,16 @@
     "title": "Lyn Alden:反对为维持币价冻结中本聪比特币",
     "source": "深潮TechFlow (中文/简体)",
     "sent_at": "2026-12-04T18:43:56.310802+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "adebe8253cda29a6",
+    "title": "Freezing Satoshi's Bitcoin: Will a Quantum Thief End Up Like the Bitfinex Hacker?",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-12-04T18:59:46.466128+00:00",
     "tokens": [
       "BTC"
     ],
