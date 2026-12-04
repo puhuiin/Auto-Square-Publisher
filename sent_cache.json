@@ -1,15 +1,5 @@
 [
   {
-    "id": "1eba398071d4006d",
-    "title": "Franklin Templeton's Crypto ETF to Add Hyperliquid: Will HYPE Price Recover?",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-25T18:44:06.425282+00:00",
-    "tokens": [
-      "HYPE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "3d0abb43eaf6959b",
     "title": "消息称 Fidelity 向 SEC 申请推出 Chainlink ETF",
     "source": "深潮TechFlow (中文/简体)",
@@ -5180,6 +5170,16 @@
     "sent_at": "2026-12-04T18:03:58.922682+00:00",
     "tokens": [
       "HYPE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "2a186ad28a4ae2b5",
+    "title": "Jed McCaleb's Stellar (XLM) Just Landed the First SEC-Registered Sovereign Bond",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-04T18:24:10.846770+00:00",
+    "tokens": [
+      "XLM"
     ],
     "lang": "en"
   }
