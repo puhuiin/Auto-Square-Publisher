@@ -1,15 +1,5 @@
 [
   {
-    "id": "5023cc192f3024b4",
-    "title": "Ripple was worth both $90.10 and $300 per share on September 30",
-    "source": "Protos (隐私与合规)",
-    "sent_at": "2026-11-25T15:03:58.584804+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "807ff18b2f160a9d",
     "title": "143 吨黄金浮亏二十多亿,泰达危险了吗?",
     "source": "深潮TechFlow (中文/简体)",
@@ -5177,6 +5167,16 @@
       "BNB",
       "USDC",
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "d5efdfde616fbd3d",
+    "title": "Important Ripple News and Critical XRP Price Updates: December 4",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-04T14:44:03.505223+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
