@@ -1,15 +1,5 @@
 [
   {
-    "id": "e299176692776cfd",
-    "title": "Veteran Analyst Sounds Alarm Over XRP Price Manipulation, But Sees a Monster Bull Run Coming — Here’s Why",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-11-25T20:43:54.822762+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "44040309994df3af",
     "title": "Chainlink slipped despite Fidelity news: What could stop LINK’s slide?",
     "source": "AMBCrypto (技术与链上)",
@@ -5180,6 +5170,16 @@
     "sent_at": "2026-12-04T20:04:30.420582+00:00",
     "tokens": [
       "APT"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "9fe7bb52c98e911b",
+    "title": "BNB Chain’s Quantum Resistance Plan Targets January 2027",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-04T20:24:24.857746+00:00",
+    "tokens": [
+      "BNB"
     ],
     "lang": "en"
   }
