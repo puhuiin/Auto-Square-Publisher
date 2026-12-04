@@ -1,15 +1,5 @@
 [
   {
-    "id": "31064965a0c67c47",
-    "title": "XRP’s shrinking exchange supply may be telling investors the wrong story",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-11-25T03:06:48.507363+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "649cde9d07830b04",
     "title": "LINK, AAVE and UNI Now Supported by Fidelity",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5178,6 +5168,16 @@
     "sent_at": "2026-12-04T01:16:20.528193+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "49a898d9bee75d6a",
+    "title": "XRP Ledger 借貸上線前夕喊停!驗證者撤回支持、先修瑕疵",
+    "source": "BlockTempo (动区动趋中文/台湾繁体)",
+    "sent_at": "2026-12-04T01:44:04.596486+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "zh-CN"
   }
