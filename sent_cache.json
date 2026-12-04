@@ -1,15 +1,5 @@
 [
   {
-    "id": "4f0e13ebe52ab24c",
-    "title": "Zcash (ZEC) Plunges 25% in a Week: 2 Factors That Could Fuel a Rebound",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-11-25T22:23:57.466892+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "3d7d663911d58e36",
     "title": "XRP risks crashing to $0.80 as extreme fear threatens recovery",
     "source": "CoinJournal (山寨异动)",
@@ -5182,5 +5172,15 @@
       "HYPE"
     ],
     "lang": "en"
+  },
+  {
+    "id": "9256f8abb44ba6f8",
+    "title": "Just 35 XRP? Ripple-Backed Evernorth Reveals Surprising Shift in XRPL Activity",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-04T22:04:03.035063+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-TW"
   }
 ]
