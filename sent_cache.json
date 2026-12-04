@@ -1,15 +1,5 @@
 [
   {
-    "id": "4ac69617e6c5eb40",
-    "title": "Dogecoin Creator Explains Why No One Can Predict Crypto Prices",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-25T11:04:00.430031+00:00",
-    "tokens": [
-      "DOGE"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "af82d5d0a9d76fa3",
     "title": "Aethir:Mesh 自 6 月上线以来营收超 600 万美元,处理逾 29 万亿 Tokens",
     "source": "深潮TechFlow (中文/简体)",
@@ -5177,6 +5167,16 @@
     "sent_at": "2026-12-04T07:44:11.384701+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "7fde9d10529b8c39",
+    "title": "Binance Claws Back $27.8M in Stolen USD1 From $6.3B Hack as Stablecoin Bleeds $331M",
+    "source": "CryptoNews (全球快讯)",
+    "sent_at": "2026-12-04T08:44:12.476651+00:00",
+    "tokens": [
+      "USD1"
     ],
     "lang": "zh-CN"
   }
