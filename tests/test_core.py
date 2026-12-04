@@ -23995,6 +23995,39 @@ class TestR751ImageRotationMonotonic(unittest.TestCase):
             self.assertEqual(cleaned, 0, "脏值必须被清洗成 0，不能参与奇偶判定")
 
 
+
+class TestR922WatcherGuruRetired(unittest.TestCase):
+    """★★ R922：撤掉 Watcher.Guru —— 它既不供新料，又在主导源故障告警。
+
+    ★ 证据（12-05 线上件，21 天 / 1659 轮）：
+      · 硬故障 **1037 轮**，占**全部硬故障的 55%**（其后是吴说 593 / Bitcoinist 99 /
+        CoinJournal 67）⇒ 源健康告警长期被它一个站主导，真故障被稀释
+        （R624/R695 同型：恒定告警 = 噪声）；
+      · 成功的 246 轮里 `entries` **恒为 10**、`kept` 合计仅 **6 条**
+        （240 轮 kept=0、6 轮 kept=1）⇒ 该 feed 每次返回**同一批 10 条静态内容**，
+        discarded_stale 2454/2460 = 99.8%。
+    ⇒ 撤掉后告警信噪比立刻改善，内容侧零损失（6 条/21 天，且与其它源高度重合）。
+
+    ⚠️ 这条守卫的**目的不是"永远不许它回来"**：恢复只需取消 main.py 里那两行注释。
+       它防的是"有人看到报错就把它加回来、却不再看它是否又变成静态 feed"。
+    """
+
+    def test_watcher_guru_absent(self):
+        names = [f["name"] for f in m.RSS_FEEDS]
+        self.assertFalse(any("Watcher" in n for n in names),
+                         "Watcher.Guru 已被撤源（证据见 main.py 注释）——"
+                         "若确要恢复，请先确认 per_feed_yield 里它能供新料")
+
+    def test_feed_list_not_truncated(self):
+        """撤一个源可以，但**不能顺手撤掉一大片**：源池少于 20 时候选供给会受影响。"""
+        self.assertGreaterEqual(len(m.RSS_FEEDS), 20,
+                                "源池仅 %d 个，撤回过多源会伤候选供给" % len(m.RSS_FEEDS))
+
+    def test_feed_names_unique(self):
+        names = [f["name"] for f in m.RSS_FEEDS]
+        self.assertEqual(len(names), len(set(names)), "源名重复会让故障/停放状态互相污染")
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
 

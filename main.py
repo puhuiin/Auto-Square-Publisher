@@ -1704,8 +1704,19 @@ RSS_FEEDS = [
      "lang": "en"},                                                  # 14
     {"name": "NewsBTC (比特币与山寨)", "url": "https://www.newsbtc.com/feed/",
      "lang": "en"},                                                  # 10
-    {"name": "Watcher.Guru (快讯)", "url": "https://watcher.guru/news/feed",
-     "lang": "en"},                                                  # 10
+    # ★★ R922：**撤掉 Watcher.Guru（快讯）**——证据（12-05 线上件，21 天 / 1659 轮）：
+    #   · 硬故障 **1037 轮**，占**全部硬故障的 55%**（排在它后面的是吴说 593、
+    #     Bitcoinist 99、CoinJournal 67）⇒ 源健康那行告警长期被它一个站主导，
+    #     真故障反而被稀释（R624/R695 同型的"恒定告警=噪声"）；
+    #   · 成功的 246 轮里 `entries` **恒为 10**、`kept` 合计只有 **6 条**
+    #     （240 轮 kept=0，6 轮 kept=1）⇒ 该 feed 每次返回**同一批 10 条静态内容**，
+    #     99.8% 被判"旧闻"（discarded_stale 2454/2460）。
+    #   ⇒ 它既不供新料、又在主导故障告警 ⇒ 撤掉：告警信噪比立刻改善，
+    #     内容侧零损失（6 条/21 天，且与其它源高度重合）。
+    #   ⚠️ 恢复只需取消下面两行注释；恢复前请先用 `scripts/metrics_report.py`
+    #     看「按源（硬故障）」是否已不再由它主导。
+    # {"name": "Watcher.Guru (快讯)", "url": "https://watcher.guru/news/feed",
+    #  "lang": "en"},                                                  # 10
     {"name": "Bitcoinist (比特币向)", "url": "https://bitcoinist.com/feed/",
      "lang": "en"},                                                  # 8
     {"name": "Protos (隐私与合规)", "url": "https://protos.com/feed/",

@@ -1569,6 +1569,9 @@ def summarize(rows):
         # 与停放是仅剩的静默源健康信号。轮次分母+源次总量+单轮峰值；全零不渲染。
         "feed_fail_runs": 0, "feed_fail_total": 0, "feed_fail_peak": 0,
         "feed_park_runs": 0, "feed_park_total": 0, "feed_park_peak": 0,
+        # ★ R922：按**源名**的失败/停放计数（回答旧面板的「请查源名」）
+        "feed_fail_by_source": collections.Counter(),
+        "feed_park_by_source": collections.Counter(),
         # R625：feeds_ok（健康源数）——三态里唯一无出口的一态，见累加处注释。
         # **min 初值不能是 0**：真出现"0 个源健康"时（全集故障/风控）必须能被
         # min 捕捉到，用 0 起算会把这个最值吃的，只剩 max=9 一档。
@@ -2448,6 +2451,21 @@ def summarize(rows):
                 runs_tmp["feed_fail_total"] += int(_ffl)
                 if int(_ffl) > runs_tmp["feed_fail_peak"]:
                     runs_tmp["feed_fail_peak"] = int(_ffl)
+            # ★★ R922：把**源名**也累加。旧面板只报「硬故障 1062 轮/共 1875 源次，
+            #   峰 5」然后写一句「请查源名」——而源名**就在数据里**
+            #   （`feeds_failed_sources` 是 " | " 拼接的字符串）⇒ 养护人得手工翻
+            #   5000 行遥测才能知道该撤哪个源（R780 同族：数据在、出口没有）。
+            #   生产实锤（12-05，1659 轮）：**Watcher.Guru 占 1037 轮失败**，
+            #   其余源合计不到 100 ⇒ 一行名字就把"该看谁"回答完了。
+            for _fld, _bucket in (("feeds_failed_sources", "feed_fail_by_source"),
+                                  ("feeds_parked_sources", "feed_park_by_source")):
+                _names = r.get(_fld)
+                if not isinstance(_names, str) or not _names.strip():
+                    continue
+                for _n in _names.split("|"):
+                    _n = _n.strip()
+                    if _n:
+                        runs_tmp[_bucket][_n] += 1
             _fpk = _num(r.get("feeds_parked"))
             if _fpk is not None and _fpk > 0:
                 runs_tmp["feed_park_runs"] += 1
@@ -3856,9 +3874,26 @@ def render_text(s, rows=None):
                        f"（峰 {runs.get('feed_park_peak', 0)}）")
         if _fh:
             _head = "  ℹ️" if _fh_stale else "  🩺"
-            _tail = ("（陈迹，当期未见复现）" if _fh_stale
-                     else "——失败被候选健康表象掩盖，请查源名")
+            _tail = "（陈迹，当期未见复现）" if _fh_stale else ""
             lines.append(f"{_head} 源故障/停放: {' / '.join(_fh)}{_tail}")
+            # ★★ R922：**直接点名**。旧文案写「请查源名」却一个名字都不出——
+            #   而 `feeds_failed_sources` 就在同一行遥测里。养护人要撤源/换源，
+            #   必须看到"谁"；只给总量等于把答案留在原始日志里（R780 同族）。
+            for _lbl, _bucket in (("硬故障", "feed_fail_by_source"),
+                                  ("停放", "feed_park_by_source")):
+                _ctr = runs.get(_bucket) or {}
+                if not _ctr:
+                    continue
+                # ⚠️ 变量名不能叫 `_top`：render_text 里已有一个同名**辅助函数**
+                #    （`_top(seq)` 负责格式化 TopN），同名会把它覆盖成 list ⇒
+                #    后面「投递 N 篇：分时 …」那行报 'list' object is not callable
+                #    （实测踩到，整份报表 rc=1）。局部变量命名也要避开外层函数名。
+                _tops = sorted(_ctr.items(), key=lambda kv: -kv[1])[:5]
+                _rest = sum(_ctr.values()) - sum(v for _, v in _tops)
+                _s = "、".join(f"{_n} ×{_v}" for _n, _v in _tops)
+                if _rest > 0:
+                    _s += f"、其他合计 ×{_rest}"
+                lines.append(f"     ↳ 按源（{_lbl}）：{_s}")
         # R625：健康源数——**三态里唯一没有出口的一态**，与上方故障行同框。
         #
         # 为什么必须与故障同框而不是单独一行：源治理的问题是"**还剩几个能用**"，

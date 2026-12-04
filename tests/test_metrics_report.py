@@ -5820,6 +5820,55 @@ class TestR918QuotaFromRunSummary(unittest.TestCase):
                          "12 篇时代的天花板数字不得再出现在 60 篇配额下")
 
 
+class TestR922FeedFailureNamed(unittest.TestCase):
+    """★★ R922：源故障必须**点名**——旧面板只报总量并写「请查源名」。
+
+    ★ 现场（12-05 线上件，21 天 1659 轮）：
+        源故障/停放: 硬故障 1062 轮/共 1875 源次（峰 5） … 请查源名
+      而源名就在同一行遥测里（`feeds_failed_sources` 是 " | " 拼接串）。
+      聚合后：**Watcher.Guru ×1037**、吴说 ×593、Bitcoinist ×99、CoinJournal ×67
+      ——一个站占 55%，告警长期被它主导（R624/R695「恒定告警=噪声」）。
+      ⇒ 不点名，养护人得翻 5000 行才知道该撤谁（R780 同族：数据在、出口没有）。
+    """
+
+    def _row(self, failed=2, names="A站 | B站", parked=0, pnames=None):
+        r = {"outcome": "run_summary", "ts": "2026-12-05T01:00:00+00:00",
+             "feeds_ok": 20, "feeds_failed": failed,
+             "feeds_parked": parked, "feeds_empty": 0,
+             "feeds_failed_sources": names}
+        if pnames:
+            r["feeds_parked_sources"] = pnames
+        return r
+
+    def test_failing_sources_are_named_with_counts(self):
+        rows = [self._row(names="Watcher.Guru (快讯) | 吴说区块链 (中文深度)"),
+                self._row(names="Watcher.Guru (快讯)")]
+        text = mr.render_text(mr.summarize(rows), rows)
+        self.assertIn("按源（硬故障）", text)
+        self.assertIn("Watcher.Guru (快讯) ×2", text)
+        self.assertIn("吴说区块链 (中文深度) ×1", text)
+
+    def test_old_ask_to_look_up_names_is_gone(self):
+        rows = [self._row()]
+        text = mr.render_text(mr.summarize(rows), rows)
+        self.assertNotIn("请查源名", text,
+                         "点名之后不该再让读者自己去翻日志")
+
+    def test_parked_sources_also_named(self):
+        rows = [self._row(failed=0, names="", parked=1,
+                          pnames="CoinJournal (山寨异动)")]
+        text = mr.render_text(mr.summarize(rows), rows)
+        self.assertIn("按源（停放）", text)
+        self.assertIn("CoinJournal (山寨异动) ×1", text)
+
+    def test_overflow_is_summarised_not_dropped(self):
+        """超过 Top5 的源要给出「其他合计」，不能静默截断（否则以为只有 5 个坏源）。"""
+        names = " | ".join("S%d" % i for i in range(8))
+        rows = [self._row(failed=8, names=names)]
+        text = mr.render_text(mr.summarize(rows), rows)
+        self.assertIn("其他合计 ×3", text)
+
+
 class TestR921MentionByLangRendered(unittest.TestCase):
     """★★ R921：提及率必须**按语种渲染**——否则「近半 vs 远半」的差会被读成趋势。
 
