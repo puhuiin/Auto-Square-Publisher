@@ -1,15 +1,5 @@
 [
   {
-    "id": "825407a10515aa2f",
-    "title": "Coinbase Warns of XRP Long Liquidation Risks as 6% Price Move Looms",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-25T18:04:02.006740+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "f17f31c1662966e0",
     "title": "Bithumb Says October Hack Exposed Passports, Bank Accounts and Wallet Addresses",
     "source": "Bitcoin Magazine (比特币核心)",
@@ -5180,6 +5170,16 @@
     "tokens": [
       "XRP",
       "DOGE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "2f24640cc5c007fc",
+    "title": "Zcash Price Breaks Above $900, $7.79 Million in Wallet Transfers Reported",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-04T17:44:21.235614+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "en"
   }
