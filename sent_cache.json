@@ -1,15 +1,5 @@
 [
   {
-    "id": "8a78fd3c31546399",
-    "title": "520 Billion Shiba Inu (SHIB) Exit Exchanges in 24 Hours as Price Nears 5-Year Low",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-25T17:44:22.725236+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "825407a10515aa2f",
     "title": "Coinbase Warns of XRP Long Liquidation Risks as 6% Price Move Looms",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5179,6 +5169,17 @@
     "tokens": [
       "WLFI",
       "USD1"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "615c560daafbdbd9",
+    "title": "Mark Zuckerberg’s Meta AI Predicts a Monster Dogecoin Win Over XRP: Could It Happen?",
+    "source": "CryptoNews (全球快讯)",
+    "sent_at": "2026-12-04T17:24:08.803289+00:00",
+    "tokens": [
+      "XRP",
+      "DOGE"
     ],
     "lang": "en"
   }
