@@ -1,17 +1,5 @@
 [
   {
-    "id": "649cde9d07830b04",
-    "title": "LINK, AAVE and UNI Now Supported by Fidelity",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-25T03:43:53.964547+00:00",
-    "tokens": [
-      "AAVE",
-      "UNI",
-      "LINK"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "6b353e422f90120e",
     "title": "Cardano Adoption Under Fire as Hoskinson Defends Utility Despite 95% Price Drop and Low User Activity",
     "source": "ZyCrypto (新币与空投)",
@@ -5178,6 +5166,16 @@
     "sent_at": "2026-12-04T01:44:04.596486+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "2dccef02f572d461",
+    "title": "比特幣大跌,如何才能安全抄底?",
+    "source": "深潮TechFlow (中文/繁体)",
+    "sent_at": "2026-12-04T02:04:12.036701+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-CN"
   }
