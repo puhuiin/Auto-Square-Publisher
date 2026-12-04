@@ -1,15 +1,5 @@
 [
   {
-    "id": "f17f31c1662966e0",
-    "title": "Bithumb Says October Hack Exposed Passports, Bank Accounts and Wallet Addresses",
-    "source": "Bitcoin Magazine (比特币核心)",
-    "sent_at": "2026-11-25T18:24:22.828392+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "1eba398071d4006d",
     "title": "Franklin Templeton's Crypto ETF to Add Hyperliquid: Will HYPE Price Recover?",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5180,6 +5170,16 @@
     "sent_at": "2026-12-04T17:44:21.235614+00:00",
     "tokens": [
       "ZEC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "1dfc854fb7b7d071",
+    "title": "巨鲸将剩余约 15 万枚 HYPE 转入 Coinbase Prime",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-04T18:03:58.922682+00:00",
+    "tokens": [
+      "HYPE"
     ],
     "lang": "en"
   }
