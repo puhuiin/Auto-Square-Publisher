@@ -1,15 +1,5 @@
 [
   {
-    "id": "3d7d663911d58e36",
-    "title": "XRP risks crashing to $0.80 as extreme fear threatens recovery",
-    "source": "CoinJournal (山寨异动)",
-    "sent_at": "2026-11-25T22:44:23.203405+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "f6f7fd7086ca6ed8",
     "title": "Sky Proposes Urgent 25M USDS Transfer to Foundation",
     "source": "The Defiant (DeFi 深度)",
@@ -5180,6 +5170,16 @@
     "sent_at": "2026-12-04T22:04:03.035063+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "911ce45faa4e1ccc",
+    "title": "巨鲸平仓 18,797 枚 ZEC 多单,获利 277 万美元",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-04T22:45:38.830531+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "zh-TW"
   }
