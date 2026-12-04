@@ -1,15 +1,5 @@
 [
   {
-    "id": "951b95b9246a0381",
-    "title": "OpenVault完成200万美元种子轮融资,HorizonArc Ventures领投",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-25T06:26:26.311080+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "ef8731bb738fba59",
     "title": "Bitwise XRP ETF Averages $14 Million in Daily Trading in Year One",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5176,5 +5166,16 @@
       "ADA"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "fe10b687a92aca87",
+    "title": "Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares",
+    "source": "The Block (机构与政策)",
+    "sent_at": "2026-12-04T04:43:58.796454+00:00",
+    "tokens": [
+      "SOL",
+      "ETH"
+    ],
+    "lang": "zh-CN"
   }
 ]
