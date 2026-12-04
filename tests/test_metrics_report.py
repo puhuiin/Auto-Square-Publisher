@@ -5814,9 +5814,73 @@ class TestR918QuotaFromRunSummary(unittest.TestCase):
         """★ 天花板提示的篇数必须按当前配额：60 篇/天 ⇒ 窗内理论上限 ≈15 篇。"""
         rows = self._rows(60, pref_fields=True)
         text = mr.render_text(mr.summarize(rows), rows)
-        self.assertIn("60 篇/天最多约 15 篇", text)
+        # R920：窗口实际是 3h（京 09-12），60×3/24 = 7.5 ⇒ 约 8 篇（旧值 15 是 6h 窗的）
+        self.assertIn("60 篇/天最多约 8 篇", text)
         self.assertNotIn("12 篇/天最多约 3 篇", text,
                          "12 篇时代的天花板数字不得再出现在 60 篇配额下")
+
+
+class TestR920ReportWindowMatchesCode(unittest.TestCase):
+    """★★ R920：报表里的「高浏览窗」必须与**代码实际窗口**一致（R823 家族的第三例）。
+
+    ★ 现场：`main.py` 自 R706 起把窗口收窄成 `1 <= now_utc.hour < 4`
+      （= 北京 **09-12**，3 小时），R823 修了**运行日志**的文案，但**报表**里
+      仍写着「北京 06-12」——而且据此算出「6h × 3 轮/h ≈ 18 轮/天 ⇒ 上限 18~36 篇」，
+      实际是 **3h ⇒ 9 轮/天 ⇒ 上限 9~18 篇**，容量被高估一倍。
+      `LOW_HOUR_CAP` 的取舍建议就是建立在那个容量上的 ⇒ 会让人低估代价。
+
+    ★ 判据不写死字符串：**从 main.py 源码解析真实边界**再换算成北京小时，
+      与报表文本比对。写死 "09-12" 会在下次调窗口时变成假红（测试成阻力）；
+      而只查"有 06-12 就红"又挡不住"窗口改了、报表没改"。
+    """
+
+    @staticmethod
+    def _report_src():
+        return io.open(os.path.join(
+            os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+            "scripts", "metrics_report.py"), encoding="utf-8").read()
+
+    def _code_window_bj(self):
+        src = io.open(os.path.join(
+            os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+            "main.py"), encoding="utf-8").read()
+        m = __import__("re").search(
+            r"in_pref\s*=\s*(\d+)\s*<=\s*now_utc\.hour\s*<\s*(\d+)", src)
+        self.assertIsNotNone(m, "main.py 里找不到时段偏置窗口（in_pref = a <= hour < b）")
+        return int(m.group(1)) + 8, int(m.group(2)) + 8   # UTC → 北京
+
+    def test_report_label_matches_code_window(self):
+        bs, be = self._code_window_bj()
+        label = "%02d-%02d" % (bs % 24, be % 24)
+        src = self._report_src()
+        self.assertIn(label, src,
+                      "报表必须标出代码真实窗口 %s（北京）——窗口改了就同步改" % label)
+        self.assertNotIn("06-12", src,
+                         "报表仍写着被 R706 废弃的「北京 06-12」")
+
+    def test_capacity_math_uses_actual_span(self):
+        """容量算式里的小时数必须等于实际窗口跨度（3h，不是 6h）。"""
+        bs, be = self._code_window_bj()
+        span = (be - bs) % 24
+        src = self._report_src()
+        # ⚠️ 逐个检查**所有** "Nh × 3 轮/h" 出现处（两个分支各有一处：
+        #    「已启用」与「未启用」）。只断言"某处存在 Nh"会被另一处兜住——
+        #    实测把其中一处改回 6h 时测试仍绿。
+        found = {int(h) for h in __import__("re").findall(r"(\d+)h × 3 轮/h", src)}
+        self.assertTrue(found, "报表里找不到容量算式")
+        self.assertEqual(found, {span},
+                         "容量算式里的小时数必须全等于实际跨度 %dh（发现 %s）；"
+                         "按 6h 算会把容量高估一倍" % (span, sorted(found)))
+        self.assertIn("≈ %d 轮/天" % (span * 3), src)
+
+    def test_ceiling_hint_uses_three_hours(self):
+        """天花板提示的「最多约 N 篇落窗内」必须按 3h 算（60 篇 ⇒ 约 8 篇，不是 15）。"""
+        bs, be = self._code_window_bj()
+        span = (be - bs) % 24
+        src = self._report_src()
+        self.assertIn("仅 %dh/24h" % span, src)
+        self.assertIn("{_hmx * %d / 24" % span, src,
+                      "天花板必须按实际跨度现算，不能写死 6/24")
 
 
 class TestR919AuthGapHint(unittest.TestCase):
