@@ -2663,6 +2663,44 @@ def summarize(rows):
     return s
 
 
+def auth_gap_hint(verdict) -> str:
+    """R919：把探针的**实测结论串**翻译成"接下来该做什么"。
+
+    ⚠️ 为什么必须翻译、不能让人"照抄结论"：探针的结论串与 `AUTH_MODE` 的**取值**
+    不是同一套字面量——
+      · 结论 `bearer_ok` ⇒ 应填 `"bearer"`（少一个 `_ok`）。原样照抄会写进一个
+        `_try_auth` 不认识的 mode，而 `_try_auth` 对未知 mode 会**静默退回 bearer**
+        ⇒ 配置看着"填好了"，实际仍是猜的（R619 同族："方式错了"被报成"key 坏了"）。
+      · 结论 `both_ok_public` ⇒ 目录公开、两种方式都成功 = **无法判定**；
+        填哪个都可能是错的（`probe_provider_models._probe_auth_mode` 的 docstring
+        与读侧注释都明写"不可据此填 AUTH_MODE"）。
+    生产实证（12-04 线上件）：面板原文
+        「认证方式实测：`both_ok_public`（照此补 AUTH_MODE 即可）」
+    ——**把"无法判定"当成了"照这个填"**，而它不仅不能填，值本身也不是合法 mode。
+    """
+    v = str(verdict or "").strip()
+    # ⚠️ 原始结论串要**保留可读**（审计/排障要能对回探针输出），
+    #    但必须紧跟"该填什么/别填"——只给结论串等于让人猜。
+    if v == "bearer_ok":
+        return ("认证方式实测：`bearer_ok`（`Bearer` 被接受、`?key=` 被拒）"
+                "⇒ `AUTH_MODE` 填 `\"bearer\"`（**不是**照抄结论串）")
+    if v == "query_ok":
+        return ("认证方式实测：`query_ok`（`?key=` 被接受、`Bearer` 被拒）"
+                "⇒ `AUTH_MODE` 填 `\"query\"`（**不是**照抄结论串）")
+    if v == "both_ok_public":
+        return ("认证方式实测：`both_ok_public`——目录公开、两种方式都成功 "
+                "⇒ **无法判定**，**不要**填 `AUTH_MODE`（填哪个都可能是错的）")
+    if v.startswith("both_rejected"):
+        return ("认证方式实测：`%s`——两种方式都被拒 "
+                "⇒ **先查 key 是否失效**（不是方式问题）" % v)
+    if v.startswith("error"):
+        return ("认证方式实测：`%s`——本轮测不出（网络/解析异常）"
+                "⇒ 下轮再看，别据此改配置" % v)
+    if not v:
+        return "本轮未取到实测结论（需 CI 注入对应 secret）"
+    return "认证方式实测：`%s`（未知结论形态，按 probe 的 docstring 判读）" % v
+
+
 def _reject_cause(reason) -> str:
     """R804：未交付故事的**末次拒因**归类（用于日报点名"为什么丢"）。
 
@@ -3223,10 +3261,13 @@ def render_text(s, rows=None):
             _for_openrouter = "openrouter" in _gap.split(",")
             _why = ""
             # 认证方式实测结论（探针回报事实，**不猜**）——R619：方式不能猜。
+            # ★ R919：**不能让人"照抄结论串"**——结论串（`bearer_ok`/`both_ok_public`）
+            #   不是 AUTH_MODE 的合法取值；照抄会把"key 坏了"或"无法判定"写成配置。
+            #   由 `auth_gap_hint()` 翻译成"该填什么/别填"。
             for _item in _probe.split(","):
                 _site, _, _verdict = _item.partition("=")
                 if _site.strip() == "openrouter" and _verdict:
-                    _why = f"；认证方式实测：`{_verdict}`（照此补 AUTH_MODE 即可）"
+                    _why = "；" + auth_gap_hint(_verdict)
                     break
             if not _why:
                 _why = "；本轮未取到实测结论（需 CI 注入对应 secret）"

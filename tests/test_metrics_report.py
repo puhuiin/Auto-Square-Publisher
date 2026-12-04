@@ -5819,6 +5819,59 @@ class TestR918QuotaFromRunSummary(unittest.TestCase):
                          "12 篇时代的天花板数字不得再出现在 60 篇配额下")
 
 
+class TestR919AuthGapHint(unittest.TestCase):
+    """★★ R919：面板不得让人"照抄探针结论串"进 `AUTH_MODE`。
+
+    ★ 生产原文（12-04 线上件）：
+        「认证方式实测：`both_ok_public`（照此补 AUTH_MODE 即可）」
+      而 `both_ok_public` 的**定义**是「目录公开、两种方式都成功 = **无法判定**」，
+      探针 docstring 与读侧注释(`metrics_report:2155`)都明写「不可据此填 AUTH_MODE」。
+      ⇒ 面板在**建议把一个"无法判定"的串写进配置**，而它连合法 mode 都不是。
+
+    ★ 同一句对 `bearer_ok` / `query_ok` 也是错的：`AUTH_MODE` 的合法取值只有
+      `"bearer"` / `"query"`（`_try_auth` 只认这两个）；照抄 `bearer_ok` 会落进
+      `_try_auth` 的 else 分支**静默退回 bearer** ⇒ 配置看着填了、实际仍是猜的
+      （R619 同族："方式错了"被报成"key 坏了"）。
+    """
+
+    def test_only_deterministic_verdicts_tell_you_what_to_fill(self):
+        h = mr.auth_gap_hint("bearer_ok")
+        self.assertIn('"bearer"', h, "必须给出合法取值")
+        self.assertIn("不是", h, "必须显式说明「不是照抄结论串」")
+        self.assertNotIn('填 `bearer_ok`', h, "不得把结论串当取值填")
+        self.assertIn('"query"', mr.auth_gap_hint("query_ok"))
+
+    def test_public_directory_is_not_a_green_light(self):
+        h = mr.auth_gap_hint("both_ok_public")
+        self.assertIn("无法判定", h)
+        self.assertIn("不要", h, "必须明确劝阻填配置")
+        self.assertNotIn("照此补", h)
+
+    def test_rejected_points_at_key_not_mode(self):
+        h = mr.auth_gap_hint("both_rejected:bearer,query")
+        self.assertIn("key", h.lower())
+        self.assertIn("不是方式问题", h, "两种方式都被拒 ⇒ 排障方向是 key，不是方式")
+
+    def test_error_is_inconclusive(self):
+        h = mr.auth_gap_hint("error:inconclusive")
+        self.assertIn("测不出", h)
+
+    def test_empty_verdict_says_why(self):
+        self.assertIn("未取到", mr.auth_gap_hint(""))
+
+    def test_report_renders_actionable_hint(self):
+        """端到端：provider_probe 行里的结论串必须被**翻译**，不得原样拼进去。"""
+        rows = [{"outcome": "provider_probe", "ts": "2026-12-04T10:00:00+00:00",
+                 "probe_ok": True, "sites_total": 11, "sites_ok": 7,
+                 "auth_gap_count": 1, "auth_gap_sites": "openrouter",
+                 "auth_probe_results": "openrouter=both_ok_public",
+                 "nokey_count": 0}]
+        text = mr.render_text(mr.summarize(rows), rows)
+        self.assertIn("不要", text)
+        self.assertNotIn("照此补 AUTH_MODE 即可", text,
+                         "这句话等于教人把'无法判定'写进配置")
+
+
 class TestR656SupplyVsOutput(unittest.TestCase):
     """R656：★ 关键分界——"发不出"有两种完全不同的原因，必须按时段拆开。
 
