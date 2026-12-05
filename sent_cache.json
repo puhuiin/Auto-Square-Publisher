@@ -1,15 +1,5 @@
 [
   {
-    "id": "8d044b8f86c60dd4",
-    "title": "PEPE Whales Are Sitting On $21 Million In Tokens, And One Wallet Keeps Getting Bigger",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-11-26T17:44:10.008149+00:00",
-    "tokens": [
-      "PEPE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "c7136b9c2f8a1a12",
     "title": "Anthropic Claude AI Predicts ‘Why Is Crypto Up Today’: BTC to $450K?",
     "source": "CryptoNews (全球快讯)",
@@ -5192,6 +5182,17 @@
     "sent_at": "2026-12-05T18:43:59.980175+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "f77bbf8c841c7e6d",
+    "title": "Eclair’s Lightning security patch requires Bitcoin Core 32.x",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-05T19:03:53.160883+00:00",
+    "tokens": [
+      "BTC",
+      "MON"
     ],
     "lang": "en"
   }
