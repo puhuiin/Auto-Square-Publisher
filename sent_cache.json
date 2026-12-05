@@ -1,15 +1,5 @@
 [
   {
-    "id": "4a7da43deecde9fe",
-    "title": "Monero (XMR) Drops 12% on KuCoin Delisting Announcement: Is Zcash Next?",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-11-26T16:24:08.735445+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "b4cbe50a1b869e09",
     "title": "Bitcoin Price Analysis: Can BTC Hold $60K as Apparent Demand Plunges to Record Lows?",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5190,6 +5180,16 @@
     "tokens": [
       "LINK",
       "MON"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "f8820f8b4e682723",
+    "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
+    "source": "Decrypt (Web3/AI/Meme)",
+    "sent_at": "2026-12-05T17:43:54.650745+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
