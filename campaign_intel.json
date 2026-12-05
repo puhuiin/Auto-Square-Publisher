@@ -18,9 +18,9 @@
   "last_updated": "2026-12-05T13:04:51.929868Z",
   "_feed_health": {
     "Decrypt (Web3/AI/Meme)": {
+      "reset_at": "2026-12-05T23:03:30.871654+00:00",
       "last_fail": "2026-12-05T20:03:46.793274+00:00",
-      "fails": 1,
-      "reset_at": "2026-12-05T23:03:30.871654+00:00"
+      "fails": 1
     },
     "CoinDesk (权威宏观与机构)": {
       "parked_until": "2026-12-05T06:03:33.490689+00:00",
@@ -28,15 +28,15 @@
       "fails": 3
     },
     "CoinJournal (山寨异动)": {
-      "fails": 3,
       "parked_until": "2026-12-05T14:23:29.400726+00:00",
       "last_fail": "2026-12-05T23:04:01.421281+00:00",
-      "reset_at": "2026-12-05T22:03:28.626141+00:00"
+      "reset_at": "2026-12-05T22:03:28.626141+00:00",
+      "fails": 3
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-12-05",
