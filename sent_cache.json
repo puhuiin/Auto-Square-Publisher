@@ -1,15 +1,5 @@
 [
   {
-    "id": "25c3f153b876c316",
-    "title": "Bitcoin News: Swiss ETF Debut Meets $7B Options Expiry and US Strategic Reserve Push",
-    "source": "CryptoNews (全球快讯)",
-    "sent_at": "2026-11-26T15:43:58.855965+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "203e5d25c224e08f",
     "title": "停止运营且不再发行代币,Okto Wallet将于2026年12月22日下线",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5185,6 +5175,17 @@
     "title": "Bitcoin heads into Fed week with a quarter-point hike nearly priced in",
     "source": "CryptoSlate (新赛道与代币经济)",
     "sent_at": "2026-12-05T16:43:57.624488+00:00",
+    "tokens": [
+      "BTC",
+      "MON"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "b6e3546144044339",
+    "title": "Bitcoin’s quantum threat could expose a hidden weakness in BlackRock’s $38 billion ETF",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-05T17:03:55.566414+00:00",
     "tokens": [
       "BTC",
       "MON"
