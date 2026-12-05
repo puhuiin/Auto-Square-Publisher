@@ -1,15 +1,5 @@
 [
   {
-    "id": "fc3e2845aae7eb8a",
-    "title": "‘The time to prepare for a cryptographic breakthrough is before it happens’: Zcash team urges faster deprecation of legacy shielded pool",
-    "source": "The Block (机构与政策)",
-    "sent_at": "2026-11-26T14:44:07.748795+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "2845bfc0d5fccf54",
     "title": "Solana Reclaims $70 After a Major Deal With Japan’s $2.3 Trillion Banking Giants",
     "source": "BeInCrypto (山寨与行情)",
@@ -5183,6 +5173,17 @@
     "tokens": [
       "STRK",
       "ETH",
+      "MON"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "ae4ac0c6759d8001",
+    "title": "XRP Could Face Another Major Crash Because of Institutional Debt",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-12-05T16:04:07.840832+00:00",
+    "tokens": [
+      "XRP",
       "MON"
     ],
     "lang": "en"
