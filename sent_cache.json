@@ -1,15 +1,5 @@
 [
   {
-    "id": "cc9048dd2443d4f8",
-    "title": "XRP News: Thanksgiving Rally or December 1 Supply Shock?",
-    "source": "CryptoNews (全球快讯)",
-    "sent_at": "2026-11-26T18:44:07.081034+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "88561ef23494cab6",
     "title": "BNB Chain 公布新 L1 設計:目標 200 毫秒出塊,公共測試網尚未上線",
     "source": "BlockTempo (动区动趋中文/台湾繁体)",
@@ -5194,6 +5184,17 @@
     "sent_at": "2026-12-05T21:04:08.468139+00:00",
     "tokens": [
       "SOL",
+      "MON"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "ae7dc4cfda25c3d5",
+    "title": "BNB Chain Targets December 8 for Major Token Standard Upgrade: What to Know",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-05T21:43:51.497279+00:00",
+    "tokens": [
+      "BNB",
       "MON"
     ],
     "lang": "en"
