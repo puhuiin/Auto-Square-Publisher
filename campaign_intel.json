@@ -18,24 +18,24 @@
   "last_updated": "2026-12-05T00:44:02.841935Z",
   "_feed_health": {
     "吴说区块链 (中文深度)": {
-      "last_fail": "2026-12-05T08:23:30.009164+00:00",
-      "fails": 3,
-      "parked_until": "2026-11-24T07:46:04.867856+00:00"
+      "last_fail": "2026-12-05T09:03:32.440849+00:00",
+      "parked_until": "2026-11-24T07:46:04.867856+00:00",
+      "fails": 3
     },
     "CoinJournal (山寨异动)": {
       "last_fail": "2026-12-05T08:23:29.400726+00:00",
-      "fails": 3,
-      "parked_until": "2026-12-05T14:23:29.400726+00:00"
+      "parked_until": "2026-12-05T14:23:29.400726+00:00",
+      "fails": 3
     },
     "CoinDesk (权威宏观与机构)": {
-      "last_fail": "2026-12-05T08:23:30.171828+00:00",
-      "fails": 3,
-      "parked_until": "2026-12-05T06:03:33.490689+00:00"
+      "last_fail": "2026-12-05T09:03:32.327671+00:00",
+      "parked_until": "2026-12-05T06:03:33.490689+00:00",
+      "fails": 3
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-12-05",
