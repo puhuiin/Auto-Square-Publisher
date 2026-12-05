@@ -1,16 +1,5 @@
 [
   {
-    "id": "57314773b1987cd2",
-    "title": "Hyperliquid (HYPE), Zcash (ZEC) and Near Protocol (NEAR) Price Analysis for November 26: Buying Opportunity or Bearish Dominance?",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-26T01:04:07.917381+00:00",
-    "tokens": [
-      "HYPE",
-      "ZEC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "cde6319e9fe8d2fc",
     "title": "富達申請 Chainlink 現貨 ETF!代號 FLNK 登納斯達克",
     "source": "BlockTempo (动区动趋中文/台湾繁体)",
@@ -5180,6 +5169,16 @@
     "sent_at": "2026-12-05T00:44:18.512193+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "b5ae81bbecec8580",
+    "title": "XRP is just 2.2% away from triggering a margin call on a $41.6 million Maple Finance loan",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-05T01:03:54.596461+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "zh-CN"
   }
