@@ -1,15 +1,5 @@
 [
   {
-    "id": "5e16ff540eb271e2",
-    "title": "两家基金对 Ripple 股票估值分别为每股约 90 美元和 300 美元",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-26T06:04:01.827349+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "0ea3d93b3477c993",
     "title": "英偉達掏了3 億美元,和解八年前對幣圈的“隱瞞”",
     "source": "深潮TechFlow (中文/繁体)",
@@ -5186,5 +5176,16 @@
       "HYPE"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "c3c06c30f02d6d65",
+    "title": "PEAKDEFI旗下以太坊基金被盗约3.38万美元USDC,攻击者利用同区块推荐权重更新漏洞",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-05T06:23:54.313302+00:00",
+    "tokens": [
+      "USDC",
+      "ETH"
+    ],
+    "lang": "zh-CN"
   }
 ]
