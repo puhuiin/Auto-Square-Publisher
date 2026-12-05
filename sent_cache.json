@@ -1,16 +1,5 @@
 [
   {
-    "id": "d7f8138bd90b3a07",
-    "title": "SBI brings Japanese stocks to Solana but investors face a five-day wait to cash out",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-11-26T04:43:57.272028+00:00",
-    "tokens": [
-      "USDC",
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "2aa833a4c9e95c5e",
     "title": "Ethereum Bulls on Edge as Peter Brandt Warns of Sub-$500 Crash If ETH Loses This Crucial Support",
     "source": "ZyCrypto (新币与空投)",
@@ -5184,6 +5173,16 @@
     "sent_at": "2026-12-05T04:24:01.010704+00:00",
     "tokens": [
       "SHIB"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "4fb475d90d9be571",
+    "title": "XRP Ledger's $3.2 Billion Tokenization Bull Run Continues Despite 25% XRP Slump",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-05T04:43:49.864610+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "zh-TW"
   }
