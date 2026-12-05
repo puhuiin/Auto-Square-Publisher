@@ -1,15 +1,5 @@
 [
   {
-    "id": "c7136b9c2f8a1a12",
-    "title": "Anthropic Claude AI Predicts ‘Why Is Crypto Up Today’: BTC to $450K?",
-    "source": "CryptoNews (全球快讯)",
-    "sent_at": "2026-11-26T18:04:14.605036+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "d56d198d90b9692c",
     "title": "XRP price eyes $1 – But THESE signals warn traders to stay cautious",
     "source": "AMBCrypto (技术与链上)",
@@ -5192,6 +5182,17 @@
     "sent_at": "2026-12-05T19:03:53.160883+00:00",
     "tokens": [
       "BTC",
+      "MON"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "61c9b68fe1478d81",
+    "title": "Solana DeFi sees $33M liquidations amid market selloff",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-05T20:04:03.338250+00:00",
+    "tokens": [
+      "SOL",
       "MON"
     ],
     "lang": "en"
