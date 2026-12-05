@@ -1,16 +1,5 @@
 [
   {
-    "id": "273779572c3fe959",
-    "title": "从“合约鼻祖” BitMEX 到做市商 Auros:加密交易牌桌正在“缩圈”",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-26T13:24:11.845423+00:00",
-    "tokens": [
-      "BTC",
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "595ca734ec626951",
     "title": "Shiba Inu Burn Transactions Near 22,000 in Key Milestone",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5183,6 +5172,16 @@
     "tokens": [
       "XRP",
       "MON"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "124705a4cfee5b55",
+    "title": "Bitcoin heads for its worst weekly drop since FTX collapse in 2022",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-05T14:43:51.575340+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
