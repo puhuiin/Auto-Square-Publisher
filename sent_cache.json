@@ -1,15 +1,5 @@
 [
   {
-    "id": "2aa833a4c9e95c5e",
-    "title": "Ethereum Bulls on Edge as Peter Brandt Warns of Sub-$500 Crash If ETH Loses This Crucial Support",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-11-26T05:03:53.927766+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "f961785b5e5c3735",
     "title": "Arkham:Bitget 黑客累计约 4011 枚 BTC 进入 CoinJoin",
     "source": "深潮TechFlow (中文/简体)",
@@ -5185,5 +5175,15 @@
       "XRP"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "8a1fba258ea109f0",
+    "title": "Martin Shkreli明确表示不会卖出BTC:可通过禁用P2PK转账应对量子风险",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-05T05:04:09.681772+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
   }
 ]
