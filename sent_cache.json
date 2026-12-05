@@ -1,15 +1,5 @@
 [
   {
-    "id": "7616d79f045e241e",
-    "title": "Could Bitwise’s $667M XRP ETF inflows come to the rescue as bear trap takes shape?",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-11-26T03:24:08.169563+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "dfae5c2b53a7f17b",
     "title": "Fidelity Files for Chainlink ETF. What Does It Mean for LINK?",
     "source": "NewsBTC (比特币与山寨)",
@@ -5180,6 +5170,17 @@
     "tokens": [
       "BTC",
       "ETH"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "504a26472398d5ac",
+    "title": "Kyle Samani向FalconX存入157,542枚SOL后收到965万枚USDC",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-05T03:44:07.997091+00:00",
+    "tokens": [
+      "SOL",
+      "USDC"
     ],
     "lang": "zh-TW"
   }
