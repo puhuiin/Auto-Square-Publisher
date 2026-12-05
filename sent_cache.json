@@ -1,15 +1,5 @@
 [
   {
-    "id": "a759971c32e4505b",
-    "title": "LayerZero adds Samsung Card, Kakao Pay, ZAN as validators for upcoming Zero blockchain",
-    "source": "The Block (机构与政策)",
-    "sent_at": "2026-11-26T04:24:24.754449+00:00",
-    "tokens": [
-      "ZK"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "d7f8138bd90b3a07",
     "title": "SBI brings Japanese stocks to Solana but investors face a five-day wait to cash out",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5186,5 +5176,15 @@
       "ALGO"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "93250de3de47a589",
+    "title": "+542 Billion Shiba Inu (SHIB) Added in 24 Hours: Market Does Not Calm Down",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-05T04:24:01.010704+00:00",
+    "tokens": [
+      "SHIB"
+    ],
+    "lang": "zh-TW"
   }
 ]
