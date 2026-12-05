@@ -1,15 +1,5 @@
 [
   {
-    "id": "1d7bc03dcacde17f",
-    "title": "Shiba Inu (SHIB) Meets Thanksgiving With a 'Bull' Chart Signal: Can It Hold?",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-26T14:24:08.849104+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "fc3e2845aae7eb8a",
     "title": "‘The time to prepare for a cryptographic breakthrough is before it happens’: Zcash team urges faster deprecation of legacy shielded pool",
     "source": "The Block (机构与政策)",
@@ -5182,6 +5172,18 @@
     "sent_at": "2026-12-05T15:24:00.768309+00:00",
     "tokens": [
       "STRK"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "e350f3fd89ed0c8f",
+    "title": "Inside Starknet’s rise today: A 2027 post-quantum plan and an exit from Ethereum L2",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-05T15:43:53.567481+00:00",
+    "tokens": [
+      "STRK",
+      "ETH",
+      "MON"
     ],
     "lang": "en"
   }
