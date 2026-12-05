@@ -1,15 +1,5 @@
 [
   {
-    "id": "595ca734ec626951",
-    "title": "Shiba Inu Burn Transactions Near 22,000 in Key Milestone",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-26T13:44:00.331297+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "9daf903b55211f15",
     "title": "3 Ways Shiba Inu (SHIB) Can Finally Recover: Realistic Scenarios",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5180,6 +5170,16 @@
     "title": "Bitcoin heads for its worst weekly drop since FTX collapse in 2022",
     "source": "Crypto Briefing (深度与研报)",
     "sent_at": "2026-12-05T14:43:51.575340+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "6ac3ea276171497f",
+    "title": "比特币抗量子升级引爆潜在分歧:冻结沉睡币将成核心争议",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-05T15:03:59.404742+00:00",
     "tokens": [
       "BTC"
     ],
