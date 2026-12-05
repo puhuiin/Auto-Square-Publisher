@@ -1,15 +1,5 @@
 [
   {
-    "id": "4de2805046a2507f",
-    "title": "Solana (SOL) Has Its Worst Year Ever: Can It Get Worse?",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-26T17:03:53.172402+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "1617c33a26f5714c",
     "title": "BNB Chain’s New Blockchain Hides Who Is Trading, But Not What They Trade",
     "source": "Bitcoinist (比特币向)",
@@ -5190,6 +5180,18 @@
     "sent_at": "2026-12-05T18:03:57.901542+00:00",
     "tokens": [
       "ADA"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "4c8a718a76808c86",
+    "title": "Paradigm 创始人 Matt Huang:椭圆曲线出现新理论攻击,加密货币应转向后量子密码",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-05T18:23:58.941557+00:00",
+    "tokens": [
+      "ETH",
+      "SOL",
+      "BTC"
     ],
     "lang": "en"
   }
