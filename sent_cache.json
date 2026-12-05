@@ -1,15 +1,5 @@
 [
   {
-    "id": "6b22b328f05db0b9",
-    "title": "Aave Labs致函FCA要求明确DeFi监管范围,CryptoUK反对默认监管开发者",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-26T12:04:01.872182+00:00",
-    "tokens": [
-      "AAVE"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "027e1a4abce6f498",
     "title": "BNB Chain unveils new L1 litepaper built for high-frequency trading and payments",
     "source": "Crypto Briefing (深度与研报)",
@@ -5185,5 +5175,15 @@
       "SOL"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "42ecca5ff353c18f",
+    "title": "Ripple (XRP) Nosedives to a 2-Year Low: Where is the Real Bottom?",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-05T13:23:45.213872+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-TW"
   }
 ]
