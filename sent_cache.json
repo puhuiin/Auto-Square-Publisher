@@ -1,15 +1,5 @@
 [
   {
-    "id": "08090d1a7511ed53",
-    "title": "AI 原生预言机 Cournot 完成 500 万美元融资,Paper Ventures 与 Beam Foundation 联合领投",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-26T08:44:29.113976+00:00",
-    "tokens": [
-      "BNB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "4af6f0af6bdd01f4",
     "title": "代码被他人滥用,开发者却面临 45 年监禁:Tornado Cash 审判与开源创新的生死存亡",
     "source": "深潮TechFlow (中文/简体)",
@@ -5184,6 +5174,16 @@
     "sent_at": "2026-12-05T08:23:46.772130+00:00",
     "tokens": [
       "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "2e20274ef836afe7",
+    "title": "OKX Ventures关联钱包近一年累计接收近4700万枚ENA,至今暂未出售",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-05T09:23:50.026514+00:00",
+    "tokens": [
+      "ENA"
     ],
     "lang": "zh-CN"
   }
