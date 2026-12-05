@@ -1,15 +1,5 @@
 [
   {
-    "id": "3152ae38fa391c27",
-    "title": "Top 6 Solana APIs of November 2026",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-11-26T15:23:59.235096+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "25c3f153b876c316",
     "title": "Bitcoin News: Swiss ETF Debut Meets $7B Options Expiry and US Strategic Reserve Push",
     "source": "CryptoNews (全球快讯)",
@@ -5186,6 +5176,17 @@
     "tokens": [
       "ETH",
       "ZEC",
+      "MON"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "46b4e1a0e265882a",
+    "title": "Bitcoin heads into Fed week with a quarter-point hike nearly priced in",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-05T16:43:57.624488+00:00",
+    "tokens": [
+      "BTC",
       "MON"
     ],
     "lang": "en"
