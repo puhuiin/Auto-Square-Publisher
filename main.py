@@ -1725,9 +1725,19 @@ RSS_FEEDS = [
      "lang": "en"},                                                  # 9
     {"name": "CryptoNews (全球快讯)", "url": "https://cryptonews.com/news/feed/",
      "lang": "en"},                                                  # 20 本地实测
-    # ── 中文（为「中英各半」备料；当前中文源严重不足，仅 BlockTempo + 吴说）──
-    {"name": "吴说区块链 (中文深度)", "url": "https://www.wu-talk.com/feed",
-     "lang": "zh-CN"},                                                  # 50 实测可达
+    # ── 中文（为「中英各半」备料；当前中文源严重不足，仅 BlockTempo + 深潮 + Odaily）──
+    # ★★ R924：**撤掉吴说区块链（中文深度）——它的 RSS 已改成订阅墙**。
+    #   证据（12-05 线上件）：
+    #   · R923 新加的响应片段直接给出答案：`HTTP 401 ｜ 响应前 120 字:
+    #     RSS subscription requires authorization. Please contact the Wu Blockchain
+    #     team.` ⇒ **永久鉴权要求**，不是 WAF 间歇拦截（重试救不了）；
+    #   · 逐日产出：**11-28 起 kept 恒为 0**，而同期每天 **50~64 轮**记它失败
+    #     （几乎每轮都撞一次墙）⇒ 8 天零产出、纯噪声；
+    #   · 中文供给不受影响：投递来源里 深潮 261 / Odaily 210 远高于它历史水平。
+    #   ⚠️ 这是**订阅墙不是关站**：若将来订阅了，取消下面两行注释即可恢复；
+    #     恢复前先看 `per_feed_yield` 里它是否真能重新出新条目。
+    # {"name": "吴说区块链 (中文深度)", "url": "https://www.wu-talk.com/feed",
+    #  "lang": "zh-CN"},                                                  # 50 实测可达
     # ── 中文加密源补齐（R720）──
     # ★ 关键教训：R707 之前那批中文源"线上失败"，**很可能不是网络问题，是我 URL 写错了**。
     #   深潮实际是 `/rss/v2/feed.xml?lang=...`（我写成 `/rss.xml` ⇒ 404）

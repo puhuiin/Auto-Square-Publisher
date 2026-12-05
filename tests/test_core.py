@@ -24128,6 +24128,41 @@ class TestR923Waf401Retry(unittest.TestCase):
         self.assertIn("auth required", joined)
 
 
+
+class TestR924WuShuoPaywalled(unittest.TestCase):
+    """★★ R924：撤掉吴说区块链 —— RSS 已改成**订阅墙**，不是偶发拦截。
+
+    ★ 证据（12-05 线上件，R923 新加的响应片段直接给出答案）：
+        `HTTP 401 ｜ 响应前 120 字: RSS subscription requires authorization.
+         Please contact the Wu Blockchain team.`
+      ⇒ **永久鉴权要求**；R923 的指纹重试救不了（它区分的就是这两种情况）。
+    ★ 逐日产出：**11-28 起 kept 恒为 0**，同期每天 **50~64 轮**记它失败
+      （几乎每轮撞一次墙）⇒ 8 天零产出、纯噪声（R922 对 Watcher.Guru 的同型处置）。
+    ★ 中文供给未受影响：投递来源里 深潮 261 / Odaily 210，远高于它历史水平。
+
+    ⚠️ 这是**订阅墙不是关站**：将来订阅了可取消 main.py 里那两行注释恢复；
+       恢复前先确认 `per_feed_yield` 里它真能重新出新条目。
+    """
+
+    def test_wushuo_absent(self):
+        names = [f["name"] for f in m.RSS_FEEDS]
+        self.assertFalse(any("吴说" in n for n in names),
+                         "吴说已被撤源（RSS 订阅墙，证据见 main.py 注释）")
+
+    def test_chinese_supply_not_wiped(self):
+        """撤中文源可以，但**不能把中文供给撤空**：至少留 3 个中文/繁体源。"""
+        zh = [f for f in m.RSS_FEEDS
+              if f.get("lang", "").startswith("zh")
+              or any(k in f["name"] for k in ("中文", "繁", "Odaily", "BlockTempo"))]
+        self.assertGreaterEqual(len(zh), 3,
+                                "中文源只剩 %d 个（%s）——中文稿是主力语种"
+                                % (len(zh), [x["name"] for x in zh]))
+
+    def test_pool_still_healthy(self):
+        self.assertGreaterEqual(len(m.RSS_FEEDS), 20,
+                                "源池仅 %d 个" % len(m.RSS_FEEDS))
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
 
