@@ -1,15 +1,5 @@
 [
   {
-    "id": "88561ef23494cab6",
-    "title": "BNB Chain 公布新 L1 設計:目標 200 毫秒出塊,公共測試網尚未上線",
-    "source": "BlockTempo (动区动趋中文/台湾繁体)",
-    "sent_at": "2026-11-26T19:03:56.629446+00:00",
-    "tokens": [
-      "BNB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "a37d812b28be9a46",
     "title": "Fidelity files for Spot Chainlink ETF as LINK climbs 5.5% – Details",
     "source": "AMBCrypto (技术与链上)",
@@ -5198,5 +5188,15 @@
       "MON"
     ],
     "lang": "en"
+  },
+  {
+    "id": "c5aa02b098a22955",
+    "title": "巨鲸从 Binance 累计提取约 87570 枚 HYPE",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-05T22:03:52.086065+00:00",
+    "tokens": [
+      "HYPE"
+    ],
+    "lang": "zh-TW"
   }
 ]
