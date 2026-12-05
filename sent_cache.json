@@ -1,15 +1,5 @@
 [
   {
-    "id": "1617c33a26f5714c",
-    "title": "BNB Chain’s New Blockchain Hides Who Is Trading, But Not What They Trade",
-    "source": "Bitcoinist (比特币向)",
-    "sent_at": "2026-11-26T17:24:25.993923+00:00",
-    "tokens": [
-      "BNB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "8d044b8f86c60dd4",
     "title": "PEPE Whales Are Sitting On $21 Million In Tokens, And One Wallet Keeps Getting Bigger",
     "source": "NewsBTC (比特币与山寨)",
@@ -5192,6 +5182,16 @@
       "ETH",
       "SOL",
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "f60d34ad7c4b6209",
+    "title": "XRP Bulls Hit Hard With $64 Million Liquidations Amid AI and Quantum Computing Fears",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-05T18:43:59.980175+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
