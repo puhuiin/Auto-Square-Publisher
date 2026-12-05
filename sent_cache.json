@@ -1,15 +1,5 @@
 [
   {
-    "id": "ca601c5e93e81c9a",
-    "title": "Ripple’s $900 Million Revenue Target Raises Questions About XRP’s Stagnant Price",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-11-26T19:44:10.675030+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "3ccdff8753ae0c89",
     "title": "XRP Bulls and Bears to Get 3x ETFs Soon",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5197,6 +5187,17 @@
     "tokens": [
       "USDC",
       "SOL"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "2838aaf71a5e1ac3",
+    "title": "'XRP Is Going Quantum,' Says XRP Ledger Validator Vet",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-05T23:04:47.761728+00:00",
+    "tokens": [
+      "XRP",
+      "MON"
     ],
     "lang": "zh-TW"
   }
