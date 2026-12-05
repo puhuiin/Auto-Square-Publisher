@@ -1,15 +1,5 @@
 [
   {
-    "id": "7f501bbd756a7411",
-    "title": "BTC 的底究竟在哪里?七个角度寻找答案",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-26T03:03:59.470140+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "7616d79f045e241e",
     "title": "Could Bitwise’s $667M XRP ETF inflows come to the rescue as bear trap takes shape?",
     "source": "AMBCrypto (技术与链上)",
@@ -5181,5 +5171,16 @@
       "HYPE"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "487e1f761c52832b",
+    "title": "OKX Star提议成立行业专项基金推动后量子升级,OKX拟出资至少1000万美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-05T03:24:17.282708+00:00",
+    "tokens": [
+      "BTC",
+      "ETH"
+    ],
+    "lang": "zh-TW"
   }
 ]
