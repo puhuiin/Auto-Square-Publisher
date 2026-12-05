@@ -1,25 +1,5 @@
 [
   {
-    "id": "f6f7fd7086ca6ed8",
-    "title": "Sky Proposes Urgent 25M USDS Transfer to Foundation",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-11-25T23:12:42.268146+00:00",
-    "tokens": [
-      "USDS"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "62c91b3a6383cc1a",
-    "title": "LayerZero Opens Canton Coin Bridge to BNB Smart Chain",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-11-25T23:48:40.719073+00:00",
-    "tokens": [
-      "BNB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "67710898f3150b11",
     "title": "CoinShares 研究主管:比特币或接近熊市底部",
     "source": "深潮TechFlow (中文/简体)",
@@ -5182,5 +5162,25 @@
       "ZEC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "32217b4937e54758",
+    "title": "巨鲸两个地址再次被清算约 30,278 枚 ETH",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-05T00:03:58.639935+00:00",
+    "tokens": [
+      "ETH"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "7651ac443fb66d54",
+    "title": "Symbiosis brings private swaps and transfers to USDT on TRON",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-05T00:06:34.008888+00:00",
+    "tokens": [
+      "TRX"
+    ],
+    "lang": "zh-CN"
   }
 ]
