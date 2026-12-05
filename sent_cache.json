@@ -1,15 +1,5 @@
 [
   {
-    "id": "b4cbe50a1b869e09",
-    "title": "Bitcoin Price Analysis: Can BTC Hold $60K as Apparent Demand Plunges to Record Lows?",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-11-26T16:43:48.575681+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "4de2805046a2507f",
     "title": "Solana (SOL) Has Its Worst Year Ever: Can It Get Worse?",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5190,6 +5180,16 @@
     "sent_at": "2026-12-05T17:43:54.650745+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "93c062e6e5b3b384",
+    "title": "Cardano (ADA) Hit With 3474% Liquidation Imbalance Amid Longs Unwinding",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-05T18:03:57.901542+00:00",
+    "tokens": [
+      "ADA"
     ],
     "lang": "en"
   }
