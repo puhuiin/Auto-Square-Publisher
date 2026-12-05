@@ -1,15 +1,5 @@
 [
   {
-    "id": "d2e78ee7b3a853cb",
-    "title": "Gate《大门说》第八期上线,独角兽分享BTC本位策略与风险管理",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-26T11:04:15.052644+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "3a0a5adb867200a9",
     "title": "XRP ETF Buyers Suddenly Return",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5183,6 +5173,16 @@
     "sent_at": "2026-12-05T12:03:22.380474+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "0823a8d27b69d867",
+    "title": "XRP ETFs Maintain Eight-Day Streak of Zero Withdrawals",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-05T12:23:52.391066+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "zh-CN"
   }
