@@ -1,15 +1,5 @@
 [
   {
-    "id": "d56d198d90b9692c",
-    "title": "XRP price eyes $1 – But THESE signals warn traders to stay cautious",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-11-26T18:23:58.260805+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "cc9048dd2443d4f8",
     "title": "XRP News: Thanksgiving Rally or December 1 Supply Shock?",
     "source": "CryptoNews (全球快讯)",
@@ -5191,6 +5181,17 @@
     "title": "Solana DeFi sees $33M liquidations amid market selloff",
     "source": "Crypto Briefing (深度与研报)",
     "sent_at": "2026-12-05T20:04:03.338250+00:00",
+    "tokens": [
+      "SOL",
+      "MON"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "2868f5aaa780a0c1",
+    "title": "Jupiter accounts for 81% of $117.8 million in Solana perp DEX liquidations",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-05T21:04:08.468139+00:00",
     "tokens": [
       "SOL",
       "MON"
