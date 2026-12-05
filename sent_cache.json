@@ -1,15 +1,5 @@
 [
   {
-    "id": "efc1881ac00debbb",
-    "title": "Ripple is worth $90 a share to one fund and $300 to another, SEC filings show",
-    "source": "CoinDesk (权威宏观与机构)",
-    "sent_at": "2026-11-26T05:44:01.003385+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "5e16ff540eb271e2",
     "title": "两家基金对 Ripple 股票估值分别为每股约 90 美元和 300 美元",
     "source": "深潮TechFlow (中文/简体)",
@@ -5183,6 +5173,17 @@
     "sent_at": "2026-12-05T05:23:55.217974+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "08762804117d0ce8",
+    "title": "Ansem展望2027年:最看好ZEC和HYPE",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-05T05:43:56.725985+00:00",
+    "tokens": [
+      "ZEC",
+      "HYPE"
     ],
     "lang": "zh-TW"
   }
