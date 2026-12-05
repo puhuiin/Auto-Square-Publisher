@@ -3670,8 +3670,14 @@ class NewsFetcher:
         items = []
         try:
             resp = http_get(url, headers=headers, timeout=8, retries=1, stream=True)
-            # WAF/Cloudflare 偶发 403：用完整浏览器指纹再试一次（很多源只认 Accept 系列头齐全的请求）
-            if resp is not None and resp.status_code in (403, 429):
+            # ★★ R923：**401 也要走指纹重试**。生产实证（12-04）：吴说区块链在
+            #   1659 轮里 **593 次**返回 `HTTP 401`，但同一 URL 在另外 **692 轮**
+            #   正常返回条目 ⇒ **不是"feed 移到鉴权后"**（那会永久 401），
+            #   而是 WAF/限流按 UA+头指纹间歇拦截（401 是常见伪装，比 403 更难识别）。
+            #   原实现只把 403/429 纳入重试 ⇒ 这类源每轮白丢一次抓取。
+            #   ⚠️ 判据仍是"**间歇**"：若某源改成**每轮都 401**，重试也救不了，
+            #   那时应撤源（参考 R922 对 Watcher.Guru 的处理），不是继续加重试。
+            if resp is not None and resp.status_code in (401, 403, 429):
                 time.sleep(0.5)
                 fp_headers = {
                     **headers,
@@ -3689,7 +3695,23 @@ class NewsFetcher:
                 if resp is not None and resp.status_code == 200:
                     logger.info(f"数据源 [{name}] 指纹升级重试成功。")
             if resp is None or resp.status_code != 200:
-                logger.warning(f"数据源 [{name}] 响应异常: {'网络错误' if resp is None else f'HTTP {resp.status_code}'}")
+                # ★ R923：401/403 要留下**响应片段**。此前只记状态码 ⇒ 无法区分
+                #   "鉴权要求"（永久，该撤源）与 "WAF 拦截页"（间歇，可重试）——
+                #   R619 纪律：先看证据再改判据。片段有界（120 字），绝不全量读。
+                _snip = ""
+                if resp is not None and resp.status_code in (401, 403):
+                    try:
+                        _raw = next(resp.iter_content(160), b"") or b""
+                        _snip = (" ｜ 响应前 120 字: "
+                                 + _raw.decode("utf-8", "replace")[:120]
+                                 .replace(chr(10), " ").replace(chr(13), " "))
+                    except Exception:
+                        _snip = ""
+                    try:
+                        resp.close()
+                    except Exception:
+                        pass
+                logger.warning(f"数据源 [{name}] 响应异常: {'网络错误' if resp is None else f'HTTP {resp.status_code}'}{_snip}")
                 self._stat_fail(name)
                 self._feed_record(name, ok=False)
                 return items

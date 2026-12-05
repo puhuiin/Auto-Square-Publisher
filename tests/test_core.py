@@ -24028,6 +24028,106 @@ class TestR922WatcherGuruRetired(unittest.TestCase):
         self.assertEqual(len(names), len(set(names)), "源名重复会让故障/停放状态互相污染")
 
 
+
+class TestR923Waf401Retry(unittest.TestCase):
+    """★★ R923：401 必须与 403/429 一样走**指纹重试**，并留下响应片段。
+
+    ★ 生产实证（12-04，1659 轮）：吴说区块链返回 `HTTP 401` **593 次**，而同一
+      URL 在另外 **692 轮**正常返回条目 ⇒ **不是"feed 移到鉴权后"**（那会永久 401），
+      而是 WAF/限流按 UA+请求头指纹**间歇**拦截（401 是常见伪装，比 403 更难认）。
+      旧实现只把 403/429 纳入重试 ⇒ 这类源每次被拦都白丢一轮抓取。
+
+    ★ 为什么还要记响应片段：只有状态码时，无法区分「永久鉴权要求」（该撤源，
+      参考 R922）与「间歇 WAF」（可重试）。R619 纪律：判据要有证据，别猜。
+    """
+
+    XML = ('<?xml version="1.0" encoding="UTF-8"?>'
+           '<rss version="2.0"><channel><title>T</title>'
+           '<item><title>BTC tops 100k again</title>'
+           '<link>https://x.example/1</link><description>body</description></item>'
+           '</channel></rss>')
+
+    class _Resp:
+        def __init__(self, status, body=b"", headers=None):
+            self.status_code = status
+            self._body = body
+            self.headers = dict(headers or {})
+            self.closed = False
+
+        def iter_content(self, chunk_size=None, n=None):
+            yield self._body
+
+        def close(self):
+            self.closed = True
+
+    def _run(self, responses):
+        """按顺序返回 responses；返回 (items, 实际请求的 headers 列表)。"""
+        import tempfile
+        cache_tmp = tempfile.mktemp(suffix=".json")
+        intel_tmp = tempfile.mktemp(suffix=".json")
+        with open(intel_tmp, "w", encoding="utf-8") as f:
+            f.write("{}")
+        sent = []
+        queue = list(responses)
+
+        def fake_get(url, headers=None, **kw):
+            sent.append(dict(headers or {}))
+            return queue.pop(0) if queue else self._Resp(500)
+
+        orig_intel = m.CAMPAIGN_INTEL_FILE
+        m.CAMPAIGN_INTEL_FILE = intel_tmp
+        try:
+            mgr = m.CacheManager(cache_tmp)
+            fetcher = m.NewsFetcher()
+            with patch.object(m, "http_get", side_effect=fake_get),                  patch.object(m.time, "sleep"):
+                items = fetcher._fetch_single_feed(
+                    {"name": "吴说区块链 (中文深度)",
+                     "url": "https://www.wu-talk.com/feed", "lang": "zh-CN"},
+                    mgr, 5)
+            return items, sent
+        finally:
+            m.CAMPAIGN_INTEL_FILE = orig_intel
+            for p in (cache_tmp, intel_tmp):
+                if os.path.exists(p):
+                    os.remove(p)
+
+    def test_401_triggers_fingerprint_retry_and_recovers(self):
+        items, sent = self._run([
+            self._Resp(401, b"auth required"),
+            self._Resp(200, self.XML.encode("utf-8")),
+        ])
+        self.assertEqual(len(sent), 2, "401 必须触发第二次尝试（旧实现只认 403/429）")
+        self.assertIn("Accept", sent[1], "第二次必须带完整浏览器指纹头")
+        self.assertIn("Referer", sent[1])
+        self.assertEqual(len(items), 1, "重试成功后应正常产出条目")
+
+    def test_403_still_retries(self):
+        items, sent = self._run([
+            self._Resp(403, b"blocked"),
+            self._Resp(200, self.XML.encode("utf-8")),
+        ])
+        self.assertEqual(len(sent), 2)
+        self.assertEqual(len(items), 1)
+
+    def test_200_single_attempt(self):
+        items, sent = self._run([self._Resp(200, self.XML.encode("utf-8"))])
+        self.assertEqual(len(sent), 1, "200 不该多打一次请求")
+        self.assertEqual(len(items), 1)
+
+    def test_persistent_401_logs_body_snippet(self):
+        with self.assertLogs("SquarePosterUltimate", level="WARNING") as cm:
+            items, sent = self._run([
+                self._Resp(401, b"auth required for this feed"),
+                self._Resp(401, b"auth required for this feed"),
+            ])
+        self.assertEqual(items, [])
+        self.assertEqual(len(sent), 2)
+        joined = chr(10).join(cm.output)
+        self.assertIn("响应前 120 字", joined,
+                      "401/403 必须留响应片段，否则分不清永久鉴权与间歇 WAF")
+        self.assertIn("auth required", joined)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
 
