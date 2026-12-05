@@ -1,15 +1,5 @@
 [
   {
-    "id": "6e95d54ed4773105",
-    "title": "Bitget UEX 日报|纳指急跌后收窄;通胀与关税扰动估值;比特币收复 6 万美元(2026 年 11 月 26 日)",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-26T02:44:06.111813+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "7f501bbd756a7411",
     "title": "BTC 的底究竟在哪里?七个角度寻找答案",
     "source": "深潮TechFlow (中文/简体)",
@@ -5179,6 +5169,16 @@
     "sent_at": "2026-12-05T02:24:07.700004+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "9cfc17ab48c7f258",
+    "title": "累计达14亿美元,Hyperliquid永续合约收入全部用于回购HYPE",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-05T02:43:48.201083+00:00",
+    "tokens": [
+      "HYPE"
     ],
     "lang": "zh-CN"
   }
