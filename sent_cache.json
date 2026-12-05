@@ -1,15 +1,5 @@
 [
   {
-    "id": "dfae5c2b53a7f17b",
-    "title": "Fidelity Files for Chainlink ETF. What Does It Mean for LINK?",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-11-26T04:03:54.904925+00:00",
-    "tokens": [
-      "LINK"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "a759971c32e4505b",
     "title": "LayerZero adds Samsung Card, Kakao Pay, ZAN as validators for upcoming Zero blockchain",
     "source": "The Block (机构与政策)",
@@ -5183,5 +5173,18 @@
       "USDC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "be29ad300444f46f",
+    "title": "比特币跌破45K,当前加密项目抗量子进度全盘点",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-05T04:03:46.755435+00:00",
+    "tokens": [
+      "XRP",
+      "BTC",
+      "SOL",
+      "ALGO"
+    ],
+    "lang": "zh-CN"
   }
 ]
