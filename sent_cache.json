@@ -1,15 +1,5 @@
 [
   {
-    "id": "67710898f3150b11",
-    "title": "CoinShares 研究主管:比特币或接近熊市底部",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-26T00:44:10.319101+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "57314773b1987cd2",
     "title": "Hyperliquid (HYPE), Zcash (ZEC) and Near Protocol (NEAR) Price Analysis for November 26: Buying Opportunity or Bearish Dominance?",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5180,6 +5170,16 @@
     "sent_at": "2026-12-05T00:06:34.008888+00:00",
     "tokens": [
       "TRX"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "dfa76b89a364e378",
+    "title": "Trump Media向Coinbase和Blockchain.com借入4.5亿美元等值比特币",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-05T00:44:18.512193+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-CN"
   }
