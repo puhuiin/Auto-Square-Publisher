@@ -1,25 +1,5 @@
 [
   {
-    "id": "cde6319e9fe8d2fc",
-    "title": "富達申請 Chainlink 現貨 ETF!代號 FLNK 登納斯達克",
-    "source": "BlockTempo (动区动趋中文/台湾繁体)",
-    "sent_at": "2026-11-26T01:23:44.402691+00:00",
-    "tokens": [
-      "LINK"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "43793dd184c215a9",
-    "title": "Galaxy 撤回比特币见底判断:13 项指标仅 2 项达标,熊市还要跌多深?",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-26T01:43:56.798833+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "86cf7ffa1c4dff27",
     "title": "某地址再从币安提出4900亿枚PEPE,累计建仓5.15万亿枚并浮亏9.7万美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5179,6 +5159,26 @@
     "sent_at": "2026-12-05T01:03:54.596461+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "270d3343b868e893",
+    "title": "美股潮向(12 月 5 日):英伟达重挫 7.8%,费城半导体指数暴跌 6.4%,非农意外减少 6000 人",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-05T01:23:56.285097+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "c495c8ac1b40e53c",
+    "title": "ParaFi Capital、Nima Capital向Coinbase Prime转入共500万枚MORPHO",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-05T01:28:27.622779+00:00",
+    "tokens": [
+      "MORPHO"
     ],
     "lang": "zh-CN"
   }
