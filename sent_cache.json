@@ -1,15 +1,5 @@
 [
   {
-    "id": "f961785b5e5c3735",
-    "title": "Arkham:Bitget 黑客累计约 4011 枚 BTC 进入 CoinJoin",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-26T05:23:46.561016+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "efc1881ac00debbb",
     "title": "Ripple is worth $90 a share to one fund and $300 to another, SEC filings show",
     "source": "CoinDesk (权威宏观与机构)",
@@ -5185,5 +5175,15 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "f4b99465f7b6bda6",
+    "title": "XRPL targets 2027 for quantum resistance as XRP ETF inflows defy price weakness",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-05T05:23:55.217974+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-TW"
   }
 ]
