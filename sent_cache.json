@@ -1,15 +1,5 @@
 [
   {
-    "id": "fc9f0d504a18ad83",
-    "title": "LayerZero Names 40-Plus Validators for Zero Launch",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-11-27T15:43:53.588797+00:00",
-    "tokens": [
-      "ZRO"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "cfb8e39138e860bc",
     "title": "Franklin Templeton to add Hyperliquid’s HYPE token to crypto ETF in December",
     "source": "Crypto Briefing (深度与研报)",
@@ -5195,6 +5185,16 @@
     "sent_at": "2026-12-06T19:03:52.229741+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "202c2273322d255e",
+    "title": "Saylor:支持开发比特币抗量子选项,现有签名仍安全",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-06T19:23:51.437327+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
