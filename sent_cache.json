@@ -1,15 +1,5 @@
 [
   {
-    "id": "dd24f1962ec973a5",
-    "title": "Zcash stays below $750 as weak spot demand threatens recovery",
-    "source": "CoinJournal (山寨异动)",
-    "sent_at": "2026-11-27T08:04:22.701821+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "22df2f82936e9962",
     "title": "Zcash Developers Race to Secure Crypto. Can Quantum Computing Break Bitcoin?",
     "source": "NewsBTC (比特币与山寨)",
@@ -5202,5 +5192,15 @@
       "ZEC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "1495650b7820806c",
+    "title": "Ripple Price Analysis: Can XRP Sustain Its Recovery or Is $0.50 Next?",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-06T14:03:50.658061+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "en"
   }
 ]
