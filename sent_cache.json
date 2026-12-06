@@ -1,16 +1,5 @@
 [
   {
-    "id": "1f6859843c8fc370",
-    "title": "Whale Dumps $13.25M HYPE, Buys $7M ETH, Leaves Hyperliquid",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-11-27T12:04:36.874752+00:00",
-    "tokens": [
-      "HYPE",
-      "ETH"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "d3b36f08b593a04b",
     "title": "Hyperliquid现货代码DIAM以500枚HYPE拍得,标的为抗量子公链Diamante",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5198,6 +5187,16 @@
     "sent_at": "2026-12-06T15:43:45.519015+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "fda593376ce0bc0e",
+    "title": "前以太坊基金会成员Binji澄清普通钱包内ETH和代币资产不受BN254风险影响",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-06T16:03:55.327305+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "en"
   }
