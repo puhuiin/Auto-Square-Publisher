@@ -1,16 +1,5 @@
 [
   {
-    "id": "22df2f82936e9962",
-    "title": "Zcash Developers Race to Secure Crypto. Can Quantum Computing Break Bitcoin?",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-11-27T08:46:38.831497+00:00",
-    "tokens": [
-      "ZEC",
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "c84fc97b265e7789",
     "title": "Solana:大型保险经纪商首次在其网络结算稳定币保费",
     "source": "深潮TechFlow (中文/简体)",
@@ -5200,6 +5189,17 @@
     "sent_at": "2026-12-06T14:03:50.658061+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "0ca5251b9755cd9d",
+    "title": "Aave USDC Borrow Rate Rises After 350 Million Exit",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-06T14:23:56.074531+00:00",
+    "tokens": [
+      "USDC",
+      "AAVE"
     ],
     "lang": "en"
   }
