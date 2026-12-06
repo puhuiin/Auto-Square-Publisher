@@ -24219,6 +24219,266 @@ class TestR925NoLinksInBody(unittest.TestCase):
         self.assertIn("含链接", reason)
 
 
+
+class TestR926RateLimitNoRetry(unittest.TestCase):
+    """★★ R926：429 是"你请求太多"——重试只会把限流窗口续期。
+
+    ★ 生产实证（12-06，最近 30 轮）：CoinDesk **429 共 21 次、指纹重试成功 0 次**。
+      此前一次 429 实际打 **3 个请求**：`http_request` 底层重试 1 次（R926 之前
+      就一直如此）+ 指纹重试 1 次（R923 把 429 留在了重试条件里）。
+      CoinDesk 原是 kept 最高的源之一（日均 ~300 条），12-04 起被 429 后
+      一直没恢复——每轮都在帮对方续限流窗口。
+    ★ 区分：**401/403 多半是指纹问题 ⇒ 换指纹重试有意义**（R923 的结论仍成立）；
+      **429 认的是频率 ⇒ 唯一正确的反应是等**。
+    """
+
+    class _R:
+        def __init__(self, status, body=b"<rss></rss>"):
+            self.status_code = status
+            self._b = body
+            self.headers = {}
+
+        def iter_content(self, chunk_size=None, n=None):
+            yield self._b
+
+        def close(self):
+            pass
+
+    def _n_requests(self, status, retry_on_429=True):
+        """直接测 `http_request`：给定始终返回 status 时实际发出几个请求。"""
+        calls = []
+        with patch.object(m._HTTP_SESSION, "request",
+                          side_effect=lambda *a, **k: (calls.append(1), self._R(status))[1]),              patch.object(m.time, "sleep"):
+            m.http_request("GET", "https://x.example/f", retries=1,
+                           retry_on_429=retry_on_429)
+        return len(calls)
+
+    def test_default_behavior_unchanged(self):
+        """★ 默认（True）必须保持旧行为——币安行情/配图等调用方依赖它吸收瞬时 429。"""
+        self.assertEqual(self._n_requests(429, True), 2)
+        self.assertEqual(self._n_requests(502, False), 2, "5xx 仍应重试")
+
+    def test_429_not_retried_when_disabled(self):
+        self.assertEqual(self._n_requests(429, False), 1, "关掉后 429 只打一次")
+
+    def _feed_requests(self, seq):
+        import contextlib
+        import io as _io
+        import tempfile
+        cache_tmp = tempfile.mktemp(suffix=".json")
+        intel_tmp = tempfile.mktemp(suffix=".json")
+        with open(intel_tmp, "w", encoding="utf-8") as f:
+            f.write("{}")
+        sent, queue = [], list(seq)
+        orig = m.CAMPAIGN_INTEL_FILE
+        m.CAMPAIGN_INTEL_FILE = intel_tmp
+        try:
+            fetcher = m.NewsFetcher()
+            with patch.object(m._HTTP_SESSION, "request",
+                              side_effect=lambda *a, **k: (sent.append(1), queue.pop(0) if queue
+                                                           else self._R(500))[1]),                  patch.object(m.time, "sleep"),                  patch("sys.stderr", new_callable=_io.StringIO),                  contextlib.redirect_stdout(_io.StringIO()):
+                fetcher._fetch_single_feed({"name": "T", "url": "https://x.example/f",
+                                            "lang": "en"}, m.CacheManager(cache_tmp), 5)
+            return len(sent)
+        finally:
+            m.CAMPAIGN_INTEL_FILE = orig
+            for p in (cache_tmp, intel_tmp):
+                if os.path.exists(p):
+                    os.remove(p)
+
+    def test_feed_429_costs_exactly_one_request(self):
+        """★★ 核心：RSS 抓取遇 429 只打 **1 个**请求（此前是 3 个）。"""
+        self.assertEqual(self._feed_requests([self._R(429)]), 1)
+
+    def test_feed_401_still_gets_fingerprint_retry(self):
+        """R923 的结论不受影响：401 仍换指纹重试，且能救回来。"""
+        xml = (b'<?xml version="1.0"?><rss version="2.0"><channel><title>T</title>'
+               b'<item><title>BTC up</title><link>https://x.example/1</link>'
+               b'<description>b</description></item></channel></rss>')
+        n = self._feed_requests([self._R(401), self._R(200, xml)])
+        self.assertEqual(n, 2)
+
+    def test_rate_limit_parks_longer_than_normal_failure(self):
+        """★ 限流停放 12h、普通故障仍 6h——只改"停多久"，不改"几次才停"。"""
+        import datetime as dt
+        import tempfile
+        intel_tmp = tempfile.mktemp(suffix=".json")
+        with open(intel_tmp, "w", encoding="utf-8") as f:
+            f.write("{}")
+        orig = m.CAMPAIGN_INTEL_FILE
+        m.CAMPAIGN_INTEL_FILE = intel_tmp
+        try:
+            f = m.NewsFetcher()
+            for _ in range(m.NewsFetcher.FEED_PARK_THRESHOLD):
+                f._feed_record("RL", ok=False, park_hours=m.NewsFetcher.RATE_LIMIT_PARK_HOURS)
+                f._feed_record("NF", ok=False)
+            st = f._feed_health()
+            now = dt.datetime.now(dt.timezone.utc)
+
+            def hrs(k):
+                u = st[k].get("parked_until")
+                return (dt.datetime.fromisoformat(u) - now).total_seconds() / 3600
+            self.assertAlmostEqual(hrs("RL"), 12, delta=0.2)
+            self.assertAlmostEqual(hrs("NF"), 6, delta=0.2)
+            self.assertEqual(m.NewsFetcher.FEED_PARK_THRESHOLD, 3, "停放阈值不得被改动")
+        finally:
+            m.CAMPAIGN_INTEL_FILE = orig
+            if os.path.exists(intel_tmp):
+                os.remove(intel_tmp)
+
+    def test_feed_429_actually_parks_for_12h(self):
+        """★★ 走**完整抓取路径**：连续 3 轮 429 之后，该源被停放 ≈12h。
+
+        ⚠️ 上一条时长测试直接调 `_feed_record`，绕过了抓取路径 ⇒ 把抓取处的
+        `park_hours=...` 改成永远传 None 时测试仍全绿（变异实测漏过）。
+        "抓取处把 429 识别出来并传 12h" 是本轮修复的另一半，必须单独守住。
+        """
+        import contextlib
+        import datetime as dt
+        import io as _io
+        import tempfile
+        cache_tmp = tempfile.mktemp(suffix=".json")
+        intel_tmp = tempfile.mktemp(suffix=".json")
+        with open(intel_tmp, "w", encoding="utf-8") as f:
+            f.write("{}")
+        orig = m.CAMPAIGN_INTEL_FILE
+        m.CAMPAIGN_INTEL_FILE = intel_tmp
+        try:
+            fetcher = m.NewsFetcher()
+            mgr = m.CacheManager(cache_tmp)
+            with patch.object(m._HTTP_SESSION, "request",
+                              side_effect=lambda *a, **k: self._R(429)),                  patch.object(m.time, "sleep"),                  patch("sys.stderr", new_callable=_io.StringIO):
+                for _ in range(m.NewsFetcher.FEED_PARK_THRESHOLD):
+                    fetcher._fetch_single_feed(
+                        {"name": "RL2", "url": "https://x.example/f", "lang": "en"}, mgr, 5)
+            st = fetcher._feed_health()
+            now = dt.datetime.now(dt.timezone.utc)
+            until = st.get("RL2", {}).get("parked_until")
+            self.assertIsNotNone(until, "连续 3 次 429 后必须被停放")
+            hrs = (dt.datetime.fromisoformat(until) - now).total_seconds() / 3600
+            self.assertAlmostEqual(hrs, 12, delta=0.2,
+                                   msg="限流停放应为 12h，实得 %.1fh" % hrs)
+        finally:
+            m.CAMPAIGN_INTEL_FILE = orig
+            for p in (cache_tmp, intel_tmp):
+                if os.path.exists(p):
+                    os.remove(p)
+
+    def test_feed_502_parks_for_default_6h(self):
+        """对照：普通故障（502）走完整路径仍停 6h ⇒ 12h 确实是 429 专属。"""
+        import datetime as dt
+        import io as _io
+        import tempfile
+        cache_tmp = tempfile.mktemp(suffix=".json")
+        intel_tmp = tempfile.mktemp(suffix=".json")
+        with open(intel_tmp, "w", encoding="utf-8") as f:
+            f.write("{}")
+        orig = m.CAMPAIGN_INTEL_FILE
+        m.CAMPAIGN_INTEL_FILE = intel_tmp
+        try:
+            fetcher = m.NewsFetcher()
+            mgr = m.CacheManager(cache_tmp)
+            with patch.object(m._HTTP_SESSION, "request",
+                              side_effect=lambda *a, **k: self._R(502)),                  patch.object(m.time, "sleep"),                  patch("sys.stderr", new_callable=_io.StringIO):
+                for _ in range(m.NewsFetcher.FEED_PARK_THRESHOLD):
+                    fetcher._fetch_single_feed(
+                        {"name": "NF2", "url": "https://x.example/f", "lang": "en"}, mgr, 5)
+            until = fetcher._feed_health().get("NF2", {}).get("parked_until")
+            hrs = (dt.datetime.fromisoformat(until)
+                   - dt.datetime.now(dt.timezone.utc)).total_seconds() / 3600
+            self.assertAlmostEqual(hrs, 6, delta=0.2)
+        finally:
+            m.CAMPAIGN_INTEL_FILE = orig
+            for p in (cache_tmp, intel_tmp):
+                if os.path.exists(p):
+                    os.remove(p)
+
+    def test_all_failed_responses_are_closed(self):
+        """★★ 所有失败响应（401/403/429/5xx）都必须被关闭。
+
+        ⚠️ 本轮自己踩到：把"429 记 Retry-After"插到 `try: resp.close()` 前面时，
+        不小心让关闭变成了 429 分支专属 ⇒ 401/403 的响应不再关闭。
+        stream=True 的响应不关会占着连接池（pool_maxsize=16），几次就耗尽。
+        这条测试让"关闭变成某个分支专属"立刻变红。
+        """
+        for status in (401, 403, 429, 500, 502):
+            closed = []
+
+            class _R:
+                status_code = status
+                headers = {}
+
+                def iter_content(self_, chunk_size=None, n=None):
+                    yield b"x"
+
+                def close(self_):
+                    closed.append(1)
+
+            import contextlib
+            import io as _io
+            import tempfile
+            cache_tmp = tempfile.mktemp(suffix=".json")
+            intel_tmp = tempfile.mktemp(suffix=".json")
+            with open(intel_tmp, "w", encoding="utf-8") as f:
+                f.write("{}")
+            orig = m.CAMPAIGN_INTEL_FILE
+            m.CAMPAIGN_INTEL_FILE = intel_tmp
+            try:
+                with patch.object(m._HTTP_SESSION, "request", side_effect=lambda *a, **k: _R()),                      patch.object(m.time, "sleep"),                      patch("sys.stderr", new_callable=_io.StringIO):
+                    m.NewsFetcher()._fetch_single_feed(
+                        {"name": "C%d" % status, "url": "https://x.example/f", "lang": "en"},
+                        m.CacheManager(cache_tmp), 5)
+            finally:
+                m.CAMPAIGN_INTEL_FILE = orig
+                for p in (cache_tmp, intel_tmp):
+                    if os.path.exists(p):
+                        os.remove(p)
+            # 401/403 会触发指纹重试 ⇒ 两个响应对象，两个都要关
+            self.assertGreaterEqual(len(closed), 1, "HTTP %d 的响应未被关闭" % status)
+
+    def test_429_logs_retry_after_header(self):
+        """★ 429 要把 Retry-After 头写进日志（没有也要写"无"）——
+        这样下次就能用对方要求的真实冷却时间校准 RATE_LIMIT_PARK_HOURS。"""
+        import contextlib
+        import io as _io
+        import tempfile
+        cache_tmp = tempfile.mktemp(suffix=".json")
+        intel_tmp = tempfile.mktemp(suffix=".json")
+        with open(intel_tmp, "w", encoding="utf-8") as f:
+            f.write("{}")
+        orig = m.CAMPAIGN_INTEL_FILE
+        m.CAMPAIGN_INTEL_FILE = intel_tmp
+        try:
+            class _R:
+                status_code = 429
+                headers = {"Retry-After": "3600"}
+
+                def iter_content(self_, chunk_size=None, n=None):
+                    yield b""
+
+                def close(self_):
+                    pass
+
+            with self.assertLogs("SquarePosterUltimate", level="WARNING") as cm,                  patch.object(m._HTTP_SESSION, "request", side_effect=lambda *a, **k: _R()),                  patch.object(m.time, "sleep"),                  patch("sys.stderr", new_callable=_io.StringIO):
+                m.NewsFetcher()._fetch_single_feed(
+                    {"name": "RA", "url": "https://x.example/f", "lang": "en"},
+                    m.CacheManager(cache_tmp), 5)
+            joined = chr(10).join(cm.output)
+            self.assertIn("Retry-After: 3600", joined)
+        finally:
+            m.CAMPAIGN_INTEL_FILE = orig
+            for p in (cache_tmp, intel_tmp):
+                if os.path.exists(p):
+                    os.remove(p)
+
+    def test_normal_failure_default_park_hours_unchanged(self):
+        """不传 park_hours ⇒ 仍是 FEED_PARK_HOURS（对非限流故障零变化）。"""
+        import inspect
+        src = inspect.getsource(m.NewsFetcher._feed_record)
+        self.assertIn("park_hours: Optional[float] = None", src)
+        self.assertIn("_park_h = self.FEED_PARK_HOURS", src)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
 

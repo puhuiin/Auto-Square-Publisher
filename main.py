@@ -1373,12 +1373,22 @@ def _retry_wait(resp, attempt: int, backoff: float) -> float:
 
 
 def http_request(method: str, url: str, *, timeout: int = 8, headers: Dict[str, str] = None,
-                 retries: int = 2, backoff: float = 0.6, **kwargs) -> Optional[requests.Response]:
-    """带轻量重试与退避的 HTTP 请求，自动吸收 429/5xx 与网络抖动，最终失败返回 None"""
+                 retries: int = 2, backoff: float = 0.6,
+                 retry_on_429: bool = True, **kwargs) -> Optional[requests.Response]:
+    """带轻量重试与退避的 HTTP 请求，自动吸收 429/5xx 与网络抖动，最终失败返回 None
+
+    retry_on_429（R926）：默认 True 保持既有行为。设 False 时 429 **不重试**、
+    直接返回——给 RSS 抓取用：第三方 RSS 的 429 是"你请求太多"，重试只会
+    把限流窗口续期（它认频率，不认瞬时抖动）。币安自家行情端点的 429 多为
+    瞬时限流、且带 Retry-After，仍走默认的重试路径。
+    """
     last_exc: Optional[Exception] = None
     for attempt in range(retries + 1):
         try:
             resp = _HTTP_SESSION.request(method, url, headers=headers, timeout=timeout, **kwargs)
+            _is429 = resp.status_code == 429
+            if _is429 and not retry_on_429:
+                return resp
             if resp.status_code in (429, 500, 502, 503, 504) and attempt < retries:
                 # 退避时长须在关闭前算（Retry-After 取自已解析的响应头）
                 wait = _retry_wait(resp, attempt, backoff)
@@ -2938,6 +2948,12 @@ class NewsFetcher:
     _FEED_HEALTH_KEY = "_feed_health"
     FEED_PARK_THRESHOLD = 3   # 连续失败 N 次进入停放
     FEED_PARK_HOURS = 6       # 停放时长（小时）
+    # ★ R926：限流（HTTP 429）专用停放时长。限流与"源挂了"的恢复节奏相反——
+    #   源挂了要尽早探活，限流则是"你越不打它越早解"。生产实证（12-06）：
+    #   CoinDesk 被 429 后按默认 6h 停放、到期又立刻撞一次 429（30 轮里 21 次），
+    #   相当于每 6 小时帮对方续一次限流窗口。12h 能少撞一轮。
+    #   ⚠️ 只改"停多久"，不改"几次才停"（仍是连续 3 次）。
+    RATE_LIMIT_PARK_HOURS = 12
 
     def __init__(self):
         # 运行统计器：供最终报告输出吞吐详情与可用性诊断
@@ -3098,7 +3114,10 @@ class NewsFetcher:
             logger.warning("源健康 reset_at/last_fail 解析失败，按未复位处理（保守）")
             return False
 
-    def _feed_record(self, name: str, ok: bool):
+    def _feed_record(self, name: str, ok: bool, park_hours: Optional[float] = None):
+        """park_hours（R926）：本次若触发停放，用这个时长而不是默认的
+        FEED_PARK_HOURS。**只影响"停多久"，不影响"几次才停"**——后者仍由
+        FEED_PARK_THRESHOLD 管。给 429 用：限流需要更长的冷却窗口才解得开。"""
         if ok:
             # R10：无记录时不写盘——成功源占绝大多数，而 `_clear` 对不存在的键
             # 是空操作，旧实现仍会做一次"整文件读 + 整文件写"。实测每轮固定 9 次
@@ -3165,8 +3184,16 @@ class NewsFetcher:
                 fails = 0
             info["fails"] = fails + 1
             if info["fails"] >= self.FEED_PARK_THRESHOLD:
-                info["parked_until"] = (_now + timedelta(hours=self.FEED_PARK_HOURS)).isoformat()
-                park_msg_holder.append(f"🔕 数据源 [{name}] 连续失败 {info['fails']} 次，自动停放 {self.FEED_PARK_HOURS} 小时。")
+                # ★ R926：停放时长可由调用方指定（限流用更长的窗口）；
+                #   默认仍是 FEED_PARK_HOURS，行为对非限流故障零变化。
+                _park_h = self.FEED_PARK_HOURS
+                if park_hours is not None:
+                    try:
+                        _park_h = max(float(park_hours), 0.0)
+                    except (TypeError, ValueError):
+                        _park_h = self.FEED_PARK_HOURS
+                info["parked_until"] = (_now + timedelta(hours=_park_h)).isoformat()
+                park_msg_holder.append(f"🔕 数据源 [{name}] 连续失败 {info['fails']} 次，自动停放 {_park_h:g} 小时。")
             info["last_fail"] = _now.isoformat()
             state[name] = info
             return state
@@ -3679,7 +3706,11 @@ class NewsFetcher:
         }
         items = []
         try:
-            resp = http_get(url, headers=headers, timeout=8, retries=1, stream=True)
+            # ★ R926：RSS 抓取对 429 **不做底层重试**（第三方 RSS 的 429 是限流，
+            #   重试只会续期）。配合下方"429 不走指纹重试" ⇒ 一次 429 只打 1 个请求
+            #   （此前是 3 个：底层重试 1 次 + 指纹重试 1 次）。
+            resp = http_get(url, headers=headers, timeout=8, retries=1, stream=True,
+                            retry_on_429=False)
             # ★★ R923：**401 也要走指纹重试**。生产实证（12-04）：吴说区块链在
             #   1659 轮里 **593 次**返回 `HTTP 401`，但同一 URL 在另外 **692 轮**
             #   正常返回条目 ⇒ **不是"feed 移到鉴权后"**（那会永久 401），
@@ -3687,7 +3718,14 @@ class NewsFetcher:
             #   原实现只把 403/429 纳入重试 ⇒ 这类源每轮白丢一次抓取。
             #   ⚠️ 判据仍是"**间歇**"：若某源改成**每轮都 401**，重试也救不了，
             #   那时应撤源（参考 R922 对 Watcher.Guru 的处理），不是继续加重试。
-            if resp is not None and resp.status_code in (401, 403, 429):
+            # ★★ R926：**429 从指纹重试里拿掉**。429 的语义是"你请求太多了"，
+            #   换指纹没用（它认的是频率不是 UA）——生产实证（12-06，最近 30 轮）：
+            #   CoinDesk **429 共 21 次、指纹重试成功 0 次** ⇒ 每次都白多打一次，
+            #   而那一下正好落在对方的限流窗口里，**等于亲手把限流续期**
+            #   （CoinDesk 原是 kept 最高的源之一，日均 300 条；12-04 起被 429 后
+            #   一直没恢复）。⇒ 401/403 才重试（那是指纹问题），429 直接认，
+            #   把"等"交给停放机制（见下方 R926 的限流专用停放）。
+            if resp is not None and resp.status_code in (401, 403):
                 time.sleep(0.5)
                 fp_headers = {
                     **headers,
@@ -3701,7 +3739,8 @@ class NewsFetcher:
                     resp.close()
                 except Exception:
                     pass
-                resp = http_get(url, headers=fp_headers, timeout=8, retries=1, stream=True)
+                resp = http_get(url, headers=fp_headers, timeout=8, retries=1, stream=True,
+                                retry_on_429=False)
                 if resp is not None and resp.status_code == 200:
                     logger.info(f"数据源 [{name}] 指纹升级重试成功。")
             if resp is None or resp.status_code != 200:
@@ -3717,13 +3756,28 @@ class NewsFetcher:
                                  .replace(chr(10), " ").replace(chr(13), " "))
                     except Exception:
                         _snip = ""
-                    try:
-                        resp.close()
-                    except Exception:
-                        pass
+                # ★ R926：429 留下 **Retry-After 头**。R923 的片段一举回答了吴说
+                #   "该重试还是该撤源"；这里同理——目前 12h 停放是我们拍的，
+                #   对方到底要求等多久没人知道。把头写进日志，下次就能用
+                #   真实数字校准 RATE_LIMIT_PARK_HOURS（而不是继续猜）。
+                #   ⚠️ 必须在关闭响应**之前**读头；读头不需要读 body。
+                if resp is not None and resp.status_code == 429:
+                    _ra = str((resp.headers or {}).get("Retry-After", "") or "").strip()
+                    _snip = (" ｜ Retry-After: " + _ra[:40]) if _ra else " ｜ Retry-After: (无)"
+                # 所有失败响应都要关闭（401/403 读过片段、429 读过头）——
+                # stream=True 的响应不关会占着连接池，几次就耗尽 pool_maxsize。
+                try:
+                    resp.close()
+                except Exception:
+                    pass
                 logger.warning(f"数据源 [{name}] 响应异常: {'网络错误' if resp is None else f'HTTP {resp.status_code}'}{_snip}")
                 self._stat_fail(name)
-                self._feed_record(name, ok=False)
+                # ★ R926：429 = 限流 ⇒ 停放窗口拉长（见 RATE_LIMIT_PARK_HOURS）。
+                #   默认 6h 的停放对限流其实已足够，但限流的恢复节奏是"你越不打它
+                #   越早解"，把窗口拉到 12h 能多隔一轮"到期即撞"的概率。
+                _is_rl = resp is not None and resp.status_code == 429
+                self._feed_record(name, ok=False,
+                                  park_hours=self.RATE_LIMIT_PARK_HOURS if _is_rl else None)
                 return items
 
             # 有界读取：与 HN 热点钩子同为把外部响应体整块喂给解析器的入口，
