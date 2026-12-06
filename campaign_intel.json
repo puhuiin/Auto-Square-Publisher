@@ -16,15 +16,15 @@
   "strategy_guidance": "最紧迫的是 Binance Wallet Gacha 限时零 Gas 费活动，发帖机器人应优先追贴，用“限时体验/活动冲刺”角度快速跟进并引导读者在评论区互动参与 Write2Earn。日常快讯可绑定 Spot Trading Tournament Season 14、December Referral/Affiliate 奖励池、TradFi 永续合约上线及 MON 上线等未截止话题，采用活动复盘或抄作业角度提升曝光；注意 Write2Earn 仅是评论与互动奖励，不应暗示参与活动会带来交易收益。",
   "last_updated": "2026-12-06T13:44:04.061784Z",
   "_feed_health": {
-    "CoinJournal (山寨异动)": {
-      "fails": 3,
-      "parked_until": "2026-12-07T04:24:13.276430+00:00",
-      "last_fail": "2026-12-06T22:24:13.276430+00:00"
-    },
     "CoinDesk (权威宏观与机构)": {
-      "fails": 3,
       "parked_until": "2026-12-05T06:03:33.490689+00:00",
-      "last_fail": "2026-12-06T22:43:34.722383+00:00"
+      "fails": 3,
+      "last_fail": "2026-12-06T23:03:32.860986+00:00"
+    },
+    "CoinJournal (山寨异动)": {
+      "parked_until": "2026-12-07T04:24:13.276430+00:00",
+      "fails": 3,
+      "last_fail": "2026-12-06T22:24:13.276430+00:00"
     }
   },
   "_fallback_image": {
