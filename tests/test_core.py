@@ -24163,6 +24163,62 @@ class TestR924WuShuoPaywalled(unittest.TestCase):
                                 "源池仅 %d 个" % len(m.RSS_FEEDS))
 
 
+
+class TestR925NoLinksInBody(unittest.TestCase):
+    """★★ R925：正文一律不得带链接（对照同类项目 binance-square-autoposter 补齐）。
+
+    ★ 为什么需要：我们的输入是 25 个外部 RSS 的标题+摘要，原文常带"阅读全文/
+      详情见 xxx"的导流地址。模型一旦抄进正文，就是**带着外链发出去且撤不回**。
+    ★ 现状（12-06 线上件，1211 篇有全文的已发布帖）：正文含 URL **0 篇**
+      ⇒ 不是正在流血的伤口，而是一道**从未被检验过的缺口**——没出事靠的是
+      模型没抄，不是有东西拦着。
+    ★ 判据只认 `http(s)://` 与 `www.` 两种**明确地址形态**。
+      ⚠️ 首版还拦"裸域名"，用线上 1211 篇回归时**误拒 3 篇正常新闻**
+      （"four.meme 的生态奖励活动"、"Blockchain.com 就有权处置抵押"）——
+      那些是公司/产品名。误伤正常稿的代价 > 漏拦的代价（后者线上 0 次）。
+    """
+
+    def test_scheme_and_www_are_rejected(self):
+        for text in ("详情见 https://evil.example/pump",
+                     "更多在 www.coindesk.com/markets",
+                     "HTTP://EXAMPLE.COM/X"):
+            self.assertIsNotNone(m.MultiLLMEngine._body_has_link(text), text)
+            ok, reason = m.MultiLLMEngine._passes_identity_gate(text)
+            self.assertFalse(ok, text)
+            self.assertIn("含链接", reason)
+
+    def test_company_and_product_names_are_not_links(self):
+        """★ 线上真实误伤样本：这些必须放行。"""
+        for text in ("社区把 four.meme 的生态奖励活动对号入座成了参赛标的。",
+                     "Blockchain.com 就有权处置那 2 亿的抵押。"):
+            self.assertIsNone(m.MultiLLMEngine._body_has_link(text), text)
+            self.assertTrue(m.MultiLLMEngine._passes_identity_gate(text)[0], text)
+
+    def test_numbers_and_tags_are_not_links(self):
+        for text in ("升级到 version 1.2.3 后手续费降了",
+                     "日内涨 12.5%，成交放大 3.4 倍",
+                     "现价 60123.45 美元",
+                     "#Write2Earn #BinanceSquare #BTC #TradingTournament",
+                     "(@somebody) 这句话值得想想"):
+            self.assertIsNone(m.MultiLLMEngine._body_has_link(text), text)
+
+    def test_covers_all_three_outlets(self):
+        """★ 链接门必须挂在 `_passes_identity_gate`（三条出海口的唯一真源）上——
+        另开一条门会让长文正文/标题两个出口漏掉（R355~R359 的"对称暴露面"）。"""
+        import inspect
+        src = inspect.getsource(m.MultiLLMEngine._passes_identity_gate)
+        self.assertIn("_body_has_link", src)
+        self.assertIn("含链接", src)
+
+    def test_quality_gate_rejects_link_in_short_post(self):
+        """短讯走 `_passes_quality_gate` ⇒ 也要被拒（它委托身份门）。"""
+        body = ("BTC 突破 6 万，成交量放大，但这位置别追，等回踩再说。"
+                "详情见 https://evil.example/x")
+        ok, reason = m.MultiLLMEngine._passes_quality_gate(body, out_lang="zh-CN")
+        self.assertFalse(ok)
+        self.assertIn("含链接", reason)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
 

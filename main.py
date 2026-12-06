@@ -6290,7 +6290,52 @@ class MultiLLMEngine:
         for pat in cls._REFUSAL_PATTERNS:
             if pat in content:
                 return False, f"{label}疑似拒答/身份暴露（命中: {pat}）"
+        # ★★ R925：链接门挂在这里（而不是另开一条门）——本函数是短讯正文、
+        #   长文正文、长文标题**三条出海口共用的唯一真源**（R359 的设计），
+        #   挂在这里等于三处同时受保护；另开一条门则长文两个出口又会漏掉
+        #   （正是 R355~R359 反复修的"对称暴露面"问题）。
+        _link = cls._body_has_link(content)
+        if _link:
+            return False, f"{label}含链接（{_link[:60]}）——正文一律不发外链"
         return True, ""
+
+    # ★★ R925：正文**一律不得带链接**（对照同类项目的做法补齐，见下方 docstring）。
+    #   ⚠️ 只认两种**明确的地址形态**：带协议头 `http(s)://`、`www.` 开头。
+    #   **刻意不拦裸域名**（如 `four.meme`、`Blockchain.com`）——上线前用 1211 篇
+    #   线上已发布帖回归，裸域名规则误伤了 3 篇正常新闻（"four.meme 的生态奖励"、
+    #   "Blockchain.com 就有权处置抵押"）：它们是**公司/产品名**，不是链接。
+    #   宁可漏掉极少数没写协议头的地址，也不能把讲公司的稿子整篇拒掉
+    #   （误伤正常稿的代价 > 漏拦的代价：后者线上 1211 篇里出现 0 次）。
+    _URL_IN_BODY_RE = re.compile(
+        r"https?://\S+"                                 # 带协议头
+        r"|www\.[A-Za-z0-9-]+(?:\.[A-Za-z]{2,})\S*",     # www. 开头
+        re.IGNORECASE)
+
+    @classmethod
+    def _body_has_link(cls, content: str) -> Optional[str]:
+        """R925：返回正文里的第一个链接片段；没有则返回 None。
+
+        ★ 为什么要这道门（对照 `DewiAgustiningrum/binance-square-autoposter`
+          1.1.0 的 "No links in posts: any URL or web address is rejected,
+          always"）：我们的输入是**25 个外部 RSS 源的标题+摘要**，原文里常带
+          "阅读全文"、"详情见 xxx.com" 之类的推广/导流地址。模型一旦把它抄进
+          正文，就是**带着外链发出去且撤不回**——既可能把读者导向钓鱼/诈骗页，
+          也可能触发币安对导流内容的审核。
+        ★ 现状（12-06 线上件，1211 篇有全文的已发布帖）：**正文含 URL 0 篇**
+          ⇒ 这不是"正在流血的伤口"，而是**一道从未被检验过的缺口**：
+          目前没出事靠的是模型没抄，不是有东西拦着。成本近乎为零，值得补上。
+        ★ 判据边界：
+          · 只扫**正文**，不扫活动标签行（`#Write2Earn` 等不含链接）；
+          · **不拦裸域名**：`four.meme` / `Blockchain.com` 这类是公司、产品名，
+            线上回归实测会把正常新闻整篇误拒（3/1211）——所以只认
+            `http(s)://` 与 `www.` 两种明确地址形态；
+          · 命中后**拒稿并换通道重写**（与身份门同一处置），而不是删掉链接后
+            发剩下半句——删链接会留下"详情见 " 这类断句。
+        """
+        if not content:
+            return None
+        m_ = cls._URL_IN_BODY_RE.search(content)
+        return m_.group(0) if m_ else None
 
     @classmethod
     def _english_language_mismatch(cls, content: str) -> Optional[str]:
