@@ -1,16 +1,5 @@
 [
   {
-    "id": "3fdfad50b8556fca",
-    "title": "Chainflip披露攻击者利用libzmq漏洞窃取金库密钥分片",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-27T14:04:01.968899+00:00",
-    "tokens": [
-      "BTC",
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "c3fe7f4691f62252",
     "title": "安全审查完成前不会重启协议,Chainflip查明金库攻击入口",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5197,6 +5186,16 @@
     "sent_at": "2026-12-06T17:22:08.226056+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "7b2dc23f2505c962",
+    "title": "Fidelity Files for US Spot Hyperliquid and NEAR Funds",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-06T17:43:54.164797+00:00",
+    "tokens": [
+      "HYPE"
     ],
     "lang": "en"
   }
