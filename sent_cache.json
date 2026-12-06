@@ -1,15 +1,5 @@
 [
   {
-    "id": "a814114a9101d675",
-    "title": "Solana launches AI-assisted Playground for building programs in the browser",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-11-27T04:44:09.272252+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "79648ebba75bdcc8",
     "title": "星球午讯",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5205,5 +5195,15 @@
       "BTC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "fa5c19d41b4e001a",
+    "title": "Ethereum Price Analysis: Can ETH Defend $1.4K or Is Another Crash Imminent?",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-06T08:44:03.046581+00:00",
+    "tokens": [
+      "ETH"
+    ],
+    "lang": "zh-CN"
   }
 ]
