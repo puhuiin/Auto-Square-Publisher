@@ -1,15 +1,5 @@
 [
   {
-    "id": "930481e35c776a08",
-    "title": "Michael Saylor’s Net Worth Plunges $6 Billion: The Cost of His Bitcoin Bet",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-11-27T01:45:10.252985+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "fc1f9904b8242d73",
     "title": "加密市场板块涨跌互现,RWA上涨3.96%、PayFi下跌1.20%",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5205,6 +5195,16 @@
     "sent_at": "2026-12-06T04:21:40.199124+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "75c1d85aaac30f53",
+    "title": "Algorand Price Jumps Nearly 50% in Three Days. Is ALGO Quantum Safe?",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-06T04:44:26.284497+00:00",
+    "tokens": [
+      "ALGO"
     ],
     "lang": "zh-TW"
   }
