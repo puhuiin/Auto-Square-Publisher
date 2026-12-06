@@ -1,25 +1,5 @@
 [
   {
-    "id": "fddc08bf0e07750c",
-    "title": "Cypherpunk posts first profitable quarter from Zcash mining",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-11-26T21:43:53.387826+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "en"
-  },
-  {
-    "id": "af01253c6b6378ce",
-    "title": "TRON leads stablecoin market cap growth with $195.5 million daily gain",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-11-26T22:03:59.397491+00:00",
-    "tokens": [
-      "TRX"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "d767391e9f25f45f",
     "title": "LayerZero locks early ZRO deposits behind validators users cannot choose",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5206,5 +5186,27 @@
       "CKB"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "e45a96e4b9c67ab9",
+    "title": "Garrett Jin关联地址向币安充值65万枚UNI,疑似割肉235万美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-06T01:25:40.949519+00:00",
+    "tokens": [
+      "UNI",
+      "ONDO",
+      "LTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "7998aba6a79cf64b",
+    "title": "Firelight drew nearly $45 million in requests to renew DeFi protection as XRP fell",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-06T01:28:36.931153+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-TW"
   }
 ]
