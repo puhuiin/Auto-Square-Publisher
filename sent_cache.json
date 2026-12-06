@@ -1,15 +1,5 @@
 [
   {
-    "id": "2d80aaee24ae67c5",
-    "title": "Ripple Valuation Gap Hits 70% Across Two Funds, SEC Filing Shows",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-11-27T06:04:15.691671+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "1053a4618e51d89d",
     "title": "HYPE钻石手大多头0x08持有的HYPE多单浮盈扩大至约3,742万美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5201,6 +5191,16 @@
     "sent_at": "2026-12-06T09:43:53.204247+00:00",
     "tokens": [
       "SHIB"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "1f38e6d2493291a8",
+    "title": "ZODL Says Zcash Security Shouldn’t Be Put to a Vote",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-06T11:31:39.567067+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "zh-CN"
   }
