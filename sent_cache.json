@@ -1,16 +1,5 @@
 [
   {
-    "id": "c3fe7f4691f62252",
-    "title": "安全审查完成前不会重启协议,Chainflip查明金库攻击入口",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-27T14:23:53.202891+00:00",
-    "tokens": [
-      "BTC",
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "4dc134cd05802e83",
     "title": "Dogecoin Price Down Nearly 25% in November: Here’s What History Says About December.",
     "source": "Bitcoinist (比特币向)",
@@ -5196,6 +5185,16 @@
     "sent_at": "2026-12-06T17:43:54.164797+00:00",
     "tokens": [
       "HYPE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "309e265ecc6b2562",
+    "title": "‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears",
+    "source": "Bitcoin Magazine (比特币核心)",
+    "sent_at": "2026-12-06T18:03:51.561526+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
