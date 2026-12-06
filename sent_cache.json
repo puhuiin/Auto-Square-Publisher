@@ -1,15 +1,5 @@
 [
   {
-    "id": "150490c0fa0c2a19",
-    "title": "Cournot Raises $5M to Build the Verifiable Intelligence Layer",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-11-27T00:07:31.931771+00:00",
-    "tokens": [
-      "BNB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "17f7f08271e912b7",
     "title": "加密早报:马斯克称每名美国儿童将获赠两股 SpaceX 股票,Vitalik 发长文探讨开源芯片设计",
     "source": "深潮TechFlow (中文/简体)",
@@ -5207,5 +5197,15 @@
       "UNI"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "ce92f5162c2731eb",
+    "title": "方程式创始人复盘量子恐慌行情:低估市场情绪冲击,等待BTC跌至3.6万至3.8万美元",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-06T03:44:20.890311+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
   }
 ]
