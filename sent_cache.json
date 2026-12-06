@@ -1,15 +1,5 @@
 [
   {
-    "id": "733cc2158f5f16e9",
-    "title": "Bitcoin in Extreme Fear: Historically a Buy Signal, But Potentially a Trap?",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-11-27T03:24:02.152240+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "518f51fa793c9a3f",
     "title": "Retail Dumps XRP as Smart Money Starts Buying Again",
     "source": "CryptoNews (全球快讯)",
@@ -5206,5 +5196,15 @@
       "XRP"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "d1097e1fd1dcba0f",
+    "title": "BNB Chain’s new L1 litepaper maps the full transaction lifecycle",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-06T06:44:22.143474+00:00",
+    "tokens": [
+      "BNB"
+    ],
+    "lang": "zh-CN"
   }
 ]
