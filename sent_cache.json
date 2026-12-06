@@ -1,15 +1,5 @@
 [
   {
-    "id": "17f7f08271e912b7",
-    "title": "加密早报:马斯克称每名美国儿童将获赠两股 SpaceX 股票,Vitalik 发长文探讨开源芯片设计",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-27T00:46:57.515825+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "cb8c18c7500feaa6",
     "title": "Is the Bitcoin Bear Market Repeating 2022? Key Gaps Remain",
     "source": "BeInCrypto (山寨与行情)",
@@ -5207,5 +5197,15 @@
       "BTC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "794083836c53b3e1",
+    "title": "Galaxy研究主管反驳Tether抛售BTC传闻:链上持仓数据未变,暂无清算证据",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-06T04:04:17.007768+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
   }
 ]
