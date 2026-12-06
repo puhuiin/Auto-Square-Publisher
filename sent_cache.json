@@ -1,15 +1,5 @@
 [
   {
-    "id": "fe37a63af7859706",
-    "title": "API3 Overhauls Its Token, Governance and Mission: A Fixed 200,000,000 Supply and a New Direction in AI",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-11-27T13:26:21.184467+00:00",
-    "tokens": [
-      "API3"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "3fdfad50b8556fca",
     "title": "Chainflip披露攻击者利用libzmq漏洞窃取金库密钥分片",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5197,6 +5187,16 @@
     "sent_at": "2026-12-06T17:04:01.674081+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "4bb07b9ef308d08a",
+    "title": "Robert Kiyosaki Says He Sold All His Crypto Over AI Hacking Fears",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-06T17:22:08.226056+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
