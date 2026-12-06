@@ -1,15 +1,5 @@
 [
   {
-    "id": "3ccdff8753ae0c89",
-    "title": "XRP Bulls and Bears to Get 3x ETFs Soon",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-26T20:03:45.911950+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "96c3ea13d49743d9",
     "title": "Elon Musk’s Grok AI Predicts a Huge XRP Price Reversal: Could This Happen?",
     "source": "CryptoNews (全球快讯)",
@@ -5200,5 +5190,16 @@
       "MON"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "2665be8a65040afb",
+    "title": "Shiba Inu (SHIB) Loses Nearly 5,000 Holders Amid Market Crash",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-06T00:24:28.195699+00:00",
+    "tokens": [
+      "SHIB",
+      "MON"
+    ],
+    "lang": "zh-CN"
   }
 ]

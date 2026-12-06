@@ -18,39 +18,41 @@
   "last_updated": "2026-12-05T13:04:51.929868Z",
   "_feed_health": {
     "CoinJournal (山寨异动)": {
+      "parked_until": "2026-12-05T14:23:29.400726+00:00",
+      "last_fail": "2026-12-06T00:24:03.291109+00:00",
       "fails": 3,
-      "last_fail": "2026-12-06T00:04:00.249244+00:00",
-      "reset_at": "2026-12-05T22:03:28.626141+00:00",
-      "parked_until": "2026-12-05T14:23:29.400726+00:00"
+      "reset_at": "2026-12-05T22:03:28.626141+00:00"
     },
     "Decrypt (Web3/AI/Meme)": {
       "fails": 1,
       "last_fail": "2026-12-05T20:03:46.793274+00:00",
-      "reset_at": "2026-12-06T00:03:29.656136+00:00"
+      "reset_at": "2026-12-06T00:23:32.569673+00:00"
     },
     "深潮TechFlow (中文/简体)": {
-      "fails": 1,
-      "last_fail": "2026-12-06T00:03:46.468617+00:00"
+      "last_fail": "2026-12-06T00:03:46.468617+00:00",
+      "reset_at": "2026-12-06T00:23:33.269008+00:00",
+      "fails": 1
     },
     "CoinDesk (权威宏观与机构)": {
-      "fails": 3,
-      "last_fail": "2026-12-06T00:03:31.635614+00:00",
-      "parked_until": "2026-12-05T06:03:33.490689+00:00"
+      "parked_until": "2026-12-05T06:03:33.490689+00:00",
+      "last_fail": "2026-12-06T00:23:34.549127+00:00",
+      "fails": 3
     },
     "深潮TechFlow (中文/繁体)": {
-      "fails": 1,
-      "last_fail": "2026-12-06T00:03:46.472647+00:00"
+      "last_fail": "2026-12-06T00:03:46.472647+00:00",
+      "reset_at": "2026-12-06T00:23:35.760481+00:00",
+      "fails": 1
     }
   },
   "_fallback_image": {
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
-    "date": "2026-10-18"
+    "date": "2026-10-18",
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
   "_llm_breaker": {},
-  "_article_sent_date": "2026-12-05",
+  "_article_sent_date": "2026-12-06",
   "_publish_park": {},
   "_intel_refresh_fail": {},
-  "_img_rot": 1580,
+  "_img_rot": 1581,
   "_alert_state": {},
   "_risk_blocked": {
     "59c9313a0d31229b": "2026-10-15T02:05:13.455146+00:00"
