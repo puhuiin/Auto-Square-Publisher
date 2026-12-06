@@ -2719,6 +2719,41 @@ def auth_gap_hint(verdict) -> str:
     return "认证方式实测：`%s`（未知结论形态，按 probe 的 docstring 判读）" % v
 
 
+def vocab_reconcile_lines(intel_path: str = None) -> list:
+    """R928b：**词表覆盖对账**——当期情报里的活动名，词表命中不了哪些。
+
+    ★ 为什么要进面板（R864 已经把它做进了日报）：
+      日报只投递到钉钉，而钉钉 token 自 10-10 起失效 ⇒ 对账一直在生成、
+      **从未送达任何人**。第 14 次词表落后（R928）就是这样发生的：
+      对账其实**报对了**（输出里就有 "Zero Gas Fees on Binance Wallet Gacha"），
+      只是没人看见。指标面板是每轮都会被读的 ⇒ 同一条信息必须也出现在这里。
+    ★ 这是**启发式提示、不是门**：命中不了 ≠ 一定要加词，由人判断（R864 纪律）。
+
+    返回若干行（不带缩进）。读不到情报时返回一行说明（"量不到" ≠ "全覆盖"）。
+    """
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    path = intel_path or os.path.join(root, "campaign_intel.json")
+    try:
+        with open(path, encoding="utf-8") as f:
+            guidance = (json.load(f) or {}).get("strategy_guidance") or ""
+    except FileNotFoundError:
+        return ["🧩 词表对账：无 campaign_intel.json ⇒ 未判（不是「全覆盖」）"]
+    except Exception as e:
+        return ["🧩 词表对账：读取失败（%s）⇒ 未判" % type(e).__name__]
+    if not guidance.strip():
+        return ["🧩 词表对账：情报无 strategy_guidance ⇒ 未判"]
+    try:
+        import campaign_vocab as _cv
+        miss = _cv.uncovered_activity_terms(guidance)
+    except Exception as e:
+        return ["🧩 词表对账：对账失败（%s）⇒ 未判" % type(e).__name__]
+    if miss:
+        return ["🧩 词表对账：**%d 个候选未命中** —— %s" % (len(miss), " ｜ ".join(miss)),
+                "↳ 当期情报里像活动名、但词表认不出的片段 ⇒ 提及率被**低估**；"
+                "人工判断是否补词（启发式，非门槛）"]
+    return ["🧩 词表对账：当期情报的活动名**全部命中** ✓"]
+
+
 def _reject_cause(reason) -> str:
     """R804：未交付故事的**末次拒因**归类（用于日报点名"为什么丢"）。
 
@@ -4276,6 +4311,17 @@ def render_text(s, rows=None):
             lines.append("  🎁 正文活动提及率: 无遥测数据"
                          "（窗口内帖子均早于 R759 上线，campaign_mention "
                          "字段不存在——不是 0 提及）")
+        # ★★ R928b：**词表覆盖对账也进指标面板**。R864 把对账做进了日报，
+        #   但日报只投递到钉钉——而钉钉 token 自 10-10 起失效 ⇒ 这条告警
+        #   一直在生成、从未送达。第 14 次词表落后（R928）就是这样发生的：
+        #   对账其实**报对了**（输出里就有 "Zero Gas Fees on Binance Wallet
+        #   Gacha"），只是没人看见。面板是每轮都会被读的 ⇒ 放在这里才有人看。
+        #   ⚠️ 必须放在上面 `if _cmcov > 0 / elif ...` **之外**：对账只依赖
+        #   情报文件、与遥测无关。首版把它塞进了「提及按语种」那段里 ⇒
+        #   一篇都没发出去的窗口（恰恰最该看对账的时候）它反而不显示
+        #   （R918 同族：把不该被门控的读数放进了另一个数据集的门控里）。
+        for _al in vocab_reconcile_lines():
+            lines.append("  " + _al)
         # R289：FNG 三件套收口——滞回驱动量直方图 + 武装未剥离一致性告警。
         # hook_count 是近窗引入次数（武装条件 ≥2，故 1 = 距武装一步之遥的压力面）；
         # armed 但 market_stripped=False = R101 互补剥离疑似失效（禁令与盘面行

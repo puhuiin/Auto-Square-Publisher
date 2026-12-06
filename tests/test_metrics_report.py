@@ -5869,6 +5869,113 @@ class TestR922FeedFailureNamed(unittest.TestCase):
         self.assertIn("其他合计 ×3", text)
 
 
+class TestR928bVocabReconcileInPanel(unittest.TestCase):
+    """★★ R928b：词表覆盖对账必须也出现在**指标面板**里，不能只在日报。
+
+    ★ R864 把对账做进了日报；但日报只投递到钉钉，而钉钉 token 自 10-10 起失效
+      ⇒ 这条告警一直在生成、**从未送达任何人**。第 14 次词表落后（R928）就是这样
+      发生的：对账其实**报对了**（输出里就有 "Zero Gas Fees on Binance Wallet Gacha"），
+      只是没人看见。面板是每轮都会被读的 ⇒ 同一条信息必须也在这里。
+    ★ R928c：对账还要**减噪**——同一份情报首版报了 5 个"未命中"，**全是**写给机器人
+      的工作指令（「突出活动窗口」「不暗示参加活动会带来交易收益」「Limited Time」）。
+      假候选会淹没真信号：人一旦习惯"每天 5 个"，真活动名出现时也会被忽略。
+    """
+
+    GUIDANCE = ("最紧迫的是标题含“Limited Time”的 Zero Gas Fees on Binance Wallet Gacha，"
+                "发帖机器人应优先追贴，采用“限时零Gas参与攻略/复盘”角度，突出活动窗口、"
+                "操作步骤与风险提示。Write to Earn 奖励来自评论与互动，发帖中要引导读者"
+                "参与评论/互动拿奖励，不暗示参加活动会带来交易收益。")
+
+    def _intel(self, td, guidance):
+        p = os.path.join(td, "campaign_intel.json")
+        with io.open(p, "w", encoding="utf-8") as f:
+            json.dump({"strategy_guidance": guidance}, f, ensure_ascii=False)
+        return p
+
+    def test_current_vocab_covers_intel(self):
+        """★ 当前词表下，真实情报应**零未命中**（减噪后不再被指令措辞刷屏）。"""
+        import tempfile
+        import campaign_vocab as cv
+        self.assertEqual(cv.uncovered_activity_terms(self.GUIDANCE), [])
+
+    def test_instruction_wording_is_not_reported_as_activity(self):
+        """★ R928c：写给机器人的工作指令不是活动名，不得出现在对账里。"""
+        import campaign_vocab as cv
+        miss = cv.uncovered_activity_terms(self.GUIDANCE)
+        for noise in ("突出活动窗口", "不暗示参加活动会带来交易收益", "Limited Time", "互动拿奖励"):
+            self.assertNotIn(noise, miss, "指令措辞被当成活动名：%s" % noise)
+
+    def test_true_activity_name_is_still_reported(self):
+        """★★ 减噪不得误杀真信号：当词表落后时，活动名必须被报出来。
+
+        用一个**词表里肯定没有**的虚构活动名做对照——它含「奖励池」这类活动线索，
+        与真活动名同形，对账必须报它。
+        """
+        import campaign_vocab as cv
+        # ⚠️ 夹具要让活动名**独立成段**：对账只报 2~24 字的段，且整段不命中词表。
+        #    首版夹具写成「本周优先追贴 X 奖励池活动」——既以元话语「本周」开头、
+        #    又连成长段 ⇒ 从 R864 起就报不出来（与减噪无关），实测才分清。
+        g = "优先追贴：FoobarZorble 奖励池活动，采用复盘角度，突出活动窗口。"
+        miss = cv.uncovered_activity_terms(g)
+        self.assertTrue(any("FoobarZorble" in s for s in miss),
+                        "真活动名被减噪误杀：%s" % miss)
+        # 同一句里的指令措辞不得混进来
+        self.assertFalse(any("突出活动窗口" in s for s in miss), miss)
+
+    def test_panel_renders_reconcile_line(self):
+        """★★ 面板正文里必须有对账行（紧跟「提及按语种」）。"""
+        with tempfile.TemporaryDirectory() as td:
+            p = self._intel(td, self.GUIDANCE)
+            lines = mr.vocab_reconcile_lines(p)
+        self.assertEqual(len(lines), 1)
+        self.assertIn("全部命中", lines[0])
+
+    def test_render_text_actually_calls_reconcile(self):
+        """★★ 端到端：`render_text` 必须真的把对账行打出来。
+
+        ⚠️ 只测 `vocab_reconcile_lines()` 函数是不够的——把 render_text 里
+        那两行调用删掉，函数测试照样全绿（变异实测漏过）。R928b 的全部意义
+        就在"出现在面板上"，所以必须断言渲染结果。
+        ⚠️ 仓库根目录的 campaign_intel.json 是生产文件，内容会变 ⇒ 用 patch
+        把 intel_path 指到受控夹具，不依赖真实文件。
+        """
+        rows = [{"outcome": "run_summary", "ts": "2026-12-06T01:00:00+00:00",
+                 "published": 1, "candidates": 5}]
+        with tempfile.TemporaryDirectory() as td:
+            p = self._intel(td, "优先追贴：FoobarZorble 奖励池活动，采用复盘角度。")
+            orig = mr.vocab_reconcile_lines
+            mr.vocab_reconcile_lines = lambda intel_path=None: orig(p)
+            try:
+                text = mr.render_text(mr.summarize(rows), rows)
+            finally:
+                mr.vocab_reconcile_lines = orig
+        self.assertIn("词表对账", text, "面板里没有对账行 ⇒ R928b 没生效")
+        self.assertIn("FoobarZorble", text)
+        self.assertIn("低估", text)
+
+    def test_panel_reports_gap_when_vocab_stale(self):
+        with tempfile.TemporaryDirectory() as td:
+            p = self._intel(td, "优先追贴：FoobarZorble 奖励池活动，采用复盘角度。")
+            lines = mr.vocab_reconcile_lines(p)
+        joined = "\n".join(lines)
+        self.assertIn("候选未命中", joined)
+        self.assertIn("FoobarZorble", joined)
+        self.assertIn("低估", joined, "必须说清后果：提及率被低估")
+
+    def test_missing_intel_says_unjudged_not_all_clear(self):
+        """量不到 ≠ 全覆盖（R612 纪律）：没有情报文件时必须说「未判」。"""
+        lines = mr.vocab_reconcile_lines(os.path.join(tempfile.gettempdir(), "__no_such_intel__.json"))
+        self.assertEqual(len(lines), 1)
+        self.assertIn("未判", lines[0])
+        self.assertNotIn("全部命中", lines[0])
+
+    def test_empty_guidance_says_unjudged(self):
+        with tempfile.TemporaryDirectory() as td:
+            p = self._intel(td, "")
+            lines = mr.vocab_reconcile_lines(p)
+        self.assertIn("未判", "\n".join(lines))
+
+
 class TestR921MentionByLangRendered(unittest.TestCase):
     """★★ R921：提及率必须**按语种渲染**——否则「近半 vs 远半」的差会被读成趋势。
 

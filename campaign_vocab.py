@@ -192,6 +192,32 @@ CAMPAIGN_MENTION_RE = re.compile(
     #   误报面实测：无活动可用的已发布帖 35 篇里 **0 命中**；全量命中上下文
     #   逐条人工核过，均为真实活动导流句。
     r"|button\s+game|black\s+friday|community\s+appreciation"
+    # ★★ R928：**第 14 次补漏**——当期活动是「Zero Gas Fees on Binance Wallet Gacha」
+    #   +「Monad 上线 / Season 14 现货联赛」。证据（12-06 线上件，近 60 篇有全文的
+    #   已发布帖）：正文活动提及 **40/60 = 67%**，而 20 篇"未提及"里 **13 篇其实提了活动**
+    #   ⇒ 真实提及率约 **88%**，被词表低估了 21 个百分点。逐条原句：
+    #     「顺手把 **Binance Wallet 零 Gas Gacha** 的规则看一眼」
+    #     「想验证自己判断和手速，**Binance Wallet 那个零 Gas Gacha** 限时还开着」
+    #     「去研究下 **Monad** 新币上线和 240 万奖池的**现货联赛**玩法」
+    #     「先去看 **Zero Gas Fees** 那档限时活动，零成本参与比乱开单强」
+    #   ★ 来源已核实：当期情报 strategy_guidance 原文即
+    #     「Limited Time 的 **Zero Gas Fees on Binance Wallet Gacha**」+「**Monad** 上线」，
+    #     帖子写法忠实于情报 ⇒ 是词表落后，不是模型跑偏。
+    #   ★ 为什么 R864 的对账没挡住：对账**报对了**
+    #     （`uncovered_activity_terms` 输出里就有 "Zero Gas Fees on Binance Wallet Gacha"），
+    #     但它只写进**日报**，而日报投递到钉钉——钉钉 token 自 10-10 起失效
+    #     ⇒ 这条告警一直在生成、从未送达。R928b 把它同时放进指标面板。
+    #   ⚠️ 窄形态（延续 R830/R842/R849 纪律）：
+    #     · `Gacha` 是活动专名（币安抽奖活动的固定名），行情语境不出现 ⇒ 可收；
+    #     · `零 Gas / Zero Gas` 必须与「活动/窗口/参与/Gacha/Fees」相邻——
+    #       「零 Gas 费用」本身可能是行情/技术描述；
+    #     · `联赛` 单独太泛（体育/电竞），只收「现货联赛 / 交易联赛 / 现貨聯賽」；
+    #     · `Monad` 是链名，行情帖会讲它 ⇒ 只收「Monad + 上线/联赛/奖池/活动」同现。
+    r"|gacha"
+    r"|(?:zero|零)\s*gas\s*(?:fees)?[^.!?\n]{0,16}(?:活动|窗口|参与|gacha|fees|event|wallet|钱包)"
+    r"|(?:活动|窗口|参与|钱包|wallet)[^.!?\n]{0,16}(?:zero|零)\s*gas"
+    r"|现货联赛|现貨聯賽|交易联赛|交易聯賽|spot\s+(?:trading\s+)?league"
+    r"|monad[^.!?\n]{0,24}(?:上线|上線|联赛|聯賽|奖池|獎池|活动|活動|listing|launch|league|pool)"
     r"|trading\s+comp\b"
     r"|predict\s+(?:listings?|token|coin|新币)"
     r"|hypeusdc|trxusdc"
@@ -258,6 +284,7 @@ _GENERIC_LATIN = frozenset("""
     campaign program programme event contest competition tournament reward rewards
     new live the a an and or for of to in on plus also join check official free
     quiz loan lite megadrop academy stocks stock
+    limited time
 """.split())
 
 
@@ -296,7 +323,14 @@ def uncovered_activity_terms(guidance) -> "list":
     if not isinstance(guidance, str) or not guidance.strip():
         return []
     # 元话语（"当前无临近截止的高优先级活动"/"建议优先…"）不是活动名 ⇒ 先剔掉，减噪
-    _META = re.compile(r"当前|當前|今日|本周|建议|建議|优先|優先|注意|暂时|暫時|无临近|無臨近")
+    _META = re.compile(r"当前|當前|今日|本周|建议|建議|优先|優先|注意|暂时|暫時|无临近|無臨近"
+                       # ★ R928c：**写给机器人的工作指令**也不是活动名。生产实证
+                       #   （12-06 情报）对账报了 5 个"未命中"，**全是**这类：
+                       #     「突出活动窗口」「产品更新和合规返佣说明做热点解析」
+                       #     「互动拿奖励」「不暗示参加活动会带来交易收益」「Limited Time」
+                       #   假候选会淹没真信号——人一旦习惯"每天 5 个"，真活动名
+                       #   出现时也会被忽略。只收有实证的指令词，不凭空扩。
+                       r"|突出|说明|解析|不暗示|拿奖励|領獎勵|拿奖励|limited\s*time")
     seen, out = set(), []
     for seg in _SPLIT.split(guidance):
         s = (seg or "").strip(" 　.·-—_*#")

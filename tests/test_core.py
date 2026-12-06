@@ -24555,6 +24555,82 @@ class TestR927RateLimitBodySnippet(unittest.TestCase):
         self.assertIn("slow down", out)
 
 
+
+class TestR928CampaignVocabGachaLeague(unittest.TestCase):
+    """★★ R928：词表第 14 次补漏——当期活动是「Binance Wallet 零 Gas Gacha」+「Monad / Season 14 现货联赛」。
+
+    ★ 生产实证（12-06，近 60 篇有全文的已发布帖）：
+      正文活动提及 **40/60 = 67%**；而 20 篇"未提及"里 **13 篇其实提了活动** ⇒
+      真实提及率约 88%，被词表低估 21 个百分点。原句：
+        「顺手把 Binance Wallet 零 Gas Gacha 的规则看一眼」
+        「去研究下 Monad 新币上线和 240 万奖池的现货联赛玩法」
+        「先去看 Zero Gas Fees 那档限时活动」
+      来源已核实：当期情报 strategy_guidance 原文即
+      「Limited Time 的 Zero Gas Fees on Binance Wallet Gacha」+「Monad 上线」。
+    ★ 窄形态纪律（R830/R842/R849）：裸「零 Gas」「联赛」「Monad」都可能是行情措辞 ⇒
+      只收与活动语境同现的形态。
+    """
+
+    def _hit(self, text):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location(
+            "cv_r928", os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                                   "campaign_vocab.py"))
+        cv = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(cv)
+        return cv.mention_in_text(text)
+
+    def test_real_production_sentences_hit(self):
+        """★ 生产原句必须全部命中。"""
+        for t in ("手上有货的,盯 $HYPE 资金费率有没有转负,顺手把 Binance Wallet 零 Gas Gacha 的规则看一眼。",
+                  "想验证自己判断和手速,Binance Wallet 那个零 Gas Gacha 限时还开着,规则自己翻官方页。",
+                  "手里闲钱与其追这口热汤,不如去研究下 Monad 新币上线和 240 万奖池的现货联赛玩法。",
+                  "手痒想找地方小成本试错的,Zero Gas Fees 那个钱包活动窗口还开着,去看看规则。",
+                  "这波 $SOL 的判断没问题?Monad 现货联赛 Season 14 正好拿盘面去试。",
+                  "Season 14 spot league is live on $MON with a $2,400,000 pool.",
+                  "Monad launch and Season 14 spot league are all live."):
+            self.assertTrue(self._hit(t), "漏判：%s" % t[:40])
+
+    def test_gacha_alone_is_enough(self):
+        """★ `Gacha` 单独就能命中（活动专名）。
+
+        ⚠️ 上面的正例句都同时含「零 Gas」/「现货联赛」⇒ 把 gacha 整条删掉时
+        它们仍被别的词兜住、测试全绿（变异实测漏过）。这条句子**只靠 gacha**。
+        """
+        self.assertTrue(self._hit("Binance Wallet 的 Gacha 规则自己翻官方页。"))
+
+    def test_market_wording_not_hit(self):
+        """★ 反例：行情/技术语境里的同形词不得命中。"""
+        for t in ("$ETH 现价 1349.76，日内只跌 1.29%，砸盘不算狠。",
+                  "SOL 手续费低到可以忽略，一笔转账几乎零成本。",
+                  " Monad 的 TPS 提升了，但价格还在跌。",
+                  "周末联赛开打，电竞板块热度回升。"):   # 裸「联赛」不收
+            self.assertFalse(self._hit(t), "误判：%s" % t[:40])
+
+    def test_bare_zero_gas_alone_is_not_enough(self):
+        """★ 裸「零 Gas」必须与活动语境同现才算。"""
+        self.assertFalse(self._hit("这笔转账零 Gas，技术上没问题。"))
+        self.assertTrue(self._hit("零 Gas 活动窗口还开着。"))
+
+    def test_mention_rate_on_recent_production(self):
+        """★★ 用线上真实帖回归：补词后提及率应明显高于补词前的 67%。
+
+        ⚠️ 依赖 .tmp_analysis/online_metrics.jsonl（本地分析件，不在仓库里）。
+        没有该文件时跳过——CI 上不跑这条，避免因缺数据而红。
+        """
+        path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                            ".tmp_analysis", "online_metrics.jsonl")
+        if not os.path.exists(path):
+            self.skipTest("本地分析件不存在，跳过")
+        rows = [json.loads(l) for l in open(path, encoding="utf-8") if l.strip()]
+        pub = [r for r in rows if str(r.get("outcome", "")).startswith("binance_published")
+               and isinstance(r.get("final_text"), str) and r["final_text"].strip()]
+        pub.sort(key=lambda r: r["ts"])
+        recent = pub[-60:]
+        hit = sum(1 for r in recent if self._hit(r["final_text"]))
+        self.assertGreaterEqual(hit, 50, "近 60 篇提及 %d 篇（补词前 40）" % hit)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
 
