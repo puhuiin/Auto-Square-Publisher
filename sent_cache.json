@@ -1,25 +1,5 @@
 [
   {
-    "id": "96c3ea13d49743d9",
-    "title": "Elon Musk’s Grok AI Predicts a Huge XRP Price Reversal: Could This Happen?",
-    "source": "CryptoNews (全球快讯)",
-    "sent_at": "2026-11-26T20:24:02.558047+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
-    "id": "2537c21e55cb628f",
-    "title": "Chainlink jumps 10% as its Wall Street ambitions gain momentum on two fronts",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-11-26T20:44:12.362494+00:00",
-    "tokens": [
-      "LINK"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "c3c89c7547bec9e0",
     "title": "Zcash Developers Map Out Response to Possible Cryptographic Breakthrough",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5199,6 +5179,27 @@
     "tokens": [
       "SHIB",
       "MON"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "39999ab2a0899121",
+    "title": "Zcash 加急投票抗量子:必要時暫停 Ironwood 池",
+    "source": "BlockTempo (动区动趋中文/台湾繁体)",
+    "sent_at": "2026-12-06T00:44:26.500365+00:00",
+    "tokens": [
+      "ZEC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "4779a783a1b1cb15",
+    "title": "Algorand Extends Rally to 71% in a Week as Bitcoin Sinks",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-06T00:46:31.082197+00:00",
+    "tokens": [
+      "ALGO",
+      "BTC"
     ],
     "lang": "zh-CN"
   }
