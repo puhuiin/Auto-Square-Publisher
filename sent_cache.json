@@ -1,17 +1,5 @@
 [
   {
-    "id": "79648ebba75bdcc8",
-    "title": "星球午讯",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-27T05:44:49.269215+00:00",
-    "tokens": [
-      "BTC",
-      "ETH",
-      "PEPE"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "2d80aaee24ae67c5",
     "title": "Ripple Valuation Gap Hits 70% Across Two Funds, SEC Filing Shows",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5203,6 +5191,16 @@
     "sent_at": "2026-12-06T08:44:03.046581+00:00",
     "tokens": [
       "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "042e622cacc4c0df",
+    "title": "Shiba Inu (SHIB) Crosses Historic 1 Trillion Threshold in Exchange Outflows",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-06T09:43:53.204247+00:00",
+    "tokens": [
+      "SHIB"
     ],
     "lang": "zh-CN"
   }
