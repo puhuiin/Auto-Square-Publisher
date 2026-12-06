@@ -1,17 +1,5 @@
 [
   {
-    "id": "fc1f9904b8242d73",
-    "title": "加密市场板块涨跌互现,RWA上涨3.96%、PayFi下跌1.20%",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-27T02:03:51.860613+00:00",
-    "tokens": [
-      "SKY",
-      "ONDO",
-      "JUP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "761ead138553fe87",
     "title": "Privacy coins face diverging fortunes as KuCoin moves to drop Monero",
     "source": "Cointelegraph (全球综合快讯)",
@@ -5205,6 +5193,18 @@
     "sent_at": "2026-12-06T04:44:26.284497+00:00",
     "tokens": [
       "ALGO"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "58aabde5b6675328",
+    "title": "Aave proposal would let Arbitrum borrowers replace Ether collateral without closing loans",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-06T05:04:17.523877+00:00",
+    "tokens": [
+      "USDC",
+      "AAVE",
+      "ARB"
     ],
     "lang": "zh-TW"
   }
