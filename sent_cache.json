@@ -1,26 +1,5 @@
 [
   {
-    "id": "d767391e9f25f45f",
-    "title": "LayerZero locks early ZRO deposits behind validators users cannot choose",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-11-26T22:24:02.855780+00:00",
-    "tokens": [
-      "ZRO"
-    ],
-    "lang": "zh-TW"
-  },
-  {
-    "id": "13d50b6215979bbc",
-    "title": "Stellar (XLM) Beats XRP in Daily Tokenized Fund Growth",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-26T22:43:59.934540+00:00",
-    "tokens": [
-      "XLM",
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "9f11e1ba7f51354a",
     "title": "One Vote Left: XRP's Bank-Style Lending Nears Activation Countdown",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5208,5 +5187,25 @@
       "XRP"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "4e1718b84d4b08be",
+    "title": "Ethereum staking exits outpace entries for the first time since December 2025",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-06T01:44:20.738078+00:00",
+    "tokens": [
+      "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "9ac4adf39d2d6d0e",
+    "title": "Zcash community holds expedited vote on post-quantum security measures",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-06T01:48:28.246101+00:00",
+    "tokens": [
+      "ZEC"
+    ],
+    "lang": "zh-CN"
   }
 ]
