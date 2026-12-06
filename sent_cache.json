@@ -1,15 +1,5 @@
 [
   {
-    "id": "e2ed96ac309b6000",
-    "title": "Swiss Bitcoin ETF: Bitcoin Wasn’t the Problem, Institutional Rules Were – BIT CEO",
-    "source": "CryptoNews (全球快讯)",
-    "sent_at": "2026-11-27T11:06:51.776961+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "17ac40fcd9eb4db1",
     "title": "在 Velio 可以买到 Hyperliquid 上没有的 AI 资产",
     "source": "深潮TechFlow (中文/简体)",
@@ -5200,6 +5190,16 @@
     "sent_at": "2026-12-06T15:03:50.081269+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "80ce56dd98d0e3c5",
+    "title": "Bitcoin options imply a $12,000 range for Friday’s post-Fed expiry",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-06T15:23:54.415603+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
