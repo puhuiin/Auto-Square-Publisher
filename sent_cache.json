@@ -1,15 +1,5 @@
 [
   {
-    "id": "83ffb7fe2540da5f",
-    "title": "Franklin Templeton计划于12月1日前后将HYPE纳入加密指数ETF",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-27T16:21:53.354332+00:00",
-    "tokens": [
-      "HYPE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "8971784572dfdfa8",
     "title": "Bitcoin Whales Accumulate $7.4 Billion in BTC, Breaking a Nine Year Pattern",
     "source": "NewsBTC (比特币与山寨)",
@@ -5195,6 +5185,16 @@
     "sent_at": "2026-12-06T19:44:05.385346+00:00",
     "tokens": [
       "ZRO"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "442694897d2ab066",
+    "title": "Sky Proposal Would Limit Foundation SKY Sales and Votes",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-06T20:03:56.746375+00:00",
+    "tokens": [
+      "SKY"
     ],
     "lang": "en"
   }
