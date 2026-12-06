@@ -1,16 +1,5 @@
 [
   {
-    "id": "68d5675bd4bba1c5",
-    "title": "支持超100万种代币,Sanctum钱包扩展代币支持范围",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-27T04:23:57.724043+00:00",
-    "tokens": [
-      "SOL",
-      "USDC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "a814114a9101d675",
     "title": "Solana launches AI-assisted Playground for building programs in the browser",
     "source": "Crypto Briefing (深度与研报)",
@@ -5206,5 +5195,15 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "e1b8badcbb62d712",
+    "title": "马斯克对“比特币极其安全”观点表示认同,回应“True”",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-06T08:04:26.204525+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
   }
 ]
