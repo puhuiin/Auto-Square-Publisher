@@ -1,16 +1,5 @@
 [
   {
-    "id": "e43f6f334de4264c",
-    "title": "Upbit将在韩元市场上线HAEDAL,在BTC、USDT市场上线KGEN、FLR",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-27T03:04:05.523180+00:00",
-    "tokens": [
-      "HAEDAL",
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "733cc2158f5f16e9",
     "title": "Bitcoin in Extreme Fear: Historically a Buy Signal, But Potentially a Trap?",
     "source": "BeInCrypto (山寨与行情)",
@@ -5205,6 +5194,16 @@
     "sent_at": "2026-12-06T05:44:51.001217+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "db1f1bfe7b60493c",
+    "title": "XRP Ledger Is On the Rise: Can XRP Defy Crypto Market?",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-06T06:04:37.451367+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "zh-TW"
   }
