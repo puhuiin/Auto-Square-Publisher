@@ -1,15 +1,5 @@
 [
   {
-    "id": "c84fc97b265e7789",
-    "title": "Solana:大型保险经纪商首次在其网络结算稳定币保费",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-27T09:46:29.544105+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "cfe2a6bb997fdb22",
     "title": "BIT :Anthropic 仍处回撤期或下探 57 美元,AI 股与比特币机会在 2027 年",
     "source": "深潮TechFlow (中文/简体)",
@@ -5200,6 +5190,16 @@
     "tokens": [
       "USDC",
       "AAVE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "401ff04e02fab39e",
+    "title": "Bittensor’s Post-Quantum Wallets Are Live Ahead of Chain Upgrade",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-06T14:43:46.388202+00:00",
+    "tokens": [
+      "TAO"
     ],
     "lang": "en"
   }
