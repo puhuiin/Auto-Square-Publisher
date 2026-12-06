@@ -1,15 +1,5 @@
 [
   {
-    "id": "ea7e3bac1b67656a",
-    "title": "Stellar (XLM) Sees 22% Weekly Drop in DEX Volume, while Its RWA Market Hits $4.3 Billion",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-27T15:24:04.679723+00:00",
-    "tokens": [
-      "XLM"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "fc9f0d504a18ad83",
     "title": "LayerZero Names 40-Plus Validators for Zero Launch",
     "source": "The Defiant (DeFi 深度)",
@@ -5195,6 +5185,16 @@
     "sent_at": "2026-12-06T18:43:55.536235+00:00",
     "tokens": [
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "6d68818f1e11feb2",
+    "title": "Will XRP Recover? $20.5 Million Debt Cut Eases Liquidation Risk",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-06T19:03:52.229741+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
