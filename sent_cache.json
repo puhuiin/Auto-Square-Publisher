@@ -1,25 +1,5 @@
 [
   {
-    "id": "c3c89c7547bec9e0",
-    "title": "Zcash Developers Map Out Response to Possible Cryptographic Breakthrough",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-11-26T21:04:05.710651+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "en"
-  },
-  {
-    "id": "d6d0331518f4953a",
-    "title": "Why Hedera bears still have control despite HBAR’s 9% price surge",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-11-26T21:23:45.284820+00:00",
-    "tokens": [
-      "HBAR"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "fddc08bf0e07750c",
     "title": "Cypherpunk posts first profitable quarter from Zcash mining",
     "source": "Crypto Briefing (深度与研报)",
@@ -5200,6 +5180,30 @@
     "tokens": [
       "ALGO",
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "f788a19eea74886e",
+    "title": "Paradigm联合创始人:所有加密货币均应转向后量子密码学,Tempo将于2027年第一季度完成迁移",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-06T01:04:38.099597+00:00",
+    "tokens": [
+      "ETH",
+      "SOL",
+      "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "a53b231a1affd511",
+    "title": "抗量子板块主流代币普涨,STRK 24H涨幅82.21%",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-06T01:08:52.241105+00:00",
+    "tokens": [
+      "STRK",
+      "ALGO",
+      "CKB"
     ],
     "lang": "zh-CN"
   }
