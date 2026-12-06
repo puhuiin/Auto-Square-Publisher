@@ -1,15 +1,5 @@
 [
   {
-    "id": "8c4fa2e3041651c0",
-    "title": "XRP Ledger Lending Clears Vote Threshold, Eyes Dec. 11",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-11-27T17:03:55.755502+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "539acdb4e8d77be1",
     "title": "For the First Time in XRPL History, XRP Could Unlock Native Lending in 13 Days",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5195,6 +5185,16 @@
     "sent_at": "2026-12-06T20:24:09.698973+00:00",
     "tokens": [
       "AAVE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "736f00ec4e38e111",
+    "title": "XRP's Return to $1 Could Take Months as Price Breaks Below Bollinger Bands at $0.76",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-06T20:44:01.913237+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
