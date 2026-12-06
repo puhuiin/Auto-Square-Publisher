@@ -19,16 +19,16 @@
     "CoinDesk (权威宏观与机构)": {
       "fails": 3,
       "parked_until": "2026-12-05T06:03:33.490689+00:00",
-      "last_fail": "2026-12-06T21:43:35.252528+00:00"
+      "last_fail": "2026-12-06T22:03:40.871364+00:00"
     },
     "CoinJournal (山寨异动)": {
-      "fails": 1,
-      "last_fail": "2026-12-06T21:44:06.241484+00:00"
+      "fails": 2,
+      "last_fail": "2026-12-06T22:04:11.200838+00:00"
     }
   },
   "_fallback_image": {
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
-    "date": "2026-10-18"
+    "date": "2026-10-18",
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-12-06",
