@@ -1,15 +1,5 @@
 [
   {
-    "id": "cfb8e39138e860bc",
-    "title": "Franklin Templeton to add Hyperliquid’s HYPE token to crypto ETF in December",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-11-27T16:03:49.910398+00:00",
-    "tokens": [
-      "HYPE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "83ffb7fe2540da5f",
     "title": "Franklin Templeton计划于12月1日前后将HYPE纳入加密指数ETF",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5195,6 +5185,16 @@
     "sent_at": "2026-12-06T19:23:51.437327+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "2e580c4d39db1d1f",
+    "title": "Stargate’s Official STG-to-ZRO Redemption Ends Dec. 15",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-06T19:44:05.385346+00:00",
+    "tokens": [
+      "ZRO"
     ],
     "lang": "en"
   }
