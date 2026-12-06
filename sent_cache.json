@@ -1,15 +1,5 @@
 [
   {
-    "id": "4959e609de1c9a6a",
-    "title": "接近500万美元,Pendle PENDLE回购量达V2排放量4倍",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-27T07:44:30.095143+00:00",
-    "tokens": [
-      "PENDLE"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "dd24f1962ec973a5",
     "title": "Zcash stays below $750 as weak spot demand threatens recovery",
     "source": "CoinJournal (山寨异动)",
@@ -5202,5 +5192,15 @@
       "ARB"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "ce03dc6cfdadc9ab",
+    "title": "ZODL 拒背書 Zcash 抗量子投票:結果不算授權",
+    "source": "BlockTempo (动区动趋中文/台湾繁体)",
+    "sent_at": "2026-12-06T13:44:24.054131+00:00",
+    "tokens": [
+      "ZEC"
+    ],
+    "lang": "zh-TW"
   }
 ]
