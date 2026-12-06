@@ -1,17 +1,5 @@
 [
   {
-    "id": "17ac40fcd9eb4db1",
-    "title": "在 Velio 可以买到 Hyperliquid 上没有的 AI 资产",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-27T11:43:57.198355+00:00",
-    "tokens": [
-      "BTC",
-      "ETH",
-      "BNB"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "1f6859843c8fc370",
     "title": "Whale Dumps $13.25M HYPE, Buys $7M ETH, Leaves Hyperliquid",
     "source": "ZyCrypto (新币与空投)",
@@ -5200,6 +5188,16 @@
     "sent_at": "2026-12-06T15:23:54.415603+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "ad1e07a7eb1fa5b5",
+    "title": "Blip launches zero-fee white-label API for Solana crypto cards",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-06T15:43:45.519015+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "en"
   }
