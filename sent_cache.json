@@ -1,15 +1,5 @@
 [
   {
-    "id": "764f0fcd0b76f431",
-    "title": "XRP sellers could lose an extra $3,146 on a large trade if five accounts pull their buy orders",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-11-26T23:24:04.506902+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "150490c0fa0c2a19",
     "title": "Cournot Raises $5M to Build the Verifiable Intelligence Layer",
     "source": "BeInCrypto (山寨与行情)",
@@ -5203,6 +5193,16 @@
     "title": "1011 內幕巨鯨轉入幣安 65 萬枚 UNI,價值縮水 56%",
     "source": "BlockTempo (动区动趋中文/台湾繁体)",
     "sent_at": "2026-12-06T02:44:21.934140+00:00",
+    "tokens": [
+      "UNI"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "6417455cf40b84d1",
+    "title": "Uniswap reports over $20B in protocol volume in one week",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-06T03:04:23.095971+00:00",
     "tokens": [
       "UNI"
     ],
