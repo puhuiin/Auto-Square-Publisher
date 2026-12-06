@@ -24479,6 +24479,82 @@ class TestR926RateLimitNoRetry(unittest.TestCase):
         self.assertIn("_park_h = self.FEED_PARK_HOURS", src)
 
 
+
+class TestR927RateLimitBodySnippet(unittest.TestCase):
+    """★★ R927：429 除了 Retry-After，还要留**响应体片段**。
+
+    ★ 生产实证（12-06）：CoinDesk 的 429 **不带 Retry-After**（日志实测 `Retry-After: (无)`），
+      且连续 57 轮、kept 恒为 0。⇒ 没有 Retry-After 的 429 更像 **WAF 硬拦截**，
+      而不是"暂时的频率限流"。两者处置完全相反（限流=等；封禁=换源/撤源），
+      而只有状态码时分不清。R923 正是靠响应片段一眼看出吴说是订阅墙。
+    """
+
+    def _fetch(self, resp):
+        import contextlib
+        import io as _io
+        import tempfile
+        cache_tmp = tempfile.mktemp(suffix=".json")
+        intel_tmp = tempfile.mktemp(suffix=".json")
+        with open(intel_tmp, "w", encoding="utf-8") as f:
+            f.write("{}")
+        orig = m.CAMPAIGN_INTEL_FILE
+        m.CAMPAIGN_INTEL_FILE = intel_tmp
+        try:
+            with patch.object(m._HTTP_SESSION, "request", side_effect=lambda *a, **k: resp),                  patch.object(m.time, "sleep"),                  patch("sys.stderr", new_callable=_io.StringIO):
+                m.NewsFetcher()._fetch_single_feed(
+                    {"name": "S", "url": "https://x.example/f", "lang": "en"},
+                    m.CacheManager(cache_tmp), 5)
+        finally:
+            m.CAMPAIGN_INTEL_FILE = orig
+            for p in (cache_tmp, intel_tmp):
+                if os.path.exists(p):
+                    os.remove(p)
+
+    class _R:
+        def __init__(self, body=b"", headers=None):
+            self.status_code = 429
+            self._body = body
+            self.headers = dict(headers or {})
+
+        def iter_content(self, chunk_size=None, n=None):
+            yield self._body
+
+        def close(self):
+            pass
+
+    def test_429_body_is_logged(self):
+        body = "Too Many Requests - rate limit exceeded for this IP".encode("utf-8")
+        with self.assertLogs("SquarePosterUltimate", level="WARNING") as cm:
+            self._fetch(self._R(body))
+        out = chr(10).join(cm.output)
+        self.assertIn("HTTP 429", out)
+        self.assertIn("Retry-After: (无)", out)
+        self.assertIn("响应前 120 字", out, "429 必须留响应体片段")
+        self.assertIn("Too Many Requests", out)
+
+    def test_429_body_is_bounded(self):
+        """片段有界：超长 body 只取前 120 字（不能把整页 HTML 写进日志）。"""
+        body = ("X" * 5000).encode("utf-8")
+        with self.assertLogs("SquarePosterUltimate", level="WARNING") as cm:
+            self._fetch(self._R(body))
+        line = [l for l in cm.output if "HTTP 429" in l][0]
+        self.assertLessEqual(line.count("X"), 120 + 5, "片段超出 120 字上限")
+
+    def test_429_empty_body_does_not_crash(self):
+        with self.assertLogs("SquarePosterUltimate", level="WARNING") as cm:
+            self._fetch(self._R(b""))
+        out = chr(10).join(cm.output)
+        self.assertIn("Retry-After: (无)", out)
+        self.assertNotIn("响应前 120 字", out, "空 body 不该写空片段")
+
+    def test_429_with_retry_after_still_shows_both(self):
+        with self.assertLogs("SquarePosterUltimate", level="WARNING") as cm:
+            self._fetch(self._R(b"slow down", headers={"Retry-After": "3600"}))
+        out = chr(10).join(cm.output)
+        self.assertIn("Retry-After: 3600", out)
+        self.assertIn("slow down", out)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
 

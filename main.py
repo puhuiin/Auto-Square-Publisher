@@ -3764,6 +3764,19 @@ class NewsFetcher:
                 if resp is not None and resp.status_code == 429:
                     _ra = str((resp.headers or {}).get("Retry-After", "") or "").strip()
                     _snip = (" ｜ Retry-After: " + _ra[:40]) if _ra else " ｜ Retry-After: (无)"
+                    # ★ R927：再留 **响应体片段**。生产实证（12-06）：CoinDesk 的 429
+                    #   **不带 Retry-After**，且连续 57 轮、kept 恒为 0 ⇒ 没有 Retry-After
+                    #   的 429 更像 **WAF 硬拦截**而非"暂时的频率限流"。
+                    #   只有状态码时分不清这两者（处置完全相反：限流=等、封禁=换源/撤源），
+                    #   R923 的片段正是靠这个一眼看出吴说是订阅墙。有界读取 160 字节。
+                    try:
+                        _b = next(resp.iter_content(160), b"") or b""
+                        _bt = _b.decode("utf-8", "replace")[:120]
+                        _bt = _bt.replace(chr(10), " ").replace(chr(13), " ").strip()
+                        if _bt:
+                            _snip += " ｜ 响应前 120 字: " + _bt
+                    except Exception:
+                        pass
                 # 所有失败响应都要关闭（401/403 读过片段、429 读过头）——
                 # stream=True 的响应不关会占着连接池，几次就耗尽 pool_maxsize。
                 try:
