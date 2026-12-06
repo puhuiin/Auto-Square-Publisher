@@ -1,15 +1,5 @@
 [
   {
-    "id": "8971784572dfdfa8",
-    "title": "Bitcoin Whales Accumulate $7.4 Billion in BTC, Breaking a Nine Year Pattern",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-11-27T16:44:03.859114+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "8c4fa2e3041651c0",
     "title": "XRP Ledger Lending Clears Vote Threshold, Eyes Dec. 11",
     "source": "The Defiant (DeFi 深度)",
@@ -5195,6 +5185,16 @@
     "sent_at": "2026-12-06T20:03:56.746375+00:00",
     "tokens": [
       "SKY"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "7e078b353f704b18",
+    "title": "Rocket Pool’s staked Ether hit a 7% discount as Aave liquidators ran short of exits",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-06T20:24:09.698973+00:00",
+    "tokens": [
+      "AAVE"
     ],
     "lang": "en"
   }
