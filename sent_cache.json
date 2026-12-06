@@ -1,15 +1,5 @@
 [
   {
-    "id": "cb8c18c7500feaa6",
-    "title": "Is the Bitcoin Bear Market Repeating 2022? Key Gaps Remain",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-11-27T01:07:04.401109+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "930481e35c776a08",
     "title": "Michael Saylor’s Net Worth Plunges $6 Billion: The Cost of His Bitcoin Bet",
     "source": "NewsBTC (比特币与山寨)",
@@ -5207,5 +5197,15 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "32124d28c3436787",
+    "title": "Ripple accelerates quantum-safe upgrade plan to 2027",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-06T04:21:40.199124+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-TW"
   }
 ]
