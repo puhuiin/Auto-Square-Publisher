@@ -1,15 +1,5 @@
 [
   {
-    "id": "3f76f388c436acc5",
-    "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
-    "source": "CoinDesk (权威宏观与机构)",
-    "sent_at": "2026-11-28T11:44:00.862936+00:00",
-    "tokens": [
-      "WLFI"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "f8d130dc197effd3",
     "title": "Keel Infrastructure sells entire Bitcoin treasury worth $192M",
     "source": "Crypto Briefing (深度与研报)",
@@ -5203,6 +5193,16 @@
     "sent_at": "2026-12-07T16:44:17.086927+00:00",
     "tokens": [
       "ZEC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "0d2bc281d0089abf",
+    "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
+    "source": "Decrypt (Web3/AI/Meme)",
+    "sent_at": "2026-12-07T17:04:10.967975+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "en"
   }
