@@ -1,15 +1,5 @@
 [
   {
-    "id": "c7d904fb30e71fe5",
-    "title": "XRP NFT Platform Hit by Security Exploit, Key Wallet Disclosure Made",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-28T15:24:00.882985+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "b49402021cb75df3",
     "title": "World Liberty Financial Blames Binance for Its 50% Crash Overnight",
     "source": "BeInCrypto (山寨与行情)",
@@ -5202,6 +5192,16 @@
     "tokens": [
       "AAVE",
       "AVAX"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "abed812feed0978e",
+    "title": "Ripple’s Long: AI Will Drive Blockchain Adoption",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-07T21:23:53.460424+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
