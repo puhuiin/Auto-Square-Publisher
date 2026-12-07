@@ -1,15 +1,5 @@
 [
   {
-    "id": "7d318922f834d56d",
-    "title": "Dogecoin Early History: Every Block Once Paid Up to 1 Million DOGE",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-28T15:03:51.468660+00:00",
-    "tokens": [
-      "DOGE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "c7d904fb30e71fe5",
     "title": "XRP NFT Platform Hit by Security Exploit, Key Wallet Disclosure Made",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5201,6 +5191,17 @@
     "sent_at": "2026-12-07T20:43:59.213941+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "fea8305f93c5160a",
+    "title": "Aave Launches Gated GHO Stability Module on Avalanche",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-07T21:03:54.638792+00:00",
+    "tokens": [
+      "AAVE",
+      "AVAX"
     ],
     "lang": "en"
   }
