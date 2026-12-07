@@ -1,15 +1,5 @@
 [
   {
-    "id": "de7f018e0e4a1a75",
-    "title": "Ignas:加密市场进入“蟑螂生存模式”,但散户仍有百倍收益机会",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-28T10:44:03.756783+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "86f0837b7f9cfbe6",
     "title": "ALT5 Sigma过去3小时累计转移4.1亿枚WLFI,价值783万美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5203,6 +5193,16 @@
     "sent_at": "2026-12-07T15:43:59.351578+00:00",
     "tokens": [
       "SHIB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "e948671ea4918a98",
+    "title": "Phoenix Trade 已在 MoonPay 的 PayBox 上线",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-07T16:03:52.616719+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "en"
   }
