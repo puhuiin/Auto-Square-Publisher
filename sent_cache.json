@@ -1,16 +1,5 @@
 [
   {
-    "id": "94a64b36c013bd3a",
-    "title": "孙宇晨称 WLFI 事件为内部套现及欺诈,呼吁交易所下架 WLFI 和 USD1",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-28T09:44:53.321120+00:00",
-    "tokens": [
-      "WLFI",
-      "USD1"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "f66de4261a663ee5",
     "title": "Hyperliquid (HYPE), Solana (SOL) and Artificial Superintelligence Alliance (FET) Price Analysis for November 28: Market Bounce Is Deceiving",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5204,6 +5193,16 @@
     "sent_at": "2026-12-07T14:43:54.559880+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "20d5b7f9693684a4",
+    "title": "Algorand defies the market with a 61% surge: Can ALGO clear the $0.1456 ceiling?",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-07T15:04:04.568030+00:00",
+    "tokens": [
+      "ALGO"
     ],
     "lang": "en"
   }
