@@ -1,15 +1,5 @@
 [
   {
-    "id": "e41a8ca4c3feab00",
-    "title": "USD1 在 Gate 短時跌至 0.8406 美元,方程式創始人 Vida 抄底浮盈 53.6 萬美元",
-    "source": "深潮TechFlow (中文/繁体)",
-    "sent_at": "2026-11-28T08:03:52.407213+00:00",
-    "tokens": [
-      "USD1"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "1056e8d57ba5e5fd",
     "title": "Justin Sun 被指控诉 WLFI 和 USD1 存在内幕抛售",
     "source": "深潮TechFlow (中文/简体)",
@@ -5202,6 +5192,16 @@
     "title": "Deutsche Bank warns Bitcoin faces pressure from Fed, ETF outflows",
     "source": "Crypto Briefing (深度与研报)",
     "sent_at": "2026-12-07T13:03:50.586559+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "5bf70999474b1098",
+    "title": "DWF Labs 週報:比特幣隱含波動率創歷史新高,現貨 ETF 連六週流出近百億美元",
+    "source": "BlockTempo (动区动趋中文/台湾繁体)",
+    "sent_at": "2026-12-07T13:23:57.895090+00:00",
     "tokens": [
       "BTC"
     ],
