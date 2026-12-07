@@ -1,17 +1,5 @@
 [
   {
-    "id": "f66de4261a663ee5",
-    "title": "Hyperliquid (HYPE), Solana (SOL) and Artificial Superintelligence Alliance (FET) Price Analysis for November 28: Market Bounce Is Deceiving",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-28T10:03:53.392583+00:00",
-    "tokens": [
-      "HYPE",
-      "SOL",
-      "FET"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "bc6af343c15ae9ac",
     "title": "Wallet linked to Kyle Samani sells 144K SOL for $10M",
     "source": "Crypto Briefing (深度与研报)",
@@ -5203,6 +5191,18 @@
     "sent_at": "2026-12-07T15:04:04.568030+00:00",
     "tokens": [
       "ALGO"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "801a4214a769425d",
+    "title": "3 Altcoins to Watch Following the Recent Market Turbulence: Analyst",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-07T15:24:00.550161+00:00",
+    "tokens": [
+      "ALGO",
+      "STRK",
+      "CKB"
     ],
     "lang": "en"
   }
