@@ -1,16 +1,5 @@
 [
   {
-    "id": "b49402021cb75df3",
-    "title": "World Liberty Financial Blames Binance for Its 50% Crash Overnight",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-11-28T15:44:03.957065+00:00",
-    "tokens": [
-      "WLFI",
-      "USD1"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "d1ad3d5ce28abfb7",
     "title": "World Liberty Breaks Silence After WLFI Crash, Denies Role in Binance Futures Closures",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5202,6 +5191,16 @@
     "sent_at": "2026-12-07T21:23:53.460424+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "59db8e94a506935f",
+    "title": "比特币安全联盟:支持后量子签名方案不代表认可冻结现有比特币",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-07T21:43:54.227920+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
