@@ -1,15 +1,5 @@
 [
   {
-    "id": "25e109c4693e7102",
-    "title": "+42% Shiba Inu (SHIB) Surges in 24 Hours: Transactional Activity Increases as Price Rebounds",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-28T03:24:35.618648+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "684e1d88037a6669",
     "title": "隐私优先的多链钱包 Noir 已从 YZi Labs 旗下 EASY Residency 第五季孵化项目毕业",
     "source": "深潮TechFlow (中文/简体)",
@@ -5201,6 +5191,17 @@
     "sent_at": "2026-12-07T04:42:20.077670+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "52e014457276bffb",
+    "title": "对话 Elon Musk:我不是在替比特币站台,但你们真没必要为这事恐慌",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-07T05:04:22.374059+00:00",
+    "tokens": [
+      "DOGE",
+      "BTC"
     ],
     "lang": "zh-TW"
   }
