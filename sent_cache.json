@@ -1,15 +1,5 @@
 [
   {
-    "id": "cddd098be18b5d14",
-    "title": "4 Scary Bitcoin Charts That Suggest This Bear Market Is Different",
-    "source": "Decrypt (Web3/AI/Meme)",
-    "sent_at": "2026-11-28T07:23:55.299241+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "71211d0f3e5226cc",
     "title": "Solana News: Developers Issue Urgent Upgrade Notice to Mainnet Validators",
     "source": "NewsBTC (比特币与山寨)",
@@ -5204,6 +5194,16 @@
     "tokens": [
       "BTC",
       "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "1c9b9a47df823e0d",
+    "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
+    "source": "Cointelegraph (全球综合快讯)",
+    "sent_at": "2026-12-07T12:24:11.256657+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-CN"
   }
