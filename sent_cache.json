@@ -1,15 +1,5 @@
 [
   {
-    "id": "055303545aa8d2cf",
-    "title": "观点:BTC不会轻易被AI攻破,双重加密机制构成独立防线且将超越当前密码学技术",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-28T03:04:17.774277+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "25e109c4693e7102",
     "title": "+42% Shiba Inu (SHIB) Surges in 24 Hours: Transactional Activity Increases as Price Rebounds",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5203,5 +5193,15 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "3239127c61fe2ecd",
+    "title": "Ansem:创作者代币是其当前重要的非共识押注",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-07T04:42:20.077670+00:00",
+    "tokens": [
+      "SOL"
+    ],
+    "lang": "zh-TW"
   }
 ]
