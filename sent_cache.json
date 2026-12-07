@@ -1,16 +1,5 @@
 [
   {
-    "id": "ba4e1ff50141508d",
-    "title": "孙宇晨就WLFI事件发声,呼吁交易所与司法部门追查资金流向",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-28T09:03:58.759410+00:00",
-    "tokens": [
-      "WLFI",
-      "USD1"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "f0d309bf235bbf33",
     "title": "BlackRock Bitcoin ETF Loses $2.8 Billion in Eight Consecutive Trading Sessions",
     "source": "NewsBTC (比特币与山寨)",
@@ -5202,6 +5191,18 @@
     "source": "Protos (隐私与合规)",
     "sent_at": "2026-12-07T14:04:02.156841+00:00",
     "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "940d01759aed599a",
+    "title": "Shiba Inu (SHIB) and Dogecoin (DOGE) Need to Hit Zero for Bitcoin to Bottom, Bloomberg Strategist Says",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-07T14:24:36.232237+00:00",
+    "tokens": [
+      "SHIB",
+      "DOGE",
       "BTC"
     ],
     "lang": "en"

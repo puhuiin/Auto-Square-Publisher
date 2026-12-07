@@ -8,19 +8,18 @@
   ],
   "incentivized_tokens": [
     "$BNB",
-    "$MON",
     "$USDC",
     "$MMT",
-    "$SPCXB",
+    "$MON",
     "$USDT"
   ],
-  "strategy_guidance": "最紧迫的是 Zero Gas Fees for a Limited Time on Binance Wallet Gacha 的限时零 Gas 费窗口，优先追贴并按日内快讯节奏更新，采用“活动冲刺/速览操作提醒”角度切入。其余内容把日常快讯与 Spot Trading Tournament Season 14、TradFi USDⓈ-Margined 永续合约上线、Monad 新增 Earn/Buy Crypto/Convert/借贷场景绑定，做“复盘/抄作业”式导流到官方活动页与产品入口，提升曝光和 Write2Earn/返佣转化。强调参与评论/互动拿奖励与追当期活动热度，不要暗示参与活动或交易会带来收益。",
-  "last_updated": "2026-12-07T02:04:13.776919Z",
+  "strategy_guidance": "优先追贴标题含“Limited Time”的 Zero Gas Fees on Binance Wallet Gacha，按“限时活动冲刺/实测教程/避坑复盘”节奏快速产出，并提示以官方页面截止时间为准；这是当前最紧迫的时间压力点。日常快讯可绑定 Spot Trading Tournament Season 14、Team Up/Referral 与 2026-12-08 TradFi 永续合约上线前瞻，采用规则拆解+风险提示+活动入口的结构，引导读者参与评论/互动拿奖励、追当期活动热度与合规返佣入口。全篇不承诺交易收益，不把活动参与与盈利挂钩，合约内容只做功能与风险教育。",
+  "last_updated": "2026-12-07T14:24:12.503635Z",
   "_feed_health": {
     "CoinDesk (权威宏观与机构)": {
-      "last_fail": "2026-12-07T14:03:41.712448+00:00",
+      "parked_until": "2026-12-05T06:03:33.490689+00:00",
       "fails": 3,
-      "parked_until": "2026-12-05T06:03:33.490689+00:00"
+      "last_fail": "2026-12-07T14:24:13.031877+00:00"
     }
   },
   "_fallback_image": {
@@ -31,7 +30,7 @@
   "_article_sent_date": "2026-12-07",
   "_publish_park": {},
   "_intel_refresh_fail": {},
-  "_img_rot": 1613,
+  "_img_rot": 1614,
   "_alert_state": {},
   "_risk_blocked": {
     "59c9313a0d31229b": "2026-10-15T02:05:13.455146+00:00"
