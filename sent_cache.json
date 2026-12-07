@@ -1,15 +1,5 @@
 [
   {
-    "id": "70a4c54214ccca76",
-    "title": "美国XRP现货ETF单日净流入539.77万美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-28T02:24:05.156180+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "7d893f8a45ebeb3d",
     "title": "Sky联创Rune:缓解stUSDS流动性困境的相关交易谈判已进入最后阶段",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5204,5 +5194,15 @@
       "SOL"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "f5477de108c8d65a",
+    "title": "连续八周净流出遭终结,HYPE现货 ETF 本周净流入 76.49 万美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-07T04:04:01.183316+00:00",
+    "tokens": [
+      "HYPE"
+    ],
+    "lang": "zh-TW"
   }
 ]
