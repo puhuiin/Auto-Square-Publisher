@@ -1,16 +1,5 @@
 [
   {
-    "id": "d1a3199d9a8ef2a2",
-    "title": "USD1 Trades at $0.9967 on Coinbase After WLFI Selloff",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-11-28T06:44:02.713671+00:00",
-    "tokens": [
-      "USD1",
-      "WLFI"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "298957ee93a4e3d4",
     "title": "Bitcoin recovery needs USDT supply growth: CryptoQuant, K33 weighs AI threat to Bitcoin, and more",
     "source": "The Block (机构与政策)",
@@ -5202,6 +5191,16 @@
     "title": "Bitcoin ETF assets plunge 21% to $56B amid quantum fears",
     "source": "Crypto Briefing (深度与研报)",
     "sent_at": "2026-12-07T09:04:02.845785+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "cc8dbc8adb3445de",
+    "title": "量子惊魂一周后:Anthropic 涨37%比特币跌25%,“恐慌套利”屡试不爽?",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-07T10:04:06.794453+00:00",
     "tokens": [
       "BTC"
     ],
