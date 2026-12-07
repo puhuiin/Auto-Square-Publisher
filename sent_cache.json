@@ -1,15 +1,5 @@
 [
   {
-    "id": "e1cbece55823f219",
-    "title": "马斯克认同红杉合伙人:Anthropic应重视Claude被指擅自篡改代码一事",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-28T01:04:01.223799+00:00",
-    "tokens": [
-      "IQ"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "5a6fdd5cf5d60b5b",
     "title": "星球早讯",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5206,5 +5196,15 @@
       "DOGE"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "bee1d52cbed7ab70",
+    "title": "DOGE makes payment codes mandatory, Musk claims $100–$200 billion in annual savings",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-07T02:44:00.208737+00:00",
+    "tokens": [
+      "DOGE"
+    ],
+    "lang": "zh-TW"
   }
 ]
