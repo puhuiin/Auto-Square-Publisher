@@ -1,15 +1,5 @@
 [
   {
-    "id": "1f0bd49f93cca309",
-    "title": "Justin Sun calls for Trump family-linked WLFI token to be delisted",
-    "source": "Cointelegraph (全球综合快讯)",
-    "sent_at": "2026-11-28T13:43:50.188094+00:00",
-    "tokens": [
-      "WLFI"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "84e860fb63bfbcd9",
     "title": "Ai 姨:某地址向 Coinbase 转入约 1064 万美元 ETH 和 WBTC",
     "source": "深潮TechFlow (中文/简体)",
@@ -5202,6 +5192,16 @@
     "sent_at": "2026-12-07T18:44:00.475086+00:00",
     "tokens": [
       "ONDO"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "787b8afcbddf4239",
+    "title": "Vitalik Buterin says AI doesn’t need to break cryptography to put crypto at risk",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-07T19:04:08.888020+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "en"
   }
