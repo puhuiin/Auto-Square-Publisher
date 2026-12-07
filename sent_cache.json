@@ -1,16 +1,5 @@
 [
   {
-    "id": "5a6fdd5cf5d60b5b",
-    "title": "星球早讯",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-28T01:35:26.032269+00:00",
-    "tokens": [
-      "ETH",
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "7a1003f8ba29872a",
     "title": "价值3721万美元,疑似与Kyle Samani相关的地址解除质押52.78万枚SOL",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5206,5 +5195,15 @@
       "DOGE"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "c9f2520576294bce",
+    "title": "BB84 launches QAddress, a quantum-resistant address system for Solana",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-07T03:23:52.784796+00:00",
+    "tokens": [
+      "SOL"
+    ],
+    "lang": "zh-CN"
   }
 ]
