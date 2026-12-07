@@ -1,15 +1,5 @@
 [
   {
-    "id": "27cdb97345c1cd10",
-    "title": "Vitalik Buterin warns against rushing Ethereum gas change that could break some contracts",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-11-28T13:04:03.499290+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "cad9f98d28b3e27c",
     "title": "World Liberty Says Binance Closed WLFI Futures Bets",
     "source": "The Defiant (DeFi 深度)",
@@ -5202,6 +5192,16 @@
     "sent_at": "2026-12-07T18:04:14.632873+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "7c26aec758642924",
+    "title": "BNB Chain proposes four-phase roadmap for post-quantum security",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-07T18:23:55.725451+00:00",
+    "tokens": [
+      "BNB"
     ],
     "lang": "en"
   }
