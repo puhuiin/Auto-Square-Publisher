@@ -1,15 +1,5 @@
 [
   {
-    "id": "c1bd562ad357a6d3",
-    "title": "消息称 Anza 要求 Solana 主网验证节点紧急升级",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-28T00:03:55.964631+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "fd0aef038db4eb2e",
     "title": "Binance moves 210.2 million USDT to an unlabeled Solana wallet",
     "source": "Crypto Briefing (深度与研报)",
@@ -5202,6 +5192,16 @@
       "BTC",
       "USDS",
       "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "4d2c0b4a05430aa0",
+    "title": "XRP Ledger 在測試網完成兩輪抗量子換鑰演練",
+    "source": "BlockTempo (动区动趋中文/台湾繁体)",
+    "sent_at": "2026-12-07T02:04:54.811342+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "zh-CN"
   }
