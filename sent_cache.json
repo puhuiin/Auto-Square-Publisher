@@ -1,16 +1,5 @@
 [
   {
-    "id": "8084d92c049e8caf",
-    "title": "USDD 推出 ETH/WBTC Vault 1%稳定费优惠活动并上线 wstETH Vault",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-28T12:44:36.626110+00:00",
-    "tokens": [
-      "ETH",
-      "WBTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "27cdb97345c1cd10",
     "title": "Vitalik Buterin warns against rushing Ethereum gas change that could break some contracts",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5203,6 +5192,16 @@
     "sent_at": "2026-12-07T17:44:19.843447+00:00",
     "tokens": [
       "ADA"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "d14ab0d6a5ec86c1",
+    "title": "Coinbase Holds 165 Million XRP. What Is It Being Used For?",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-07T18:04:14.632873+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
