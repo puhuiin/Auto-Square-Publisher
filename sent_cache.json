@@ -1,25 +1,5 @@
 [
   {
-    "id": "539acdb4e8d77be1",
-    "title": "For the First Time in XRPL History, XRP Could Unlock Native Lending in 13 Days",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-27T17:24:09.222027+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
-    "id": "ca9c51344da36021",
-    "title": "ConConAI’s $CON Shows Strong Relative Performance After Uniswap Debut, Rising More Than 600% From Its Recorded Launch-Day Low",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-11-27T17:44:38.759454+00:00",
-    "tokens": [
-      "UNI"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "8232b6f12659252a",
     "title": "Binance Fully Lifts Withdrawal Suspension a Month After $6.3 Billion Hack",
     "source": "Bitcoin Magazine (比特币核心)",
@@ -5197,5 +5177,27 @@
       "XRP"
     ],
     "lang": "en"
+  },
+  {
+    "id": "db2d6bef983349d6",
+    "title": "Hegic遭管理员权限密钥泄露攻击,损失约188万美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-07T00:24:37.077354+00:00",
+    "tokens": [
+      "USDC",
+      "ARB"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "53cddea2a907534a",
+    "title": "XRP and Shiba Inu (SHIB) Price Analysis for December 7: Market's Chance to Make It Back",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-07T00:26:50.583741+00:00",
+    "tokens": [
+      "XRP",
+      "SHIB"
+    ],
+    "lang": "zh-TW"
   }
 ]
