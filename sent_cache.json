@@ -1,15 +1,5 @@
 [
   {
-    "id": "ab177cd07f2ad94a",
-    "title": "MEXC Launches Golden Gratitude Gala With a 10M USDT Prize Pool, Including a Gold Bar and BTC",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-11-28T08:43:44.983800+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "ba4e1ff50141508d",
     "title": "孙宇晨就WLFI事件发声,呼吁交易所与司法部门追查资金流向",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5205,5 +5195,15 @@
       "SHIB"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "d66e96f78fb20251",
+    "title": "AI quantum panic pushes bitcoin ETF paper losses past $35B",
+    "source": "Protos (隐私与合规)",
+    "sent_at": "2026-12-07T14:04:02.156841+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
   }
 ]
