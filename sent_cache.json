@@ -1,25 +1,5 @@
 [
   {
-    "id": "ef3069a528106633",
-    "title": "Solana (SOL) Suffers Its Worst Year So Far: Is More Pain Ahead?",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-11-27T23:03:50.157151+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "d4c0bbe09a6aee85",
-    "title": "Anza Urges Immediate Agave Upgrade on Solana Mainnet",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-11-27T23:44:22.696048+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "c1bd562ad357a6d3",
     "title": "消息称 Anza 要求 Solana 主网验证节点紧急升级",
     "source": "深潮TechFlow (中文/简体)",
@@ -5197,6 +5177,29 @@
     "source": "Odaily星球日报 (中文快讯)",
     "sent_at": "2026-12-07T01:27:27.850588+00:00",
     "tokens": [
+      "USDS",
+      "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "376014b1948d96b3",
+    "title": "Bitget UEX 日报|AI 密码学发现扰动加密市场,比特币反弹至 4.65 万美元,美国非农减少 6,000 人(2026 年 12 月 7 日)",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-07T01:44:18.029432+00:00",
+    "tokens": [
+      "BTC",
+      "ETH"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "1919377545aa5bf6",
+    "title": "星球早讯",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-07T01:47:09.292483+00:00",
+    "tokens": [
+      "BTC",
       "USDS",
       "ETH"
     ],
