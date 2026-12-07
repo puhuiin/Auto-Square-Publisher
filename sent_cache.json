@@ -1,15 +1,5 @@
 [
   {
-    "id": "0c014cc3ba1179f0",
-    "title": "This Trader Just Told XRP Holders to Stop Trusting Chart-Only Bears",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-11-28T05:43:54.074319+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "519d0987b5be9b2c",
     "title": "USD1最低跌至0.99750美元,现报0.99768美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5203,6 +5193,16 @@
     "sent_at": "2026-12-07T07:03:52.040766+00:00",
     "tokens": [
       "ARK",
+      "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "fe4dba89664baef8",
+    "title": "All-In 播客|从黄仁勋复职到 AI 密码学危机,比特币正面临怎样的生存考验?",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-07T07:43:59.361243+00:00",
+    "tokens": [
       "BTC"
     ],
     "lang": "zh-CN"
