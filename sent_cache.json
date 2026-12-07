@@ -1,15 +1,5 @@
 [
   {
-    "id": "2a6633b27596bc6c",
-    "title": "What Awaits XRP Holders in December If the 4-Year Cycle Works",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-28T04:24:04.089076+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "91e6c4b9b4fd76ba",
     "title": "ARK Invest昨日买入7万余股SpaceX,减持Shopify和Illumina",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5205,5 +5195,15 @@
       "USDS"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "03da70e5d84df6cd",
+    "title": "清仓山寨币、持币观望一年后,我为何重新买入比特币?",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-07T06:04:29.766095+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
   }
 ]
