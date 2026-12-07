@@ -1,15 +1,5 @@
 [
   {
-    "id": "f0d309bf235bbf33",
-    "title": "BlackRock Bitcoin ETF Loses $2.8 Billion in Eight Consecutive Trading Sessions",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-11-28T09:23:49.851912+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "94a64b36c013bd3a",
     "title": "孙宇晨称 WLFI 事件为内部套现及欺诈,呼吁交易所下架 WLFI 和 USD1",
     "source": "深潮TechFlow (中文/简体)",
@@ -5203,6 +5193,16 @@
     "tokens": [
       "SHIB",
       "DOGE",
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "fd9565626e5a8e24",
+    "title": "德意志银行:比特币除量子计算外还面临资金流与 AI 竞争压力",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-07T14:43:54.559880+00:00",
+    "tokens": [
       "BTC"
     ],
     "lang": "en"
