@@ -1,15 +1,5 @@
 [
   {
-    "id": "519d0987b5be9b2c",
-    "title": "USD1最低跌至0.99750美元,现报0.99768美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-28T06:04:15.760721+00:00",
-    "tokens": [
-      "USD1"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "02817153a8e7002a",
     "title": "World Liberty Financial’s WLFI token plunges 59% in 24 hours",
     "source": "Crypto Briefing (深度与研报)",
@@ -5206,5 +5196,15 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "f692af3dce4bdc68",
+    "title": "比特币反弹了,抄底还缺资金回流证据",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-07T08:24:06.323628+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
   }
 ]
