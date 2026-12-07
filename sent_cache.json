@@ -1,15 +1,5 @@
 [
   {
-    "id": "02817153a8e7002a",
-    "title": "World Liberty Financial’s WLFI token plunges 59% in 24 hours",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-11-28T06:24:35.235549+00:00",
-    "tokens": [
-      "WLFI"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "d1a3199d9a8ef2a2",
     "title": "USD1 Trades at $0.9967 on Coinbase After WLFI Selloff",
     "source": "The Defiant (DeFi 深度)",
@@ -5206,5 +5196,15 @@
       "BTC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "b0daa6b5a9d54e99",
+    "title": "Bitcoin ETF assets plunge 21% to $56B amid quantum fears",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-07T09:04:02.845785+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
   }
 ]
