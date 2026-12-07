@@ -1,16 +1,5 @@
 [
   {
-    "id": "7d893f8a45ebeb3d",
-    "title": "Sky联创Rune:缓解stUSDS流动性困境的相关交易谈判已进入最后阶段",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-28T02:43:55.434659+00:00",
-    "tokens": [
-      "USDS",
-      "SKY"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "055303545aa8d2cf",
     "title": "观点:BTC不会轻易被AI攻破,双重加密机制构成独立防线且将超越当前密码学技术",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5204,5 +5193,15 @@
       "HYPE"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "37e3970da4928dfa",
+    "title": "Crypto Volatility Index Drops From 143. Bitcoin ETF Options Face a Test",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-07T04:23:52.442144+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
   }
 ]
