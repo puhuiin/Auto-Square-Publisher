@@ -1,15 +1,5 @@
 [
   {
-    "id": "7a76f0c7d6775871",
-    "title": "What a 12-cent Bitcoin ETF option reveals about crash protection",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-11-28T14:43:56.385320+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "7d318922f834d56d",
     "title": "Dogecoin Early History: Every Block Once Paid Up to 1 Million DOGE",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5201,6 +5191,16 @@
     "sent_at": "2026-12-07T20:23:47.590121+00:00",
     "tokens": [
       "GLM"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "bcbadce4e0e22374",
+    "title": "DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall",
+    "source": "The Block (机构与政策)",
+    "sent_at": "2026-12-07T20:43:59.213941+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "en"
   }
