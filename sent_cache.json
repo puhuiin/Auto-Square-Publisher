@@ -1,15 +1,5 @@
 [
   {
-    "id": "b0bf8aff98a5f5f7",
-    "title": "前FTX高管回忆崩盘往事:72小时流出约60亿美元,SBF曾试图撤回CEO任命",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-28T12:24:02.424952+00:00",
-    "tokens": [
-      "FTT"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "8084d92c049e8caf",
     "title": "USDD 推出 ETH/WBTC Vault 1%稳定费优惠活动并上线 wstETH Vault",
     "source": "深潮TechFlow (中文/简体)",
@@ -5203,6 +5193,16 @@
     "sent_at": "2026-12-07T17:24:28.433729+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "796256aa60482940",
+    "title": "Cardano rebounds above $0.13 as whales dump 190 million ADA",
+    "source": "CoinJournal (山寨异动)",
+    "sent_at": "2026-12-07T17:44:19.843447+00:00",
+    "tokens": [
+      "ADA"
     ],
     "lang": "en"
   }
