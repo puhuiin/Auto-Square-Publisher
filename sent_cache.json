@@ -1,15 +1,5 @@
 [
   {
-    "id": "86f0837b7f9cfbe6",
-    "title": "ALT5 Sigma过去3小时累计转移4.1亿枚WLFI,价值783万美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-28T11:03:57.918381+00:00",
-    "tokens": [
-      "WLFI"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "c3a981a179c24070",
     "title": "Bitcoin whales pile into BTC despite shrinking profit cushion",
     "source": "Cointelegraph (全球综合快讯)",
@@ -5203,6 +5193,16 @@
     "sent_at": "2026-12-07T16:03:52.616719+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "562dcd45c826054e",
+    "title": "Ripple Partner Joins Morgan Stanley and Nasdaq in Blockchain Project Seturion",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-07T16:24:00.270657+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
