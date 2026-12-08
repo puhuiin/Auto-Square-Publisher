@@ -1,15 +1,5 @@
 [
   {
-    "id": "0a63baa99ea7862b",
-    "title": "Why Are 21 Cryptography Experts Preparing for an Encryption Crisis?",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-11-29T18:44:14.872143+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "66f597bebdbc7ea2",
     "title": "某巨鲸向Robinhood转入1.99万枚HYPE,价值约126万美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5189,6 +5179,16 @@
     "sent_at": "2026-12-08T19:43:57.130629+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "75edf44836b016a5",
+    "title": "Helius moves API traffic off Cloudflare to its own Gatekeeper gateway",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-08T20:03:55.385372+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "en"
   }
