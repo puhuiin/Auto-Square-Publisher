@@ -1,25 +1,5 @@
 [
   {
-    "id": "c630e92304d9c3db",
-    "title": "BNB Chain tops four real-world asset metrics as RWA market cap hits $6.1B",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-11-28T16:23:54.407840+00:00",
-    "tokens": [
-      "BNB"
-    ],
-    "lang": "en"
-  },
-  {
-    "id": "7816fea1d2fdbd04",
-    "title": "XRP Holders Want to Burn 31 Billion Tokens, But Ripple CTO Pushes Back",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-11-28T16:44:01.225108+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "d5aca43f86961875",
     "title": "Galaxy研究主管:美国现货比特币ETP 11月净流出额或创2024年1月以来单月新高",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5203,5 +5183,25 @@
       "BTC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "bec939e51746dcf2",
+    "title": "Mark Zuckerberg’s Meta AI Predicts a Wild Reversal for SHIB: Could $0.00002 Happen?",
+    "source": "CryptoNews (全球快讯)",
+    "sent_at": "2026-12-08T00:04:12.924748+00:00",
+    "tokens": [
+      "SHIB"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "0ef757343d02390e",
+    "title": "Zcash Labs Expects Public Test of Post-Quantum Addresses",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-08T00:08:04.738605+00:00",
+    "tokens": [
+      "ZEC"
+    ],
+    "lang": "zh-CN"
   }
 ]
