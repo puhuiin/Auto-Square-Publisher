@@ -1,16 +1,5 @@
 [
   {
-    "id": "1e9b055d4dd7c22f",
-    "title": "Bitcoin mining electricity costs exceed market price for second time",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-11-29T11:03:56.780627+00:00",
-    "tokens": [
-      "BTC",
-      "BNB"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "d7e2c7002562da89",
     "title": "Solana's Yakovenko Bets Endgame on Public Key 'AI Can't Fake'",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5199,6 +5188,16 @@
     "tokens": [
       "BTC",
       "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "a6b232f5599fb2b3",
+    "title": "Shiba Inu (SHIB) Reaches the Top: 3 Reasons Why This Recovery Might Flop",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-08T10:23:51.528938+00:00",
+    "tokens": [
+      "SHIB"
     ],
     "lang": "zh-CN"
   }
