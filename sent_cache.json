@@ -1,16 +1,5 @@
 [
   {
-    "id": "542c737cd4a164c2",
-    "title": "Bitcoin Wallet Wakes Up After 16 Years, Fueling Quantum Attack Fears",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-11-29T14:43:55.875259+00:00",
-    "tokens": [
-      "BTC",
-      "BNB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "9fc69b6ffae86579",
     "title": "'AI Is Not Magic': Satoshi Ally Adam Back Dismisses AI Threat to Bitcoin (BTC)",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5194,6 +5183,16 @@
     "tokens": [
       "ENA",
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "5ec54b080a8d0492",
+    "title": "美股開啟 23/5 交易,詳解代幣化股票的十大新機遇",
+    "source": "深潮TechFlow (中文/繁体)",
+    "sent_at": "2026-12-08T16:04:02.661586+00:00",
+    "tokens": [
+      "ONDO"
     ],
     "lang": "en"
   }
