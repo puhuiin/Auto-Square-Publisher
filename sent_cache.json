@@ -1,16 +1,5 @@
 [
   {
-    "id": "86e1d7036ae5613f",
-    "title": "XRPL LendingProtocolV1_1扩展借贷协议与单一资产金库功能,新增封闭式金库及收付实现制会计",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-29T18:04:01.892686+00:00",
-    "tokens": [
-      "XRP",
-      "BNB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "853d6d71b93e594e",
     "title": "某巨鲸向Kraken关联钱包路由器转移5000枚ETH,可能用于卖出",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5189,6 +5178,16 @@
     "title": "Solana on track to ‘smash’ its post-quantum security deadlines, Anza CEO says",
     "source": "The Block (机构与政策)",
     "sent_at": "2026-12-08T19:03:59.602851+00:00",
+    "tokens": [
+      "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "882a0a171aa4017d",
+    "title": "Solana:11 月稳定币转账占比升至 27%",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-08T19:23:52.797854+00:00",
     "tokens": [
       "SOL"
     ],
