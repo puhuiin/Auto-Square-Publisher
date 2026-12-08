@@ -1,15 +1,5 @@
 [
   {
-    "id": "0d84c40f2251522d",
-    "title": "Zcash 4200% Price Rally Faces Reality Check as November Selloff Erases Major Gains",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-28T23:46:22.955940+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "bd38265681886ddb",
     "title": "Sam Schubert:代币化 Anthropic 股票交易成本低于美股交易所",
     "source": "深潮TechFlow (中文/简体)",
@@ -5203,5 +5193,15 @@
       "ETH"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "75887a9b46672211",
+    "title": "Starknet [STRK] rides post quantum hype with 86% rally – But THESE warn of pullback",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-08T02:44:31.427796+00:00",
+    "tokens": [
+      "STRK"
+    ],
+    "lang": "zh-TW"
   }
 ]
