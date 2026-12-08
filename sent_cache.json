@@ -1,15 +1,5 @@
 [
   {
-    "id": "dd9b350c4108597f",
-    "title": "XRP Ledger could switch on lending as early as Dec. 11. Which loans would use XRP?",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-11-29T19:24:49.499342+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "1debcbfca8ddfa6f",
     "title": "Trump Crypto News: World Liberty Financial Sells $20 Million in Ethereum Assets, Data Shows",
     "source": "NewsBTC (比特币与山寨)",
@@ -5189,6 +5179,16 @@
     "sent_at": "2026-12-08T20:23:52.047442+00:00",
     "tokens": [
       "IOTA"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "a9ae9c1b220e0c9c",
+    "title": "Anthropic’s Claude AI Predicts a Monster XRP Bull Run: Could It Really Happen?",
+    "source": "CryptoNews (全球快讯)",
+    "sent_at": "2026-12-08T20:44:08.873379+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
