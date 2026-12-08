@@ -1,17 +1,5 @@
 [
   {
-    "id": "1debcbfca8ddfa6f",
-    "title": "Trump Crypto News: World Liberty Financial Sells $20 Million in Ethereum Assets, Data Shows",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-11-29T19:44:18.855079+00:00",
-    "tokens": [
-      "USDC",
-      "USD1",
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "bc35b304dab1a680",
     "title": "Google’s Gemini AI Predicts a Monster DOGE Bull Run: Could $1.15 Happen?",
     "source": "CryptoNews (全球快讯)",
@@ -5188,6 +5176,17 @@
     "source": "CryptoNews (全球快讯)",
     "sent_at": "2026-12-08T20:44:08.873379+00:00",
     "tokens": [
+      "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "eaaadb20d72e4d8b",
+    "title": "Jed McCaleb's Stellar Nears $5 Billion in Tokenized Assets, XRPL Up 15%: Main Crypto News This Morning",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-08T21:04:19.815108+00:00",
+    "tokens": [
+      "XLM",
       "XRP"
     ],
     "lang": "en"
