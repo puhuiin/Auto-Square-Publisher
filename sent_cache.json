@@ -1,25 +1,5 @@
 [
   {
-    "id": "dcfd5ee473c21120",
-    "title": "Shiba Inu: Shibarium Gets Gaming Boost With Shiba Eternity Card Migration",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-28T17:43:57.341531+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "en"
-  },
-  {
-    "id": "da1f4743a34e6c86",
-    "title": "11-year Ethereum whale cashes out — What does it say about ETH’s price bottom?",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-11-28T18:04:03.606326+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "8d179df357ea3a97",
     "title": "Eric Balchunas:美国比特币持有人约为 ETF 持有人的 2.5 倍",
     "source": "深潮TechFlow (中文/简体)",
@@ -5202,6 +5182,27 @@
     "tokens": [
       "HYPE",
       "XRP"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "995a03be5e5d9d92",
+    "title": "加密早報:Flood 建議馬斯克收購 Strategy,美國股市正式啟動 23 小時交易模式",
+    "source": "深潮TechFlow (中文/繁体)",
+    "sent_at": "2026-12-08T00:44:01.014700+00:00",
+    "tokens": [
+      "BTC",
+      "ETH"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "7695ef6109c1150b",
+    "title": "Chainlink advances post-quantum protections amid growing AI security concerns",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-08T00:46:03.018887+00:00",
+    "tokens": [
+      "LINK"
     ],
     "lang": "zh-TW"
   }
