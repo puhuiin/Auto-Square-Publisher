@@ -1,15 +1,5 @@
 [
   {
-    "id": "bd38265681886ddb",
-    "title": "Sam Schubert:代币化 Anthropic 股票交易成本低于美股交易所",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-29T00:24:10.234614+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "2fb2e11eec347847",
     "title": "Peter Schiff:目前看不到买入比特币和以太坊的理由",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5203,5 +5193,15 @@
       "STRK"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "d0e636448017f4bd",
+    "title": "Vitalik 新文:AI 正在改写数学极限,但密码学未必需要推倒重来",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-08T03:04:00.383453+00:00",
+    "tokens": [
+      "ETH"
+    ],
+    "lang": "zh-CN"
   }
 ]
