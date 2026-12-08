@@ -1,15 +1,5 @@
 [
   {
-    "id": "9fc69b6ffae86579",
-    "title": "'AI Is Not Magic': Satoshi Ally Adam Back Dismisses AI Threat to Bitcoin (BTC)",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-29T15:04:30.431263+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "b41f0dadf8643084",
     "title": "Samsung Wallet Supports USDC on Both Solana and Sui",
     "source": "The Defiant (DeFi 深度)",
@@ -5193,6 +5183,18 @@
     "sent_at": "2026-12-08T16:04:02.661586+00:00",
     "tokens": [
       "ONDO"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "c292450e1a37f7d2",
+    "title": "净损失42.01万美元,GMX披露Solana异常套利事件",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-08T16:24:10.766176+00:00",
+    "tokens": [
+      "GMX",
+      "BTC",
+      "ETH"
     ],
     "lang": "en"
   }
