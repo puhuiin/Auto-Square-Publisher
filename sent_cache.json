@@ -1,15 +1,5 @@
 [
   {
-    "id": "4720f833b3246ed5",
-    "title": "Franklin Templeton to add Hyperliquid’s HYPE to its crypto index ETF from Dec. 1",
-    "source": "CryptoNews (全球快讯)",
-    "sent_at": "2026-11-29T14:04:06.013781+00:00",
-    "tokens": [
-      "HYPE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "8e1bf09ba23465bb",
     "title": "Ethereum Whale Exits 11,106 ETH Stake, But $25 Million Loss Raises Questions",
     "source": "NewsBTC (比特币与山寨)",
@@ -5194,6 +5184,16 @@
     "sent_at": "2026-12-08T15:04:26.603036+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "30b6eea4c89b5eab",
+    "title": "美股开启 23/5 交易,详解代币化股票的十大新机遇",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-08T15:24:04.589714+00:00",
+    "tokens": [
+      "ONDO"
     ],
     "lang": "en"
   }
