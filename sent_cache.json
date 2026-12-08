@@ -1,25 +1,5 @@
 [
   {
-    "id": "d5aca43f86961875",
-    "title": "Galaxy研究主管:美国现货比特币ETP 11月净流出额或创2024年1月以来单月新高",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-28T17:04:24.319206+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
-    "id": "c4d71549ee86ed50",
-    "title": "Ethereum’s Co-Founder Takes On Crypto’s Next Security Threat. Who Is Vitalik Buterin?",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-11-28T17:23:48.920162+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "dcfd5ee473c21120",
     "title": "Shiba Inu: Shibarium Gets Gaming Boost With Shiba Eternity Card Migration",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5203,5 +5183,26 @@
       "ZEC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "1c00481a9156def3",
+    "title": "Chainlink moves to add post-quantum cryptography to DeFi infrastructure",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-08T00:24:04.228793+00:00",
+    "tokens": [
+      "LINK"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "872fea4d82e7cf29",
+    "title": "Near Protocol (NEAR), Hyperliquid (HYPE) and XRP Price Analysis for December 8: Is Recovery Fuel Finally Found?",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-08T00:26:29.117189+00:00",
+    "tokens": [
+      "HYPE",
+      "XRP"
+    ],
+    "lang": "zh-TW"
   }
 ]
