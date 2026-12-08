@@ -1,15 +1,5 @@
 [
   {
-    "id": "433718b32a96bf1d",
-    "title": "XRP Privacy Amendment Races Toward Last-Minute 2026 Activation",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-29T13:44:04.963268+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "4720f833b3246ed5",
     "title": "Franklin Templeton to add Hyperliquid’s HYPE to its crypto index ETF from Dec. 1",
     "source": "CryptoNews (全球快讯)",
@@ -5194,6 +5184,16 @@
     "sent_at": "2026-12-08T14:44:04.761122+00:00",
     "tokens": [
       "DOGE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "90e5713913c9c810",
+    "title": "Delphi Digital 2027 年度展望:被定价出局,只能孤注一掷",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-08T15:04:26.603036+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
