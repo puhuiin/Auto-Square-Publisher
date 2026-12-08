@@ -1,16 +1,5 @@
 [
   {
-    "id": "b41f0dadf8643084",
-    "title": "Samsung Wallet Supports USDC on Both Solana and Sui",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-11-29T15:21:50.418685+00:00",
-    "tokens": [
-      "USDC",
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "2dba0e1a1e2eb595",
     "title": "Shiba Inu (SHIB) December Dilemma: Hold at 2021 Lows or Cut Losses?",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5195,6 +5184,16 @@
       "GMX",
       "BTC",
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "a08fb083d33de439",
+    "title": "Boxabl(BXBL)通过 Sunrise 登陆 Solana",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-08T16:44:15.681085+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "en"
   }
