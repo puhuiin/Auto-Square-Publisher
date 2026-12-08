@@ -1,16 +1,5 @@
 [
   {
-    "id": "e9abac1c0ef30475",
-    "title": "'Huge for XRP': XRPL Exec Signals Utility Shift as Two Features Near Launch",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-29T04:23:45.401889+00:00",
-    "tokens": [
-      "XRP",
-      "BNB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "6b499bf150f3a807",
     "title": "CZ 的曼谷周末:认错、拉警报、谈见底,还有一部剧",
     "source": "深潮TechFlow (中文/简体)",
@@ -5204,5 +5193,15 @@
       "LINK"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "6198bfec18b68125",
+    "title": "摩根士丹利 2027 北美 IT 硬件展望:精选五大增持标的,TD Synnex 成首选",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-08T06:04:16.740030+00:00",
+    "tokens": [
+      "SNX"
+    ],
+    "lang": "zh-CN"
   }
 ]
