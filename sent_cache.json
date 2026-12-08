@@ -1,15 +1,5 @@
 [
   {
-    "id": "95c8cce1595cb59d",
-    "title": "Liquid Network黑客沉寂82天后转移598.5枚比特币,10枚进入CoinJoin",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-29T10:23:51.017451+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "2b7c96a1b747e8a3",
     "title": "Solana co-founder Anatoly Yakovenko outlines vision for an on-chain global index fund",
     "source": "Crypto Briefing (深度与研报)",
@@ -5200,5 +5190,15 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "cf586826dcf1bd9a",
+    "title": "Solana Treasury Giant Moves $38.65 Million to FalconX Days Before Earnings",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-08T08:44:06.061440+00:00",
+    "tokens": [
+      "SOL"
+    ],
+    "lang": "zh-TW"
   }
 ]
