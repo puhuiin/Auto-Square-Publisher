@@ -1,15 +1,5 @@
 [
   {
-    "id": "c7b2058e18bb9d2d",
-    "title": "Ripple (XRP) Price Analysis: Will $0.92 Support Hold or Trigger Another Drop Crash?",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-11-29T17:04:24.799712+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "047ae57abb863513",
     "title": "World Liberty Financial’s WLFI token crashes over 63% in a week",
     "source": "Crypto Briefing (深度与研报)",
@@ -5191,6 +5181,16 @@
     "sent_at": "2026-12-08T18:04:00.245414+00:00",
     "tokens": [
       "ADA"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "4c938e20c931d00e",
+    "title": "Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage",
+    "source": "The Block (机构与政策)",
+    "sent_at": "2026-12-08T18:23:53.183374+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "en"
   }
