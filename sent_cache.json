@@ -1,15 +1,5 @@
 [
   {
-    "id": "047ae57abb863513",
-    "title": "World Liberty Financial’s WLFI token crashes over 63% in a week",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-11-29T17:24:07.063519+00:00",
-    "tokens": [
-      "WLFI"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "294c6ae092fb7542",
     "title": "Bitcoin Lightning fix targets funds routing nodes could lose after a crash",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5189,6 +5179,16 @@
     "title": "Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage",
     "source": "The Block (机构与政策)",
     "sent_at": "2026-12-08T18:23:53.183374+00:00",
+    "tokens": [
+      "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "b93ad25f528d4c67",
+    "title": "Manifest 稱 Jupiter 在成交問題投訴後停止向其路由訂單",
+    "source": "深潮TechFlow (中文/繁体)",
+    "sent_at": "2026-12-08T18:43:54.930048+00:00",
     "tokens": [
       "SOL"
     ],
