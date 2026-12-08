@@ -1,16 +1,5 @@
 [
   {
-    "id": "d9600400ad681ba1",
-    "title": "WLFI plunges to record low as Trump-backed project shores up Dolomite loan",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-11-29T06:23:53.565820+00:00",
-    "tokens": [
-      "WLFI",
-      "BNB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "24aac141db0e6ae1",
     "title": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
     "source": "The Block (机构与政策)",
@@ -5202,6 +5191,16 @@
       "USDS",
       "RVN",
       "SOPH"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "cce44ef74dab27df",
+    "title": "Solana’s $52 capitulation and post-quantum roadmap: What’s next for SOL’s price?",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-08T06:43:56.380205+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "zh-TW"
   }
