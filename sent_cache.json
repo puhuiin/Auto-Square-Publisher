@@ -1,16 +1,5 @@
 [
   {
-    "id": "2fe1848318d4fd4a",
-    "title": "XRP Ledger Suffers 73% On-Chain Collapse: Is Price Retracement Next?",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-29T13:03:52.925452+00:00",
-    "tokens": [
-      "XRP",
-      "BNB"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "0dbc3f0f0f2d48be",
     "title": "Staking Ethereum ETFs can earn investors extra income but getting out could come at a hidden cost",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5195,6 +5184,16 @@
     "sent_at": "2026-12-08T14:03:52.456524+00:00",
     "tokens": [
       "SUI"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "09eb4313227ffafa",
+    "title": "从「左脚踩右脚」到集体破净:盘点囤币财库公司现状",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-08T14:24:03.311328+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
