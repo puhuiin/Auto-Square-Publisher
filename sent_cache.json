@@ -1,16 +1,5 @@
 [
   {
-    "id": "1ebaa8f2df9d5e81",
-    "title": "星球晚讯",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-29T11:44:03.598639+00:00",
-    "tokens": [
-      "BTC",
-      "BNB"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "8807ac81c277343b",
     "title": "Cardano Founder Charles Hoskinson Pushes for Open-Source Claude",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5198,6 +5187,16 @@
     "tokens": [
       "BTC",
       "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "84faf20452af72ad",
+    "title": "Latitude server outage hits Solana validators, users report stolen funds",
+    "source": "Protos (隐私与合规)",
+    "sent_at": "2026-12-08T12:44:02.774948+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "zh-CN"
   }
