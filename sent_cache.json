@@ -1,17 +1,5 @@
 [
   {
-    "id": "24aac141db0e6ae1",
-    "title": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
-    "source": "The Block (机构与政策)",
-    "sent_at": "2026-11-29T07:04:59.371199+00:00",
-    "tokens": [
-      "WLFI",
-      "USD1",
-      "BNB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "365b42995c52eef4",
     "title": "监测:AguilaTrades 加仓 500 枚 BTC 空单",
     "source": "深潮TechFlow (中文/简体)",
@@ -5203,5 +5191,15 @@
       "SOL"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "9e2696334f461f99",
+    "title": "韩国投行拟于 2027 年 2 月推出首批全类型代币化证券,涵盖债券、MMF 和碳信用",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-08T07:04:08.751311+00:00",
+    "tokens": [
+      "STO"
+    ],
+    "lang": "zh-CN"
   }
 ]
