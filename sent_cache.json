@@ -1,15 +1,5 @@
 [
   {
-    "id": "86350232df3d9e8a",
-    "title": "Anthropic lattice ‘breakthrough’ report, but many rumors ‘wrong’: Hodler’s Digest",
-    "source": "Cointelegraph (全球综合快讯)",
-    "sent_at": "2026-11-29T23:23:59.324228+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "9d8c1eb79984ea11",
     "title": "BlackRock’s ETF Sell-Off Could Be Keeping Bitcoin Price Below $60,000",
     "source": "BeInCrypto (山寨与行情)",
@@ -5190,5 +5180,15 @@
       "MOVR"
     ],
     "lang": "en"
+  },
+  {
+    "id": "0b6fb467c4504f83",
+    "title": "Bitcoin’s crash cost one treasury firm $5.3 million and the next market test is hours away",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-08T22:04:25.232790+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
   }
 ]
