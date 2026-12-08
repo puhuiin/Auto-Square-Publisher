@@ -1,16 +1,5 @@
 [
   {
-    "id": "a4dc9dacc2076c47",
-    "title": "Grayscale’s Hyperliquid Staking ETF marks HYPE’s second birthday as the largest fund of its kind",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-11-29T12:43:55.348688+00:00",
-    "tokens": [
-      "HYPE",
-      "BNB"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "2fe1848318d4fd4a",
     "title": "XRP Ledger Suffers 73% On-Chain Collapse: Is Price Retracement Next?",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5198,5 +5187,15 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "95d11f2d53bc1e65",
+    "title": "Sui crypto’s ‘product-market fit’ push meets growing quantum fears: Here’s why",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-08T14:03:52.456524+00:00",
+    "tokens": [
+      "SUI"
+    ],
+    "lang": "en"
   }
 ]
