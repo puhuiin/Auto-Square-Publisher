@@ -1,16 +1,5 @@
 [
   {
-    "id": "853d6d71b93e594e",
-    "title": "某巨鲸向Kraken关联钱包路由器转移5000枚ETH,可能用于卖出",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-29T18:23:54.700946+00:00",
-    "tokens": [
-      "ETH",
-      "BNB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "0a63baa99ea7862b",
     "title": "Why Are 21 Cryptography Experts Preparing for an Encryption Crisis?",
     "source": "BeInCrypto (山寨与行情)",
@@ -5190,6 +5179,16 @@
     "sent_at": "2026-12-08T19:23:52.797854+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "754808fa35a97af1",
+    "title": "Anthropic Bans Claude From Breaking Cryptography, Including Bitcoin’s Post-Quantum Replacements",
+    "source": "Bitcoin Magazine (比特币核心)",
+    "sent_at": "2026-12-08T19:43:57.130629+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
