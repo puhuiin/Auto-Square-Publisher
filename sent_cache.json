@@ -1,15 +1,5 @@
 [
   {
-    "id": "0dbc3f0f0f2d48be",
-    "title": "Staking Ethereum ETFs can earn investors extra income but getting out could come at a hidden cost",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-11-29T13:24:05.700096+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "433718b32a96bf1d",
     "title": "XRP Privacy Amendment Races Toward Last-Minute 2026 Activation",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5194,6 +5184,16 @@
     "sent_at": "2026-12-08T14:24:03.311328+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "c1cacfe341cd4feb",
+    "title": "Dogecoin struggles near $0.049 as whales shed 130 million DOGE",
+    "source": "CoinJournal (山寨异动)",
+    "sent_at": "2026-12-08T14:44:04.761122+00:00",
+    "tokens": [
+      "DOGE"
     ],
     "lang": "en"
   }
