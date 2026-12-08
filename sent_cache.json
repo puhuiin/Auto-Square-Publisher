@@ -1,15 +1,5 @@
 [
   {
-    "id": "294c6ae092fb7542",
-    "title": "Bitcoin Lightning fix targets funds routing nodes could lose after a crash",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-11-29T17:43:56.140600+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "86e1d7036ae5613f",
     "title": "XRPL LendingProtocolV1_1扩展借贷协议与单一资产金库功能,新增封闭式金库及收付实现制会计",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5189,6 +5179,16 @@
     "title": "Manifest 稱 Jupiter 在成交問題投訴後停止向其路由訂單",
     "source": "深潮TechFlow (中文/繁体)",
     "sent_at": "2026-12-08T18:43:54.930048+00:00",
+    "tokens": [
+      "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "81ea5ad618ab52ee",
+    "title": "Solana on track to ‘smash’ its post-quantum security deadlines, Anza CEO says",
+    "source": "The Block (机构与政策)",
+    "sent_at": "2026-12-08T19:03:59.602851+00:00",
     "tokens": [
       "SOL"
     ],
