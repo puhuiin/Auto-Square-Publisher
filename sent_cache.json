@@ -1,15 +1,5 @@
 [
   {
-    "id": "66f597bebdbc7ea2",
-    "title": "某巨鲸向Robinhood转入1.99万枚HYPE,价值约126万美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-29T19:04:20.856415+00:00",
-    "tokens": [
-      "HYPE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "dd9b350c4108597f",
     "title": "XRP Ledger could switch on lending as early as Dec. 11. Which loans would use XRP?",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5189,6 +5179,16 @@
     "sent_at": "2026-12-08T20:03:55.385372+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "6f3ddfeb0c225e77",
+    "title": "IOTA Breaks Silence on Exploit, Vows to Cover Losses",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-08T20:23:52.047442+00:00",
+    "tokens": [
+      "IOTA"
     ],
     "lang": "en"
   }
