@@ -1,16 +1,5 @@
 [
   {
-    "id": "8807ac81c277343b",
-    "title": "Cardano Founder Charles Hoskinson Pushes for Open-Source Claude",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-29T12:04:09.514282+00:00",
-    "tokens": [
-      "ADA",
-      "BNB"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "932aad7ca8e6d9c3",
     "title": "Adam Back:不必担心密码学崩溃,比特币底层算法仍难被撼动",
     "source": "深潮TechFlow (中文/简体)",
@@ -5197,6 +5186,16 @@
     "sent_at": "2026-12-08T12:44:02.774948+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "febfa987841c123e",
+    "title": "Wallet moves 3,940 ETH tied to Binance hack 2026",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-08T13:23:56.202909+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "zh-CN"
   }
