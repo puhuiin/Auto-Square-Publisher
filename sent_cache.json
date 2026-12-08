@@ -1,15 +1,5 @@
 [
   {
-    "id": "d0e5236001e95fbc",
-    "title": "某新创建地址从币安提取5000枚ZEC,价值362万美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-29T04:04:03.476443+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "e9abac1c0ef30475",
     "title": "'Huge for XRP': XRPL Exec Signals Utility Shift as Two Features Near Launch",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5202,6 +5192,16 @@
     "sent_at": "2026-12-08T05:20:27.362381+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "9220db5c1752eff0",
+    "title": "Chainlink已启动后量子升级工作,计划2027年推出AI与量子风险防护方案",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-08T05:44:04.805036+00:00",
+    "tokens": [
+      "LINK"
     ],
     "lang": "zh-TW"
   }
