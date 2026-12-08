@@ -1,15 +1,5 @@
 [
   {
-    "id": "9d8c1eb79984ea11",
-    "title": "BlackRock’s ETF Sell-Off Could Be Keeping Bitcoin Price Below $60,000",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-11-29T23:43:59.729481+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "cd60dbc872e8b18a",
     "title": "Zcash proposal would close an older privacy pool to deposits and keep withdrawals open",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5190,5 +5180,15 @@
       "BTC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "338111aeba261740",
+    "title": "ARK Invest 旗下 ARKK 周一买入 61024 股 SpaceX",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-08T22:24:00.498843+00:00",
+    "tokens": [
+      "ARK"
+    ],
+    "lang": "zh-CN"
   }
 ]
