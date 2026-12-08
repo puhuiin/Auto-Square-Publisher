@@ -1,16 +1,5 @@
 [
   {
-    "id": "d7e2c7002562da89",
-    "title": "Solana's Yakovenko Bets Endgame on Public Key 'AI Can't Fake'",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-29T11:24:14.469923+00:00",
-    "tokens": [
-      "SOL",
-      "BNB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "1ebaa8f2df9d5e81",
     "title": "星球晚讯",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5198,6 +5187,17 @@
     "sent_at": "2026-12-08T10:23:51.528938+00:00",
     "tokens": [
       "SHIB"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "1f4f53ec0dc9c1ed",
+    "title": "Wintermute:BTC 周内下跌 22.6%,反弹主要由空头回补推动,维持谨慎立场",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-08T12:03:52.790928+00:00",
+    "tokens": [
+      "BTC",
+      "ETH"
     ],
     "lang": "zh-CN"
   }
