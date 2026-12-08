@@ -1,16 +1,5 @@
 [
   {
-    "id": "e94cbcb8b3943d31",
-    "title": "Liquid Network黑客将20枚BTC连续拆分为四笔约5枚",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-28T23:04:19.267482+00:00",
-    "tokens": [
-      "BTC",
-      "OP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "0d84c40f2251522d",
     "title": "Zcash 4200% Price Rally Faces Reality Check as November Selloff Erases Major Gains",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5201,6 +5190,17 @@
     "sent_at": "2026-12-08T01:46:48.370402+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "54ab9dbd509d0d08",
+    "title": "Bitget UEX 日报|特斯拉与 SpaceX 终止合并谈判;美股开启 23 小时交易;美联储议息在即(2026 年 12 月 8 日)",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-08T02:23:54.751663+00:00",
+    "tokens": [
+      "BTC",
+      "ETH"
     ],
     "lang": "zh-CN"
   }
