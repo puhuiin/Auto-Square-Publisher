@@ -1,15 +1,5 @@
 [
   {
-    "id": "2dba0e1a1e2eb595",
-    "title": "Shiba Inu (SHIB) December Dilemma: Hold at 2021 Lows or Cut Losses?",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-29T15:44:11.209273+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "491c2ad09eb8f172",
     "title": "Ripple (XRP) ETFs Defy Bearish Trend as Investor Demand Rebounds",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5194,6 +5184,16 @@
     "sent_at": "2026-12-08T16:44:15.681085+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "2d219263fc35d413",
+    "title": "Zcash holders back post-quantum upgrades and shielded pool safeguards in near-unanimous vote",
+    "source": "The Block (机构与政策)",
+    "sent_at": "2026-12-08T17:00:29.013087+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "en"
   }
