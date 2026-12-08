@@ -1,15 +1,5 @@
 [
   {
-    "id": "000c9a79fc10d12e",
-    "title": "283 Billion SHIB in 24 Hours: Shiba Inu Bulls Make Massive Comeback",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-29T01:06:16.693033+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "7d2719a1cd286876",
     "title": "Fidelity Chainlink ETF: S-1 filing makes it the third US LINK fund",
     "source": "CryptoNews (全球快讯)",
@@ -5202,6 +5192,18 @@
       "GLMR",
       "GNS",
       "HEI"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "f2b9853300b953da",
+    "title": "火币 HTX 资产一周回顾(11.30 至 12.06):抗量子叙事逆势崛起,STRK 上涨 172%",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-08T04:03:52.902317+00:00",
+    "tokens": [
+      "STRK",
+      "ALGO",
+      "TRX"
     ],
     "lang": "zh-CN"
   }
