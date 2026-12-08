@@ -1,15 +1,5 @@
 [
   {
-    "id": "af78769c5fcb79d9",
-    "title": "XRP's Ugly November Comes With a Rise to $21 Billion in Spot Trading",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-29T16:39:31.416392+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "c7b2058e18bb9d2d",
     "title": "Ripple (XRP) Price Analysis: Will $0.92 Support Hold or Trigger Another Drop Crash?",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5191,6 +5181,16 @@
     "sent_at": "2026-12-08T17:44:08.131948+00:00",
     "tokens": [
       "SHIB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "5ae2c650d9316aec",
+    "title": "DeepSeek AI Predicts a Wild Cardano ADA Rebound to $0.30: Can It Happen?",
+    "source": "CryptoNews (全球快讯)",
+    "sent_at": "2026-12-08T18:04:00.245414+00:00",
+    "tokens": [
+      "ADA"
     ],
     "lang": "en"
   }
