@@ -1,15 +1,5 @@
 [
   {
-    "id": "2b7c96a1b747e8a3",
-    "title": "Solana co-founder Anatoly Yakovenko outlines vision for an on-chain global index fund",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-11-29T10:43:53.384093+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "1e9b055d4dd7c22f",
     "title": "Bitcoin mining electricity costs exceed market price for second time",
     "source": "Crypto Briefing (深度与研报)",
@@ -5200,5 +5190,16 @@
       "SOL"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "b7b25117a3ff3369",
+    "title": "Gate Ventures:市场避险情绪升温,链上金融基础设施与资产代币化持续发展",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-08T09:23:55.000333+00:00",
+    "tokens": [
+      "BTC",
+      "ETH"
+    ],
+    "lang": "zh-CN"
   }
 ]
