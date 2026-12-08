@@ -1,26 +1,5 @@
 [
   {
-    "id": "8d179df357ea3a97",
-    "title": "Eric Balchunas:美国比特币持有人约为 ETF 持有人的 2.5 倍",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-28T18:23:54.474005+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
-    "id": "5e4d493b5c788089",
-    "title": "Ripple Scores Major Turkish Custody Deal as Analyst Unveils $16T Payment Master Plan That Could Supercharge XRP to $600",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-11-28T18:44:31.445216+00:00",
-    "tokens": [
-      "XRP",
-      "BNB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "7d5ad3ab5d34de39",
     "title": "BNB 跌破 550 美元,24 小时跌幅 0.64%",
     "source": "深潮TechFlow (中文/简体)",
@@ -5203,6 +5182,26 @@
     "sent_at": "2026-12-08T00:46:03.018887+00:00",
     "tokens": [
       "LINK"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "2b00c63314d6eb34",
+    "title": "BNB 跌破 450 美元,24 小時跌幅 2.22%",
+    "source": "深潮TechFlow (中文/繁体)",
+    "sent_at": "2026-12-08T01:04:05.571602+00:00",
+    "tokens": [
+      "BNB"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "1701c12cb8d31c08",
+    "title": "XRPL Begins Testing Quantum-Resistant Transactions on AlphaNet",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-08T01:06:48.991869+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "zh-TW"
   }
