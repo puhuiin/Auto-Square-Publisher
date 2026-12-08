@@ -1,15 +1,5 @@
 [
   {
-    "id": "d671d0db768bd650",
-    "title": "Nvidia CEO Jensen Huang expected to skip public events at GTC DC 2026",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-11-29T22:43:54.563864+00:00",
-    "tokens": [
-      "GTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "86350232df3d9e8a",
     "title": "Anthropic lattice ‘breakthrough’ report, but many rumors ‘wrong’: Hodler’s Digest",
     "source": "Cointelegraph (全球综合快讯)",
@@ -5188,6 +5178,16 @@
     "sent_at": "2026-12-08T21:24:05.148733+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "3077ad8dffa10f0e",
+    "title": "3 Altcoins Crash Hard After Binance Says Goodbye: Details Inside",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-08T21:43:59.270023+00:00",
+    "tokens": [
+      "MOVR"
     ],
     "lang": "en"
   }
