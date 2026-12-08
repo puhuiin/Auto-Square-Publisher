@@ -1,15 +1,5 @@
 [
   {
-    "id": "932aad7ca8e6d9c3",
-    "title": "Adam Back:不必担心密码学崩溃,比特币底层算法仍难被撼动",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-11-29T12:24:17.612049+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "a4dc9dacc2076c47",
     "title": "Grayscale’s Hyperliquid Staking ETF marks HYPE’s second birthday as the largest fund of its kind",
     "source": "Crypto Briefing (深度与研报)",
@@ -5196,6 +5186,16 @@
     "sent_at": "2026-12-08T13:23:56.202909+00:00",
     "tokens": [
       "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "35d907335a03e6d5",
+    "title": "Alice Liu:较高利率可能对比特币、黄金和 AI 造成压力",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-08T13:43:54.239106+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-CN"
   }
