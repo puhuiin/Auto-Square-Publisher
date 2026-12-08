@@ -1,16 +1,5 @@
 [
   {
-    "id": "8e1bf09ba23465bb",
-    "title": "Ethereum Whale Exits 11,106 ETH Stake, But $25 Million Loss Raises Questions",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-11-29T14:23:53.241235+00:00",
-    "tokens": [
-      "ETH",
-      "BNB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "542c737cd4a164c2",
     "title": "Bitcoin Wallet Wakes Up After 16 Years, Fueling Quantum Attack Fears",
     "source": "BeInCrypto (山寨与行情)",
@@ -5194,6 +5183,17 @@
     "sent_at": "2026-12-08T15:24:04.589714+00:00",
     "tokens": [
       "ONDO"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "e9e1470c3e0e5886",
+    "title": "Tether 借道 Ethena,想把代币化黄金 XAU₮ 变成 DeFi 生息底层",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-08T15:44:13.276061+00:00",
+    "tokens": [
+      "ENA",
+      "ETH"
     ],
     "lang": "en"
   }
