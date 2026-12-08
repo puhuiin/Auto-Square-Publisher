@@ -1,16 +1,5 @@
 [
   {
-    "id": "b7dc42ee563b9612",
-    "title": "Injective goes live on o1 Exchange, putting INJ in front of 400,000 beta users",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-11-29T02:44:36.135696+00:00",
-    "tokens": [
-      "INJ",
-      "BNB"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "8e8f02897a07a44b",
     "title": "AllianceDAO联创:标普500指数或将冲破8000点,但这可能是本轮牛市最后一涨",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5206,5 +5195,15 @@
       "XRP"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "36a548876e80b3d4",
+    "title": "波場TRON榮獲2026港股100強「全球區塊鏈生態增長之星」獎項",
+    "source": "BlockTempo (动区动趋中文/台湾繁体)",
+    "sent_at": "2026-12-08T05:04:00.209347+00:00",
+    "tokens": [
+      "TRX"
+    ],
+    "lang": "zh-CN"
   }
 ]
