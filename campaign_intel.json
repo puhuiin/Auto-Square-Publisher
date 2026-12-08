@@ -17,19 +17,19 @@
   "last_updated": "2026-12-07T14:24:12.503635Z",
   "_feed_health": {
     "CoinDesk (权威宏观与机构)": {
-      "fails": 3,
+      "last_fail": "2026-12-08T01:43:35.188912+00:00",
       "parked_until": "2026-12-05T06:03:33.490689+00:00",
-      "last_fail": "2026-12-08T01:43:35.188912+00:00"
+      "fails": 3
     },
     "Decrypt (Web3/AI/Meme)": {
       "reset_at": "2026-12-08T01:43:35.181616+00:00",
-      "fails": 1,
-      "last_fail": "2026-12-08T01:23:47.516441+00:00"
+      "last_fail": "2026-12-08T01:23:47.516441+00:00",
+      "fails": 1
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-12-08",
