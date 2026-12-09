@@ -1,15 +1,5 @@
 [
   {
-    "id": "10eb6392dc662a59",
-    "title": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds",
-    "source": "Cointelegraph (全球综合快讯)",
-    "sent_at": "2026-11-30T19:44:07.300531+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "02ad1f0935d7c917",
     "title": "Trump’s WLFI down by 21% after Justin Sun’s insider fraud allegations, depeg fears",
     "source": "AMBCrypto (技术与链上)",
@@ -5182,6 +5172,16 @@
     "sent_at": "2026-12-09T20:03:58.370521+00:00",
     "tokens": [
       "FET"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "d82b6cf38ac3af48",
+    "title": "Solana’s third rent cut live on mainnet, halves token-account deposit",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-09T20:24:01.912768+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "en"
   }
