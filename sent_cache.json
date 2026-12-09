@@ -1,15 +1,5 @@
 [
   {
-    "id": "88168e016351f10d",
-    "title": "XRP Cafe’s 19,400 XRP hack left NFT creators chasing proof of payment",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-11-30T23:03:50.914811+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "eb5f25c9ef696024",
     "title": "USD1一度跌至0.94 USDT,Gate收益产品提款池可用流动性降至0.22枚",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5182,5 +5172,15 @@
       "XRP"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "da4f46405d6a9696",
+    "title": "Cardano faces an infrastructure shakeup as Blockfrost prepares to shut down its API",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-09T22:43:55.460162+00:00",
+    "tokens": [
+      "ADA"
+    ],
+    "lang": "zh-CN"
   }
 ]
