@@ -16,35 +16,36 @@
   "strategy_guidance": "优先追限时信号最强的 Zero Gas Fees for a Limited Time on Binance Wallet Gacha，采用“活动冲刺+实测教程/抄作业”角度按倒计时节奏更新，并在正文明确 Write2Earn 是参与评论/互动拿奖励、不是交易收益。把日常快讯挂到未截止的 Spot Trading Tournament Season 14、TradFi USDⓈ-Margined 永续合约上线、RWUSD 零手续费及新 bStocks 交易对等当期产品点上，用教程+风险提示结构引导读者互动，并通过合规活动页/返佣入口转化，不承诺任何交易收益。",
   "last_updated": "2026-12-09T03:24:18.979391Z",
   "_feed_health": {
-    "CoinJournal (山寨异动)": {
-      "fails": 3,
-      "last_fail": "2026-12-09T03:04:02.751393+00:00",
-      "parked_until": "2026-12-09T09:04:02.751393+00:00"
-    },
-    "CryptoPotato (山寨币/Meme热点)": {
-      "fails": 1,
-      "last_fail": "2026-12-09T06:23:32.913121+00:00"
-    },
     "CoinDesk (权威宏观与机构)": {
       "fails": 3,
-      "last_fail": "2026-12-09T06:23:32.655205+00:00",
-      "parked_until": "2026-12-05T06:03:33.490689+00:00"
+      "parked_until": "2026-12-05T06:03:33.490689+00:00",
+      "last_fail": "2026-12-09T06:43:30.078532+00:00"
+    },
+    "CryptoPotato (山寨币/Meme热点)": {
+      "last_fail": "2026-12-09T06:23:32.913121+00:00",
+      "reset_at": "2026-12-09T06:43:30.226788+00:00",
+      "fails": 1
     },
     "The Block (机构与政策)": {
-      "reset_at": "2026-12-09T06:23:32.879950+00:00",
+      "reset_at": "2026-12-09T06:43:30.280451+00:00",
       "fails": 2,
       "last_fail": "2026-12-09T06:04:07.724668+00:00"
+    },
+    "CoinJournal (山寨异动)": {
+      "fails": 3,
+      "parked_until": "2026-12-09T09:04:02.751393+00:00",
+      "last_fail": "2026-12-09T03:04:02.751393+00:00"
     }
   },
   "_fallback_image": {
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
-    "date": "2026-10-18"
+    "date": "2026-10-18",
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-12-09",
   "_publish_park": {},
   "_intel_refresh_fail": {},
-  "_img_rot": 1661,
+  "_img_rot": 1662,
   "_alert_state": {},
   "_risk_blocked": {
     "59c9313a0d31229b": "2026-10-15T02:05:13.455146+00:00"
