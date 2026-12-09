@@ -1,16 +1,5 @@
 [
   {
-    "id": "91756add33a51d4f",
-    "title": "Sky’s stUSDS Pool Shows $25.5M Available for Withdrawals",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-11-30T22:04:32.778922+00:00",
-    "tokens": [
-      "USDS",
-      "SKY"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "88168e016351f10d",
     "title": "XRP Cafe’s 19,400 XRP hack left NFT creators chasing proof of payment",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5183,5 +5172,15 @@
       "ZEC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "5d9293b86e1f3e23",
+    "title": "XRP Whales Stay Calm As Binance Inflows Drop 97% Despite 50% Price Slide",
+    "source": "ZyCrypto (新币与空投)",
+    "sent_at": "2026-12-09T22:24:20.590041+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-TW"
   }
 ]
