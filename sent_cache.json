@@ -1,25 +1,5 @@
 [
   {
-    "id": "b3b54d4d3d66109a",
-    "title": "黄仁勋迎来关键一周:国会听证会与英伟达GTC大会撞期",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-30T00:44:02.033860+00:00",
-    "tokens": [
-      "GTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "c7d2f2dd29dab0f0",
-    "title": "马斯克回复RSA-2048加密算法或遭AI攻破传闻:有听说过",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-30T00:47:49.043275+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "646b3cf5e35984a4",
     "title": "Tokenomist:未来一周 10 笔超 100 万美元代币解锁合计约 8.82 亿美元,HYPE 居首",
     "source": "深潮TechFlow (中文/简体)",
@@ -5189,5 +5169,25 @@
       "ENA"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "263d6858c5d8637e",
+    "title": "加密早报:美国国务院海外支付系统遭黑客入侵,Anthropic 禁止用 Claude 开发破解加密技术的新方法",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-09T01:04:45.473962+00:00",
+    "tokens": [
+      "ETH"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "7ee5c00852fc54a4",
+    "title": "Lil Pump thinks Anthropic should short bitcoin with $10B",
+    "source": "Protos (隐私与合规)",
+    "sent_at": "2026-12-09T01:09:17.816881+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
   }
 ]
