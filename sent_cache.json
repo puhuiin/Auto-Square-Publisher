@@ -1,16 +1,5 @@
 [
   {
-    "id": "3b0fb4b4c6ad07e1",
-    "title": "Ripple's RLUSD Records Massive 100 Million Token Burn",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-30T20:43:57.779129+00:00",
-    "tokens": [
-      "RLUSD",
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "f827069bd7573fb2",
     "title": "Up by 6.5%, can Zcash defend $700-level on price charts?",
     "source": "AMBCrypto (技术与链上)",
@@ -5182,6 +5171,17 @@
     "sent_at": "2026-12-09T21:04:01.385829+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "b638f2b28e808a26",
+    "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
+    "source": "Decrypt (Web3/AI/Meme)",
+    "sent_at": "2026-12-09T21:24:10.696627+00:00",
+    "tokens": [
+      "XRP",
+      "BTC"
     ],
     "lang": "en"
   }
