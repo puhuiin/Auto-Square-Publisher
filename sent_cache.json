@@ -1,16 +1,5 @@
 [
   {
-    "id": "16ecebef0c0e8028",
-    "title": "DeepSeek AI Predicts a Wild XRP vs Solana Showdown: Who Wins by 2027?",
-    "source": "CryptoNews (全球快讯)",
-    "sent_at": "2026-11-30T11:03:57.422844+00:00",
-    "tokens": [
-      "XRP",
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "ba358b95c37e8efe",
     "title": "一週賣出 5.7 萬枚 ETH,囤幣公司開始割肉了",
     "source": "深潮TechFlow (中文/繁体)",
@@ -5193,6 +5182,16 @@
     "sent_at": "2026-12-09T07:44:37.983156+00:00",
     "tokens": [
       "AT"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "e0411ee4261d90a4",
+    "title": "Hyperliquid revenue jumps 84% to $32.8M – Can HYPE sustain it?",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-09T08:24:04.242818+00:00",
+    "tokens": [
+      "HYPE"
     ],
     "lang": "zh-CN"
   }
