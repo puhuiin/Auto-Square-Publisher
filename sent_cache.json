@@ -1,16 +1,5 @@
 [
   {
-    "id": "a0ca9e0c226e29f1",
-    "title": "Phoenix Labs提议Spark以500万美元收购SKY代币,拟分六个月交割并参与质押",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-30T15:24:25.074171+00:00",
-    "tokens": [
-      "SKY",
-      "USDS"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "23a8c4518054b6e5",
     "title": "Galaxy-Led Group to Buy 3.2 Billion SKY Tokens to Help Repay stUSDS Loan",
     "source": "The Defiant (DeFi 深度)",
@@ -5185,6 +5174,17 @@
     "source": "深潮TechFlow (中文/简体)",
     "sent_at": "2026-12-09T15:44:07.155331+00:00",
     "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "c54611aaf75d51b6",
+    "title": "Ethereum (ETH) Flashes Major Rebound Signal: Where is ETH Headed Next?",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-09T16:04:01.292371+00:00",
+    "tokens": [
+      "ETH",
       "BTC"
     ],
     "lang": "en"
