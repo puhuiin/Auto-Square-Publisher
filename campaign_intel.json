@@ -3,23 +3,22 @@
     "#Write2Earn",
     "#BinanceSquare",
     "#TradingTournament",
-    "#Futures",
-    "#BNB"
+    "#BinanceWallet",
+    "#Futures"
   ],
   "incentivized_tokens": [
+    "$SENT",
     "$BNB",
     "$USDC",
-    "$MMT",
-    "$RWUSD",
-    "$COST"
+    "$MMT"
   ],
-  "strategy_guidance": "优先追限时信号最强的 Zero Gas Fees for a Limited Time on Binance Wallet Gacha，采用“活动冲刺+实测教程/抄作业”角度按倒计时节奏更新，并在正文明确 Write2Earn 是参与评论/互动拿奖励、不是交易收益。把日常快讯挂到未截止的 Spot Trading Tournament Season 14、TradFi USDⓈ-Margined 永续合约上线、RWUSD 零手续费及新 bStocks 交易对等当期产品点上，用教程+风险提示结构引导读者互动，并通过合规活动页/返佣入口转化，不承诺任何交易收益。",
-  "last_updated": "2026-12-09T03:24:18.979391Z",
+  "strategy_guidance": "把新 bStocks/TradFi 合约上线快讯与 Spot Trading Tournament Season 15、On-Chain Trade & Win Season 8、Binance Wallet Gacha 等未截止活动做“快讯背景+玩法拆解”组合，正文引导读者参与评论/互动拿奖励、追当期活动热度，不写任何交易收益承诺。最紧迫的是“Zero Gas Fees for a Limited Time on Binance Wallet Gacha”限时零 Gas 费，按限时窗口做冲刺贴，角度优先活动冲刺/体验复盘/抄作业式步骤，提醒机器人先追贴。其余日常快讯可挂接 #TradingTournament #BinanceWallet #Futures 标签做二次分发，但避开已过期的竞赛/理财奖励日期活动。",
+  "last_updated": "2026-12-09T15:35:15.466009Z",
   "_feed_health": {
     "CoinDesk (权威宏观与机构)": {
-      "fails": 3,
+      "last_fail": "2026-12-09T15:23:32.508899+00:00",
       "parked_until": "2026-12-05T06:03:33.490689+00:00",
-      "last_fail": "2026-12-09T15:23:32.508899+00:00"
+      "fails": 3
     }
   },
   "_fallback_image": {
