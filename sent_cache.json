@@ -1,16 +1,5 @@
 [
   {
-    "id": "59787e25757f93b2",
-    "title": "WLFI crash puts World Liberty’s Dolomite borrowing under scrutiny",
-    "source": "Cointelegraph (全球综合快讯)",
-    "sent_at": "2026-11-30T12:23:54.706473+00:00",
-    "tokens": [
-      "WLFI",
-      "USD1"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "867d706c42bf5067",
     "title": "分析:比特币抛压或因Strategy被剔除MSCI指数加剧",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5190,6 +5179,16 @@
     "sent_at": "2026-12-09T10:44:07.482805+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "b9421c6b316de40a",
+    "title": "受Upbit上线IOTX韩元交易对影响,IOTX短时涨超60%",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-09T12:23:52.168698+00:00",
+    "tokens": [
+      "IOTX"
     ],
     "lang": "zh-CN"
   }
