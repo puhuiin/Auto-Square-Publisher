@@ -1,15 +1,5 @@
 [
   {
-    "id": "d77f91dff4481806",
-    "title": "Trump’s WLFI hits fresh lows of 21% amid Justin Sun’s insider fraud allegations and depeg fears",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-11-30T17:03:59.317123+00:00",
-    "tokens": [
-      "WLFI"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "9b6cea50ad3d4a89",
     "title": "World Liberty-Linked Wallets Sell $8.4M in Wrapped Ether and SOL",
     "source": "The Defiant (DeFi 深度)",
@@ -5186,6 +5176,17 @@
     "sent_at": "2026-12-09T17:23:59.003747+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "da128cfd89370f9d",
+    "title": "Shiba Inu Eyes Quantum-Safe Future as Ethereum Ramps Up Security Push",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-09T17:43:53.856248+00:00",
+    "tokens": [
+      "SHIB",
+      "ETH"
     ],
     "lang": "en"
   }
