@@ -1,15 +1,5 @@
 [
   {
-    "id": "3b9d122eccf28aba",
-    "title": "Aptos accepts AIP-137 to enable post-quantum signatures for accounts",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-11-30T00:07:15.914568+00:00",
-    "tokens": [
-      "APT"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "3ed7b04fd69688a9",
     "title": "Anthropic lattice ‘breakthrough’ report, K-shaped crypto recovery: Hodler’s Digest",
     "source": "Cointelegraph (全球综合快讯)",
@@ -5191,5 +5181,15 @@
       "SHIB"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "cd233e22b7be3eb1",
+    "title": "Could XRP Crash Again? A Key Liquidity Gauge Just Hit Its Lowest Since 2019",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-12-09T00:24:08.958325+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-CN"
   }
 ]
