@@ -1,16 +1,5 @@
 [
   {
-    "id": "b0ca60ba6f6a12fb",
-    "title": "Galaxy-Led SKY Deal Closes, Easing stUSDS Squeeze",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-11-30T21:23:58.154043+00:00",
-    "tokens": [
-      "SKY",
-      "USDS"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "91756add33a51d4f",
     "title": "Sky’s stUSDS Pool Shows $25.5M Available for Withdrawals",
     "source": "The Defiant (DeFi 深度)",
@@ -5184,5 +5173,15 @@
       "ONDO"
     ],
     "lang": "en"
+  },
+  {
+    "id": "7cff82bea3f07d55",
+    "title": "Cypherpunk moves to shore up share price with reverse stock split",
+    "source": "Cointelegraph (全球综合快讯)",
+    "sent_at": "2026-12-09T22:03:48.606936+00:00",
+    "tokens": [
+      "ZEC"
+    ],
+    "lang": "zh-CN"
   }
 ]
