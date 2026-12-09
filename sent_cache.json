@@ -1,15 +1,5 @@
 [
   {
-    "id": "fb1e398e7c2bed76",
-    "title": "彭博:比特币或创2022年6月以来最差月度表现,市值11月蒸发逾3500亿美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-30T11:44:01.496179+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "d66a118dfe8fffbe",
     "title": "Jupiter reclaims 71% of Solana DEX aggregator volume, first time since July",
     "source": "Crypto Briefing (深度与研报)",
@@ -5192,5 +5182,15 @@
       "BTC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "1ddb631c3fbc340f",
+    "title": "Zcash holds above $750 as community backs quantum security upgrades",
+    "source": "CoinJournal (山寨异动)",
+    "sent_at": "2026-12-09T09:44:01.189680+00:00",
+    "tokens": [
+      "ZEC"
+    ],
+    "lang": "zh-CN"
   }
 ]
