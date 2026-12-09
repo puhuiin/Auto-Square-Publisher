@@ -1,15 +1,5 @@
 [
   {
-    "id": "dd60c2b3c9893d5d",
-    "title": "What Awaits XRP Wallets If the Musk-Fueled AI Encryption Rumor Is Real",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-30T19:03:59.661030+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "fbb6a3db67214b36",
     "title": "World Liberty 两日以内抵方式偿还超 1.12 亿 USD1 债务",
     "source": "深潮TechFlow (中文/简体)",
@@ -5182,6 +5172,16 @@
     "sent_at": "2026-12-09T19:23:56.604078+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "3ba763f22d9fa6ce",
+    "title": "Coinbase、Ripple 等 83 家加密企业承诺发布抗量子路线图",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-09T19:43:58.068827+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
