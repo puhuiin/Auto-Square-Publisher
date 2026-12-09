@@ -1,15 +1,5 @@
 [
   {
-    "id": "867d706c42bf5067",
-    "title": "分析:比特币抛压或因Strategy被剔除MSCI指数加剧",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-30T12:43:55.266160+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "d6d24a65ae5c31dd",
     "title": "XRP Leverage Drops to Two-Year Low Ahead of Ripple's 1 Billion XRP Unlock",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5189,6 +5179,16 @@
     "sent_at": "2026-12-09T12:23:52.168698+00:00",
     "tokens": [
       "IOTX"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "103baac558a8be72",
+    "title": "BNB Chain发布面向稳定币和RWA的CAS20代币标准",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-09T13:04:10.473992+00:00",
+    "tokens": [
+      "BNB"
     ],
     "lang": "zh-CN"
   }
