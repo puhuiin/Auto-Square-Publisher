@@ -1,16 +1,5 @@
 [
   {
-    "id": "9d32297855c2fa5e",
-    "title": "Bitcoin Fund Faces 16.5% Loss, Hilbert Wants Deribit to Pay",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-11-30T14:43:55.667080+00:00",
-    "tokens": [
-      "BTC",
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "01eb65e2a29626ea",
     "title": "Solana Stablecoin Senders Jump 80%, Average Tracked Supply Rises 0.3%",
     "source": "Bitcoinist (比特币向)",
@@ -5186,6 +5175,17 @@
     "sent_at": "2026-12-09T15:03:57.443776+00:00",
     "tokens": [
       "ONDO"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "220eca61f559d0a6",
+    "title": "stUSDS Holder Urges Sky to Liquidate Six Vaults",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-09T15:24:00.564905+00:00",
+    "tokens": [
+      "SKY",
+      "USDS"
     ],
     "lang": "en"
   }
