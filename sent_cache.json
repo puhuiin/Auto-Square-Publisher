@@ -1,27 +1,5 @@
 [
   {
-    "id": "3ed7b04fd69688a9",
-    "title": "Anthropic lattice ‘breakthrough’ report, K-shaped crypto recovery: Hodler’s Digest",
-    "source": "Cointelegraph (全球综合快讯)",
-    "sent_at": "2026-11-30T00:23:50.901310+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "3b6740738e618815",
-    "title": "Zcash (ZEC), Litecoin (LTC) and XRP Price Analysis for November 30: Crypto Market's Pivotal Point",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-30T00:27:11.653557+00:00",
-    "tokens": [
-      "ZEC",
-      "LTC",
-      "XRP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "b3b54d4d3d66109a",
     "title": "黄仁勋迎来关键一周:国会听证会与英伟达GTC大会撞期",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5189,6 +5167,26 @@
     "sent_at": "2026-12-09T00:24:08.958325+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "7e26ff67b650209e",
+    "title": "XRP’s quantum defense could hinge on a wallet feature that already exists",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-09T00:43:52.970106+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "61ac43dc051d9b21",
+    "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
+    "source": "Cointelegraph (全球综合快讯)",
+    "sent_at": "2026-12-09T00:47:39.721366+00:00",
+    "tokens": [
+      "ENA"
     ],
     "lang": "zh-CN"
   }
