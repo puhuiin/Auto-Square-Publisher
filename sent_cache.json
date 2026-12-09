@@ -1,15 +1,5 @@
 [
   {
-    "id": "ea578969db45380e",
-    "title": "Arbitrum团队11月已向Coinbase转入价值超730万美元ARB代币",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-30T01:26:52.703107+00:00",
-    "tokens": [
-      "ARB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "de558917e23241a2",
     "title": "Vitalik 最新长文:为什么“闭门自保造 AGI”走不通?",
     "source": "深潮TechFlow (中文/简体)",
@@ -5186,6 +5176,18 @@
     "sent_at": "2026-12-09T01:44:26.742322+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "99a36acf70443164",
+    "title": "加密板块涨跌互现,DeFi板块涨超1%,SocialFi板块跌近4%",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-09T02:32:07.598788+00:00",
+    "tokens": [
+      "ENA",
+      "FF",
+      "AAVE"
     ],
     "lang": "zh-CN"
   }
