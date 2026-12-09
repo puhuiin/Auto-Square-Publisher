@@ -1,15 +1,5 @@
 [
   {
-    "id": "d6d24a65ae5c31dd",
-    "title": "XRP Leverage Drops to Two-Year Low Ahead of Ripple's 1 Billion XRP Unlock",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-11-30T13:04:04.003462+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "924046dee2c8d1df",
     "title": "Ansem被盗钱包兑换8748.59万枚ANSEM,价值约220万美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5189,6 +5179,16 @@
     "sent_at": "2026-12-09T13:04:10.473992+00:00",
     "tokens": [
       "BNB"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "044e36d36d2394b7",
+    "title": "XRP Prints 3,053% Liquidation Imbalance as Short Sellers Scramble Before Fed Decision",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-09T13:43:47.172955+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "zh-CN"
   }
