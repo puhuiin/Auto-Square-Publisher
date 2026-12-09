@@ -1,17 +1,5 @@
 [
   {
-    "id": "9b6cea50ad3d4a89",
-    "title": "World Liberty-Linked Wallets Sell $8.4M in Wrapped Ether and SOL",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-11-30T17:24:00.897022+00:00",
-    "tokens": [
-      "SOL",
-      "USDC",
-      "USD1"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "7c9971524e5be923",
     "title": "USDC Treasury mints 250 million USDC on Solana as Circle’s pattern continues",
     "source": "Crypto Briefing (深度与研报)",
@@ -5187,6 +5175,16 @@
     "tokens": [
       "SHIB",
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "d23a5c577281eec5",
+    "title": "Chainlink 将标普稳定币评估引入 Canton Network",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-09T18:03:59.079456+00:00",
+    "tokens": [
+      "LINK"
     ],
     "lang": "en"
   }
