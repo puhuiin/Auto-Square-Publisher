@@ -1,15 +1,5 @@
 [
   {
-    "id": "3cb4a72a0ed74756",
-    "title": "Zcash Price Hits $769 After $8.9 Million in Short Liquidations",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-11-30T04:44:11.373409+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "99744084e7ee1aba",
     "title": "ETH 暴跌 27%,这三个 DeFi 项目反而在增长",
     "source": "深潮TechFlow (中文/简体)",
@@ -5194,5 +5184,17 @@
       "ENA"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "1f794e8dd7c838a5",
+    "title": "Cyber 宣布关闭 Cyber L2,用户需于 2027 年 1 月 5 日前提取跨链资产",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-09T05:24:09.125887+00:00",
+    "tokens": [
+      "ID",
+      "CYBER",
+      "BNB"
+    ],
+    "lang": "zh-CN"
   }
 ]
