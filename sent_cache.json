@@ -1,15 +1,5 @@
 [
   {
-    "id": "f7ea686396c190ba",
-    "title": "某鲸鱼钱包疑似刷量交易ASTER维持活跃度,或涉及Wintermute",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-30T01:47:21.204144+00:00",
-    "tokens": [
-      "ASTER"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "cc80ea77e10f955d",
     "title": "Bitget UEX 日报|AI 股反弹带动纳指;OPEC+ 暂缓敲定新配额;比特币收复 6 万美元(2026 年 11 月 30 日)",
     "source": "深潮TechFlow (中文/简体)",
@@ -5192,5 +5182,16 @@
       "ETH"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "c38290c77248d8ad",
+    "title": "Arthur Hayes 新文:AI 密码学恐慌或成美联储放水的新借口,比特币已接近底部",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-09T03:24:41.176951+00:00",
+    "tokens": [
+      "BTC",
+      "ZEC"
+    ],
+    "lang": "zh-TW"
   }
 ]

@@ -4,25 +4,25 @@
     "#BinanceSquare",
     "#TradingTournament",
     "#Futures",
-    "#BinanceAlpha"
+    "#BNB"
   ],
   "incentivized_tokens": [
-    "$BILL",
     "$BNB",
     "$USDC",
     "$MMT",
-    "$RWUSD"
+    "$RWUSD",
+    "$COST"
   ],
-  "strategy_guidance": "最紧迫的是 BILL Alpha 交易竞赛（2026-12-08 截止），发帖机器人应优先追贴，用“活动冲刺/复盘/抄作业”角度切入，并提示读者查看活动规则、参与评论互动拿奖励；同时把 Binance Wallet Gacha 零 Gas 限时活动作为次紧迫快讯短平快跟发。其余内容可将日常行情快讯与 Spot Trading Tournament Season 14、Futures TradFi 新合约、bStocks 新增交易对/抵押资产等官方产品结合，正文自然导向活动页与产品入口，突出追当期活动热度和参与评论/互动拿奖励，不承诺任何交易收益。",
-  "last_updated": "2026-12-08T15:04:01.799898Z",
+  "strategy_guidance": "优先追限时信号最强的 Zero Gas Fees for a Limited Time on Binance Wallet Gacha，采用“活动冲刺+实测教程/抄作业”角度按倒计时节奏更新，并在正文明确 Write2Earn 是参与评论/互动拿奖励、不是交易收益。把日常快讯挂到未截止的 Spot Trading Tournament Season 14、TradFi USDⓈ-Margined 永续合约上线、RWUSD 零手续费及新 bStocks 交易对等当期产品点上，用教程+风险提示结构引导读者互动，并通过合规活动页/返佣入口转化，不承诺任何交易收益。",
+  "last_updated": "2026-12-09T03:24:18.979391Z",
   "_feed_health": {
     "CoinJournal (山寨异动)": {
-      "parked_until": "2026-12-09T09:04:02.751393+00:00",
       "last_fail": "2026-12-09T03:04:02.751393+00:00",
+      "parked_until": "2026-12-09T09:04:02.751393+00:00",
       "fails": 3
     },
     "CoinDesk (权威宏观与机构)": {
-      "last_fail": "2026-12-09T03:03:32.214623+00:00",
+      "last_fail": "2026-12-09T03:24:19.300444+00:00",
       "parked_until": "2026-12-05T06:03:33.490689+00:00",
       "fails": 3
     }
