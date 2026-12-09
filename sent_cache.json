@@ -1,15 +1,5 @@
 [
   {
-    "id": "02ad1f0935d7c917",
-    "title": "Trump’s WLFI down by 21% after Justin Sun’s insider fraud allegations, depeg fears",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-11-30T20:04:44.050784+00:00",
-    "tokens": [
-      "WLFI"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "50091d7e3b98771e",
     "title": "XRP Ledger 代币化基金市值一年升至 32 亿美元",
     "source": "深潮TechFlow (中文/简体)",
@@ -5180,6 +5170,16 @@
     "title": "Solana’s third rent cut live on mainnet, halves token-account deposit",
     "source": "Crypto Briefing (深度与研报)",
     "sent_at": "2026-12-09T20:24:01.912768+00:00",
+    "tokens": [
+      "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "6429472040feee27",
+    "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
+    "source": "Decrypt (Web3/AI/Meme)",
+    "sent_at": "2026-12-09T20:44:06.330937+00:00",
     "tokens": [
       "SOL"
     ],
