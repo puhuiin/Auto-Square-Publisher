@@ -1,15 +1,5 @@
 [
   {
-    "id": "529c3f96fa5cf9a7",
-    "title": "方程式创始人:亏损约10% 卖出腾讯和GRAM,转而买入谷歌",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-01T00:24:06.174243+00:00",
-    "tokens": [
-      "GRAM"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "3f1446642db93ba4",
     "title": "Monero (XMR), Gram (GRAM) and ChainLink (LINK) Price Analysis for November 30: Unusual Turn of Events on Crypto Market",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5182,5 +5172,15 @@
       "ADA"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "e4bf6c281bf1a2a2",
+    "title": "Ethena surges 25% following Tether partnership as ENA bulls target $0.13",
+    "source": "CoinJournal (山寨异动)",
+    "sent_at": "2026-12-10T00:24:02.028569+00:00",
+    "tokens": [
+      "ENA"
+    ],
+    "lang": "zh-TW"
   }
 ]

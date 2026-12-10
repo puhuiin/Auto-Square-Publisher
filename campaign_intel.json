@@ -15,15 +15,15 @@
   "strategy_guidance": "把新 bStocks/TradFi 合约上线快讯与 Spot Trading Tournament Season 15、On-Chain Trade & Win Season 8、Binance Wallet Gacha 等未截止活动做“快讯背景+玩法拆解”组合，正文引导读者参与评论/互动拿奖励、追当期活动热度，不写任何交易收益承诺。最紧迫的是“Zero Gas Fees for a Limited Time on Binance Wallet Gacha”限时零 Gas 费，按限时窗口做冲刺贴，角度优先活动冲刺/体验复盘/抄作业式步骤，提醒机器人先追贴。其余日常快讯可挂接 #TradingTournament #BinanceWallet #Futures 标签做二次分发，但避开已过期的竞赛/理财奖励日期活动。",
   "last_updated": "2026-12-09T15:35:15.466009Z",
   "_feed_health": {
-    "CoinDesk (权威宏观与机构)": {
-      "parked_until": "2026-12-05T06:03:33.490689+00:00",
-      "fails": 3,
-      "last_fail": "2026-12-10T00:03:31.303048+00:00"
-    },
     "CryptoPotato (山寨币/Meme热点)": {
-      "reset_at": "2026-12-10T00:03:31.588560+00:00",
       "fails": 1,
-      "last_fail": "2026-12-09T22:03:31.502042+00:00"
+      "last_fail": "2026-12-09T22:03:31.502042+00:00",
+      "reset_at": "2026-12-10T00:23:30.992383+00:00"
+    },
+    "CoinDesk (权威宏观与机构)": {
+      "fails": 3,
+      "parked_until": "2026-12-05T06:03:33.490689+00:00",
+      "last_fail": "2026-12-10T00:23:30.133448+00:00"
     }
   },
   "_fallback_image": {
