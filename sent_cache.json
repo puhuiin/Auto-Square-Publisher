@@ -1,25 +1,5 @@
 [
   {
-    "id": "eb5f25c9ef696024",
-    "title": "USD1一度跌至0.94 USDT,Gate收益产品提款池可用流动性降至0.22枚",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-11-30T23:44:21.686665+00:00",
-    "tokens": [
-      "USD1"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "7e17076923121941",
-    "title": "Mercado Bitcoin restores more trading services after $49M hack",
-    "source": "Cointelegraph (全球综合快讯)",
-    "sent_at": "2026-12-01T00:04:36.965851+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "529c3f96fa5cf9a7",
     "title": "方程式创始人:亏损约10% 卖出腾讯和GRAM,转而买入谷歌",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5178,6 +5158,26 @@
     "title": "Cardano faces an infrastructure shakeup as Blockfrost prepares to shut down its API",
     "source": "CryptoSlate (新赛道与代币经济)",
     "sent_at": "2026-12-09T22:43:55.460162+00:00",
+    "tokens": [
+      "ADA"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "a7fb6bfac37c95e3",
+    "title": "Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter",
+    "source": "The Block (机构与政策)",
+    "sent_at": "2026-12-10T00:03:48.911213+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "1333738a45d024bd",
+    "title": "Cardano Eyes Global Breakthrough as UN Partnerships Expand and Quantum-Resistant Upgrade Targets 2027",
+    "source": "ZyCrypto (新币与空投)",
+    "sent_at": "2026-12-10T00:06:32.007158+00:00",
     "tokens": [
       "ADA"
     ],
