@@ -1,15 +1,5 @@
 [
   {
-    "id": "82d8d53397979b77",
-    "title": "Tether Ranks Behind Paxos and Ripple in Institutional Stablecoin Index",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-12-01T17:03:59.630640+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "31dcb18acf6eba86",
     "title": "PEPE Whale Moves 1.06 Trillion Tokens After $26M in Paper Gains Vanish",
     "source": "NewsBTC (比特币与山寨)",
@@ -5182,6 +5172,16 @@
       "RLUSD",
       "USDC",
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "9f27d9ee66690c74",
+    "title": "Spark Replaces Points With Liquid SPK Staking Rewards",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-10T17:44:30.095818+00:00",
+    "tokens": [
+      "SPK"
     ],
     "lang": "en"
   }
