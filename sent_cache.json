@@ -1,15 +1,5 @@
 [
   {
-    "id": "31dcb18acf6eba86",
-    "title": "PEPE Whale Moves 1.06 Trillion Tokens After $26M in Paper Gains Vanish",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-12-01T17:23:56.806843+00:00",
-    "tokens": [
-      "PEPE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "1ababc0a27745443",
     "title": "Dogecoin (DOGE) OI Rebounds as Price Moves to a Strong December Start",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5182,6 +5172,16 @@
     "sent_at": "2026-12-10T17:44:30.095818+00:00",
     "tokens": [
       "SPK"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "0e9f9bd49f61356f",
+    "title": "Ethereum fails to hold above $1,500 amid a hawkish Fed outlook",
+    "source": "CoinJournal (山寨异动)",
+    "sent_at": "2026-12-10T18:04:30.369624+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "en"
   }
