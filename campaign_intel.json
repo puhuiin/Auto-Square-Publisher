@@ -2,25 +2,25 @@
   "active_tags": [
     "#Write2Earn",
     "#BinanceSquare",
-    "#TradingTournament",
     "#Futures",
-    "#BinanceWallet"
+    "#TradingTournament",
+    "#BinanceEarn"
   ],
   "incentivized_tokens": [
-    "$SENT",
     "$BNB",
-    "$MMT",
     "$USDC",
-    "$USDT",
+    "$KGST",
+    "$SENT",
+    "$PREDICT",
     "$RWUSD"
   ],
-  "strategy_guidance": "优先追贴 Binance Wallet Gacha 限时零 Gas 活动：该活动带有“Limited Time”时间压力、窗口短，按“活动冲刺+教程/复盘/抄作业”角度高频更新，并在文中引导读者参与评论/互动拿奖励。日常快讯可围绕 Spot Trading Tournament Season 15、On-Chain Trade & Win Season 8、Futures TradFi 永续与 bStocks/新 JPY 交易对做组合解读，把官方活动入口、产品更新和风险提示放进同一帖，提升曝光、评论互动与 Write2Earn 返佣效率。对无明确截止日的活动统一用“当前可参与/玩法拆解”口径，避免提及已截止活动。",
-  "last_updated": "2026-12-10T03:44:02.378744Z",
+  "strategy_guidance": "最紧迫的是 KGST 灵活产品活动：标题含“Limit Available”且日期为 2026-12-12，距今天仅约 2 天，发帖机器人应优先追这条限时/限额热度，用“活动冲刺+参与路径拆解/抄作业”角度切入并引导评论区互动拿奖励。日常快讯应绑定 Binance Treats 合约目标、Spot Trading Tournament Season 16、PREDICT 恢复上线、JPY 零挂单费与 bStocks 新交易对等当期内容，在开头放活动时间节点和规则要点，结尾用互动问题导流至币安广场讨论。全程只强调参与评论/互动拿奖励与追当期活动热度，不暗示参加活动会带来任何交易收益。",
+  "last_updated": "2026-12-10T16:04:24.233024Z",
   "_feed_health": {
     "CoinDesk (权威宏观与机构)": {
       "parked_until": "2026-12-05T06:03:33.490689+00:00",
       "fails": 3,
-      "last_fail": "2026-12-10T15:43:54.410582+00:00"
+      "last_fail": "2026-12-10T16:04:24.557734+00:00"
     }
   },
   "_fallback_image": {
@@ -31,7 +31,7 @@
   "_article_sent_date": "2026-12-10",
   "_publish_park": {},
   "_intel_refresh_fail": {},
-  "_img_rot": 1689,
+  "_img_rot": 1690,
   "_alert_state": {},
   "_risk_blocked": {
     "59c9313a0d31229b": "2026-10-15T02:05:13.455146+00:00"
