@@ -1,15 +1,5 @@
 [
   {
-    "id": "a8e96925c935b074",
-    "title": "Charles Hoskinson Declares Cardano a Success, Says ADA Is Ready to Outgrow His Original Vision",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-12-01T02:04:49.707504+00:00",
-    "tokens": [
-      "ADA"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "2214b61366e57382",
     "title": "Bitget UEX 日報|納指續漲1.45%;韓國芯片出口創新高;比特幣跌回6萬USDT下方(2026年12月1日)",
     "source": "深潮TechFlow (中文/繁体)",
@@ -5181,5 +5171,15 @@
       "SOL"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "c14dc64a9ddda355",
+    "title": "Tether announces strategic investment in Ethena – Can ENA sustain its 24% rally?",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-10T03:44:31.279231+00:00",
+    "tokens": [
+      "ENA"
+    ],
+    "lang": "zh-TW"
   }
 ]
