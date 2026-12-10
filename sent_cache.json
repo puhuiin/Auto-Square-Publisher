@@ -1,16 +1,5 @@
 [
   {
-    "id": "ae8545a1727e7e86",
-    "title": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
-    "source": "CoinDesk (权威宏观与机构)",
-    "sent_at": "2026-12-01T22:24:03.283635+00:00",
-    "tokens": [
-      "WLFI",
-      "BNB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "87f6e7e200ba0ff3",
     "title": "USDC Treasury mints 250M USDC on Solana, boosting liquidity",
     "source": "Crypto Briefing (深度与研报)",
@@ -5184,5 +5173,15 @@
       "XRP"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "74fafa4a8ec62acb",
+    "title": "Is Ripple CTO Emeritus David Schwartz Satoshi? Hoskinson Reveals One Explosive Clue — Details",
+    "source": "ZyCrypto (新币与空投)",
+    "sent_at": "2026-12-10T23:03:50.548652+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-CN"
   }
 ]
