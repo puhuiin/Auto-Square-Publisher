@@ -1,15 +1,5 @@
 [
   {
-    "id": "f9e1a54e69eed50b",
-    "title": "Bitcoin ETF downside hedge demand hits record high as puts swamp calls",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-01T18:43:55.050886+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "dd505878672b9c32",
     "title": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack",
     "source": "The Block (机构与政策)",
@@ -5182,6 +5172,16 @@
     "sent_at": "2026-12-10T19:04:31.701282+00:00",
     "tokens": [
       "LINK"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "753bac5dcacb753e",
+    "title": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
+    "source": "The Block (机构与政策)",
+    "sent_at": "2026-12-10T19:24:22.584926+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "en"
   }
