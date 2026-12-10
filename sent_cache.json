@@ -1,15 +1,5 @@
 [
   {
-    "id": "84f610fdfc9e4f5b",
-    "title": "Solana代币化股票累计交易量升至近230亿美元,DFlow与Backpack推出Equities API",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-01T21:23:53.111663+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "d93b63adbbab1df9",
     "title": "XRP’s New ATH Is “Inevitable,” Analyst Declares as Years of Accumulation Set Stage for Explosive $10 Rally— Here’s Why",
     "source": "ZyCrypto (新币与空投)",
@@ -5183,5 +5173,16 @@
       "SOL"
     ],
     "lang": "en"
+  },
+  {
+    "id": "f75b4022b0dc23b7",
+    "title": "Aave Proposal Would Raise GHO Swap Caps, Burn 54M Tokens",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-10T22:03:58.383746+00:00",
+    "tokens": [
+      "AAVE",
+      "AVAX"
+    ],
+    "lang": "zh-CN"
   }
 ]
