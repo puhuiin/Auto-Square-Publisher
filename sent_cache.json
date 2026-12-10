@@ -1,15 +1,5 @@
 [
   {
-    "id": "7d69a6290fbe69a4",
-    "title": "Solana Meme Coin Creator Made $2 Million. Buyers Paid the Price",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-12-01T13:43:53.853801+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "113afcac67d8a9c8",
     "title": "富达在特拉华州注册Hyperliquid基金",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5181,6 +5171,16 @@
       "BTC",
       "BCH",
       "DOGE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "ea72073c30d63789",
+    "title": "500% Surge in Shiba Inu (SHIB): Bears Getting Angry",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-10T14:24:04.564648+00:00",
+    "tokens": [
+      "SHIB"
     ],
     "lang": "en"
   }
