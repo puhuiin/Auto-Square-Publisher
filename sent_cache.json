@@ -1,16 +1,5 @@
 [
   {
-    "id": "d21c055cb78a029c",
-    "title": "币安获阿布扎比法院两项命令,全球冻结令金额上限65亿美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-01T19:43:54.345153+00:00",
-    "tokens": [
-      "OP",
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "e27f47f333267ca0",
     "title": "Nvidia unveils Vera RTX PRO Server for enterprise AI workloads at GTC event",
     "source": "Crypto Briefing (深度与研报)",
@@ -5183,6 +5172,16 @@
     "sent_at": "2026-12-10T20:04:20.040181+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "e74d6c2828da0d63",
+    "title": "Ripple ally SBI down $113M in XRP treasury stock Evernorth",
+    "source": "Protos (隐私与合规)",
+    "sent_at": "2026-12-10T20:24:24.435026+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
