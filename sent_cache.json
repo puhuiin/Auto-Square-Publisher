@@ -1,15 +1,5 @@
 [
   {
-    "id": "dd505878672b9c32",
-    "title": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack",
-    "source": "The Block (机构与政策)",
-    "sent_at": "2026-12-01T19:04:10.250685+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "575a12189fc49021",
     "title": "Bitcoin Sees Biggest Leverage Flush Since 2023. Is a Relief Rally Coming?",
     "source": "BeInCrypto (山寨与行情)",
@@ -5182,6 +5172,17 @@
     "sent_at": "2026-12-10T19:24:22.584926+00:00",
     "tokens": [
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "446c24b426ee605a",
+    "title": "Sam Altman’s ChatGPT Predicts a Wild BNB vs Dogecoin Showdown: Who Wins?",
+    "source": "CryptoNews (全球快讯)",
+    "sent_at": "2026-12-10T19:44:18.006140+00:00",
+    "tokens": [
+      "BNB",
+      "DOGE"
     ],
     "lang": "en"
   }
