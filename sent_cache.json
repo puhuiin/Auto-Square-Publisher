@@ -1,15 +1,5 @@
 [
   {
-    "id": "5f18ac2a2ccf6590",
-    "title": "Cypherpunk brings Zcash mining home with $8M data center deal",
-    "source": "Cointelegraph (全球综合快讯)",
-    "sent_at": "2026-12-01T22:04:00.294277+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "ae8545a1727e7e86",
     "title": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
     "source": "CoinDesk (权威宏观与机构)",
@@ -5184,5 +5174,15 @@
       "ADA"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "65b6f2a3046b40e7",
+    "title": "XRP Open Interest on Binance Plunges 22%: Is the Sell Off Losing Steam?",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-10T22:43:52.199586+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-TW"
   }
 ]
