@@ -1,16 +1,5 @@
 [
   {
-    "id": "acb8fc95b94c2d5a",
-    "title": "约5573万美元资产被转移,币安黑客再次通过多个钱包及THORChain转移被盗资产",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-01T11:04:12.517594+00:00",
-    "tokens": [
-      "ETH",
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "607fd277b29c0e94",
     "title": "一文梳理比特币抗量子全进展:提案早在路上,共识还没形成",
     "source": "深潮TechFlow (中文/简体)",
@@ -5181,6 +5170,17 @@
     "tokens": [
       "BTC",
       "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "7c9700d6c3271608",
+    "title": "美资交易所「华丽」转身,Coinbase 与 Kraken 为何又想起了华人市场",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-10T08:04:06.258656+00:00",
+    "tokens": [
+      "USDC",
+      "BTC"
     ],
     "lang": "zh-CN"
   }
