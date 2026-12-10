@@ -18,14 +18,14 @@
   "last_updated": "2026-12-10T03:44:02.378744Z",
   "_feed_health": {
     "CoinDesk (权威宏观与机构)": {
+      "parked_until": "2026-12-05T06:03:33.490689+00:00",
       "fails": 3,
-      "last_fail": "2026-12-10T15:03:46.366512+00:00",
-      "parked_until": "2026-12-05T06:03:33.490689+00:00"
+      "last_fail": "2026-12-10T15:23:52.219409+00:00"
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-12-10",

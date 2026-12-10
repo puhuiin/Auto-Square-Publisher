@@ -1,15 +1,5 @@
 [
   {
-    "id": "a0fb45ca0352876b",
-    "title": "Binance uses crypto dust to freeze $6.5B in stolen bitcoin",
-    "source": "Protos (隐私与合规)",
-    "sent_at": "2026-12-01T14:43:56.023578+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "f75bc01e9e6ad9e3",
     "title": "20 Solana Meme Coins, One Wallet and a Reported $2 Million Profit",
     "source": "Bitcoinist (比特币向)",
@@ -5181,6 +5171,16 @@
     "sent_at": "2026-12-10T15:04:10.986283+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "3dc19c8ce9fb2e98",
+    "title": "Dogecoin struggles below $0.05 as whale confidence weakens",
+    "source": "CoinJournal (山寨异动)",
+    "sent_at": "2026-12-10T15:24:16.903705+00:00",
+    "tokens": [
+      "DOGE"
     ],
     "lang": "en"
   }
