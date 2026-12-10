@@ -1,17 +1,5 @@
 [
   {
-    "id": "3f1446642db93ba4",
-    "title": "Monero (XMR), Gram (GRAM) and ChainLink (LINK) Price Analysis for November 30: Unusual Turn of Events on Crypto Market",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-01T00:28:18.204342+00:00",
-    "tokens": [
-      "GRAM",
-      "LINK",
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "35675351bb62008c",
     "title": "加密早报:SpaceX 与 Tesla 合并谈判接近达成协议,韩国通过加密货币征税延期两年方案",
     "source": "深潮TechFlow (中文/简体)",
@@ -5182,5 +5170,15 @@
       "ENA"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "cf32fdb0b504ad05",
+    "title": "Bonk Guy:USELESS、PONS、MARSCOIN、Super Inu和MASK均有至少10倍上涨空间",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-10T00:43:54.734604+00:00",
+    "tokens": [
+      "MARSCOIN"
+    ],
+    "lang": "zh-CN"
   }
 ]
