@@ -1,16 +1,5 @@
 [
   {
-    "id": "28ba514f451f7204",
-    "title": "Trump Linked WLFI Price Crash: $1.46B Bet Faces $1.36B Paper Loss",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-12-01T16:24:12.004094+00:00",
-    "tokens": [
-      "WLFI",
-      "TRUMP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "3163a7c0268dd99b",
     "title": "Fidelity confirms Hyperliquid Fund trust filing, stays quiet on spot HYPE ETF plans",
     "source": "The Block (机构与政策)",
@@ -5181,6 +5170,16 @@
     "sent_at": "2026-12-10T16:44:31.242881+00:00",
     "tokens": [
       "ADA"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "9ffc100dd1253083",
+    "title": "ZetaChain 代幣 ZETA 通過 Sunrise 登陸 Solana",
+    "source": "深潮TechFlow (中文/繁体)",
+    "sent_at": "2026-12-10T17:04:36.565864+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "en"
   }
