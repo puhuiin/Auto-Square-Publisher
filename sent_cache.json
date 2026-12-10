@@ -1,25 +1,5 @@
 [
   {
-    "id": "05c1dd18f251ce8e",
-    "title": "投资者累计亏损超56亿美元,特朗普家族加密项目为其创造超20亿美元收入",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-01T01:24:17.426764+00:00",
-    "tokens": [
-      "WLFI"
-    ],
-    "lang": "zh-TW"
-  },
-  {
-    "id": "ed30685f48c50342",
-    "title": "XRP Completes Death Cross After 25% Drop as November Ends: Will Slide Continue?",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-01T01:28:09.180609+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "893839eda68371fe",
     "title": "比特币暂时安全,但紧迫感来临:Anthropic 格密码论文全解读",
     "source": "深潮TechFlow (中文/简体)",
@@ -5180,5 +5160,27 @@
       "ZEC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "092e08783f3736b2",
+    "title": "谷歌最新研究:破解比特币私钥需 13 台量子计算机协调,最早也要 2030 年",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-10T01:44:03.466458+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "e598f590abda4321",
+    "title": "星球早讯",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-10T01:47:41.689419+00:00",
+    "tokens": [
+      "MARSCOIN",
+      "ETH",
+      "BTC"
+    ],
+    "lang": "zh-CN"
   }
 ]
