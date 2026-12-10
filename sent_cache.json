@@ -1,15 +1,5 @@
 [
   {
-    "id": "c09273d7c8f6dbe4",
-    "title": "Solana Price Before 2027? 34% of Traders Bet on $60 Potential",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-01T18:24:09.370496+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "f9e1a54e69eed50b",
     "title": "Bitcoin ETF downside hedge demand hits record high as puts swamp calls",
     "source": "Crypto Briefing (深度与研报)",
@@ -5182,6 +5172,16 @@
     "sent_at": "2026-12-10T18:44:28.180922+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "56df5ae715aaf483",
+    "title": "阿联酋央行持牌迪拉姆稳定币DDSC采用Chainlink进行储备验证和链上分发",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-10T19:04:31.701282+00:00",
+    "tokens": [
+      "LINK"
     ],
     "lang": "en"
   }
