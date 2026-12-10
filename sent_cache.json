@@ -1,15 +1,5 @@
 [
   {
-    "id": "c303cbb5e31c93ac",
-    "title": "BlackRock Crypto Chief Says AI Buildout Is Weighing on Bitcoin",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-12-01T06:04:04.549109+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "241eb00e19769a8b",
     "title": "从试验走向采用:2026 年加密市场回顾与 2027 年展望",
     "source": "深潮TechFlow (中文/简体)",
@@ -5178,6 +5168,18 @@
     "sent_at": "2026-12-10T06:03:59.316108+00:00",
     "tokens": [
       "TRX"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "c000599df948b208",
+    "title": "Bitwise CIO:比特币三天暴跌 31%,为何这反而是加密行业最好的剧本?",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-10T06:24:30.107830+00:00",
+    "tokens": [
+      "BTC",
+      "SOL",
+      "ETH"
     ],
     "lang": "zh-TW"
   }
