@@ -1,26 +1,5 @@
 [
   {
-    "id": "29bf119979ff36da",
-    "title": "FDIC主席敦促国会明确未投保存款保险的稳定币发行银行倒闭后的处置机制",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-01T01:04:37.642506+00:00",
-    "tokens": [
-      "USD1",
-      "ENA"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "9ed6e577d8c18d99",
-    "title": "Important Cardano News and ADA Price Update: November 30",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-12-01T01:08:33.971061+00:00",
-    "tokens": [
-      "ADA"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "05c1dd18f251ce8e",
     "title": "投资者累计亏损超56亿美元,特朗普家族加密项目为其创造超20亿美元收入",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5181,5 +5160,25 @@
       "TRX"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "31bf165902881f99",
+    "title": "Zcash holds near $769 as ETF inflows hit $47 million",
+    "source": "CoinJournal (山寨异动)",
+    "sent_at": "2026-12-10T01:24:00.007173+00:00",
+    "tokens": [
+      "ZEC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "edab8c74e9e5139a",
+    "title": "股價逼近 1 美元下市線!Cypherpunk 反向分割救股價",
+    "source": "BlockTempo (动区动趋中文/台湾繁体)",
+    "sent_at": "2026-12-10T01:27:31.032489+00:00",
+    "tokens": [
+      "ZEC"
+    ],
+    "lang": "zh-TW"
   }
 ]
