@@ -18,25 +18,25 @@
   "last_updated": "2026-12-10T03:44:02.378744Z",
   "_feed_health": {
     "CryptoPotato (山寨币/Meme热点)": {
+      "reset_at": "2026-12-10T05:43:31.366902+00:00",
       "last_fail": "2026-12-10T03:23:31.913782+00:00",
-      "reset_at": "2026-12-10T05:23:40.617251+00:00",
       "fails": 1
     },
     "CoinDesk (权威宏观与机构)": {
-      "last_fail": "2026-12-10T05:23:40.340443+00:00",
+      "last_fail": "2026-12-10T05:43:31.257051+00:00",
       "parked_until": "2026-12-05T06:03:33.490689+00:00",
       "fails": 3
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-12-10",
   "_publish_park": {},
   "_intel_refresh_fail": {},
-  "_img_rot": 1683,
+  "_img_rot": 1684,
   "_alert_state": {},
   "_risk_blocked": {
     "59c9313a0d31229b": "2026-10-15T02:05:13.455146+00:00"
