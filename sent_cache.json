@@ -1,15 +1,5 @@
 [
   {
-    "id": "113afcac67d8a9c8",
-    "title": "富达在特拉华州注册Hyperliquid基金",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-01T14:07:32.134135+00:00",
-    "tokens": [
-      "HYPE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "45ae5b9d9afcd02c",
     "title": "Will Shiba Inu (SHIB) Drop Below the 84 Trillion Supply Threshold for the First Time in History?",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5181,6 +5171,16 @@
     "sent_at": "2026-12-10T14:24:04.564648+00:00",
     "tokens": [
       "SHIB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "99b09d28e6f385cf",
+    "title": "Bitget to Delist ACE, Plans Refunds for Users After Bridge Hack",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-10T14:43:53.784274+00:00",
+    "tokens": [
+      "ACE"
     ],
     "lang": "en"
   }
