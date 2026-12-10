@@ -1,26 +1,5 @@
 [
   {
-    "id": "35675351bb62008c",
-    "title": "加密早报:SpaceX 与 Tesla 合并谈判接近达成协议,韩国通过加密货币征税延期两年方案",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-01T00:44:14.677537+00:00",
-    "tokens": [
-      "BTC",
-      "USDC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "963e992b8e6bfc77",
-    "title": "Bittensor price prediction — For how long can TAO bulls defend multi-month lows?",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-12-01T00:46:39.219283+00:00",
-    "tokens": [
-      "TAO"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "29bf119979ff36da",
     "title": "FDIC主席敦促国会明确未投保存款保险的稳定币发行银行倒闭后的处置机制",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5178,6 +5157,28 @@
     "sent_at": "2026-12-10T00:43:54.734604+00:00",
     "tokens": [
       "MARSCOIN"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "575777f7768e2a92",
+    "title": "加密早报:英伟达将黄仁勋年基本薪资降至 1 美元,加密货币进入退休账户",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-10T01:04:03.776440+00:00",
+    "tokens": [
+      "BTC",
+      "TRX"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "d0da9d4d66fcb222",
+    "title": "加密早報:英偉達將黃仁勳年基本薪資降至 1 美元,加密貨幣進入退休賬戶",
+    "source": "深潮TechFlow (中文/繁体)",
+    "sent_at": "2026-12-10T01:07:03.104693+00:00",
+    "tokens": [
+      "BTC",
+      "TRX"
     ],
     "lang": "zh-CN"
   }
