@@ -1,16 +1,5 @@
 [
   {
-    "id": "ca7cea077f52ad15",
-    "title": "美元只是美元,但股票代币却有三重面孔:拆解代币化美股进军 DeFi 的真正瓶颈",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-01T13:24:12.040676+00:00",
-    "tokens": [
-      "USDC",
-      "AAVE"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "7d69a6290fbe69a4",
     "title": "Solana Meme Coin Creator Made $2 Million. Buyers Paid the Price",
     "source": "BeInCrypto (山寨与行情)",
@@ -5182,5 +5171,17 @@
       "GRAM"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "a99f1a05a5fdd8ce",
+    "title": "不等比特币完成抗量子升级,Coinbase 决定先换掉钱包架构",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-10T14:03:57.276337+00:00",
+    "tokens": [
+      "BTC",
+      "BCH",
+      "DOGE"
+    ],
+    "lang": "en"
   }
 ]
