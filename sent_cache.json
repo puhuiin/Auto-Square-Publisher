@@ -1,15 +1,5 @@
 [
   {
-    "id": "1c79ee4b687da013",
-    "title": "币安就 63 亿美元被盗案向 2.35 万个比特币地址发送司法冻结令通知",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-01T12:03:48.629121+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "f548befb6376aca4",
     "title": "Tether与Fulgur Ventures领投Debifi新一轮融资",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5182,5 +5172,15 @@
       "BTC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "5c3bf7f23a24f55e",
+    "title": "从疯狂囤币到被迫卖币,比特币财库公司的「永动机」正在失灵",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-10T10:03:58.334060+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
   }
 ]
