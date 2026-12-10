@@ -1,15 +1,5 @@
 [
   {
-    "id": "0287354da8ed500a",
-    "title": "WLFI’s Brutal Sell-Off Raises Prospect of Democratic Probe Into Trump’s Crypto Venture, TD Cowen Says",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-12-01T20:23:59.707552+00:00",
-    "tokens": [
-      "WLFI"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "1d5df4ca57338099",
     "title": "BNB Chain Reaches $6.48 Billion in RWA as Stellar (XLM) and XRP Ledger Grow Even Faster",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5182,6 +5172,16 @@
     "sent_at": "2026-12-10T20:44:28.744453+00:00",
     "tokens": [
       "ADA"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "ccdee64149f15015",
+    "title": "XRP Traders Pull Back Hard: Binance Leverage Sinks 42.5% in a Month",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-10T21:04:35.801047+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
