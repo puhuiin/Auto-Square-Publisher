@@ -1,16 +1,5 @@
 [
   {
-    "id": "2214b61366e57382",
-    "title": "Bitget UEX 日報|納指續漲1.45%;韓國芯片出口創新高;比特幣跌回6萬USDT下方(2026年12月1日)",
-    "source": "深潮TechFlow (中文/繁体)",
-    "sent_at": "2026-12-01T02:23:57.397565+00:00",
-    "tokens": [
-      "BTC",
-      "ETH"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "138b1cc8a8e82e8b",
     "title": "Why Is Bitcoin Dropping? A Nearly 24% Rout and $5.78B in ETF Outflows",
     "source": "NewsBTC (比特币与山寨)",
@@ -5181,5 +5170,16 @@
       "ENA"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "eb667ef512fd1e4a",
+    "title": "Four Pillars:在丰裕时代为何我们依然购买稀缺性?AI 时代的价值存储演进",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-10T04:24:00.690813+00:00",
+    "tokens": [
+      "BTC",
+      "ZEC"
+    ],
+    "lang": "zh-CN"
   }
 ]
