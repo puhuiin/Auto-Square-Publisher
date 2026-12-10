@@ -1,15 +1,5 @@
 [
   {
-    "id": "e27f47f333267ca0",
-    "title": "Nvidia unveils Vera RTX PRO Server for enterprise AI workloads at GTC event",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-01T20:03:50.415075+00:00",
-    "tokens": [
-      "GTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "0287354da8ed500a",
     "title": "WLFI’s Brutal Sell-Off Raises Prospect of Democratic Probe Into Trump’s Crypto Venture, TD Cowen Says",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5182,6 +5172,16 @@
     "sent_at": "2026-12-10T20:24:24.435026+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "5aafa65f2fda6b6f",
+    "title": "Cardano’s next big leap? Leios hits 30x mainnet data rate, but security tests await",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-10T20:44:28.744453+00:00",
+    "tokens": [
+      "ADA"
     ],
     "lang": "en"
   }
