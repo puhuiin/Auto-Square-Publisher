@@ -1,15 +1,5 @@
 [
   {
-    "id": "851acff66039374b",
-    "title": "莱特币基金会提示:旧版Electrum-LTC高危漏洞正被利用",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-01T21:03:56.739006+00:00",
-    "tokens": [
-      "LTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "84f610fdfc9e4f5b",
     "title": "Solana代币化股票累计交易量升至近230亿美元,DFlow与Backpack推出Equities API",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5180,6 +5170,17 @@
     "sent_at": "2026-12-10T21:24:33.300748+00:00",
     "tokens": [
       "LINK"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "6d9b1bfe99e5b4a8",
+    "title": "Solana Scores Another MoneyGram Win",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-10T21:44:27.491917+00:00",
+    "tokens": [
+      "USDC",
+      "SOL"
     ],
     "lang": "en"
   }
