@@ -1,16 +1,5 @@
 [
   {
-    "id": "893839eda68371fe",
-    "title": "比特币暂时安全,但紧迫感来临:Anthropic 格密码论文全解读",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-01T01:44:20.747308+00:00",
-    "tokens": [
-      "BTC",
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "85ab040e5b09dbe9",
     "title": "美国 ZEC 现货 ETF 单日总净流入 165.34 万美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5180,6 +5169,16 @@
       "MARSCOIN",
       "ETH",
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "cb7efd1c4882ec21",
+    "title": "把机构智能搬上链,Ondo OIPs 用“一币一策略”破局 RWA 下半场",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-10T02:43:45.207593+00:00",
+    "tokens": [
+      "ONDO"
     ],
     "lang": "zh-CN"
   }
