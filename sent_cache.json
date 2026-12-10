@@ -1,17 +1,5 @@
 [
   {
-    "id": "1d5df4ca57338099",
-    "title": "BNB Chain Reaches $6.48 Billion in RWA as Stellar (XLM) and XRP Ledger Grow Even Faster",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-01T20:44:35.651622+00:00",
-    "tokens": [
-      "BNB",
-      "XLM",
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "851acff66039374b",
     "title": "莱特币基金会提示:旧版Electrum-LTC高危漏洞正被利用",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5182,6 +5170,16 @@
     "sent_at": "2026-12-10T21:04:35.801047+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "15d4a266921baa84",
+    "title": "Chainlink Targets New Prediction Markets After $11 Billion Polymarket Run",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-10T21:24:33.300748+00:00",
+    "tokens": [
+      "LINK"
     ],
     "lang": "en"
   }
