@@ -1,15 +1,5 @@
 [
   {
-    "id": "453b5b74a1250ca3",
-    "title": "A $72 Million Ethereum Transfer Exposes the Limits of Whale Tracking",
-    "source": "Bitcoinist (比特币向)",
-    "sent_at": "2026-12-02T05:23:58.249792+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "915f51e494ddb5fd",
     "title": "星球午讯",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5171,5 +5161,15 @@
       "ZEC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "6b0917603af389c4",
+    "title": "Top Ripple Price Predictions as XRP Hovers Around $0.80",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-11T06:04:35.691178+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-TW"
   }
 ]
