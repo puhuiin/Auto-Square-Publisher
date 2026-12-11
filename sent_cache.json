@@ -1,15 +1,5 @@
 [
   {
-    "id": "50348c6f4600d7fc",
-    "title": "Binance Hack: $27.8 Million in USD1 Moves, Recovery Unconfirmed",
-    "source": "Bitcoinist (比特币向)",
-    "sent_at": "2026-12-02T03:44:12.525595+00:00",
-    "tokens": [
-      "USD1"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "a116d4d5b3f7006f",
     "title": "Bitcoin Demand Is 331,000 BTC in the Red Despite Rising Whale Balances",
     "source": "NewsBTC (比特币与山寨)",
@@ -5169,5 +5159,17 @@
       "ZEC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "5115c615cf8ad629",
+    "title": "USDD参与签署后量子安全准备联合声明,推动行业长期安全建设",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-11T05:24:28.033967+00:00",
+    "tokens": [
+      "BNB",
+      "WBTC",
+      "TRX"
+    ],
+    "lang": "zh-TW"
   }
 ]

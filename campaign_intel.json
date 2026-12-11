@@ -17,20 +17,24 @@
   "strategy_guidance": "优先追最紧迫的 KGST 灵活理财 100,000 KGST 限额活动（2026-12-12 截止），用“额度提醒/参与路径拆解/活动冲刺复盘”角度切入，提醒发帖机器人先发快讯贴并挂活动入口。日常快讯可围绕 Futures Treats 目标、Spot Trading Tournament Season 16 的 BNB 奖励、Academy BTC 测验、PREDICT 恢复上市和 RWUSD 零手续费等当期活动做组合解读，引导读者参与评论互动拿 Write2Earn 奖励；交易返佣只按官方规则说明，不暗示参与活动会带来交易收益。",
   "last_updated": "2026-12-11T04:24:04.603742Z",
   "_feed_health": {
-    "Decrypt (Web3/AI/Meme)": {
-      "reset_at": "2026-12-11T05:03:47.631012+00:00",
-      "last_fail": "2026-12-11T03:44:00.472445+00:00",
-      "fails": 1
-    },
-    "CryptoPotato (山寨币/Meme热点)": {
-      "reset_at": "2026-12-11T05:03:47.877254+00:00",
-      "last_fail": "2026-12-11T00:03:37.285284+00:00",
-      "fails": 1
+    "CoinJournal (山寨异动)": {
+      "fails": 1,
+      "last_fail": "2026-12-11T05:24:00.013217+00:00"
     },
     "CoinDesk (权威宏观与机构)": {
-      "last_fail": "2026-12-11T05:03:47.644869+00:00",
-      "fails": 3,
-      "parked_until": "2026-12-05T06:03:33.490689+00:00"
+      "last_fail": "2026-12-11T05:23:29.694793+00:00",
+      "parked_until": "2026-12-05T06:03:33.490689+00:00",
+      "fails": 3
+    },
+    "CryptoPotato (山寨币/Meme热点)": {
+      "last_fail": "2026-12-11T00:03:37.285284+00:00",
+      "fails": 1,
+      "reset_at": "2026-12-11T05:23:29.789860+00:00"
+    },
+    "Decrypt (Web3/AI/Meme)": {
+      "last_fail": "2026-12-11T05:23:46.150990+00:00",
+      "fails": 1,
+      "reset_at": "2026-12-11T05:03:47.631012+00:00"
     }
   },
   "_fallback_image": {
@@ -41,7 +45,7 @@
   "_article_sent_date": "2026-12-11",
   "_publish_park": {},
   "_intel_refresh_fail": {},
-  "_img_rot": 1707,
+  "_img_rot": 1708,
   "_alert_state": {},
   "_risk_blocked": {
     "59c9313a0d31229b": "2026-10-15T02:05:13.455146+00:00"
