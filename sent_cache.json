@@ -1,15 +1,5 @@
 [
   {
-    "id": "8239fd6c26def7fa",
-    "title": "攻击者在CTC Chain铸造10亿枚无抵押USD1并跨链转出约3.3万美元USDT.C",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-02T16:06:01.147216+00:00",
-    "tokens": [
-      "USD1"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "5fb6dbf9342394a4",
     "title": "Mark Zuckerberg’s Meta AI Predicts a Monster Cardano ADA Rally: Could It Hit $2.20?",
     "source": "CryptoNews (全球快讯)",
@@ -5165,6 +5155,16 @@
     "sent_at": "2026-12-11T16:04:39.521686+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "ff4ea4c765aae142",
+    "title": "支持现有钱包切换抗量子密钥,Bittensor主网升级无需转移TAO",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-11T16:24:03.758625+00:00",
+    "tokens": [
+      "TAO"
     ],
     "lang": "en"
   }
