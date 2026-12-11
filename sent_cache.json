@@ -1,17 +1,5 @@
 [
   {
-    "id": "08292bbf812158a0",
-    "title": "加密市场涨跌互现,ANTBELIEVERS涨超2%,AI 板块跌超2%",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-02T02:24:23.180857+00:00",
-    "tokens": [
-      "BNB",
-      "SKY",
-      "SYRUP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "d43ad6b97ae06004",
     "title": "Pre-IPO 代币的价格从哪里来?OpenAI、Anthropic 上市前,谁在报价",
     "source": "深潮TechFlow (中文/简体)",
@@ -5172,5 +5160,15 @@
       "ETH"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "341384b4b1a2119b",
+    "title": "雀巢确认遭网络攻击,黑客索要8000万美元比特币或门罗币",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-11T04:03:46.454298+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
   }
 ]
