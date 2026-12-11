@@ -1,16 +1,5 @@
 [
   {
-    "id": "87f6e7e200ba0ff3",
-    "title": "USDC Treasury mints 250M USDC on Solana, boosting liquidity",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-01T23:23:49.780656+00:00",
-    "tokens": [
-      "USDC",
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "386dc06805c4b8b3",
     "title": "Winklevoss Brothers Go All-In on Zcash Mining",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5181,6 +5170,16 @@
     "sent_at": "2026-12-10T23:03:50.548652+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "cd54f374115c09a5",
+    "title": "Binance ends Cyber mainnet CYBER support after network wind-down",
+    "source": "CryptoNews (全球快讯)",
+    "sent_at": "2026-12-11T00:04:08.149761+00:00",
+    "tokens": [
+      "CYBER"
     ],
     "lang": "zh-CN"
   }
