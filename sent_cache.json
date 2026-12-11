@@ -1,15 +1,5 @@
 [
   {
-    "id": "2683a5fdaa41c37b",
-    "title": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
-    "source": "Decrypt (Web3/AI/Meme)",
-    "sent_at": "2026-12-02T17:53:22.089185+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "71963fda08a7f32c",
     "title": "Pepe (PEPE) Plunges 7% Daily After a Dormant Whale Awakens: Details",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5165,6 +5155,17 @@
     "sent_at": "2026-12-11T17:23:56.184500+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "c866f5f9c6af6c7c",
+    "title": "Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch",
+    "source": "Bitcoin Magazine (比特币核心)",
+    "sent_at": "2026-12-11T17:44:03.506358+00:00",
+    "tokens": [
+      "BTC",
+      "PREDICT"
     ],
     "lang": "en"
   }
