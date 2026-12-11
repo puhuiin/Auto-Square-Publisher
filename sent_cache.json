@@ -1,15 +1,5 @@
 [
   {
-    "id": "71963fda08a7f32c",
-    "title": "Pepe (PEPE) Plunges 7% Daily After a Dormant Whale Awakens: Details",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-12-02T18:18:18.065196+00:00",
-    "tokens": [
-      "PEPE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "897e87b7ecee941c",
     "title": "'Finally a Real World Use Case': VanEck Crypto Research Head Mocks XRP Subway Wrap",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5163,6 +5153,17 @@
     "title": "Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch",
     "source": "Bitcoin Magazine (比特币核心)",
     "sent_at": "2026-12-11T17:44:03.506358+00:00",
+    "tokens": [
+      "BTC",
+      "PREDICT"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "7660376d71369a59",
+    "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
+    "source": "The Block (机构与政策)",
+    "sent_at": "2026-12-11T18:04:11.340457+00:00",
     "tokens": [
       "BTC",
       "PREDICT"
