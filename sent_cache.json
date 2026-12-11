@@ -1,16 +1,5 @@
 [
   {
-    "id": "c4d270b5256d171c",
-    "title": "Stellar (XLM) Beats Rivals With $1 Billion Tokenized Fund Gain",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-02T17:25:39.296898+00:00",
-    "tokens": [
-      "XLM",
-      "BNB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "2683a5fdaa41c37b",
     "title": "You've Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust",
     "source": "Decrypt (Web3/AI/Meme)",
@@ -5166,6 +5155,16 @@
     "tokens": [
       "HYPE",
       "PREDICT"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "f28017955c12f312",
+    "title": "高盛撤回比特币溢价收益ETF注册文件,距完成22.5亿美元NEOS收购八天",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-11T17:23:56.184500+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
