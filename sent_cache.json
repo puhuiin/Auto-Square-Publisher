@@ -1,25 +1,5 @@
 [
   {
-    "id": "386dc06805c4b8b3",
-    "title": "Winklevoss Brothers Go All-In on Zcash Mining",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-01T23:46:21.810366+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "e1614ed0328a62e2",
-    "title": "Bonk Guy看好SI:过去一周上涨2倍,市值回升至1300万美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-02T00:07:11.043766+00:00",
-    "tokens": [
-      "BONK"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "649739900ca456f0",
     "title": "Zcash (ZEC), Hyperliquid (HYPE) and Cardano (ADA) Price Analysis for December 2: Unexpected Surge on the Market",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5182,5 +5162,26 @@
       "CYBER"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "42e65e2df485048f",
+    "title": "Ansem:长期看好 SOL,仍持有 ANT 空头和看跌期权",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-11T00:24:07.351314+00:00",
+    "tokens": [
+      "SOL"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "4e8189187bd2edfe",
+    "title": "Pump.fun更新Callout Rewards奖励算法,综合交易量及代币短长期表现计算奖励",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-11T00:27:25.920155+00:00",
+    "tokens": [
+      "SOL",
+      "USDC"
+    ],
+    "lang": "zh-TW"
   }
 ]

@@ -17,25 +17,26 @@
   "strategy_guidance": "最紧迫的是 KGST 灵活产品活动：标题含“Limit Available”且日期为 2026-12-12，距今天仅约 2 天，发帖机器人应优先追这条限时/限额热度，用“活动冲刺+参与路径拆解/抄作业”角度切入并引导评论区互动拿奖励。日常快讯应绑定 Binance Treats 合约目标、Spot Trading Tournament Season 16、PREDICT 恢复上线、JPY 零挂单费与 bStocks 新交易对等当期内容，在开头放活动时间节点和规则要点，结尾用互动问题导流至币安广场讨论。全程只强调参与评论/互动拿奖励与追当期活动热度，不暗示参加活动会带来任何交易收益。",
   "last_updated": "2026-12-10T16:04:24.233024Z",
   "_feed_health": {
-    "CoinDesk (权威宏观与机构)": {
-      "last_fail": "2026-12-11T00:03:37.496076+00:00",
-      "parked_until": "2026-12-05T06:03:33.490689+00:00",
-      "fails": 3
-    },
     "CryptoPotato (山寨币/Meme热点)": {
       "fails": 1,
-      "last_fail": "2026-12-11T00:03:37.285284+00:00"
+      "last_fail": "2026-12-11T00:03:37.285284+00:00",
+      "reset_at": "2026-12-11T00:23:33.840330+00:00"
+    },
+    "CoinDesk (权威宏观与机构)": {
+      "parked_until": "2026-12-05T06:03:33.490689+00:00",
+      "fails": 3,
+      "last_fail": "2026-12-11T00:23:33.435900+00:00"
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
   "_llm_breaker": {},
-  "_article_sent_date": "2026-12-10",
+  "_article_sent_date": "2026-12-11",
   "_publish_park": {},
   "_intel_refresh_fail": {},
-  "_img_rot": 1699,
+  "_img_rot": 1701,
   "_alert_state": {},
   "_risk_blocked": {
     "59c9313a0d31229b": "2026-10-15T02:05:13.455146+00:00"
