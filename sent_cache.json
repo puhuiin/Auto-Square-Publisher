@@ -1,15 +1,5 @@
 [
   {
-    "id": "36a47145f16c804a",
-    "title": "The Hidden Cost of Poor Swap Execution for Crypto Platforms",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-12-02T12:03:49.303948+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "2abb51206783553a",
     "title": "Is Shiba Inu (SHIB) Perfectly Balanced? Exchange Inflows and Outflows Reach Equilibrium",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5166,5 +5156,15 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "0ad94739d21d8f89",
+    "title": "HTX DeepThink:高利率加重 AI 融资压力,比特币 ETF 资金短暂回流尚难确认周期底部",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-11T09:44:43.726866+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
   }
 ]
