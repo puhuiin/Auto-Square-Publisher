@@ -1,15 +1,5 @@
 [
   {
-    "id": "40d45c8419489b1f",
-    "title": "Metaplanet 注资 2100 枚比特币,借道纳斯达克打造第二财库",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-02T14:04:18.351442+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "ed79fd2529553e16",
     "title": "Bitcoin’s Four-Year Cycle: Is a 53% Crash Enough to End the Bear Market?",
     "source": "NewsBTC (比特币与山寨)",
@@ -5165,6 +5155,16 @@
     "sent_at": "2026-12-11T14:04:50.174096+00:00",
     "tokens": [
       "PREDICT"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "8dc539b75df8cba7",
+    "title": "某巨鲸向 Kraken 充值约 316.34 枚 WBTC,价值 1479 万美元",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-11T14:24:33.079702+00:00",
+    "tokens": [
+      "WBTC"
     ],
     "lang": "en"
   }
