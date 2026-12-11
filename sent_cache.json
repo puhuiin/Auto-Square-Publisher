@@ -1,15 +1,5 @@
 [
   {
-    "id": "897e87b7ecee941c",
-    "title": "'Finally a Real World Use Case': VanEck Crypto Research Head Mocks XRP Subway Wrap",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-02T19:03:48.848640+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "218f64a3a29a0dd7",
     "title": "Exploit Pulls 138 Million APE From ApeCoin’s LayerZero Bridge",
     "source": "The Defiant (DeFi 深度)",
@@ -5167,6 +5157,16 @@
     "tokens": [
       "BTC",
       "PREDICT"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "396586afb78cc868",
+    "title": "Solana:WSOP 巴哈马站 18% 的参赛买入通过 Solana 完成",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-11T18:24:13.489907+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "en"
   }
