@@ -18,27 +18,21 @@
   "last_updated": "2026-12-11T16:44:00.214659Z",
   "_feed_health": {
     "CoinDesk (权威宏观与机构)": {
+      "last_fail": "2026-12-11T20:43:37.566924+00:00",
       "parked_until": "2026-12-05T06:03:33.490689+00:00",
-      "fails": 3,
-      "last_fail": "2026-12-11T20:23:39.603930+00:00"
+      "fails": 3
     },
     "AMBCrypto (技术与链上)": {
       "last_fail": "2026-12-11T20:03:50.409194+00:00",
-      "fails": 1,
-      "reset_at": "2026-12-11T20:23:39.697893+00:00"
+      "reset_at": "2026-12-11T20:43:37.728089+00:00",
+      "fails": 1
     }
   },
   "_fallback_image": {
     "date": "2026-10-18",
     "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
-  "_llm_breaker": {
-    "Preset-google": {
-      "fails": 2,
-      "cooldown_until": "2026-12-11T20:43:46.754330+00:00",
-      "last_fail": "2026-12-11T20:23:46.754345+00:00"
-    }
-  },
+  "_llm_breaker": {},
   "_article_sent_date": "2026-12-11",
   "_publish_park": {},
   "_intel_refresh_fail": {},

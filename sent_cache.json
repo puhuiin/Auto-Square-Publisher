@@ -1,16 +1,5 @@
 [
   {
-    "id": "0014606cfd881331",
-    "title": "Solana:贝莱德首次发布涵盖 Solana 的研究",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-02T21:35:20.171374+00:00",
-    "tokens": [
-      "SOL",
-      "MMT"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "8d739d99690b8cbe",
     "title": "Ethena’s 40.63 Million ENA Unlock: USDe Is 35% Below Buyback Trigger",
     "source": "Bitcoinist (比特币向)",
@@ -5162,6 +5151,16 @@
     "title": "Aptos Labs outlines security roadmap with post-quantum accounts and MonoMove engine",
     "source": "Crypto Briefing (深度与研报)",
     "sent_at": "2026-12-11T20:24:02.723682+00:00",
+    "tokens": [
+      "APT"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "8b8e33a1d0f1e914",
+    "title": "Aptos activates quantum-resistant signatures on testnet",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-11T20:43:59.028605+00:00",
     "tokens": [
       "APT"
     ],
