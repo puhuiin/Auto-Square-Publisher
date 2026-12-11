@@ -1,17 +1,5 @@
 [
   {
-    "id": "480b22b12269ff17",
-    "title": "Coinbase Derivatives拟12月10日启动加密货币15分钟涨跌合约做市计划",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-03T00:24:20.716694+00:00",
-    "tokens": [
-      "BTC",
-      "ETH",
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "98a5428af6ff98fc",
     "title": "How WLFI’s 50% weekend wipeout could stall the CLARITY Act in Congress",
     "source": "AMBCrypto (技术与链上)",
@@ -5166,5 +5154,15 @@
       "ADA"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "2dbcdefc2ff706cc",
+    "title": "Cardano uses up 91.5% of treasury budget 6 months early – What’s next?",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-11T23:23:59.771792+00:00",
+    "tokens": [
+      "ADA"
+    ],
+    "lang": "zh-CN"
   }
 ]
