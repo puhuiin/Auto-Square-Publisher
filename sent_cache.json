@@ -1,15 +1,5 @@
 [
   {
-    "id": "7d371719057da438",
-    "title": "XRP Profit-Taking Surges to a Five-Week High: Is a Drop Below $0.90 Next?",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-12-02T12:43:54.699532+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "846788f466ed801c",
     "title": "拆解 96 个 RWA 借贷金库:12 亿美元资金流向何处,哪些金库收益更高?",
     "source": "深潮TechFlow (中文/简体)",
@@ -5164,6 +5154,17 @@
     "sent_at": "2026-12-11T10:24:00.741921+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "e76764402147a9df",
+    "title": "QCP:比特币45000至50000美元成关键价位,45000美元附近看跌期权持仓集中",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-11T11:23:55.588483+00:00",
+    "tokens": [
+      "BTC",
+      "BNB"
     ],
     "lang": "zh-CN"
   }
