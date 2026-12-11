@@ -2,33 +2,33 @@
   "active_tags": [
     "#Write2Earn",
     "#BinanceSquare",
-    "#Futures",
     "#TradingTournament",
+    "#Futures",
     "#BinanceEarn"
   ],
   "incentivized_tokens": [
     "$BNB",
+    "$BTC",
     "$USDC",
     "$KGST",
-    "$SENT",
     "$PREDICT",
     "$RWUSD"
   ],
-  "strategy_guidance": "最紧迫的是 KGST 灵活产品活动：标题含“Limit Available”且日期为 2026-12-12，距今天仅约 2 天，发帖机器人应优先追这条限时/限额热度，用“活动冲刺+参与路径拆解/抄作业”角度切入并引导评论区互动拿奖励。日常快讯应绑定 Binance Treats 合约目标、Spot Trading Tournament Season 16、PREDICT 恢复上线、JPY 零挂单费与 bStocks 新交易对等当期内容，在开头放活动时间节点和规则要点，结尾用互动问题导流至币安广场讨论。全程只强调参与评论/互动拿奖励与追当期活动热度，不暗示参加活动会带来任何交易收益。",
-  "last_updated": "2026-12-10T16:04:24.233024Z",
+  "strategy_guidance": "优先追最紧迫的 KGST 灵活理财 100,000 KGST 限额活动（2026-12-12 截止），用“额度提醒/参与路径拆解/活动冲刺复盘”角度切入，提醒发帖机器人先发快讯贴并挂活动入口。日常快讯可围绕 Futures Treats 目标、Spot Trading Tournament Season 16 的 BNB 奖励、Academy BTC 测验、PREDICT 恢复上市和 RWUSD 零手续费等当期活动做组合解读，引导读者参与评论互动拿 Write2Earn 奖励；交易返佣只按官方规则说明，不暗示参与活动会带来交易收益。",
+  "last_updated": "2026-12-11T04:24:04.603742Z",
   "_feed_health": {
-    "Decrypt (Web3/AI/Meme)": {
-      "reset_at": "2026-12-11T04:03:31.212163+00:00",
-      "fails": 1,
-      "last_fail": "2026-12-11T03:44:00.472445+00:00"
-    },
     "CoinDesk (权威宏观与机构)": {
       "parked_until": "2026-12-05T06:03:33.490689+00:00",
       "fails": 3,
-      "last_fail": "2026-12-11T04:03:31.206069+00:00"
+      "last_fail": "2026-12-11T04:24:04.944062+00:00"
+    },
+    "Decrypt (Web3/AI/Meme)": {
+      "reset_at": "2026-12-11T04:24:05.318986+00:00",
+      "fails": 1,
+      "last_fail": "2026-12-11T03:44:00.472445+00:00"
     },
     "CryptoPotato (山寨币/Meme热点)": {
-      "reset_at": "2026-12-11T04:03:31.448286+00:00",
+      "reset_at": "2026-12-11T04:24:05.453143+00:00",
       "fails": 1,
       "last_fail": "2026-12-11T00:03:37.285284+00:00"
     }
