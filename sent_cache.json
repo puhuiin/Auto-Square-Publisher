@@ -1,15 +1,5 @@
 [
   {
-    "id": "a116d4d5b3f7006f",
-    "title": "Bitcoin Demand Is 331,000 BTC in the Red Despite Rising Whale Balances",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-12-02T04:24:18.965374+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "453b5b74a1250ca3",
     "title": "A $72 Million Ethereum Transfer Exposes the Limits of Whale Tracking",
     "source": "Bitcoinist (比特币向)",
@@ -5171,5 +5161,15 @@
       "TRX"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "ae02a283afb72af6",
+    "title": "Zcash’s emergency vote exposes a divide over who controls its network during a crisis",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-11T05:44:31.532267+00:00",
+    "tokens": [
+      "ZEC"
+    ],
+    "lang": "zh-CN"
   }
 ]
