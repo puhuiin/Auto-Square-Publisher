@@ -1,15 +1,5 @@
 [
   {
-    "id": "ed79fd2529553e16",
-    "title": "Bitcoin’s Four-Year Cycle: Is a 53% Crash Enough to End the Bear Market?",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-12-02T14:24:11.138639+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "5a5d9dd007162414",
     "title": "Spark Proposes Burning 203.8 Million Repurchased SPK",
     "source": "The Defiant (DeFi 深度)",
@@ -5165,6 +5155,16 @@
     "sent_at": "2026-12-11T14:24:33.079702+00:00",
     "tokens": [
       "WBTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "325cc9b9e1b1ccb6",
+    "title": "给 Crypto 出一份年报:2026 年,谁在闷声赚钱?",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-11T14:44:30.567053+00:00",
+    "tokens": [
+      "UNI"
     ],
     "lang": "en"
   }
