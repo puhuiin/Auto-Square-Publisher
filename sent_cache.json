@@ -1,27 +1,5 @@
 [
   {
-    "id": "f07ca9c898661117",
-    "title": "加密早报:伯克希尔宣布巴菲特去世,Vitalik称加密行业亟需格密码替代方案",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-02T01:04:05.678825+00:00",
-    "tokens": [
-      "TRUMP",
-      "WLFI",
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "b4417a315f775dad",
-    "title": "Zcash Groups Back Lockbox to Redirect Grants Funding",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-02T01:07:32.486167+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "4ff4d9f042df062d",
     "title": "World Liberty Financial clears remaining Dolomite loan debt as WLFI token rebounds 33%",
     "source": "The Block (机构与政策)",
@@ -5180,5 +5158,25 @@
       "UNI"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "6b6a726ec1546183",
+    "title": "XRP Ledger adds 47 tokenized stocks and funds that investors can trade without buying XRP",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-11T01:24:21.323089+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "cd4d4bdc8dfbac4b",
+    "title": "83 Firms Unite to Protect Crypto From Quantum Computing Threats",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-11T01:28:35.102448+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-TW"
   }
 ]
