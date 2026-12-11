@@ -1,15 +1,5 @@
 [
   {
-    "id": "5fb6dbf9342394a4",
-    "title": "Mark Zuckerberg’s Meta AI Predicts a Monster Cardano ADA Rally: Could It Hit $2.20?",
-    "source": "CryptoNews (全球快讯)",
-    "sent_at": "2026-12-02T16:34:27.724014+00:00",
-    "tokens": [
-      "ADA"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "2a5f60a9a5e7c519",
     "title": "Z.AI’s GLM-5.4 (Max) ranks #15 on Code Arena, tops open-source models",
     "source": "Crypto Briefing (深度与研报)",
@@ -5165,6 +5155,16 @@
     "sent_at": "2026-12-11T16:24:03.758625+00:00",
     "tokens": [
       "TAO"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "a7229a8cd56b2af4",
+    "title": "高盛或放弃推出比特币溢价收益ETF,已申请撤回相关注册文件",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-11T16:44:26.628660+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
