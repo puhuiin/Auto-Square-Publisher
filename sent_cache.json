@@ -1,16 +1,5 @@
 [
   {
-    "id": "218f64a3a29a0dd7",
-    "title": "Exploit Pulls 138 Million APE From ApeCoin’s LayerZero Bridge",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-02T19:23:59.349556+00:00",
-    "tokens": [
-      "ETH",
-      "APE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "00ddbbcca9ba6e62",
     "title": "半数销售款来自稳定币,Solana Seeker手机支付情况披露",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5167,6 +5156,16 @@
     "sent_at": "2026-12-11T18:24:13.489907+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "2bae1eafeff56704",
+    "title": "BitGo CEO:若中本聪持币被盗抛售,比特币将较快恢复",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-11T18:43:50.400531+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
