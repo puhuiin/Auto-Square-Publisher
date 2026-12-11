@@ -1,15 +1,5 @@
 [
   {
-    "id": "66370ea4a737c4ac",
-    "title": "15亿美元Bybit黑客事件后,THORChain重开ETH交易,关联联合创始人钱包节点投出6票",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-02T15:03:58.534341+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "433ab2e13aabd9d2",
     "title": "Binance Opens Spot Trading for Monad With Seed Tag",
     "source": "The Defiant (DeFi 深度)",
@@ -5165,6 +5155,16 @@
     "sent_at": "2026-12-11T15:04:15.648526+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "5f340ae79da1327d",
+    "title": "Bitwise 推 AI 基建債 ETF,比特幣礦企債券入列",
+    "source": "BlockTempo (动区动趋中文/台湾繁体)",
+    "sent_at": "2026-12-11T15:24:02.853193+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
