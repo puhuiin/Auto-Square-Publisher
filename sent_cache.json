@@ -1,15 +1,5 @@
 [
   {
-    "id": "d9b7ee468e800122",
-    "title": "美股盘中存储板块回升,希捷与美光转涨,英伟达跌超3%",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-02T15:43:51.549174+00:00",
-    "tokens": [
-      "STX"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "8239fd6c26def7fa",
     "title": "攻击者在CTC Chain铸造10亿枚无抵押USD1并跨链转出约3.3万美元USDT.C",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5165,6 +5155,16 @@
     "sent_at": "2026-12-11T15:44:38.629307+00:00",
     "tokens": [
       "DOGE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "86a19b2416fc8003",
+    "title": "Jupiter Lend Plans Loans Against Tokenized Bullish Shares",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-11T16:04:39.521686+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "en"
   }
