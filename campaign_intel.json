@@ -19,12 +19,12 @@
   "_feed_health": {
     "CryptoPotato (山寨币/Meme热点)": {
       "fails": 1,
-      "reset_at": "2026-12-11T15:23:34.247874+00:00",
+      "reset_at": "2026-12-11T15:43:33.121304+00:00",
       "last_fail": "2026-12-11T13:43:29.571092+00:00"
     },
     "CoinDesk (权威宏观与机构)": {
       "fails": 3,
-      "last_fail": "2026-12-11T15:23:34.152657+00:00",
+      "last_fail": "2026-12-11T15:43:32.570722+00:00",
       "parked_until": "2026-12-05T06:03:33.490689+00:00"
     }
   },
@@ -32,7 +32,13 @@
     "date": "2026-10-18",
     "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
-  "_llm_breaker": {},
+  "_llm_breaker": {
+    "Preset-google": {
+      "fails": 1,
+      "cooldown_until": "2026-12-11T15:53:55.069542+00:00",
+      "last_fail": "2026-12-11T15:43:55.069557+00:00"
+    }
+  },
   "_article_sent_date": "2026-12-11",
   "_publish_park": {},
   "_intel_refresh_fail": {},

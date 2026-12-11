@@ -1,15 +1,5 @@
 [
   {
-    "id": "433ab2e13aabd9d2",
-    "title": "Binance Opens Spot Trading for Monad With Seed Tag",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-02T15:24:28.666801+00:00",
-    "tokens": [
-      "MON"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "d9b7ee468e800122",
     "title": "美股盘中存储板块回升,希捷与美光转涨,英伟达跌超3%",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5165,6 +5155,16 @@
     "sent_at": "2026-12-11T15:24:02.853193+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "d78084265e048f0d",
+    "title": "Elon Musk’s Grok AI Predicts a Monster Dogecoin Bull Run: Could DOGE Hit $0.32?",
+    "source": "CryptoNews (全球快讯)",
+    "sent_at": "2026-12-11T15:44:38.629307+00:00",
+    "tokens": [
+      "DOGE"
     ],
     "lang": "en"
   }
