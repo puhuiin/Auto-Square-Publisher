@@ -1,15 +1,5 @@
 [
   {
-    "id": "8d739d99690b8cbe",
-    "title": "Ethena’s 40.63 Million ENA Unlock: USDe Is 35% Below Buyback Trigger",
-    "source": "Bitcoinist (比特币向)",
-    "sent_at": "2026-12-02T22:04:05.116002+00:00",
-    "tokens": [
-      "ENA"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "15ac6cbec2e5f5f9",
     "title": "BlackRock publishes first research report on smart contract blockchains featuring Solana",
     "source": "Crypto Briefing (深度与研报)",
@@ -5163,6 +5153,16 @@
     "sent_at": "2026-12-11T20:43:59.028605+00:00",
     "tokens": [
       "APT"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "5a2123f06e95a096",
+    "title": "XRP Community Indignant Over BlackRock Snub",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-11T21:03:57.757740+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
