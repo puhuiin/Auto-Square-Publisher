@@ -1,15 +1,5 @@
 [
   {
-    "id": "093119f118c5e422",
-    "title": "Solana上Warren市值短时触及300万美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-02T03:23:56.391907+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "50348c6f4600d7fc",
     "title": "Binance Hack: $27.8 Million in USD1 Moves, Recovery Unconfirmed",
     "source": "Bitcoinist (比特币向)",
@@ -5167,6 +5157,16 @@
     "sent_at": "2026-12-11T04:24:22.721740+00:00",
     "tokens": [
       "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "841b24e9633da7c3",
+    "title": "Zcash测试网NU8升级将于区块高度4,726,000激活",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-11T05:04:13.683671+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "zh-CN"
   }
