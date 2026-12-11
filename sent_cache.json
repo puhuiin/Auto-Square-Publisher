@@ -1,15 +1,5 @@
 [
   {
-    "id": "3416884359f77d2f",
-    "title": "Fed rate decision and lending protocol delay could trigger XRP’s next big move",
-    "source": "CoinJournal (山寨异动)",
-    "sent_at": "2026-12-02T23:43:57.330247+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "56d8de0064cd7407",
     "title": "‘Our focus right now is with the regulators,’ Ripple’s Alderoty says as crypto recalibrates its Washington strategy",
     "source": "The Block (机构与政策)",
@@ -5165,5 +5155,17 @@
       "LINK"
     ],
     "lang": "en"
+  },
+  {
+    "id": "37340338a39bf7ff",
+    "title": "Arthur Hayes:已将方向性风险敞口翻倍,涉及 UNI、HYPE 等代币",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-11T22:24:11.842049+00:00",
+    "tokens": [
+      "UNI",
+      "HYPE",
+      "ENA"
+    ],
+    "lang": "zh-CN"
   }
 ]
