@@ -18,29 +18,30 @@
   "last_updated": "2026-12-11T16:44:00.214659Z",
   "_feed_health": {
     "AMBCrypto (技术与链上)": {
-      "fails": 1,
-      "reset_at": "2026-12-11T22:23:48.169736+00:00",
-      "last_fail": "2026-12-11T20:03:50.409194+00:00"
+      "last_fail": "2026-12-11T20:03:50.409194+00:00",
+      "reset_at": "2026-12-11T22:43:32.110264+00:00",
+      "fails": 1
     },
     "CryptoPotato (山寨币/Meme热点)": {
       "fails": 1,
-      "last_fail": "2026-12-11T22:23:48.300645+00:00"
+      "last_fail": "2026-12-11T22:23:48.300645+00:00",
+      "reset_at": "2026-12-11T22:43:32.239857+00:00"
     },
     "CoinDesk (权威宏观与机构)": {
       "parked_until": "2026-12-05T06:03:33.490689+00:00",
-      "fails": 3,
-      "last_fail": "2026-12-11T22:23:47.940936+00:00"
+      "last_fail": "2026-12-11T22:43:31.906861+00:00",
+      "fails": 3
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
   "_llm_breaker": {
     "Preset-google": {
-      "fails": 1,
-      "cooldown_until": "2026-12-11T22:33:53.797320+00:00",
-      "last_fail": "2026-12-11T22:23:53.797333+00:00"
+      "last_fail": "2026-12-11T22:43:37.078143+00:00",
+      "fails": 2,
+      "cooldown_until": "2026-12-11T23:03:37.078127+00:00"
     }
   },
   "_article_sent_date": "2026-12-11",

@@ -1,15 +1,5 @@
 [
   {
-    "id": "56d8de0064cd7407",
-    "title": "‘Our focus right now is with the regulators,’ Ripple’s Alderoty says as crypto recalibrates its Washington strategy",
-    "source": "The Block (机构与政策)",
-    "sent_at": "2026-12-03T00:03:54.674709+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "1e0a0a345ce810a9",
     "title": "Ripple’s $139 million RLUSD move raises a bigger question about demand for XRP",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5164,6 +5154,16 @@
     "tokens": [
       "UNI",
       "HYPE",
+      "ENA"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "0125eb0aa4a5b45f",
+    "title": "Ethena 牽手 MoonPay,USDe 直通銀行存提款",
+    "source": "BlockTempo (动区动趋中文/台湾繁体)",
+    "sent_at": "2026-12-11T22:43:56.964791+00:00",
+    "tokens": [
       "ENA"
     ],
     "lang": "zh-CN"
