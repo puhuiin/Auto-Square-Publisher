@@ -1,15 +1,5 @@
 [
   {
-    "id": "2abb51206783553a",
-    "title": "Is Shiba Inu (SHIB) Perfectly Balanced? Exchange Inflows and Outflows Reach Equilibrium",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-02T12:23:45.739866+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "7d371719057da438",
     "title": "XRP Profit-Taking Surges to a Five-Week High: Is a Drop Below $0.90 Next?",
     "source": "BeInCrypto (山寨与行情)",
@@ -5166,5 +5156,15 @@
       "BTC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "49139b512aedd0db",
+    "title": "Primal Patches Web Exploit That Exposed Nostr Keys",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-11T10:24:00.741921+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
   }
 ]
