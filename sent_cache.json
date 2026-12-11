@@ -1,17 +1,5 @@
 [
   {
-    "id": "649739900ca456f0",
-    "title": "Zcash (ZEC), Hyperliquid (HYPE) and Cardano (ADA) Price Analysis for December 2: Unexpected Surge on the Market",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-02T00:26:25.307705+00:00",
-    "tokens": [
-      "ZEC",
-      "HYPE",
-      "ADA"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "3b81d18db7da1da4",
     "title": "USD1发行方WLFI将2782.4万枚USD1从黑客钱包转回币安",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5183,5 +5171,15 @@
       "USDC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "97ad2642f73a7ef2",
+    "title": "Chainlink’s Sergey Nazarov says post-quantum security could spare blockchains a card-replacement headache",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-11T00:44:08.655340+00:00",
+    "tokens": [
+      "LINK"
+    ],
+    "lang": "zh-CN"
   }
 ]
