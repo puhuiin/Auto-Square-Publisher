@@ -1,15 +1,5 @@
 [
   {
-    "id": "2a5f60a9a5e7c519",
-    "title": "Z.AI’s GLM-5.4 (Max) ranks #15 on Code Arena, tops open-source models",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-02T16:50:00.133810+00:00",
-    "tokens": [
-      "GLM"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "c4d270b5256d171c",
     "title": "Stellar (XLM) Beats Rivals With $1 Billion Tokenized Fund Gain",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5165,6 +5155,17 @@
     "sent_at": "2026-12-11T16:44:26.628660+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "a5e1d3a0025ecb7f",
+    "title": "三只Hyperliquid ETF合计持有2.7亿美元资产,其中2.13亿美元HYPE已质押",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-11T17:04:06.751772+00:00",
+    "tokens": [
+      "HYPE",
+      "PREDICT"
     ],
     "lang": "en"
   }
