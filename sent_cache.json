@@ -1,16 +1,5 @@
 [
   {
-    "id": "3a5213191262c0a9",
-    "title": "Peter Schiff Suggests Solana as Bitcoin Alternative as BTC’s Scarcity Advantage Comes into Question",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-12-02T20:04:06.445594+00:00",
-    "tokens": [
-      "BTC",
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "f7f51613729395a9",
     "title": "Shiba Inu and PEPE Join Coinbase 50 ETP: Just $48 per $10,000",
     "source": "Bitcoinist (比特币向)",
@@ -5164,6 +5153,16 @@
     "title": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
     "source": "Cointelegraph (全球综合快讯)",
     "sent_at": "2026-12-11T19:04:17.854949+00:00",
+    "tokens": [
+      "ZEC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "40959d5ef860481e",
+    "title": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
+    "source": "Decrypt (Web3/AI/Meme)",
+    "sent_at": "2026-12-11T19:24:03.196684+00:00",
     "tokens": [
       "ZEC"
     ],
