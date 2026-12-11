@@ -1,16 +1,5 @@
 [
   {
-    "id": "1e0a0a345ce810a9",
-    "title": "Ripple’s $139 million RLUSD move raises a bigger question about demand for XRP",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-03T00:06:56.885620+00:00",
-    "tokens": [
-      "RLUSD",
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "480b22b12269ff17",
     "title": "Coinbase Derivatives拟12月10日启动加密货币15分钟涨跌合约做市计划",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5167,5 +5156,15 @@
       "ENA"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "9d1ae85ba6298009",
+    "title": "Big Week for Cardano: ADA Futures Listed on Robinhood and Revolut X",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-11T23:04:10.758194+00:00",
+    "tokens": [
+      "ADA"
+    ],
+    "lang": "zh-TW"
   }
 ]
