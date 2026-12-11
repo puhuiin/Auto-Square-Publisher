@@ -1,15 +1,5 @@
 [
   {
-    "id": "f37886ebc6e398f2",
-    "title": "Malaysia’s First Bitcoin ETF Set for $5 Million Debut",
-    "source": "Bitcoinist (比特币向)",
-    "sent_at": "2026-12-02T11:44:04.869166+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "36a47145f16c804a",
     "title": "The Hidden Cost of Poor Swap Execution for Crypto Platforms",
     "source": "BeInCrypto (山寨与行情)",
@@ -5164,6 +5154,16 @@
     "sent_at": "2026-12-11T08:24:05.996113+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "9ff37e448edc326d",
+    "title": "Bitcoin’s Q4 losses top 44% – Can BTC avoid another red January?",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-11T09:03:56.255585+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-CN"
   }
