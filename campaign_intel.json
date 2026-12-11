@@ -29,8 +29,8 @@
     },
     "Decrypt (Web3/AI/Meme)": {
       "reset_at": "2026-12-11T05:03:47.631012+00:00",
-      "last_fail": "2026-12-11T06:04:01.568581+00:00",
       "fails": 3,
+      "last_fail": "2026-12-11T06:04:01.568581+00:00",
       "parked_until": "2026-12-11T12:04:01.568581+00:00"
     }
   },
@@ -38,13 +38,7 @@
     "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
     "date": "2026-10-18"
   },
-  "_llm_breaker": {
-    "Preset-google": {
-      "fails": 1,
-      "cooldown_until": "2026-12-11T10:33:49.675798+00:00",
-      "last_fail": "2026-12-11T10:23:49.675812+00:00"
-    }
-  },
+  "_llm_breaker": {},
   "_article_sent_date": "2026-12-11",
   "_publish_park": {},
   "_intel_refresh_fail": {},
