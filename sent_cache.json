@@ -1,16 +1,5 @@
 [
   {
-    "id": "db8d3f9f45a6f00e",
-    "title": "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks",
-    "source": "CoinDesk (权威宏观与机构)",
-    "sent_at": "2026-12-03T12:44:06.060778+00:00",
-    "tokens": [
-      "ZEC",
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "f5409bf513c4c58c",
     "title": "Solana’s Quantum Security Plan Targets March 2027: The Wallet Test",
     "source": "NewsBTC (比特币与山寨)",
@@ -5156,5 +5145,15 @@
       "TIA"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "b1613c1e6be719d2",
+    "title": "Shiba Inu (SHIB) Burn Rate Surges 544% as Price Bounces Back",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-12T14:04:27.033585+00:00",
+    "tokens": [
+      "SHIB"
+    ],
+    "lang": "en"
   }
 ]
