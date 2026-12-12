@@ -1,17 +1,5 @@
 [
   {
-    "id": "b12e1f84b18b4ffb",
-    "title": "当 AI 成为加密头号威胁,比特币、以太坊与 Zcash 如何自救?",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-03T03:03:56.447656+00:00",
-    "tokens": [
-      "BTC",
-      "ETH",
-      "ZEC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "fcf8912afafd4290",
     "title": "Flare 如何激活 XRP 的 DeFi 潜力?五大收益策略与生态项目一览",
     "source": "深潮TechFlow (中文/简体)",
@@ -5163,5 +5151,15 @@
       "ENA"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "67bb3f3251348784",
+    "title": "XRP Is Down 58% in 2026: Can a Santa Rally Actually Save It?",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-12T06:04:26.954643+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-CN"
   }
 ]
