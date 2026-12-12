@@ -1,15 +1,5 @@
 [
   {
-    "id": "57b06b7e27bc0f5c",
-    "title": "Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto",
-    "source": "Decrypt (Web3/AI/Meme)",
-    "sent_at": "2026-12-03T11:24:00.824549+00:00",
-    "tokens": [
-      "ALGO"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "76505455b465350f",
     "title": "星球晚讯",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5157,5 +5147,15 @@
       "USDC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "9ce818d227e380ca",
+    "title": "Ripple's Ally SBI Is Down 56.8% on $195 Million Investment in Major XRP Treasury",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-12T10:03:53.001678+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-TW"
   }
 ]
