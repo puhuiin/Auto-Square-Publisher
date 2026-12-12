@@ -1,15 +1,5 @@
 [
   {
-    "id": "d4a916b7225cb30b",
-    "title": "Is Shiba Inu (SHIB) Oversold at 2021 Prices? RSI and Exchange Data Disagree",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-03T11:03:46.466139+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "57b06b7e27bc0f5c",
     "title": "Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto",
     "source": "Decrypt (Web3/AI/Meme)",
@@ -5154,6 +5144,17 @@
     "sent_at": "2026-12-12T08:44:14.949818+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "2a96755a30a037f5",
+    "title": "4 Reasons Why XRP Is Down Today",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-12T09:24:25.606112+00:00",
+    "tokens": [
+      "XRP",
+      "USDC"
     ],
     "lang": "zh-CN"
   }
