@@ -1,15 +1,5 @@
 [
   {
-    "id": "3071033835d294f3",
-    "title": "幣安竊案追回 2,782 萬鎂!凍結 USD1 回流交易所",
-    "source": "BlockTempo (动区动趋中文/台湾繁体)",
-    "sent_at": "2026-12-03T06:44:22.121037+00:00",
-    "tokens": [
-      "USD1"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "872aa1d491112328",
     "title": "比特币跌破 5.7 万美元:从密码学恐慌到链上异动,盘点今日市场利空",
     "source": "深潮TechFlow (中文/简体)",
@@ -5156,6 +5146,16 @@
     "sent_at": "2026-12-12T07:44:08.730679+00:00",
     "tokens": [
       "ONDO"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "4c53f9e4f5ae392d",
+    "title": "Ethereum Whale Wakes up After 10 Years to Move Massive Holdings: Details Inside",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-12T08:04:30.105742+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "zh-TW"
   }
