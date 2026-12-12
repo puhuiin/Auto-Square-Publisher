@@ -1,15 +1,5 @@
 [
   {
-    "id": "6a19ed1bcc2bb541",
-    "title": "XT 推出 ZRO、MIHAO 等五大热门代币交易活动,总奖池达 20,000 美元",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-03T04:03:57.337423+00:00",
-    "tokens": [
-      "ZRO"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "4df99ef22a24bb11",
     "title": "为高频交易而生的 Monad,为何却成了链上借贷的主场?",
     "source": "深潮TechFlow (中文/简体)",
@@ -5157,6 +5147,16 @@
     "sent_at": "2026-12-12T06:23:55.837589+00:00",
     "tokens": [
       "BNB"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "c8f040a397594a11",
+    "title": "Hylo Offers 10% Bounty to Recover Funds From Exploit",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-12T06:44:11.231701+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "zh-TW"
   }
