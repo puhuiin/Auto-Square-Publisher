@@ -1,17 +1,5 @@
 [
   {
-    "id": "bebc48fbb52e64dd",
-    "title": "一文盘点主流公链抗量子升级进度:谁已上线,谁还在等待?",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-03T14:44:12.438548+00:00",
-    "tokens": [
-      "BTC",
-      "SOL",
-      "ZEC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "36689317a07159ae",
     "title": "抗量子概念走强,Algorand(ALGO)24 小时涨超 24%",
     "source": "深潮TechFlow (中文/简体)",
@@ -5154,6 +5142,17 @@
     "sent_at": "2026-12-12T15:44:00.231245+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "08271622ea9be4bc",
+    "title": "Stellar (XLM) Beats XRP Ledger in Tokenized Funds Growth by Over 8X",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-12T16:03:59.030175+00:00",
+    "tokens": [
+      "XLM",
+      "XRP"
     ],
     "lang": "en"
   }
