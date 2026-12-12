@@ -8,34 +8,35 @@
   ],
   "incentivized_tokens": [
     "$BNB",
-    "$USDC",
     "$BTC",
+    "$USDC",
     "$KGST",
     "$PREDICT",
+    "$SENT",
     "$RWUSD"
   ],
-  "strategy_guidance": "最紧迫的是 Binance Earn USDC Flexible Products（2026-12-12）活动，今天就是截止窗口，优先以“活动冲刺”角度追贴，梳理规则、参与入口与截止时间，引导读者参与评论/互动拿奖励。再用 Spot Trading Tournament Season 16（$BNB）、Futures Targets（$USDC）、BTC 学院测验和 PREDICT 新上线做快讯组合，追当期活动热度，并用复盘/抄作业式拆解提高曝光与互动转化，只写规则、参与路径和评论互动奖励。",
-  "last_updated": "2026-12-12T05:04:10.754780Z",
+  "strategy_guidance": "最紧迫的是标题带 2026-12-12 的 USDC/KGST 灵活理财，按今日截止节奏优先追贴，用“活动冲刺/规则复盘/抄作业”角度提醒读者核对官方条款并参与评论互动拿奖励。其余选题把 Futures Treats、Spot Trading Tournament Season 16、Academy BTC Quiz、PREDICT 上线背景与日常快讯组合成教程、盘点和活动复盘，统一导流到对应官方活动页。全篇用“参与评论/互动拿奖励”“追当期活动热度”等表述，不承诺任何交易收益，并附风险提示。",
+  "last_updated": "2026-12-12T17:24:03.944985Z",
   "_feed_health": {
     "CryptoPotato (山寨币/Meme热点)": {
-      "last_fail": "2026-12-12T13:23:31.693405+00:00",
-      "fails": 1,
-      "reset_at": "2026-12-12T17:03:32.464319+00:00"
+      "last_fail": "2026-12-12T17:24:04.137779+00:00",
+      "reset_at": "2026-12-12T17:03:32.464319+00:00",
+      "fails": 1
     },
     "CoinDesk (权威宏观与机构)": {
+      "last_fail": "2026-12-12T17:24:04.103403+00:00",
       "parked_until": "2026-12-05T06:03:33.490689+00:00",
-      "last_fail": "2026-12-12T17:03:32.294097+00:00",
       "fails": 3
     },
     "CoinJournal (山寨异动)": {
+      "last_fail": "2026-12-12T17:24:05.376296+00:00",
       "parked_until": "2026-12-12T13:43:40.656477+00:00",
-      "last_fail": "2026-12-12T17:03:33.349274+00:00",
       "fails": 3
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
   "_llm_breaker": {
     "Preset-google": {
@@ -47,7 +48,7 @@
   "_article_sent_date": "2026-12-12",
   "_publish_park": {},
   "_intel_refresh_fail": {},
-  "_img_rot": 1753,
+  "_img_rot": 1754,
   "_alert_state": {},
   "_risk_blocked": {
     "59c9313a0d31229b": "2026-10-15T02:05:13.455146+00:00"

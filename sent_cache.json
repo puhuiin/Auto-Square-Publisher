@@ -1,15 +1,5 @@
 [
   {
-    "id": "eefde1c9284f0a2c",
-    "title": "Spot Bitcoin ETFs trade over $4.5 billion in first hour as IBIT leads the rush",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-03T16:04:02.829239+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "cd9a15c1a4571765",
     "title": "Pascal 在 Solana 上推出估值预测市场",
     "source": "深潮TechFlow (中文/简体)",
@@ -5154,6 +5144,18 @@
     "sent_at": "2026-12-12T17:03:51.347500+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "3e8ec60a71619622",
+    "title": "Hylo遭519万美元闪电贷攻击,hyUSD脱锚低至0.31美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-12T17:24:38.154083+00:00",
+    "tokens": [
+      "ETH",
+      "USDS",
+      "HYPE"
     ],
     "lang": "en"
   }
