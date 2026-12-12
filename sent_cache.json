@@ -1,16 +1,5 @@
 [
   {
-    "id": "64a26e624b1026c1",
-    "title": "Arca 首席投资官:加密市场重回 2019 年,别再用上一轮周期的逻辑寻找投资机会",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-03T12:04:04.191485+00:00",
-    "tokens": [
-      "WLFI",
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "3a746d1b5313749d",
     "title": "Zcash developers unveil Bonsai, a quantum-resistant signature upgrade, as NSA urges faster shift",
     "source": "Crypto Briefing (深度与研报)",
@@ -5154,6 +5143,17 @@
     "sent_at": "2026-12-12T10:44:08.850201+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "6b65271a8b2a7e40",
+    "title": "距离完全抗量子仅剩一步,Bittensor将于12月17日切换出块密钥",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-12T11:44:34.925582+00:00",
+    "tokens": [
+      "TAO",
+      "BNB"
     ],
     "lang": "zh-CN"
   }
