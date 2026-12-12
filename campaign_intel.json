@@ -18,9 +18,13 @@
   "last_updated": "2026-12-12T05:04:10.754780Z",
   "_feed_health": {
     "CoinDesk (权威宏观与机构)": {
-      "last_fail": "2026-12-12T06:43:40.812150+00:00",
-      "fails": 3,
-      "parked_until": "2026-12-05T06:03:33.490689+00:00"
+      "parked_until": "2026-12-05T06:03:33.490689+00:00",
+      "last_fail": "2026-12-12T07:03:30.936377+00:00",
+      "fails": 3
+    },
+    "CoinJournal (山寨异动)": {
+      "fails": 1,
+      "last_fail": "2026-12-12T07:03:32.058539+00:00"
     }
   },
   "_fallback_image": {
@@ -29,15 +33,15 @@
   },
   "_llm_breaker": {
     "Preset-google": {
-      "fails": 1,
-      "cooldown_until": "2026-12-12T06:53:45.891336+00:00",
-      "last_fail": "2026-12-12T06:43:45.891352+00:00"
+      "cooldown_until": "2026-12-12T07:23:41.337433+00:00",
+      "last_fail": "2026-12-12T07:03:41.337450+00:00",
+      "fails": 2
     }
   },
   "_article_sent_date": "2026-12-12",
   "_publish_park": {},
   "_intel_refresh_fail": {},
-  "_img_rot": 1740,
+  "_img_rot": 1741,
   "_alert_state": {},
   "_risk_blocked": {
     "59c9313a0d31229b": "2026-10-15T02:05:13.455146+00:00"

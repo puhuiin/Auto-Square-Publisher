@@ -1,16 +1,5 @@
 [
   {
-    "id": "4df99ef22a24bb11",
-    "title": "为高频交易而生的 Monad,为何却成了链上借贷的主场?",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-03T04:44:36.360662+00:00",
-    "tokens": [
-      "MON",
-      "AAVE"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "c394b18a689cab89",
     "title": "Hyperliquid: Can HYPE hit $100 as Fidelity filing meets $80M revenue?",
     "source": "AMBCrypto (技术与链上)",
@@ -5157,6 +5146,19 @@
     "sent_at": "2026-12-12T06:44:11.231701+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "5b4b7e3595b53fe1",
+    "title": "Bitcoin ETFs Bleed, Ethereum, Solana, XRP Ride $40 Billion RWA Boom: Main Crypto News This Morning",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-12T07:04:21.135207+00:00",
+    "tokens": [
+      "XRP",
+      "ETH",
+      "SOL",
+      "BTC"
     ],
     "lang": "zh-TW"
   }
