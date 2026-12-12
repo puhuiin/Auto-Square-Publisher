@@ -1,15 +1,5 @@
 [
   {
-    "id": "3aa4f2bf197dca3c",
-    "title": "Bron adds Sui support with in-app SUI staking and swaps",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-03T20:43:57.397107+00:00",
-    "tokens": [
-      "SUI"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "b7258b1149cbae50",
     "title": "XRP Ledger’s biggest upgrade in years just got delayed, but what really happened?",
     "source": "AMBCrypto (技术与链上)",
@@ -5159,5 +5149,17 @@
       "XRP"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "3f5b4a0fef9720c6",
+    "title": "Why Is Arthur Hayes Buying Altcoins Days After a Fed Rate Hike?",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-12-12T23:23:52.443437+00:00",
+    "tokens": [
+      "UNI",
+      "HYPE",
+      "ENA"
+    ],
+    "lang": "zh-TW"
   }
 ]
