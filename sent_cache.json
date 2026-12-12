@@ -1,17 +1,5 @@
 [
   {
-    "id": "83520e961946989c",
-    "title": "Cloudflare CEO 一句评论砸掉 530 亿美元,比特币今日大跌的“罪魁祸首”?",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-03T08:24:02.170043+00:00",
-    "tokens": [
-      "BTC",
-      "ETH",
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "d4a916b7225cb30b",
     "title": "Is Shiba Inu (SHIB) Oversold at 2021 Prices? RSI and Exchange Data Disagree",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5156,6 +5144,16 @@
     "sent_at": "2026-12-12T08:24:04.121242+00:00",
     "tokens": [
       "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "307f69e01150363d",
+    "title": "Retail Is Buying the Bitcoin Crash, but the FTX Bottom Saw Three Times the Rush",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-12T08:44:14.949818+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-CN"
   }
