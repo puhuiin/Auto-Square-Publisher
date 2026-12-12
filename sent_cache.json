@@ -1,15 +1,5 @@
 [
   {
-    "id": "98a5428af6ff98fc",
-    "title": "How WLFI’s 50% weekend wipeout could stall the CLARITY Act in Congress",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-12-03T00:28:23.672818+00:00",
-    "tokens": [
-      "WLFI"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "ba1232887b67c3fc",
     "title": "Solana拟淘汰V0交易格式,切换最早不早于2027年",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5162,6 +5152,16 @@
     "sent_at": "2026-12-11T23:23:59.771792+00:00",
     "tokens": [
       "ADA"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "fff9d3c5b0b4e192",
+    "title": "SBI Holdings faces $110.8M loss on XRP treasury investment as XRP risks falling to $0.65",
+    "source": "CoinJournal (山寨异动)",
+    "sent_at": "2026-12-12T00:03:56.853398+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "zh-CN"
   }
