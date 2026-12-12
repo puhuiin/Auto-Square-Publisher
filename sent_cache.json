@@ -1,15 +1,5 @@
 [
   {
-    "id": "c1416b0187529490",
-    "title": "ApeCoin触及0.0502美元,创历史新低",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-03T14:04:02.225927+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "36ec98c13a589132",
     "title": "BNB Chain正在强化链上资产的后量子安全防护,目标是在4至8周内让首批功能在测试网上线",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5154,6 +5144,16 @@
       "ZEC",
       "APT",
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "752a52b642d15e6e",
+    "title": "Zcash (ZEC) to $2000? Prediction Markets See Just 2% Chance Before Year-End",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-12T15:24:05.715165+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "en"
   }
