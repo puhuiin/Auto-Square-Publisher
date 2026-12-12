@@ -1,18 +1,5 @@
 [
   {
-    "id": "9c0d5fec6b26626f",
-    "title": "加密市场普遍下跌,SocialFi 板块领跌超3%,ANTHATERS逆势小幅上涨",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-03T02:44:24.640291+00:00",
-    "tokens": [
-      "GRAM",
-      "CHZ",
-      "HYPE",
-      "MMT"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "b12e1f84b18b4ffb",
     "title": "当 AI 成为加密头号威胁,比特币、以太坊与 Zcash 如何自救?",
     "source": "深潮TechFlow (中文/简体)",
@@ -5164,5 +5151,17 @@
       "ETH"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "970f3b3c7e44ff72",
+    "title": "星球午讯",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-12T05:44:04.994851+00:00",
+    "tokens": [
+      "BTC",
+      "HYPE",
+      "ENA"
+    ],
+    "lang": "zh-TW"
   }
 ]
