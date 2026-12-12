@@ -1,15 +1,5 @@
 [
   {
-    "id": "16676abb930981cd",
-    "title": "Dogecoin eyes $0.061 short squeeze – Breakout or rejection for DOGE?",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-12-03T01:07:10.995713+00:00",
-    "tokens": [
-      "DOGE"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "b23a1f4237406222",
     "title": "Arthur Hayes 最新长文:AI 泡沫破裂将倒逼美联储印钞,何时抄底加密资产?",
     "source": "深潮TechFlow (中文/简体)",
@@ -5164,5 +5154,18 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "44f009e5ff5a249a",
+    "title": "Arthur Hayes向FalconX转入100万枚USDC,随后收到价值101万美元的HYPE、ENA与UNI",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-12T01:43:58.504151+00:00",
+    "tokens": [
+      "USDC",
+      "HYPE",
+      "ENA",
+      "UNI"
+    ],
+    "lang": "zh-TW"
   }
 ]
