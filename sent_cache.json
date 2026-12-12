@@ -1,18 +1,5 @@
 [
   {
-    "id": "e877563d0f872088",
-    "title": "分析:比特币50日与200日均线即将形成“死亡交叉”,看跌信号再现",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-03T06:03:56.766961+00:00",
-    "tokens": [
-      "ETH",
-      "XRP",
-      "SOL",
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "3071033835d294f3",
     "title": "幣安竊案追回 2,782 萬鎂!凍結 USD1 回流交易所",
     "source": "BlockTempo (动区动趋中文/台湾繁体)",
@@ -5161,5 +5148,15 @@
       "ADA"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "32d71ecd7c3fd724",
+    "title": "Cboe and Ondo Explore US Venue for Tokenized Stocks",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-12T07:44:08.730679+00:00",
+    "tokens": [
+      "ONDO"
+    ],
+    "lang": "zh-TW"
   }
 ]
