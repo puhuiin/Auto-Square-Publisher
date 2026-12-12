@@ -233,6 +233,106 @@ def merge_state(a: dict, b: dict) -> dict:
     return out
 
 
+# ══════════════════════════════════════════════════════════════════════
+# ★★ R930：连续失败型状态（`_feed_health` / `_publish_park`）的**链感知**合并
+#
+# 为什么通用 merge_state 不行：
+#   通用合并对标量"取大"、对缺失键"让位给非 None" ⇒
+#     ① `fails` 只会变大，**永远清不掉**；
+#     ② 旧实现用"删掉 parked_until"表达「停放到期 ⇒ 连续链重启」，
+#        而删掉的键会被远端旧值**复活** ⇒ 每轮都重新判定"到期"
+#        ⇒ fails 永远停在 1、**停放永远无法重新武装**。
+#   生产实证（12-05→12-12）：CoinDesk 停放到期后再未武装，每天 54 次请求、
+#   连续 8 天 ⇒ R926 的"429 专用 12h 停放"从未真正生效过。
+#
+# 链语义（R930，与 main.py 同款判据）：
+#   · `chain_at` = 当前连续链的起点（第一次失败的时刻；停放结束时置为停放终点）；
+#   · 链**已死** = 没有 chain_at，或 chain_at <= parked_until（停放结束时链即止）；
+#   · 链**还活着** = chain_at > parked_until（停放结束后已经开始的新链）。
+#   ⇒ 合并时：先各自算"本侧计数在本侧链上还成不成立"，死链的计数一律作废，
+#     再取存活链的较大值；chain_at / parked_until 取较新的时间戳。
+#     这样"旧链的 3 次"不会被复活成"新链的第 3 次"，停放得以重新武装。
+# ══════════════════════════════════════════════════════════════════════
+
+
+def _ts_parse(v):
+    """时间戳字符串 → aware datetime；解析不了返回 None（看不懂就不删）。"""
+    if not v:
+        return None
+    try:
+        d = datetime.fromisoformat(str(v).replace("Z", "+00:00"))
+    except Exception:
+        return None
+    if d.tzinfo is None:
+        d = d.replace(tzinfo=timezone.utc)
+    return d
+
+
+def _chain_side(entry, now=None):
+    """返回 (chain_at, parked_until, fails_effective)：本侧计数在本侧链上是否成立。
+
+    判据（R930，与 main.py 同款）：
+      · **从未停放**（无 parked_until）⇒ 计数有效（一条从没停过的活链；
+        旧状态没有 chain_at 也归这里——否则"连续失败 2 次、尚未停放"的源
+        会因为补字段而把计数清零，反而更容易被停放 ⇒ 反向劣化）。
+      · **停放中**（now < parked_until）⇒ 计数有效（它就是触发这次停放的那条链）。
+      · **停放已到期**（now >= parked_until）⇒ 只有 chain_at > parked_until
+        才算新链；否则旧链已死在停放结束处 ⇒ 计数作废。
+    """
+    now = now or datetime.now(timezone.utc)
+    if not isinstance(entry, dict):
+        return None, None, 0
+    chain_at = entry.get("chain_at")
+    parked_until = entry.get("parked_until")
+    cdt = _ts_parse(chain_at)
+    pdt = _ts_parse(parked_until)
+    if pdt is None:
+        valid = True                       # 从没停放 ⇒ 计数有效
+    elif now < pdt:
+        valid = True                       # 停放中 ⇒ 计数有效（诊断要用）
+    else:
+        valid = cdt is not None and cdt > pdt   # 停放已到期 ⇒ 只有新链的计数有效
+    try:
+        fails = int(entry.get("fails", 0) or 0)
+    except (TypeError, ValueError):
+        fails = 0
+    return chain_at, parked_until, (fails if valid else 0)
+
+
+def _merge_chain_state(remote: dict, local: dict, now=None) -> dict:
+    """连续失败型状态的链感知合并（R930）：逐条按"链"合并，而不是按标量取大。"""
+    now = now or datetime.now(timezone.utc)
+    out = {}
+    for name in set(remote or {}) | set(local or {}):
+        r = (remote or {}).get(name)
+        l = (local or {}).get(name)
+        r_chain, r_park, r_fails = _chain_side(r, now)
+        l_chain, l_park, l_fails = _chain_side(l, now)
+        # chain_at / parked_until 取较新的时间戳（max-wins 对时间戳是安全的）
+        chain_at = _pick_scalar(r_chain, l_chain) if (r_chain and l_chain) else (r_chain or l_chain)
+        parked_until = _pick_scalar(r_park, l_park) if (r_park and l_park) else (r_park or l_park)
+        # 计数：只认"本侧链上还成立"的那一侧；若两侧都成立，取较大（同一链内计数单调）。
+        # ★ 这里**不再**另加一条"合并后链死就归零"的终局规则：它与上面的
+        #   逐侧判定完全冗余（变异演练实测：删掉它 10 个用例仍全绿 ⇒ 它从没承重），
+        #   而且在"两侧分别有效、合并后组合成死链"时会误清合法计数。
+        #   链死后的归零由 main.py 侧在真正发生失败时完成（那里有 now 的实时判断）。
+        fails = max(r_fails, l_fails)
+        entry = {}
+        if isinstance(r, dict):
+            entry.update(r)
+        if isinstance(l, dict):
+            entry.update(l)
+        entry["fails"] = fails
+        if chain_at:
+            entry["chain_at"] = chain_at
+        if parked_until:
+            entry["parked_until"] = parked_until
+        else:
+            entry.pop("parked_until", None)
+        out[name] = entry
+    return out
+
+
 def merge_sent_cache(local_snapshot_path: str, remote_path: str) -> int:
     """并集远端+本地 sent_cache，返回合并后总条数。
 
@@ -261,6 +361,13 @@ def merge_intel(local_snapshot_path: str, remote_path: str) -> bool:
     best = dict(max(versions, key=lambda d: _sort_key(d.get("last_updated"))))
     states = [{k: v for k, v in ver.items() if k.startswith("_")} for ver in versions]
     merged_state = merge_state(states[0], states[1] if len(states) > 1 else {})
+    # ★★ R930：连续失败型状态**不能**用通用 merge_state（标量取大 ⇒ fails 永不清零、
+    #   删除的 parked_until 被远端复活 ⇒ 停放永不重新武装）。这两个键改用链感知合并。
+    for chain_key in ("_feed_health", "_publish_park"):
+        r_chain = states[0].get(chain_key) if isinstance(states[0].get(chain_key), dict) else {}
+        l_chain = states[1].get(chain_key) if len(states) > 1 and isinstance(states[1].get(chain_key), dict) else {}
+        if r_chain or l_chain:
+            merged_state[chain_key] = _merge_chain_state(r_chain, l_chain)
     if isinstance(merged_state.get(_BREAKER_KEY), dict):
         merged_state[_BREAKER_KEY] = _gc_expired_breaker(merged_state[_BREAKER_KEY])
     # R86：并集语义会让本地删除被远端复活（孤儿键清理后仍存在的根因）。

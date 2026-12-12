@@ -3162,24 +3162,59 @@ class NewsFetcher:
             # 于是停放从"冷却"退化成"永久禁用"。
             # 同 R610/R622 的分层纪律：**判据变化后要确认它仍表达原意**。
             _now = datetime.now(timezone.utc)
-            # ★ R751：**成功复位标记优先于一切**——reset_at 新于 last_fail 说明
-            #   失败链已被一次成功切断（哪怕合并把远端旧 fails 复活了，max-wins 下
-            #   reset_at 取的是最新时间戳，语义正确）⇒ 本次失败是**新连续链的第 1 次》。
-            if info.get("parked_until"):
+            # ★★ R930：连续链的"起点"必须**显式记在 chain_at 上**，不能靠
+            #   "删掉 parked_until" 来表达「停放到期 ⇒ 链重启」。
+            #   生产实证（12-05→12-12）：旧实现到期时 `info.pop("parked_until")`，
+            #   而状态合并是**并集**（缺失键让位给远端非 None 值）⇒ 远端那个
+            #   **已过期的** parked_until 每轮都被复活 ⇒ 每轮都重新判定"到期"
+            #   ⇒ fails 永远停在 1、**停放永远无法重新武装** ⇒ 故障源被每轮
+            #   无限重试（CoinDesk 实测 12-05 起每天 54 次、连续 8 天 ⇒
+            #   R926 的"429 专用 12h 停放"从未真正生效过）。
+            #   ⇒ 改判据：**链死没死看 chain_at 与 parked_until 的先后**，
+            #     链死（chain_at 缺失或 <= parked_until）⇒ 开新链、计数归零；
+            #     链还活着（chain_at > parked_until）⇒ 正常累加。
+            chain_at = info.get("chain_at")
+            _pu = info.get("parked_until")
+            if _pu:
                 try:
                     _until = datetime.fromisoformat(
-                        str(info["parked_until"]).replace("Z", "+00:00"))
+                        str(_pu).replace("Z", "+00:00"))
                     if _until.tzinfo is None:
                         _until = _until.replace(tzinfo=timezone.utc)
                     if _now >= _until:
-                        # 停放已到期 ⇒ 这是到期后的**第一次**失败，重新计
-                        fails = 0
-                        info.pop("parked_until", None)
+                        # 停放已到期：上一条链止于停放结束时刻
+                        _chain_dt = None
+                        if chain_at:
+                            try:
+                                _chain_dt = datetime.fromisoformat(
+                                    str(chain_at).replace("Z", "+00:00"))
+                                if _chain_dt.tzinfo is None:
+                                    _chain_dt = _chain_dt.replace(tzinfo=timezone.utc)
+                            except Exception:
+                                _chain_dt = None
+                        if _chain_dt is None or _chain_dt <= _until:
+                            # 链已死（没有 chain_at 的旧状态同样按死链处理）
+                            chain_at = _now.isoformat()
+                            fails = 0
+                            info["chain_at"] = chain_at
+                        # else：chain_at > parked_until ⇒ 新链已在进行 ⇒ 照常累加
+                    # 未到期：仍在停放中，本函数不该被调到；真被调到也不清零
                 except Exception:
                     # 畸形 parked_until：`_feed_is_parked` 会 warning 并按未停放
                     # 处理；这里同样重置（保守：宁可多试，不要永久禁用）
+                    chain_at = _now.isoformat()
+                    info["chain_at"] = chain_at
                     fails = 0
-                    info.pop("parked_until", None)
+            elif not chain_at:
+                # 首次失败建链（此前没有 chain_at 的旧状态也走这里）。
+                # ⚠️ **不清零**：没有停放记录 ⇒ 这是一条从没停过的活链，
+                #   旧状态里的计数就是"连续失败"的真实值 ⇒ 清零反而会让
+                #   "已失败 2 次"的源更容易被停放（反向劣化）。
+                chain_at = _now.isoformat()
+                info["chain_at"] = chain_at
+            # ★ R751：**成功复位标记优先于一切**——reset_at 新于 last_fail 说明
+            #   失败链已被一次成功切断（哪怕合并把远端旧 fails 复活了，max-wins 下
+            #   reset_at 取的是最新时间戳，语义正确）⇒ 本次失败是**新连续链的第 1 次**。
             if self._reset_after_last_fail(info):
                 fails = 0
             info["fails"] = fails + 1
@@ -3193,10 +3228,16 @@ class NewsFetcher:
                     except (TypeError, ValueError):
                         _park_h = self.FEED_PARK_HOURS
                 info["parked_until"] = (_now + timedelta(hours=_park_h)).isoformat()
+                # ★ R930：**chain_at 是"链的起点"，不因停放而改写**——
+                #   停放结束时这条链才终止（判据：chain_at <= parked_until ⇒ 链已死）。
+                #   若在这里把 chain_at 改成停放终点，到期后比较会变成
+                #   "chain_at > parked_until" ⇒ 误判成"新链已在进行" ⇒
+                #   计数不清零、第一次失败就重新停放（R634 的语义被破坏）。
                 park_msg_holder.append(f"🔕 数据源 [{name}] 连续失败 {info['fails']} 次，自动停放 {_park_h:g} 小时。")
             info["last_fail"] = _now.isoformat()
             state[name] = info
             return state
+
 
         intel_state_update(self._FEED_HEALTH_KEY, _record_fail, default={})
         self._feed_health_invalidate()       # R707：写后必须失效缓存
@@ -9893,23 +9934,46 @@ class SquarePublisher(BasePublisher):
             # → 再失败 1 次 → fails=3 → 立刻又停放。
             #
             # 判据同 R634：`fails` 语义是"连续"，而**停放到期本身是宽限期**。
+            # ★★ R930：链起点显式记在 chain_at 上（同 NewsFetcher._feed_record 的
+            #   理由）："删掉 parked_until" 来表达「到期 ⇒ 链重启」在**并集合并**下
+            #   会被远端旧值复活 ⇒ 每轮都重新判定到期 ⇒ fails 停在 1、
+            #   停放永不重新武装 ⇒ 失败故事被每轮无限重投。
             _now = datetime.now(timezone.utc)
-            if info.get("parked_until"):
+            chain_at = info.get("chain_at")
+            _pu = info.get("parked_until")
+            if _pu:
                 try:
                     _until = datetime.fromisoformat(
-                        str(info["parked_until"]).replace("Z", "+00:00"))
+                        str(_pu).replace("Z", "+00:00"))
                     if _until.tzinfo is None:
                         _until = _until.replace(tzinfo=timezone.utc)
                     if _now >= _until:
-                        fails = 0
-                        info.pop("parked_until", None)
+                        _chain_dt = None
+                        if chain_at:
+                            try:
+                                _chain_dt = datetime.fromisoformat(
+                                    str(chain_at).replace("Z", "+00:00"))
+                                if _chain_dt.tzinfo is None:
+                                    _chain_dt = _chain_dt.replace(tzinfo=timezone.utc)
+                            except Exception:
+                                _chain_dt = None
+                        if _chain_dt is None or _chain_dt <= _until:
+                            chain_at = _now.isoformat()
+                            info["chain_at"] = chain_at
+                            fails = 0
                 except Exception:
+                    chain_at = _now.isoformat()
+                    info["chain_at"] = chain_at
                     fails = 0
-                    info.pop("parked_until", None)
+            elif not chain_at:
+                # 同上：无停放记录 ⇒ 活链，计数保留（旧状态的连续失败数是真的）
+                chain_at = _now.isoformat()
+                info["chain_at"] = chain_at
             fails += 1
             info["fails"] = fails
             if fails >= self.PUBLISH_PARK_THRESHOLD:
                 info["parked_until"] = (_now + timedelta(hours=self.PUBLISH_PARK_HOURS)).isoformat()
+                # R930：同源侧——chain_at 是"链的起点"，不因停放而改写
                 parked_note.append(fails)
             info["last_fail"] = _now.isoformat()
             state[news_id] = info

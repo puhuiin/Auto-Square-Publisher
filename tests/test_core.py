@@ -18148,11 +18148,22 @@ class TestR634ParkExpiryResetsFailCount(unittest.TestCase):
         shutil.rmtree(self._tmp, ignore_errors=True)
 
     def _expire_park(self):
-        """把 parked_until 改到过去，模拟停放到期"""
+        """把 parked_until 改到过去，模拟停放到期
+
+        ★ R930：状态从 R930 起多了 `chain_at` = **当前连续链的起点**
+          （宽限期从哪一次失败开始算）。模拟"停放到期"必须把它一起拨到
+          停放终点**之前** —— 否则夹具自相矛盾（链说"宽限期从现在才开始"，
+          而 fails 却是停放之前积累的），新判据会把这种状态读成
+          "宽限期已在进行" ⇒ 计数不清零 ⇒ 本用例的语义（到期后第一次失败
+          不得立刻重新停放）就没法验了。
+          ⇒ 这里把 chain_at 拨到 10 分钟前、parked_until 拨到 5 分钟前，
+          即"链起于停放之前、停放已过、宽限期尚未开始"的真实形状。
+        """
         st = dict(m.intel_state_get("_feed_health", {}))
         info = dict(st[self.name])
-        info["parked_until"] = (datetime.now(timezone.utc)
-                                - timedelta(minutes=1)).isoformat()
+        now = datetime.now(timezone.utc)
+        info["parked_until"] = (now - timedelta(minutes=5)).isoformat()
+        info["chain_at"] = (now - timedelta(minutes=10)).isoformat()
         st[self.name] = info
         m.intel_state_set("_feed_health", st)
         # ★ R707：这里是**绕过 `_feed_record` 直接写文件**（模拟外部修改），
@@ -18261,10 +18272,14 @@ class TestR635PublishParkExpiryResetsFailCount(unittest.TestCase):
         shutil.rmtree(self._tmp, ignore_errors=True)
 
     def _expire(self):
+        # ★ R930：同 R634 的夹具更新——状态多了 chain_at（当前连续链起点），
+        #   模拟"停放到期"必须把它一起拨到停放终点之前，否则夹具自相矛盾
+        #   （链说宽限期从现在开始，而 fails 是停放之前积累的）。
         st = dict(m.intel_state_get("_publish_park", {}))
         info = dict(st[self.nid])
-        info["parked_until"] = (datetime.now(timezone.utc)
-                                - timedelta(minutes=1)).isoformat()
+        now = datetime.now(timezone.utc)
+        info["parked_until"] = (now - timedelta(minutes=5)).isoformat()
+        info["chain_at"] = (now - timedelta(minutes=10)).isoformat()
         st[self.nid] = info
         m.intel_state_set("_publish_park", st)
 
