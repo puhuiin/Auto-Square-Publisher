@@ -1,15 +1,5 @@
 [
   {
-    "id": "a073594cc0bedf26",
-    "title": "SHIB Lands New ETP Listing as Swedish Asset Manager Broadens Crypto Portfolio",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-03T13:23:55.325767+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "c46204b287ff670a",
     "title": "Shiba Inu (SHIB) Key Exchange Metric Goes Berserk, Up 132% Amid Market Downturn",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5153,6 +5143,16 @@
     "sent_at": "2026-12-12T14:24:04.188482+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "85e57f9fa72d4dc7",
+    "title": "XRP Open Interest Crashes to Its Two-Year Low",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-12T14:44:29.795872+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
