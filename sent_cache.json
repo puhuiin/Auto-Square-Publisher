@@ -1,15 +1,5 @@
 [
   {
-    "id": "b7258b1149cbae50",
-    "title": "XRP Ledger’s biggest upgrade in years just got delayed, but what really happened?",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-12-03T21:04:17.429984+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "bd55ccc78f6f26e9",
     "title": "Algorand (ALGO) Defies the Crypto Carnage With a 30% Explosion: Is a Bigger Rally Next?",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5161,5 +5151,15 @@
       "ENA"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "ab2510997262d818",
+    "title": "XRP’s 78% Fall From Record High Has Traders Betting on More Pain",
+    "source": "Bitcoin.com (比特币主线与机构)",
+    "sent_at": "2026-12-12T23:44:01.070252+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-CN"
   }
 ]
