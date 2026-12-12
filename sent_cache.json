@@ -1,15 +1,5 @@
 [
   {
-    "id": "3a746d1b5313749d",
-    "title": "Zcash developers unveil Bonsai, a quantum-resistant signature upgrade, as NSA urges faster shift",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-03T12:24:13.187539+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "db8d3f9f45a6f00e",
     "title": "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks",
     "source": "CoinDesk (权威宏观与机构)",
@@ -5154,6 +5144,16 @@
     "tokens": [
       "TAO",
       "BNB"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "3ad966ee88d18b88",
+    "title": "Cosmos Labs联合生态团队启动后量子迁移准备工作",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-12T13:24:07.474238+00:00",
+    "tokens": [
+      "TIA"
     ],
     "lang": "zh-CN"
   }
