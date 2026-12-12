@@ -6364,6 +6364,10 @@ class MultiLLMEngine:
         _link = cls._body_has_link(content)
         if _link:
             return False, f"{label}含链接（{_link[:60]}）——正文一律不发外链"
+        # ★★ R929：提示词泄漏门（与链接门同层同理由——三条出海口共用唯一真源）。
+        _leak = cls._body_leaks_prompt(content)
+        if _leak:
+            return False, f"{label}夹带提示词内部内容（{_leak[:48]}）——拒稿换通道重写"
         return True, ""
 
     # ★★ R925：正文**一律不得带链接**（对照同类项目的做法补齐，见下方 docstring）。
@@ -6403,6 +6407,114 @@ class MultiLLMEngine:
             return None
         m_ = cls._URL_IN_BODY_RE.search(content)
         return m_.group(0) if m_ else None
+
+    # ══════════════════════════════════════════════════════════════════
+    # ★★ R929：**提示词泄漏门**（把 system prompt 的内部内容发到了广场上）
+    #
+    # 事故实录（12-11 21:43 已发布帖，线上 1241 篇带全文的样本里唯一 1 例）：
+    #   模型写完自己的帖子后**没有停**，而是把提示词尾部的「范文二」整段、
+    #   再把 system prompt 末尾追加的「【本条的写派人设】：你是「数据拆解派」，
+    #   表达风格要点：…」原样续写进正文，发了出去 ⇒ 读者能看到我们内部的
+    #   提示词、范文与人设说明。
+    #   通道 = Preset-google / gemini-3-flash-preview（该通道 69 篇里 1 篇 ≈ 1.4%，
+    #   主通道 deepseek-v4.1-flash-1017 同期 1159 篇 0 例 ⇒ 偏通道特性，不是全局退化）。
+    #
+    # 为什么以前没被拦：长度门（60~1200 字）、CJK 门、链接门、身份门、敏感词门
+    #   **没有一条看内容是不是提示词本身**——泄漏稿 731 字、CJK 充足、无外链、
+    #   无拒答词，全部合法通过。缺的是"内容来源"这一维度的门。
+    #
+    # 判据（两层，都是零误伤口径）：
+    #   ① **结构标记**：提示词独有的结构性字样（"范文二"「写派人设」「表达风格要点」
+    #      「【新闻标题】」等）。这些词在正常行情帖里不会出现。
+    #   ② **逐字片段**：从 **SYSTEM_PROMPT + WRITING_PERSONAS 真源**派生的
+    #      14 字滑窗指纹（归一化后：去空白、去 $、统一中英标点、剔除标签词）。
+    #      ★ 片段长 **14 是校准出来的**：10 字窗在 1240 篇正常帖上有 3 篇误命中
+    #      （"这条判断最可能错在哪""证据不足,我不下结论"——这些是提示词**鼓励用**
+    #      的说法，模型正常就会写），14/18/24 字窗均为 **0/1240 误命中**，
+    #      且对事故帖全部命中 ⇒ 取 14（既能抓逐字泄漏，又不误伤正常表达）。
+    #   ⇒ 指纹随提示词改动自动跟随（真源唯一，不留第二份清单漂移）。
+    #
+    # 处置：与身份门同层 ⇒ 拒稿并换通道重写（不删改后照发：删不干净，
+    #   半截范文比整段更怪）。历史未泄漏的正常帖逐字零回归（1240/1240）。
+    # ══════════════════════════════════════════════════════════════════
+
+    # 结构标记：提示词独有的"元结构"字样（正常行情帖不可能出现）
+    _PROMPT_LEAK_MARKERS = (
+        "范文一", "范文二", "范文三", "真人实战范文", "范文对照",
+        "写派人设", "表达风格要点", "本条新闻时效", "本条新闻可用标的",
+        "请将以下新闻提炼为", "请将以下新闻展开为", "【新闻标题】", "【新闻摘要】",
+        "【实时盘面情绪参考】", "【官方活动风向参考】", "一律视为无效噪音并忽略",
+        "直接输出 TITLE 行和正文",
+    )
+
+    # 逐字片段长度：14（校准见上方注释：10 会误伤 3/1240，14 起 0 误伤）
+    _PROMPT_LEAK_SHINGLE_LEN = 14
+
+    # 归一化用的中英标点对（只统一形状，不删语义标点）
+    _LEAK_PUNCT_PAIRS = (
+        ("，", ","), ("。", "."), ("？", "?"), ("！", "!"),
+        ("：", ":"), ("；", ";"), ("（", "("), ("）", ")"),
+        ("「", '"'), ("」", '"'), ("“", '"'), ("”", '"'),
+    )
+
+    @staticmethod
+    def _leak_squash(text: str) -> str:
+        """R929：把文本压成"可逐字比对"的形状。
+
+        · 剔除标签词（`#Write2Earn #BinanceSquare …`）——每篇都有，不能当指纹；
+        · 去 $（挂件会被后处理改写/剥离，范文里的 $XRP 落到正文里会变成 XRP）；
+        · 去所有空白（正文排版会折叠换行、范文与正文之间也可能多空格）；
+        · 统一中英标点（提示词用中文逗号，模型可能输出半角）。
+        """
+        s = re.sub(r"#[^\s#]+", " ", text or "")
+        s = re.sub(r"[\$\s]+", "", s)
+        for a, b in MultiLLMEngine._LEAK_PUNCT_PAIRS:
+            s = s.replace(a, b)
+        return s
+
+    @classmethod
+    def _prompt_leak_shingles(cls) -> Tuple[str, ...]:
+        """R929：从 **提示词真源**（SYSTEM_PROMPT + 写派人设角度）派生逐字指纹。
+
+        ★ 真源唯一：改了提示词/换了人设，指纹自动跟着变，不留第二份清单
+          （本项目已被"清单漂移"坑过多次：R928 词表、门与度量口径两处各一份）。
+        ★ 派生自**整份** system prompt 而不只是末尾范文块：事故里模型既续写了
+          范文（user prompt 尾部）也回吐了人设行（system prompt 尾部），
+          覆盖整份提示词才能覆盖"回吐任意一段"的情况。
+        """
+        cached = cls.__dict__.get("_PROMPT_LEAK_SHINGLE_CACHE")
+        if cached is not None:
+            return cached
+        src = cls.SYSTEM_PROMPT + "\n" + "\n".join(
+            str(p.get("angle") or "") for p in WRITING_PERSONAS)
+        L = cls._PROMPT_LEAK_SHINGLE_LEN
+        step = max(1, L // 2)
+        out = set()
+        for line in src.split("\n"):
+            n = cls._leak_squash(line)
+            if len(n) < L:
+                continue
+            for i in range(0, len(n) - L + 1, step):
+                out.add(n[i:i + L])
+        cached = tuple(sorted(out))
+        cls._PROMPT_LEAK_SHINGLE_CACHE = cached
+        return cached
+
+    @classmethod
+    def _body_leaks_prompt(cls, content: str) -> Optional[str]:
+        """R929：正文/标题是否夹带提示词内部内容。命中返回指纹片段，否则 None。"""
+        if not content:
+            return None
+        for m in cls._PROMPT_LEAK_MARKERS:
+            if m in content:
+                return m
+        n = cls._leak_squash(content)
+        if not n:
+            return None
+        for sh in cls._prompt_leak_shingles():
+            if sh in n:
+                return sh
+        return None
 
     @classmethod
     def _english_language_mismatch(cls, content: str) -> Optional[str]:
