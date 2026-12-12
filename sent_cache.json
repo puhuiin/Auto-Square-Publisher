@@ -1,16 +1,5 @@
 [
   {
-    "id": "cb59fef2e243ad65",
-    "title": "加密早报:美国 11 月 ADP 就业人数 7.6 万人,黄仁勋承认有芯片被转运至中国",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-03T01:03:49.579056+00:00",
-    "tokens": [
-      "TRX",
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "16676abb930981cd",
     "title": "Dogecoin eyes $0.061 short squeeze – Breakout or rejection for DOGE?",
     "source": "AMBCrypto (技术与链上)",
@@ -5163,6 +5152,16 @@
     "sent_at": "2026-12-12T00:26:03.032332+00:00",
     "tokens": [
       "BNB"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "02c26fd9d4e3a5ab",
+    "title": "彭博:比特币量子安全之争升温,社区面临放任风险、限期迁移或冻结资产三种选择",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-12T01:30:11.509577+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-CN"
   }
