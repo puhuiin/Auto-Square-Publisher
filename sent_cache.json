@@ -1,16 +1,5 @@
 [
   {
-    "id": "233996c5edf50c3f",
-    "title": "XRP slips below $0.85 for the first time since November 2024",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-03T19:04:03.903150+00:00",
-    "tokens": [
-      "XRP",
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "e3bdeea1f7fa0ce8",
     "title": "XRPL operators abort on-chain lending at the eleventh hour",
     "source": "Protos (隐私与合规)",
@@ -5155,6 +5144,18 @@
     "sent_at": "2026-12-12T20:24:15.062451+00:00",
     "tokens": [
       "SHIB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "e3759bde5fb3940c",
+    "title": "Solana and BNB Chain hold about 67% of tokenized stock market cap, Token Terminal data shows",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-12T20:43:59.389637+00:00",
+    "tokens": [
+      "BNB",
+      "SOL",
+      "ETH"
     ],
     "lang": "en"
   }
