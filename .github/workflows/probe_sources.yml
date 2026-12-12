@@ -1,0 +1,85 @@
+name: probe-sources
+
+# 只读探针（R931）：验证 RSS 源的可达性 + 内容可用性。
+# 不参与发帖、不写任何仓库文件；只由手动 dispatch 触发。
+#
+# 为什么需要：
+#   CoinDesk 自 12-04 起每轮 429，返回的是**它自己站的 Astro HTML 页**
+#   （R927 的响应体片段实锤）⇒ 不是频控，是对方把数据中心 IP 挡了
+#   ⇒ 等与换 UA 都没用，只能换端点或换源。本探针把候选一次性验完，
+#   避免"猜一个加进去 → 又是坏源"的循环（这是 R922/R924 的教训）。
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Probe RSS candidates
+        run: |
+          set +e
+          echo "=== 每个 URL 打一次：状态 / 类型 / 条数 / 前几条标题 / 失败时响应体前 160 字 ==="
+          echo "=== 对照组：Decrypt（在池内、已知可用）⇒ 证明 runner 网络本身没问题 ==="
+          python3 - <<'PY'
+          import subprocess, re, html
+
+          CANDIDATES = [
+              ("对照·Decrypt", "https://decrypt.co/feed"),
+              ("CoinDesk·现行", "https://www.coindesk.com/arc/outboundfeeds/rss/"),
+              ("CoinDesk·outputType", "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml"),
+              ("CoinDesk·/rss/", "https://www.coindesk.com/rss/"),
+              ("CoinDesk·/feed/", "https://www.coindesk.com/feed/"),
+              ("CoinDesk·size", "https://www.coindesk.com/arc/outboundfeeds/rss/?outputType=xml&size=20"),
+              ("候选·巴比特", "https://www.8btc.com/feed"),
+              ("候选·链捕手", "https://www.chaincatcher.com/rss"),
+              ("候选·PANews", "https://www.panewslab.com/rss"),
+              ("候选·金色财经", "https://www.jinse.com/rss"),
+              ("候选·CoinCodex", "https://coincodex.com/rss/"),
+              ("候选·CryptoDaily", "https://cryptodaily.com/rss"),
+              ("候选·Bitcoin.com", "https://bitcoin.com/feed/"),
+              ("候选·CryptoBulletin", "https://cryptobulletin.com/feed/"),
+              ("候选·99Bitcoins", "https://99bitcoins.com/feed/"),
+              ("候选·CoinJournal(在池·500)", "https://coinjournal.net/feed/"),
+          ]
+          UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                "(KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36")
+
+          def fetch(url):
+              p = subprocess.run(
+                  ["curl", "-sS", "-L", "--compressed", "-m", "25", "-o", "/tmp/f.out",
+                   "-w", "%{http_code} %{content_type} %{size_download}",
+                   "-H", "User-Agent: " + UA,
+                   "-H", "Accept: application/rss+xml, application/xml, application/atom+xml, text/xml, */*",
+                   "-H", "Accept-Language: en-US,en;q=0.9",
+                   url],
+                  capture_output=True, text=True, errors="replace")
+              meta = (p.stdout or "").strip().split()
+              body = b""
+              try:
+                  body = open("/tmp/f.out", "rb").read()
+              except Exception:
+                  pass
+              return p.returncode, (meta + ["?", "?"])[:3], body
+
+          for name, url in CANDIDATES:
+              rc, meta, body = fetch(url)
+              code, ctype = meta[0], meta[1]
+              print("\n--- %s\n    %s\n    HTTP=%s type=%s bytes=%d" % (name, url, code, ctype, len(body)))
+              txt = body.decode("utf-8", "replace")
+              titles = re.findall(r"<title[^>]*>(.*?)</title>", txt, re.S | re.I)
+              # 去掉 RSS 自己的第一个 <title>（频道名），只看条目
+              items = [html.unescape(re.sub(r"<!\[CDATA\[(.*?)\]\]>", r"\1", t, flags=re.S)).strip()
+                       for t in titles[1:4]]
+              links = len(re.findall(r"<link[^>]*>", txt, re.I))
+              is_feed = ("xml" in (ctype or "").lower() or "<rss" in txt[:400].lower()
+                         or "<feed" in txt[:400].lower() or "<rss" in txt[:4000].lower())
+              print("    像 RSS: %s ｜ <link> 数: %d ｜ 条目标题: %s"
+                    % (is_feed, links, (" | ".join(x[:60] for x in items)) if items else "(无)"))
+              if code != "200" or not is_feed:
+                  snip = re.sub(r"\s+", " ", txt[:160]).strip()
+                  print("    响应体前 160 字: %s" % (snip or "(空)"))
+          PY
