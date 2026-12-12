@@ -1,25 +1,5 @@
 [
   {
-    "id": "ba1232887b67c3fc",
-    "title": "Solana拟淘汰V0交易格式,切换最早不早于2027年",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-03T00:43:58.076698+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "61adac02f6fa2544",
-    "title": "Bancomat发布Bancomat Coin,目标2027年初上线欧元稳定币",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-03T00:48:43.344687+00:00",
-    "tokens": [
-      "ARB"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "cb59fef2e243ad65",
     "title": "加密早报:美国 11 月 ADP 就业人数 7.6 万人,黄仁勋承认有芯片被转运至中国",
     "source": "深潮TechFlow (中文/简体)",
@@ -5162,6 +5142,27 @@
     "sent_at": "2026-12-12T00:03:56.853398+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "24d132eb1dd55f25",
+    "title": "Near Protocol (NEAR), Hyperliquid (HYPE) and Solana (SOL) Price Analysis for December 12: Are Bears Dominating Again?",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-12T00:23:58.076170+00:00",
+    "tokens": [
+      "HYPE",
+      "SOL"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "277d4b0eab97d798",
+    "title": "BNB Chain says 81% of tokenized rates issuance happened outside US hours",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-12T00:26:03.032332+00:00",
+    "tokens": [
+      "BNB"
     ],
     "lang": "zh-CN"
   }
