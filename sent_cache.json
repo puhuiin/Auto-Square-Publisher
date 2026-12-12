@@ -1,15 +1,5 @@
 [
   {
-    "id": "2f0c20a2473d7023",
-    "title": "硬件钱包签名约24秒,Zcash计划数周内部署抗量子系统",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-03T20:04:00.805479+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "9897c783a7a7eb0b",
     "title": "Brandon Green: Bitcoin Faces A “Final Boss” Moment in AI Breaking Cryptography",
     "source": "Bitcoin Magazine (比特币核心)",
@@ -5158,5 +5148,16 @@
       "BTC"
     ],
     "lang": "en"
+  },
+  {
+    "id": "55edb0bcc0e5f2a6",
+    "title": "损失约2415万美元,Arbitrum上AFX Trade遭桥接授权滥用",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-12T22:44:56.588329+00:00",
+    "tokens": [
+      "ARB",
+      "ETH"
+    ],
+    "lang": "zh-CN"
   }
 ]
