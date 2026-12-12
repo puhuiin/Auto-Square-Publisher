@@ -1,15 +1,5 @@
 [
   {
-    "id": "37a48f999e19efe9",
-    "title": "Harbor’s Anthropic ecosystem ETF makes Bitcoin miner TeraWulf its top bet",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-03T15:23:58.667598+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "51ab15f6bcd93c73",
     "title": "Main XRP News: Ripple Moves Fast on New Crisis Plan; Price Echoes 2024; $2.58 Billion RWA Surge",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5153,6 +5143,17 @@
     "sent_at": "2026-12-12T16:24:06.981697+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "6a255b096872ec41",
+    "title": "Attacker nets about $5.19 million from Solana protocol Hylo in 12-second flash loan exploit",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-12T16:44:07.194596+00:00",
+    "tokens": [
+      "SOL",
+      "BNB"
     ],
     "lang": "en"
   }
