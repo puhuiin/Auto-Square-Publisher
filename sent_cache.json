@@ -1,15 +1,5 @@
 [
   {
-    "id": "9897c783a7a7eb0b",
-    "title": "Brandon Green: Bitcoin Faces A “Final Boss” Moment in AI Breaking Cryptography",
-    "source": "Bitcoin Magazine (比特币核心)",
-    "sent_at": "2026-12-03T20:23:52.967788+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "3aa4f2bf197dca3c",
     "title": "Bron adds Sui support with in-app SUI staking and swaps",
     "source": "Crypto Briefing (深度与研报)",
@@ -5157,6 +5147,16 @@
     "tokens": [
       "ARB",
       "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "987b75f01cf16015",
+    "title": "Coinbase, PayPal, and Ripple Among 83 Crypto Organizations Pledging Post-Quantum Roadmaps",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-12T23:04:19.490031+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "zh-CN"
   }
