@@ -1,16 +1,5 @@
 [
   {
-    "id": "7f3d34430bc957e4",
-    "title": "Cardano’s Midnight Expands Cross-Chain Reach as NIGHT and ADA Secure Sony Exchange Listings in Japan",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-12-03T18:43:58.254084+00:00",
-    "tokens": [
-      "NIGHT",
-      "ADA"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "233996c5edf50c3f",
     "title": "XRP slips below $0.85 for the first time since November 2024",
     "source": "Crypto Briefing (深度与研报)",
@@ -5156,6 +5145,16 @@
     "sent_at": "2026-12-12T20:03:30.169931+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "0b43a028e86ff4d8",
+    "title": "212 Billion SHIB in 24 Hours: Shiba Inu Netflow Slumps 446%",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-12T20:24:15.062451+00:00",
+    "tokens": [
+      "SHIB"
     ],
     "lang": "en"
   }
