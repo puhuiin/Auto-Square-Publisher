@@ -1,17 +1,5 @@
 [
   {
-    "id": "b23a1f4237406222",
-    "title": "Arthur Hayes 最新长文:AI 泡沫破裂将倒逼美联储印钞,何时抄底加密资产?",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-03T01:24:06.550285+00:00",
-    "tokens": [
-      "ZEC",
-      "ENA",
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "bbfe20e882fcac1b",
     "title": "Yuga Labs 区块链副总裁通报:ApeChain 因原生收益漏洞暂停,1.38 亿枚 ApeCoin 已桥出",
     "source": "深潮TechFlow (中文/简体)",
@@ -5165,6 +5153,19 @@
       "HYPE",
       "ENA",
       "UNI"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "3d9967884c232028",
+    "title": "攻击者净获利约519万美元,Hylo遭攻击致Earn Pool损失986.37万枚hyUSD",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-12T03:24:28.461715+00:00",
+    "tokens": [
+      "HYPE",
+      "ZEC",
+      "ETH",
+      "PREDICT"
     ],
     "lang": "zh-TW"
   }
