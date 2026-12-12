@@ -1,16 +1,5 @@
 [
   {
-    "id": "bbfe20e882fcac1b",
-    "title": "Yuga Labs 区块链副总裁通报:ApeChain 因原生收益漏洞暂停,1.38 亿枚 ApeCoin 已桥出",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-03T01:27:15.142409+00:00",
-    "tokens": [
-      "ETH",
-      "APE"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "157539791440846b",
     "title": "星球早讯",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5166,6 +5155,16 @@
       "ZEC",
       "ETH",
       "PREDICT"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "482e1934bfefd9cf",
+    "title": "The Fed can make Bitcoin trades cheaper to finance without cutting interest rates",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-12T04:03:59.843007+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-TW"
   }

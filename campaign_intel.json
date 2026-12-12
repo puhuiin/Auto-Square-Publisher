@@ -17,28 +17,22 @@
   "strategy_guidance": "优先追踪第16季现货交易赛与 $PREDICT 挂牌热点，通过“策略拆解”角度引导读者参与讨论并关注官方奖励。针对明日（12-12）即将开启的 USDC 与 KGST 理财活动进行限时预热，结合 Web3 钱包链上活动鼓励用户互动，利用高频更新的交易赛进展吸引流量并提升 Write to Earn 权重。",
   "last_updated": "2026-12-11T16:44:00.214659Z",
   "_feed_health": {
-    "CryptoPotato (山寨币/Meme热点)": {
-      "last_fail": "2026-12-11T22:23:48.300645+00:00",
-      "fails": 1,
-      "reset_at": "2026-12-12T03:23:36.366357+00:00"
-    },
     "CoinDesk (权威宏观与机构)": {
       "parked_until": "2026-12-05T06:03:33.490689+00:00",
-      "last_fail": "2026-12-12T03:23:36.324196+00:00",
+      "last_fail": "2026-12-12T04:03:34.899900+00:00",
       "fails": 3
+    },
+    "CryptoPotato (山寨币/Meme热点)": {
+      "reset_at": "2026-12-12T04:03:35.264737+00:00",
+      "last_fail": "2026-12-11T22:23:48.300645+00:00",
+      "fails": 1
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
-  "_llm_breaker": {
-    "Preset-google": {
-      "last_fail": "2026-12-12T01:23:49.726259+00:00",
-      "cooldown_until": "2026-12-12T04:03:49.726243+00:00",
-      "fails": 5
-    }
-  },
+  "_llm_breaker": {},
   "_article_sent_date": "2026-12-12",
   "_publish_park": {},
   "_intel_refresh_fail": {},
