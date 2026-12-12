@@ -1,15 +1,5 @@
 [
   {
-    "id": "fa7e462469cbdf05",
-    "title": "Zcash surges over 30% to break above $900",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-03T18:04:06.670083+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "620f2ce75347c746",
     "title": "XRP Just Printed the Same Bollinger Squeeze That Preceded a 240-Day Stalemate",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5156,6 +5146,16 @@
     "sent_at": "2026-12-12T19:03:53.160931+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "92a963efde702f32",
+    "title": "Who Owns What in Cardano? Hoskinson Promises Ownership Disclosure",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-12T19:24:07.941824+00:00",
+    "tokens": [
+      "ADA"
     ],
     "lang": "en"
   }
