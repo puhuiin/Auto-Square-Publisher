@@ -1,15 +1,5 @@
 [
   {
-    "id": "e13ac322072fef3a",
-    "title": "Zcash edges past Hyperliquid in market cap race",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-03T19:44:11.394526+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "2f0c20a2473d7023",
     "title": "硬件钱包签名约24秒,Zcash计划数周内部署抗量子系统",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5156,6 +5146,16 @@
     "sent_at": "2026-12-12T21:04:07.132945+00:00",
     "tokens": [
       "UNI"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "faa526676adb8d48",
+    "title": "Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’",
+    "source": "The Block (机构与政策)",
+    "sent_at": "2026-12-12T21:24:29.390034+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
