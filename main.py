@@ -1671,11 +1671,14 @@ RSS_FEEDS = [
         "url": "https://cointelegraph.com/rss",
         "lang": "en",
     },
-    {
-        "name": "CoinDesk (权威宏观与机构)",
-        "url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-        "lang": "en",
-    },
+    # ★★ R931：**CoinDesk 已撤源**（理由与恢复方式见本列表下方 R931 注释块）：
+    #   12-04 起每轮 429、kept 恒为 0；429 返回的是它自己站的 Astro HTML 页
+    #   （不是限流页）；探针实测 5 个端点变体全封 ⇒ 只能撤、换 URL 也救不回来。
+    # {
+    #     "name": "CoinDesk (权威宏观与机构)",
+    #     "url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+    #     "lang": "en",
+    # },
     {
         "name": "Decrypt (Web3/AI/Meme)",
         "url": "https://decrypt.co/feed",
@@ -1714,6 +1717,39 @@ RSS_FEEDS = [
      "lang": "en"},                                                  # 14
     {"name": "NewsBTC (比特币与山寨)", "url": "https://www.newsbtc.com/feed/",
      "lang": "en"},                                                  # 10
+    # ★★ R931：**撤掉 CoinDesk（权威宏观与机构）**——证据（12-04→12-13，连续 9 天）：
+    #   · **kept 恒为 0**（12-04 起每轮 429，从没产出过一条入选稿）；
+    #   · 每天 **53~61 次**硬故障（≈每轮一次）⇒ R930 之前它是"故障源告警"的主力，
+    #     也会让"源在线 N / 故障 M"那行长期失真；
+    #   · ★ **R927 的响应体片段定性**：429 返回的是**它自己站的 Astro HTML 页**
+    #     （`<!DOCTYPE html>…data-astro-cid-4wdtffzm…`），**不是限流页**
+    #     ⇒ 不是"你请求太多"，是对方把数据中心 IP 挡了（12-04 前我们每小时抓 1 次
+    #     都没事）⇒ 等与换 UA 都没用；
+    #   · ★ 探针（12-12 19:43Z，从 Actions runner 实测）**5 个端点变体全封**：
+    #     `/arc/outboundfeeds/rss/`、`?outputType=xml`、`/rss/`、`/feed/`、
+    #     `?outputType=xml&size=20` ⇒ 全部 HTTP 429 + 同一张 Astro HTML。
+    #     ⇒ **换 URL 也救不回来**，只能撤源（R922/R924 的同款处置）。
+    #   ⇒ 内容侧零损失（9 天 kept=0），告警信噪比与抓取线程都受益。
+    #   ⚠️ 恢复只需取消下面两行注释；恢复前必须先用 `probe-sources` 工作流
+    #     验证端点真的返回 200 + XML（别凭"以前能用"就加回来）。
+    # {"name": "CoinDesk (权威宏观与机构)", "url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+    #  "lang": "en"},                                                  # 25
+    # ★★ R931：**补两个 CoinDesk 的替代源**（同轮探针实测通过：HTTP 200 + 真 RSS +
+    #   真实标题，对照组 Decrypt 同轮 200/38 条 ⇒ runner 网络本身没问题）：
+    #   · **Bitcoin.com**（23KB / 12 条）—— 比特币主线，与 NewsBTC/Bitcoin Magazine
+    #     部分重合但角度不同（机构/ETF/政策向）；
+    #   · **99Bitcoins**（139KB / 22 条）—— 监管与政策解读向（实测首条即
+    #     "Lummis bill would force crypto ETF issuers to disclose fork…"），
+    #     补的正是 CoinDesk 原来覆盖的"机构与政策"那块。
+    #   ⚠️ **CoinCodex 实测可用但故意不加**：它每次返回 **2.9MB**（102 条、含全文），
+    #     而我们的抓取是**整块读取且有上限**（FEED_MAX_BYTES）⇒ 每轮拉 2.9MB
+    #     对 runner 的时间/带宽都不划算，且超限会被判"源故障"。
+    # ⚠️ 加源后的纪律：**看 kept，不看"能不能访问"**——若这两个源上线后
+    #   kept 长期为 0（全是旧闻/重复），照样撤掉（R922 的教训）。
+    {"name": "Bitcoin.com (比特币主线与机构)", "url": "https://bitcoin.com/feed/",
+     "lang": "en"},                                                  # 12
+    {"name": "99Bitcoins (监管与政策)", "url": "https://99bitcoins.com/feed/",
+     "lang": "en"},                                                  # 22
     # ★★ R922：**撤掉 Watcher.Guru（快讯）**——证据（12-05 线上件，21 天 / 1659 轮）：
     #   · 硬故障 **1037 轮**，占**全部硬故障的 55%**（排在它后面的是吴说 593、
     #     Bitcoinist 99、CoinJournal 67）⇒ 源健康那行告警长期被它一个站主导，
