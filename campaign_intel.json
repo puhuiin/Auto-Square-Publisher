@@ -2,20 +2,20 @@
   "active_tags": [
     "#Write2Earn",
     "#BinanceSquare",
+    "#Futures",
     "#TradingTournament",
-    "#BinanceEarn",
-    "#Web3Wallet"
+    "#BinanceEarn"
   ],
   "incentivized_tokens": [
     "$BNB",
-    "$SENT",
-    "$PREDICT",
-    "$BTC",
     "$USDC",
-    "$KGST"
+    "$BTC",
+    "$KGST",
+    "$PREDICT",
+    "$RWUSD"
   ],
-  "strategy_guidance": "优先追踪第16季现货交易赛与 $PREDICT 挂牌热点，通过“策略拆解”角度引导读者参与讨论并关注官方奖励。针对明日（12-12）即将开启的 USDC 与 KGST 理财活动进行限时预热，结合 Web3 钱包链上活动鼓励用户互动，利用高频更新的交易赛进展吸引流量并提升 Write to Earn 权重。",
-  "last_updated": "2026-12-11T16:44:00.214659Z",
+  "strategy_guidance": "最紧迫的是 Binance Earn USDC Flexible Products（2026-12-12）活动，今天就是截止窗口，优先以“活动冲刺”角度追贴，梳理规则、参与入口与截止时间，引导读者参与评论/互动拿奖励。再用 Spot Trading Tournament Season 16（$BNB）、Futures Targets（$USDC）、BTC 学院测验和 PREDICT 新上线做快讯组合，追当期活动热度，并用复盘/抄作业式拆解提高曝光与互动转化，只写规则、参与路径和评论互动奖励。",
+  "last_updated": "2026-12-12T05:04:10.754780Z",
   "_feed_health": {
     "CoinDesk (权威宏观与机构)": {
       "last_fail": "2026-12-12T04:43:29.813531+00:00",
@@ -27,13 +27,7 @@
     "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
     "date": "2026-10-18"
   },
-  "_llm_breaker": {
-    "Preset-google": {
-      "last_fail": "2026-12-12T04:43:34.743822+00:00",
-      "cooldown_until": "2026-12-12T05:03:34.743805+00:00",
-      "fails": 2
-    }
-  },
+  "_llm_breaker": {},
   "_article_sent_date": "2026-12-12",
   "_publish_park": {},
   "_intel_refresh_fail": {},
