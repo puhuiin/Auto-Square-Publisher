@@ -1,15 +1,5 @@
 [
   {
-    "id": "e3bdeea1f7fa0ce8",
-    "title": "XRPL operators abort on-chain lending at the eleventh hour",
-    "source": "Protos (隐私与合规)",
-    "sent_at": "2026-12-03T19:23:56.839086+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "e13ac322072fef3a",
     "title": "Zcash edges past Hyperliquid in market cap race",
     "source": "Crypto Briefing (深度与研报)",
@@ -5156,6 +5146,16 @@
       "BNB",
       "SOL",
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "b13d31c8254ac2d3",
+    "title": "协议费拟上调150%,Uniswap就部分v4池启动链上治理投票",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-12T21:04:07.132945+00:00",
+    "tokens": [
+      "UNI"
     ],
     "lang": "en"
   }
