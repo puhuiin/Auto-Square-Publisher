@@ -1,15 +1,5 @@
 [
   {
-    "id": "c394b18a689cab89",
-    "title": "Hyperliquid: Can HYPE hit $100 as Fidelity filing meets $80M revenue?",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-12-03T05:43:56.845166+00:00",
-    "tokens": [
-      "HYPE"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "e877563d0f872088",
     "title": "分析:比特币50日与200日均线即将形成“死亡交叉”,看跌信号再现",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5161,5 +5151,15 @@
       "BTC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "b07113335191d033",
+    "title": "Cardano联创回应生态利益冲突质疑:IOG将全面披露项目持股及关联关系",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-12T07:23:53.840133+00:00",
+    "tokens": [
+      "ADA"
+    ],
+    "lang": "zh-CN"
   }
 ]
