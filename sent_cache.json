@@ -1,16 +1,5 @@
 [
   {
-    "id": "4abf1da073572ffc",
-    "title": "WLFI Returns 27.8M Frozen USD1 to Binance From Hacker Wallet",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-12-03T01:46:08.517197+00:00",
-    "tokens": [
-      "WLFI",
-      "USD1"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "3681010591e8117b",
     "title": "疑似 Garrett Jin 关联地址向币安充值约 2381 枚 BNB",
     "source": "深潮TechFlow (中文/简体)",
@@ -5167,5 +5156,15 @@
       "SOL"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "3aa90cfa577afcf3",
+    "title": "+10 Billion Shiba Inu (SHIB) in Last 24 Hours: What Pushes Holders to Sell Again?",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-12T04:43:45.213403+00:00",
+    "tokens": [
+      "SHIB"
+    ],
+    "lang": "zh-CN"
   }
 ]
