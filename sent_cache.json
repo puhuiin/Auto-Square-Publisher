@@ -1,16 +1,5 @@
 [
   {
-    "id": "c46204b287ff670a",
-    "title": "Shiba Inu (SHIB) Key Exchange Metric Goes Berserk, Up 132% Amid Market Downturn",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-03T13:44:03.692415+00:00",
-    "tokens": [
-      "SHIB",
-      "MON"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "c1416b0187529490",
     "title": "ApeCoin触及0.0502美元,创历史新低",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5153,6 +5142,18 @@
     "sent_at": "2026-12-12T14:44:29.795872+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "dbae122544ef82e6",
+    "title": "Claude协助发现Zcash隐私池四年漏洞,可无限伪造ZEC",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-12T15:03:59.053834+00:00",
+    "tokens": [
+      "ZEC",
+      "APT",
+      "BTC"
     ],
     "lang": "en"
   }
