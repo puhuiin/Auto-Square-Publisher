@@ -44,13 +44,33 @@ jobs:
               ("候选·CryptoBulletin", "https://cryptobulletin.com/feed/"),
               ("候选·99Bitcoins", "https://99bitcoins.com/feed/"),
               ("候选·CoinJournal(在池·500)", "https://coinjournal.net/feed/"),
+              # —— 中文源候选（S1 的瓶颈在中文候选供给：机制项「窗内 zh 帖/天」
+              #    现为 9、门槛 10 ⇒ 中文源比英文更值钱）——
+              ("中文·巴比特/feed", "https://www.8btc.com/feed"),
+              ("中文·巴比特/rss", "https://www.8btc.com/rss"),
+              ("中文·巴比特/feed/", "https://www.8btc.com/feed/"),
+              ("中文·链捕手/rss", "https://www.chaincatcher.com/rss"),
+              ("中文·链捕手/feed", "https://www.chaincatcher.com/feed"),
+              ("中文·PANews/rss", "https://www.panewslab.com/rss"),
+              ("中文·PANews/feed", "https://www.panewslab.com/feed"),
+              ("中文·金色财经/rss", "https://www.jinse.com/rss"),
+              ("中文·金色财经/rss.xml", "https://www.jinse.com/rss.xml"),
+              ("中文·币世界/rss", "https://www.jinse.cn/rss"),
+              ("中文·新浪财经滚动", "https://rss.sina.com.cn/roll/finance/hot_roll.xml"),
           ]
           UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                 "(KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36")
 
           def fetch(url):
+              # ★ 每次先清空输出文件：否则 curl 失败(HTTP=000)时会读到**上一次**
+              #   的残留 body，把失败误报成"像 RSS"（本轮首版就踩过：
+              #   CryptoBulletin/巴比特 显示 HTTP=000 却"像 RSS=True"）。
+              try:
+                  open("/tmp/f.out", "wb").close()
+              except Exception:
+                  pass
               p = subprocess.run(
-                  ["curl", "-sS", "-L", "--compressed", "-m", "25", "-o", "/tmp/f.out",
+                  ["curl", "-sS", "-L", "--compressed", "-4", "-m", "25", "-o", "/tmp/f.out",
                    "-w", "%{http_code} %{content_type} %{size_download}",
                    "-H", "User-Agent: " + UA,
                    "-H", "Accept: application/rss+xml, application/xml, application/atom+xml, text/xml, */*",
@@ -68,7 +88,9 @@ jobs:
           for name, url in CANDIDATES:
               rc, meta, body = fetch(url)
               code, ctype = meta[0], meta[1]
-              print("\n--- %s\n    %s\n    HTTP=%s type=%s bytes=%d" % (name, url, code, ctype, len(body)))
+              print("\n--- %s\n    %s\n    HTTP=%s type=%s bytes=%d%s"
+                    % (name, url, code, ctype, len(body),
+                       ("  [curl rc=%d]" % rc) if rc else ""))
               txt = body.decode("utf-8", "replace")
               titles = re.findall(r"<title[^>]*>(.*?)</title>", txt, re.S | re.I)
               # 去掉 RSS 自己的第一个 <title>（频道名），只看条目
