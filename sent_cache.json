@@ -1,15 +1,5 @@
 [
   {
-    "id": "c976f77d6f0250c6",
-    "title": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
-    "source": "Decrypt (Web3/AI/Meme)",
-    "sent_at": "2026-12-03T17:03:57.888569+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "f8bd6821ac794e64",
     "title": "Zcash Targets January for Quantum-Resistant Public Payments",
     "source": "Bitcoinist (比特币向)",
@@ -5154,6 +5144,16 @@
     "title": "Chainalysis:超300亿美元比特币一周内转出量子易受攻击地址,暴露供应占比降至33%",
     "source": "Odaily星球日报 (中文快讯)",
     "sent_at": "2026-12-12T18:03:57.504314+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "0ca063e6c735e8e6",
+    "title": "Bitcoin Outlook Divides Analysts: Bitfinex Warns of $36K Bottom While CoinShares Sees $90K Rally",
+    "source": "ZyCrypto (新币与空投)",
+    "sent_at": "2026-12-12T18:24:13.537734+00:00",
     "tokens": [
       "BTC"
     ],
