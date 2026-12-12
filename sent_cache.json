@@ -1,17 +1,5 @@
 [
   {
-    "id": "3681010591e8117b",
-    "title": "疑似 Garrett Jin 关联地址向币安充值约 2381 枚 BNB",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-03T02:05:05.932938+00:00",
-    "tokens": [
-      "BNB",
-      "UNI",
-      "ONDO"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "9c0d5fec6b26626f",
     "title": "加密市场普遍下跌,SocialFi 板块领跌超3%,ANTHATERS逆势小幅上涨",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5164,6 +5152,16 @@
     "sent_at": "2026-12-12T04:43:45.213403+00:00",
     "tokens": [
       "SHIB"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "f9c996f9b0e9a414",
+    "title": "以太坊现货 ETF 昨日总净流出 300.18 万美元,富达FETH 净流出4304.40 万美元居首",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-12T05:23:42.794209+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "zh-CN"
   }
