@@ -1,15 +1,5 @@
 [
   {
-    "id": "51ab15f6bcd93c73",
-    "title": "Main XRP News: Ripple Moves Fast on New Crisis Plan; Price Echoes 2024; $2.58 Billion RWA Surge",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-03T15:43:57.692531+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "eefde1c9284f0a2c",
     "title": "Spot Bitcoin ETFs trade over $4.5 billion in first hour as IBIT leads the rush",
     "source": "Crypto Briefing (深度与研报)",
@@ -5154,6 +5144,16 @@
     "tokens": [
       "SOL",
       "BNB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "62036ba30005c07b",
+    "title": "Why one day lasts 72 hours for the new 3x Bitcoin ETF",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-12T17:03:51.347500+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
