@@ -18,30 +18,30 @@
   "strategy_guidance": "最紧迫的是标题带 2026-12-12 的 USDC/KGST 灵活理财，按今日截止节奏优先追贴，用“活动冲刺/规则复盘/抄作业”角度提醒读者核对官方条款并参与评论互动拿奖励。其余选题把 Futures Treats、Spot Trading Tournament Season 16、Academy BTC Quiz、PREDICT 上线背景与日常快讯组合成教程、盘点和活动复盘，统一导流到对应官方活动页。全篇用“参与评论/互动拿奖励”“追当期活动热度”等表述，不承诺任何交易收益，并附风险提示。",
   "last_updated": "2026-12-12T17:24:03.944985Z",
   "_feed_health": {
-    "CryptoPotato (山寨币/Meme热点)": {
-      "last_fail": "2026-12-12T18:23:33.678494+00:00",
-      "fails": 1,
-      "reset_at": "2026-12-12T18:03:29.816478+00:00"
-    },
     "CoinDesk (权威宏观与机构)": {
-      "last_fail": "2026-12-12T18:23:33.765888+00:00",
-      "fails": 3,
-      "parked_until": "2026-12-05T06:03:33.490689+00:00"
+      "last_fail": "2026-12-12T18:43:31.939235+00:00",
+      "parked_until": "2026-12-05T06:03:33.490689+00:00",
+      "fails": 3
     },
     "CoinJournal (山寨异动)": {
-      "last_fail": "2026-12-12T18:23:34.787059+00:00",
-      "fails": 3,
-      "parked_until": "2026-12-12T13:43:40.656477+00:00"
+      "last_fail": "2026-12-12T18:43:33.293665+00:00",
+      "parked_until": "2026-12-12T13:43:40.656477+00:00",
+      "fails": 3
+    },
+    "CryptoPotato (山寨币/Meme热点)": {
+      "reset_at": "2026-12-12T18:43:32.264791+00:00",
+      "last_fail": "2026-12-12T18:23:33.678494+00:00",
+      "fails": 1
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
   "_llm_breaker": {
     "Preset-google": {
-      "last_fail": "2026-12-12T17:44:10.925392+00:00",
       "cooldown_until": "2026-12-12T20:24:10.925375+00:00",
+      "last_fail": "2026-12-12T17:44:10.925392+00:00",
       "fails": 5
     }
   },
