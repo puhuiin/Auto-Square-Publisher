@@ -1,15 +1,5 @@
 [
   {
-    "id": "4ec94b5f8ae9ba7c",
-    "title": "Ripple Fast-Tracks XRP Ledger Quantum Protection After NSA Issues Urgent Cryptography Warning",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-12-03T17:44:04.286949+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "fa7e462469cbdf05",
     "title": "Zcash surges over 30% to break above $900",
     "source": "Crypto Briefing (深度与研报)",
@@ -5156,6 +5146,16 @@
     "sent_at": "2026-12-12T18:44:12.826475+00:00",
     "tokens": [
       "AAVE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "b1930a9f47354587",
+    "title": "Investors Poured $769 Million Into Fidelity's Bitcoin ETF. Then the Fed Hiked",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-12-12T19:03:53.160931+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
