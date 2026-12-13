@@ -6437,12 +6437,14 @@ class MultiLLMEngine:
     # 生产实录：源题「继Upbit和Bithumb后,Coinone也暂停CFX充提」被写成
     # 「三家韓國交易所聯手掐了充提」——先后关系被夸大成协同关系。
     # 只认强顺序词；12 个历史"联手/同时"样本中仅 1 个源标题命中，误伤面小。
-    _SEQUENTIAL_SOURCE_RE = re.compile(r"继.{0,120}后|隨後|随后|\bafter\b", re.I)
+    _SEQUENTIAL_SOURCE_RE = re.compile(r"继.{0,120}后|此前|隨後|随后|\bafter\b", re.I)
     _COORDINATION_CONTENT_RE = re.compile(r"聯手|联手|合谋|合謀|同時|同时|coordinated|colluded", re.I)
 
     @classmethod
-    def _source_relation_conflict(cls, content: str, source_title: str) -> Optional[str]:
-        if not source_title or not cls._SEQUENTIAL_SOURCE_RE.search(source_title):
+    def _source_relation_conflict(cls, content: str, source_title: str,
+                                  source_summary: str = "") -> Optional[str]:
+        source_text = f"{source_title or ''}\n{source_summary or ''}".strip()
+        if not source_text or not cls._SEQUENTIAL_SOURCE_RE.search(source_text):
             return None
         m = cls._COORDINATION_CONTENT_RE.search(content or "")
         if m:
@@ -6451,7 +6453,8 @@ class MultiLLMEngine:
 
     @classmethod
     def _passes_identity_gate(cls, content: str, label: str = "正文",
-                              source_title: str = "") -> Tuple[bool, str]:
+                              source_title: str = "",
+                              source_summary: str = "") -> Tuple[bool, str]:
         """拒答/身份暴露 + 上游元回复壳检测——与长度/CJK 无关的普适内容门（唯一真源）。
         短讯正文（_passes_quality_gate 委托本函数）、长文正文、长文标题三条出海口共用：
         长度/CJK 门各自留在 _passes_quality_gate / _parse_article，绝不混进本层，否则
@@ -6477,7 +6480,7 @@ class MultiLLMEngine:
         _leak = cls._body_leaks_prompt(content)
         if _leak:
             return False, f"{label}夹带提示词内部内容（{_leak[:48]}）——拒稿换通道重写"
-        _relation = cls._source_relation_conflict(content, source_title)
+        _relation = cls._source_relation_conflict(content, source_title, source_summary)
         if _relation:
             return False, f"{label}{_relation}——拒稿换通道重写"
         return True, ""
@@ -6649,7 +6652,8 @@ class MultiLLMEngine:
     @classmethod
     def _passes_quality_gate(cls, content: str,
                              out_lang: Optional[str] = None,
-                             source_title: str = "") -> Tuple[bool, str]:
+                             source_title: str = "",
+                             source_summary: str = "") -> Tuple[bool, str]:
         """
         AI 输出质量硬门槛：防止低质量/跑偏输出被直接发布。
         - 上游元回复（User Safety: …）单独归类，勿与内容过短混谈
@@ -6659,7 +6663,8 @@ class MultiLLMEngine:
         R359：拒答/身份/元回复检测抽进 _passes_identity_gate（长文正文/标题共用同一真源），
         本函数只余短讯专属的长度/CJK 门；默认 label="正文" 保持既有拒稿原因子串兼容、零回归。
         """
-        ok, reason = cls._passes_identity_gate(content, source_title=source_title)
+        ok, reason = cls._passes_identity_gate(content, source_title=source_title,
+                                              source_summary=source_summary)
         if not ok:
             return False, reason
         cjk_count = len(re.findall(r"[一-鿿]", content))
@@ -8081,7 +8086,8 @@ class MultiLLMEngine:
                 else:
                     passed, fail_reason = self._passes_quality_gate(
                         content, out_lang=out_lang,
-                        source_title=news_item.get("title", ""))
+                        source_title=news_item.get("title", ""),
+                        source_summary=news_item.get("summary", ""))
                     if not passed:
                         self._log_reject(news_item, provider.name, "quality", fail_reason,
                                          tokens_used, latency_sec, provider.model,
