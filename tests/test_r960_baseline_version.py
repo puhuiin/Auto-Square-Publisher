@@ -163,8 +163,9 @@ class TestR960BacktestDocumented(unittest.TestCase):
             self.assertIn(word, src)
         self.assertIn("data_as_of", src)
 
-    def test_backtest_script_exists(self):
-        p = os.path.join(ROOT, ".tmp_analysis", "r960_backtest.py")
+    def test_backtest_script_in_repo(self):
+        # ⚠️ 首发踩到：脚本先放在 .tmp_analysis/（不进仓库）⇒ CI 红、本地绿
+        p = os.path.join(ROOT, "scripts", "baseline_backtest.py")
         self.assertTrue(os.path.exists(p))
 
 
