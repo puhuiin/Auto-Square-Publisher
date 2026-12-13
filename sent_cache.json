@@ -1,15 +1,5 @@
 [
   {
-    "id": "6faa895a1d7706c4",
-    "title": "Elon Musk’s Grok AI Predicts a Monster Reversal for Solana (SOL): Can It Hit $181?",
-    "source": "CryptoNews (全球快讯)",
-    "sent_at": "2026-12-04T14:04:16.797246+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "62b1564a847b5bea",
     "title": "Hyperliquid’s $748 Million Revenue Beats Ethereum, Solana and BNB Chain Combined",
     "source": "NewsBTC (比特币与山寨)",
@@ -5153,6 +5143,16 @@
     "title": "How a Bitcoin ETF can record an inflow without a new market purchase",
     "source": "CryptoSlate (新赛道与代币经济)",
     "sent_at": "2026-12-13T16:04:11.365753+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "c398b6a4445e4c29",
+    "title": "Developer reportedly inscribes open-source AI language model on Bitcoin to resist censorship",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-13T16:24:01.580407+00:00",
     "tokens": [
       "BTC"
     ],
