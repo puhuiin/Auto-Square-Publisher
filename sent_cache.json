@@ -1,16 +1,5 @@
 [
   {
-    "id": "615c560daafbdbd9",
-    "title": "Mark Zuckerberg’s Meta AI Predicts a Monster Dogecoin Win Over XRP: Could It Happen?",
-    "source": "CryptoNews (全球快讯)",
-    "sent_at": "2026-12-04T17:24:08.803289+00:00",
-    "tokens": [
-      "XRP",
-      "DOGE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "2f24640cc5c007fc",
     "title": "Zcash Price Breaks Above $900, $7.79 Million in Wallet Transfers Reported",
     "source": "NewsBTC (比特币与山寨)",
@@ -5149,6 +5138,16 @@
     "sent_at": "2026-12-13T19:24:07.919410+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "75995e02cd36e833",
+    "title": "ARK Invest sells another $6.9 million in Nvidia shares as stock slides",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-13T19:43:11.574081+00:00",
+    "tokens": [
+      "ARK"
     ],
     "lang": "en"
   }
