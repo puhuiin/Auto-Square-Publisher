@@ -227,6 +227,8 @@ jobs:
           #   STORY_GENERIC_ACTION_CJK_FLOOR: 泛化动作另需的 CJK 重合下限 (默认 0.10, R950)
           #   TOKEN_CAP_EMPTY_ROUND_FLOOR: 空轮保底——本轮零发布时触顶代币的热度下限
           #                               (默认 0=关, R953；只填空轮，不改正常轮限流)
+          #   TOKEN_CAP_FLOOR_SLACK:    保底自己的天花板——触顶代币最多再溢出几篇
+          #                               (默认 0=关, R956；防空轮被同一主角连续吃掉)
           #   MIN_IMPACT_SCORE:        最低热度分门槛 (默认 0 = 不过滤)
           #   MAX_DAILY_POSTS:         24h 发帖配额上限，防刷屏保权重 (默认 12, 0 = 不限)
           #   ACTIVE_HOURS_BEIJING:    北京时间活跃窗口，如 8-23；留空 = 全天
@@ -236,6 +238,7 @@ jobs:
           STORY_REPEAT_HOURS: ${{ vars.STORY_REPEAT_HOURS }}
           STORY_GENERIC_ACTION_CJK_FLOOR: ${{ vars.STORY_GENERIC_ACTION_CJK_FLOOR }}
           TOKEN_CAP_EMPTY_ROUND_FLOOR: ${{ vars.TOKEN_CAP_EMPTY_ROUND_FLOOR }}
+          TOKEN_CAP_FLOOR_SLACK: ${{ vars.TOKEN_CAP_FLOOR_SLACK }}
           MIN_IMPACT_SCORE: ${{ vars.MIN_IMPACT_SCORE }}
           MAX_DAILY_POSTS: ${{ vars.MAX_DAILY_POSTS }}
           ACTIVE_HOURS_BEIJING: ${{ vars.ACTIVE_HOURS_BEIJING }}

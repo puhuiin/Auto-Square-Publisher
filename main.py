@@ -379,12 +379,34 @@ TOKEN_LIMIT_BYPASS_IMPACT = _env_int("TOKEN_LIMIT_BYPASS_IMPACT", 30)  # 限流�
 #   ⚠️ 默认 0=关 ⇒ 未设仓库变量零影响；回滚=删变量。
 TOKEN_CAP_EMPTY_ROUND_FLOOR = _env_int("TOKEN_CAP_EMPTY_ROUND_FLOOR", 0)
 
+# ★★ R956（预注册，默认 0 = 关闭）：空轮保底的**溢出上限**。
+#   12-13 生产实录（R953 上线后 1.7 小时，口径=run_summary/binance_published 24h 滑窗）：
+#   保底 4 次全部是 BTC ⇒ BTC 24h 从 12（cap）冲到 **16**，15:44/16:04/16:24/16:43/17:04
+#   连续 5 篇同一主角；同期 24h 总量 52/55，其余高频币（ETH/SOL/XRP/CFX）已各自触顶。
+#   原因不是判据错，而是**保底没有自己的天花板**：空轮一旦只剩 BTC 候选，
+#   每一轮都会再发一篇 BTC，直到 24h 窗口滚出旧帖才停。
+#   ⇒ 保底只允许把触顶代币**多放 slack 篇**（按 (count − cap) 判定，多币取最大溢出），
+#   溢出超限即拒绝并在日志留痕（静默降级必须留日志）。
+#   ⚠️ 只约束 R953 的保底通道；30 分高影响放行不受它管（真事件仍该破例）。
+#   ⚠️ 默认 0=关 ⇒ 未设仓库变量零影响；回滚=删变量。
+TOKEN_CAP_FLOOR_SLACK = _env_int("TOKEN_CAP_FLOOR_SLACK", 0)
 
-def _token_cap_empty_floor_hit(base_impact: int, posted_count: int) -> bool:
-    """★ R953 空轮保底判定。纯函数：闸门内联条件不可单测，抽出来才验得动。
-    只在「开关打开 + 本轮尚未发出任何一篇」时成立 —— 正常轮流转后限流立即收紧。"""
-    return (TOKEN_CAP_EMPTY_ROUND_FLOOR > 0 and posted_count == 0
-            and base_impact >= TOKEN_CAP_EMPTY_ROUND_FLOOR)
+
+def _token_cap_empty_floor_hit(base_impact: int, posted_count: int,
+                               overflow: Optional[int] = None) -> bool:
+    """★ R953/R956 空轮保底判定。纯函数：闸门内联条件不可单测，抽出来才验得动。
+    只在「开关打开 + 本轮尚未发出任何一篇」时成立 —— 正常轮流转后限流立即收紧。
+
+    ★ R956：`overflow` = 触顶代币的 (24h 已发数 − 该币档位)，由调用方算好传入；
+    `None` 表示调用方没算（旧路径/未启用 slack）⇒ 不做溢出约束。
+    """
+    if not (TOKEN_CAP_EMPTY_ROUND_FLOOR > 0 and posted_count == 0
+            and base_impact >= TOKEN_CAP_EMPTY_ROUND_FLOOR):
+        return False
+    if (TOKEN_CAP_FLOOR_SLACK > 0 and overflow is not None
+            and overflow > TOKEN_CAP_FLOOR_SLACK):
+        return False
+    return True
 MAX_TOKENS_PER_POST = _env_int("MAX_TOKENS_PER_POST", 3)           # 单帖挂件标的上限（清单式行情日评可提取 9+ 币）
 
 # ══════════════════════════════════════════════════════════════
@@ -1489,7 +1511,8 @@ def http_get_binance(path: str, **kwargs) -> Optional[requests.Response]:
     在主站不可达时接管。仅对"主机不可用"（451/403/超时/连接错误）降级：
     4xx 业务错误（如 400 参数非法）说明请求本身有问题，换主机也一样，不降级。
     ★ R955：主机级拒绝（403/451）**进程内记住**——runner 是固定 IP，被拒不随请求变化，
-    生产日志每轮白打两次 451 才降级。记住后本次运行后续请求直接跳过该主机；
+    生产日志每轮白打 3 次 451 才降级（16:43Z 实录：启动标的加载 / 行情补全 / 配图 K 线
+    各一次）才降级。记住后本次运行后续请求直接跳过该主机；
     只记 403/451（确定性），超时/连接错误可能是抖动，仍照常逐次尝试。
     """
     hosts = [h for h in MarketDataProvider._API_HOSTS
@@ -13813,6 +13836,8 @@ def _run_main():
     token_limit_bypassed = 0
     # ★ R953：空轮保底放行计数（与高影响放行分开，避免污染门槛复评口径）
     token_limit_empty_floor = 0
+    # ★ R956：保底因"溢出已超 slack"被拒的次数——gate 咬合强度的唯一决策面
+    token_limit_floor_denied = 0
     # ★ R728：**逐币**记录限流拦截分布（`{代币: 次数}`）。
     # 为什么必须有：R718 按浏览价值分档限流，但档位是否与**候选供给**匹配，
     # 光看总数 `skipped_token_limit` 判断不了——总数上升可能是"候选变多"，
@@ -13987,6 +14012,11 @@ def _run_main():
                     # 种子照常放行（置顶本就是它的职责），只是不进校准口径；
                     # 每一次放行都有 logger.info 留痕，可追溯性不受影响。
                     _is_seed = str(item.get("source") or "").startswith("priority_seed:")
+                    # ★ R956：只有"空轮 + slack 已启用"才算溢出（token_posts_since 要扫盘）
+                    _floor_over = None
+                    if TOKEN_CAP_FLOOR_SLACK > 0 and posted_count == 0:
+                        _floor_over = max(
+                            cache_mgr.token_posts_since(t, 24) - _tok_lims[t] for t in capped)
                     if base_impact >= TOKEN_LIMIT_BYPASS_IMPACT:
                         if not _is_seed:
                             token_limit_bypassed += 1
@@ -13997,7 +14027,7 @@ def _run_main():
                         logger.info(
                             f"代币 {capped} 已达 24h 限流，但本条热度 {base_impact} "
                             f">= {TOKEN_LIMIT_BYPASS_IMPACT}（高影响放行）: {title[:50]}")
-                    elif _token_cap_empty_floor_hit(base_impact, posted_count):
+                    elif _token_cap_empty_floor_hit(base_impact, posted_count, _floor_over):
                         # ★ R953：空轮保底——本轮一篇都没发时，允许"被限流但仍是
                         #   本轮最好"的条目发布（候选按热度降序 ⇒ 前段优于后段）。
                         token_limit_empty_floor += 1
@@ -14033,6 +14063,15 @@ def _run_main():
                         logger.info(f"代币 {capped} 24h 内已达限流上限（逐币档位 {_cap_lims}），"
                                     f"本条热度 {base_impact} 未达放行门槛，为避免刷屏跳过: {title}")
                         skip_counts["token_limit"] += 1
+                        # ★ R956：保底额度用尽要单独留痕——否则"这轮为什么又空了"
+                        #   只剩「未达放行门槛」一条日志，看不出是保底本来就该管、
+                        #   还是被溢出上限挡了（静默降级必须留日志）。
+                        if (_floor_over is not None and posted_count == 0
+                                and base_impact >= TOKEN_CAP_EMPTY_ROUND_FLOOR):
+                            token_limit_floor_denied += 1
+                            logger.info(
+                                f"空轮保底额度用尽（{capped} 已溢出 {_floor_over} 篇 > "
+                                f"slack {TOKEN_CAP_FLOOR_SLACK}），本轮保持静默: {title[:50]}")
                         # ★ R728：逐币记录「是哪个币被限流挡掉」。
                         # 为什么需要：R718 按**浏览价值**分档，却**没考虑候选供给**。
                         # 实测 XRP 浏览基线最低（56 ⇒ 低档收紧到 2 篇），而它恰是
@@ -15021,6 +15060,7 @@ def _run_main():
         "token_limit_bypassed": token_limit_bypassed,
         # ★ R953：空轮保底放行次数——与上面分开，用于判断"保底是否真在填空轮"
         "token_limit_empty_floor": token_limit_empty_floor or None,
+        "token_limit_floor_denied": token_limit_floor_denied or None,
         # ★ R728：**逐币**限流拦截分布。判断"档位是否与候选供给匹配"的唯一数据面
         #（XRP 浏览基线最低⇒低档收紧，可它是候选高频币 ⇒ 需看它实际被拦多少）。
         # ⚠️ 空 dict 不落行（append_metrics 过滤）——多数轮无拦截，不该增行体积。
