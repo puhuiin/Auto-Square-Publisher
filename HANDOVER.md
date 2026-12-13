@@ -3292,6 +3292,27 @@ Bitcoin Faces a $12B Christmas Options Expiry…` ⇒ 发布成功
 （Content ID 398481252293926）。即上一轮同样的空转场景这次被一条真实稿替换。
 护栏观察从现在起算 24h。
 
+## 2026-12-13 本轮（二十五）：R954（别名指向的代码不在标的表 = 死条，无人知道）
+
+**发现路径**：查 no_token 漏斗时看到 15:03Z 轮把
+「Kaspa Ledger Exploited, Funds Stolen: Kaspa Blames Ledger Signing Software」
+整条丢掉。R948 明明为它补了 `kaspa → KAS`，可实测 `extract_tokens` 仍返回 `[]`。
+
+**根因**：**币安现货根本没有 KAS** —— 实时标的表 542 个里 K 段只有
+KAIA/KAITO/KAT/KAVA/KERNEL/KGST/KITE/KMNO/KNC/KORUB/KSM/KSTRB，`"KAS" in universe` 为 False。
+别名映射出 KAS 后又被 SymbolValidator 剔掉 ⇒ **R948 那条别名从上线起一次也没生效**。
+测试当时注入了含 KAS 的假标的池，所以全绿（"测试夹具自证"的典型）。
+
+**审计全表**：27 条英文别名里**只有这一条死**（21 条中文别名 0 条死）。
+风险在于别名表只增不减、币安下架无人知 ⇒ 死条会随下架悄悄变多。
+
+**修法**：`SymbolValidator._audit_dead_aliases()` —— 标的表加载后对数一次，
+把死别名**点名进日志**（正常加载 WARNING、降级池 INFO，因为降级时必然一片）。
+别名本身保留（币安重新上架即自动生效），并在词表处注明它是死条。
+
+**验证**：新增 4 个测试（缺 KAS 必点名／全在则静默／降级仍留痕／对真实标的表只允许这一条，
+网络抖动降级时降级为"包含"断言）；全量见 `.tmp_analysis/full_last.log`。
+
 ## 立刻要做的（按优先级，2026-11-29 重建）
 
 > 旧的 10 月条目（R820 基线复核、R821 告警去重、R819 英文窗口判据、R803/R814/R815/R816/R818

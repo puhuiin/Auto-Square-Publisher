@@ -2507,7 +2507,31 @@ class SymbolValidator:
                            f"本轮新币新闻可能被误判为 no_token。")
         cls.last_degraded_reason = degraded
         cls._valid_symbols_cache = valid_set
+        cls._audit_dead_aliases(valid_set, degraded)
         return valid_set
+
+    last_dead_aliases: List[str] = []
+
+    @classmethod
+    def _audit_dead_aliases(cls, valid_set: Set[str], degraded: Optional[str]) -> None:
+        """★ R954：别名指向的代码若不在交易标的里，别名就是**死条**——静默丢弃。
+
+        生产实例：R948 为「Kaspa 被利用」补了 `kaspa → KAS`，但币安现货根本没有 KAS
+        （542 个标的里无 KAS）⇒ 该别名从上线起一次也没生效，测试却因夹具注入了假标的
+        池而全绿。同类问题会随下架无声发生（别名表只增不减）。
+        修法：加载完成后对数一次，死别名点名进日志，供清理/替换。
+        ⚠️ 降级（47 币兜底池）时死别名必然一片，属预期 ⇒ 只 INFO 不 WARNING。
+        """
+        dead = sorted("%s→%s" % (k, v) for k, v in TOKEN_NAME_ALIASES.items()
+                      if v not in valid_set)
+        cls.last_dead_aliases = dead
+        if not dead:
+            return
+        msg = "别名指向的代码不在币安交易标的（该别名不会生效）: %s" % "、".join(dead)
+        if degraded:
+            logger.info("%s（标的表降级中，可能含误报）", msg)
+        else:
+            logger.warning(msg)
 
     @classmethod
     def filter_valid_tokens(cls, tokens: List[str]) -> List[str]:
@@ -3031,8 +3055,10 @@ TOKEN_NAME_ALIASES = {
     # 式双写标题），纯全名引用会漏召回丢挂件。零撞词面（无英文词含 zcash）。
     "zcash": "ZEC",
     # R948：生产实录 3 条 Kaspa 标题（"Kaspa Ledger Exploited, Funds Stolen…"、
-    # "Major Kaspa wallet emptied…"）在 no_token 门被拒——KAS 是币安现货标的，
-    # 但表里没有全名。零撞词面（无英文词含 kaspa）。
+    # "Major Kaspa wallet emptied…"）在 no_token 门被拒。
+    # ⚠️ R954 实测：**币安现货没有 KAS**（542 个标的的 K 段只有 KAIA/KAITO/KAT/KAVA…）
+    #   ⇒ 本别名目前是**死条**，映射到不在标的表的代码就会被丢掉。留着无害
+    #   （币安若重新上架即刻生效），死条由 SymbolValidator._audit_dead_aliases 每轮点名。
     "kaspa": "KAS",
 }
 # 别名词预编译（ASCII 侧用 ASCII 边界环视，防 Bitcoiner/ethereum-killer 误匹配）。
