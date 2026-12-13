@@ -1,17 +1,5 @@
 [
   {
-    "id": "924e6be4d58c89db",
-    "title": "比特币跌穿 51,000 美元后,业界大佬对后市怎么看?",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-04T03:24:10.531792+00:00",
-    "tokens": [
-      "BTC",
-      "DOGE",
-      "SHIB"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "5b4c5bd178223c6a",
     "title": "比特币量子恐慌是否过度?市值前 100 加密项目抗量子进度一览",
     "source": "深潮TechFlow (中文/简体)",
@@ -5158,6 +5146,16 @@
     "sent_at": "2026-12-13T07:16:30.062484+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "43dbf800375a7655",
+    "title": "Bitcoin Selling Pressure Eases? Short Term Holder Inflows Drop 77%",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-13T07:44:19.658307+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-TW"
   }
