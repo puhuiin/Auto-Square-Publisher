@@ -18,18 +18,18 @@
   "strategy_guidance": "最紧迫的是标题带 2026-12-12 的 USDC/KGST 灵活理财，按今日截止节奏优先追贴，用“活动冲刺/规则复盘/抄作业”角度提醒读者核对官方条款并参与评论互动拿奖励。其余选题把 Futures Treats、Spot Trading Tournament Season 16、Academy BTC Quiz、PREDICT 上线背景与日常快讯组合成教程、盘点和活动复盘，统一导流到对应官方活动页。全篇用“参与评论/互动拿奖励”“追当期活动热度”等表述，不承诺任何交易收益，并附风险提示。",
   "last_updated": "2026-12-12T17:24:03.944985Z",
   "_feed_health": {
+    "CoinDesk (权威宏观与机构)": {
+      "parked_until": "2026-12-13T07:48:34.251095+00:00",
+      "fails": 3,
+      "last_fail": "2026-12-12T19:48:34.251095+00:00",
+      "chain_at": "2026-12-12T19:42:53.889044+00:00"
+    },
     "CoinJournal (山寨异动)": {
       "parked_until": "2026-12-13T10:24:03.670365+00:00",
       "fails": 3,
       "last_fail": "2026-12-13T04:24:03.670365+00:00",
       "reset_at": "2026-12-12T19:23:32.476446+00:00",
       "chain_at": "2026-12-13T02:04:13.126238+00:00"
-    },
-    "CoinDesk (权威宏观与机构)": {
-      "parked_until": "2026-12-13T07:48:34.251095+00:00",
-      "fails": 3,
-      "last_fail": "2026-12-12T19:48:34.251095+00:00",
-      "chain_at": "2026-12-12T19:42:53.889044+00:00"
     }
   },
   "_fallback_image": {
@@ -39,15 +39,15 @@
   "_llm_breaker": {
     "Preset-google": {
       "cooldown_until": "2026-12-13T06:23:38.630373+00:00",
-      "fails": 2,
-      "last_fail": "2026-12-13T06:03:38.630390+00:00"
+      "last_fail": "2026-12-13T06:03:38.630390+00:00",
+      "fails": 2
     }
   },
   "_article_sent_date": "2026-12-13",
   "_publish_park": {},
   "_intel_refresh_fail": {
-    "cooldown_until": "2026-12-13T07:40:22.734296+00:00",
-    "no_provider": false
+    "no_provider": false,
+    "cooldown_until": "2026-12-13T07:40:22.734296+00:00"
   },
   "_img_rot": 1769,
   "_alert_state": {},
