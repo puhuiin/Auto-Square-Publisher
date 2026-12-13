@@ -25,6 +25,17 @@ R6 修的三处：
    （push / workflow_dispatch）则上一条 schedule 其实是 [0]，age 被多算一整个
    槽位；schedule 不足两条时又直接静默，真正的长时间停摆反而漏报。现在只统计
    **已完成**的运行并取最近一条调度触发（R221：schedule / repository_dispatch）。
+
+★ R958：**同时看日报（daily_report.yml）**。日报此前完全没人看：
+- 12-13 08:23Z 的 cron 到 18:07Z（近 10 小时）**一次都没投递**，当天只有
+  00:16Z 那条；
+- 更早 10 天的实际落点从 17:16 漂到 20:36 / 23:31 / 01:40 / 00:16（GitHub 调度器
+  的积压漂移），声明的 08:23 早就不作数；
+- 它的唯一推送通道（钉钉）token 已死（errcode 300005，R952），Issue 兜底
+  (#22) 也只在**它跑起来**时才刷新 ⇒ 不跑就没更新、没更新就没信号 ——
+  正是"缺席即隐形"。
+日报是**每天一份固定快照**（与发帖的"有事才报"语义不同），阈值 26h
+（24h + 2h 宽限），仅报警不修复：修复命令写进消息里。
 """
 import json
 import os
@@ -35,14 +46,23 @@ from typing import Optional
 
 WATCHDOG_MAX_AGE_MIN = 50   # 调度触发每 20 分钟一次，2 次连续丢点即触发
 NORMAL_SLOT_MIN = 20
+# ★ R958：(workflow 文件, 最大允许龄期分钟, 修复命令)。日报是每日 cron，
+#   26h = 24h + 2h 宽限（实测漂移可达 8~10h，宽限太紧会被漂移打成假火警）。
+DAILY_WATCH_TARGETS = (
+    ("daily_report.yml", 26 * 60, "gh workflow run daily_report.yml"),
+)
 
 
-def _load_runs() -> list:
+def _load_workflow_runs(workflow: str, limit: int = 20) -> list:
     out = subprocess.run(
-        ["gh", "run", "list", "--workflow=auto_post.yml", "--limit", "20",
+        ["gh", "run", "list", f"--workflow={workflow}", f"--limit={limit}",
          "--json", "createdAt,event,status"],
         capture_output=True, text=True, check=True, timeout=30)
     return json.loads(out.stdout or "[]")
+
+
+def _load_runs() -> list:
+    return _load_workflow_runs("auto_post.yml")
 
 
 def _parse_ts(raw) -> Optional[datetime]:
@@ -93,27 +113,65 @@ def evaluate(runs: list, now: datetime) -> str:
             f"若反复出现，检查外部定时回调（cron-job.org 等）是否停摆。")
 
 
+def evaluate_daily(runs: list, now: datetime, max_age_min: int,
+                   label: str = "日报", repair: str = "") -> str:
+    """★ R958：日报类"每日一次"的 workflow 是否还在跑。纯函数，供单测直调。
+
+    与 `evaluate` 的差别：不看 event（手动 dispatch 也是一次有效刷新）、
+    阈值按天计、没有任何运行记录时不报（可能是新建/下线，不该喊）。
+    """
+    done = [r for r in runs
+            if r.get("createdAt") and r.get("status", "completed") == "completed"]
+    if not done:
+        return ""
+    newest = _parse_ts(done[0].get("createdAt"))
+    if newest is None:
+        return ""
+    age_h = (now - newest).total_seconds() / 3600
+    if age_h * 60 <= max_age_min:
+        return ""
+    msg = (f"{label}已 {age_h:.1f} 小时没有成功运行（阈值 {max_age_min // 60}h）。"
+           f"它不跑就没有日志、也不会刷新自己的兜底 Issue ⇒ 完全静默。")
+    if repair:
+        msg += f"修复：`{repair}`。"
+    return msg
+
+
 def main() -> None:
+    # ★ R958：两个检测面（发帖心跳 + 日报新鲜度）各自独立取数与判定，
+    #   任一失败只影响自己那一段——看门狗永远不阻塞主流程。
+    messages = []
     try:
-        runs = _load_runs()
+        message = evaluate(_load_runs(), datetime.now(timezone.utc))
+        if message:
+            messages.append(("发帖机器人调度中断恢复", message))
     except Exception as e:
-        print(f"查询运行历史失败（不影响主流程）: {e}")
+        print(f"心跳判定异常（不影响主流程）: {e}")
+    for _wf, _max_age, _repair in DAILY_WATCH_TARGETS:
+        try:
+            _label = "日报" if _wf.startswith("daily") else _wf
+            _m = evaluate_daily(_load_workflow_runs(_wf, limit=10),
+                                datetime.now(timezone.utc), _max_age,
+                                label=_label, repair=_repair)
+            if _m:
+                messages.append((f"{_label}停止运行", _m))
+        except Exception as e:
+            print(f"{_wf} 新鲜度判定失败（不影响主流程）: {e}")
+    if not messages:
+        print("看门狗正常：调度心跳与各定时任务新鲜度均未超阈值。")
         return
-    try:
-        message = evaluate(runs, datetime.now(timezone.utc))
-    except Exception as e:
-        print(f"看门狗判定异常（不影响主流程）: {e}")
-        return
-    if not message:
-        print("看门狗正常：上一轮调度触发间隔未超阈值。")
-        return
-    print(f"🚨 {message}")
+    for title, message in messages:
+        print(f"🚨 {message}")
+        _notify(title, message)
+
+
+def _notify(title: str, message: str) -> None:
     # 延迟导入：复用主程序的报警通道（其自带 12h 同标题节流）。
     # 整段包 try：报警通道自己出问题绝不能让看门狗把发帖主流程一起带走。
     try:
         sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
         from main import Notifier
-        Notifier.send_notification("发帖机器人调度中断恢复", message, is_error=True)
+        Notifier.send_notification(title, message, is_error=True)
     except Exception as e:
         print(f"报警通道不可用（看门狗不阻塞主流程，仅记录）: {e}")
 
