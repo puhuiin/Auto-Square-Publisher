@@ -1,15 +1,5 @@
 [
   {
-    "id": "5f2d0f722a75ca25",
-    "title": "美股潮向(12 月 4 日):费城半导体指数大涨 3.9% 重返万点,网络安全股飙升,道指终结七连涨",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-04T01:16:20.528193+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "49a898d9bee75d6a",
     "title": "XRP Ledger 借貸上線前夕喊停!驗證者撤回支持、先修瑕疵",
     "source": "BlockTempo (动区动趋中文/台湾繁体)",
@@ -5159,6 +5149,16 @@
     "sent_at": "2026-12-13T03:44:35.106989+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "a3453ff7a8b2e139",
+    "title": "继Upbit和Bithumb后,Coinone也暂停CFX充提",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-13T04:24:44.977496+00:00",
+    "tokens": [
+      "CFX"
     ],
     "lang": "zh-TW"
   }
