@@ -8556,6 +8556,71 @@ def _past_date_refs(text: str, now: Optional[datetime] = None,
     return refs
 
 
+# R943：最终文案里的过期活动 CTA 清理。R127 的 _past_date_refs 对“昨天”有
+# 36h/日历宽限（避免历史新闻误报），但活动推广不能享受该宽限：12-13 发布的文章
+# 仍写“12-12 截止…别错过”是明确过期。这里只删“截止日 + 活动词 + 推广动词”
+# 三项同时成立的句子，历史新闻与有效活动 CTA 不受影响。
+_EXPIRED_CTA_CAMPAIGN_RE = re.compile(
+    r"活动|活動|竞赛|競賽|锦標賽|锦标赛|理财|理財|奖励|獎勵|"
+    r"Write to Earn|Futures Treats|Spot Trading Tournament|USDC/KGST|KGST",
+    re.I)
+_EXPIRED_CTA_ACTION_RE = re.compile(
+    r"记得|記得|别错过|別錯過|参与|參與|灵活理财|靈活理財|用实盘|用實盤|"
+    r"上场|上場|奖励|獎勵|理财|理財", re.I)
+_EXPIRED_CTA_DEADLINE_RE = re.compile(r"截止|截至|结束|結束")
+_EXPIRED_CTA_DATE_RE = re.compile(
+    r"(\d{4})-(\d{1,2})-(\d{1,2})"
+    r"|(\d{1,2})月(\d{1,2})日"
+    r"|(?<![\d\-/])(\d{1,2})[/-](\d{1,2})(?![\d\-/])"
+    r"|(?<![\d\-/])(\d{2})(\d{2})(?![\d\-/])")
+
+
+def _expired_deadline_token(sentence: str, now: datetime) -> Optional[str]:
+    if not _EXPIRED_CTA_DEADLINE_RE.search(sentence):
+        return None
+    today = now.date()
+    for m in _EXPIRED_CTA_DATE_RE.finditer(sentence):
+        try:
+            if m.group(1):
+                d = date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+            else:
+                month = int(m.group(4) or m.group(6))
+                day = int(m.group(5) or m.group(7) or m.group(8))
+                candidates = []
+                for year in (now.year - 1, now.year, now.year + 1):
+                    try:
+                        candidates.append(date(year, month, day))
+                    except ValueError:
+                        continue
+                if not candidates:
+                    continue
+                d = min(candidates, key=lambda x: abs((x - today).days))
+        except (ValueError, TypeError):
+            continue
+        if d < today:
+            return m.group(0)
+    return None
+
+
+def _strip_expired_campaign_cta(content: str, now: Optional[datetime] = None) -> str:
+    """删除过期活动推广句；返回清理后的文本并留日志。"""
+    now = now or datetime.now(timezone.utc)
+    text = content or ""
+    kept, removed = [], []
+    for sentence in re.split(r"(?<=[。！？!?])", text):
+        if (_EXPIRED_CTA_CAMPAIGN_RE.search(sentence)
+                and _EXPIRED_CTA_ACTION_RE.search(sentence)
+                and _expired_deadline_token(sentence, now)):
+            removed.append(sentence.strip())
+        else:
+            kept.append(sentence)
+    if removed:
+        logger.warning("移除过期活动 CTA %d 句: %s", len(removed),
+                       " | ".join(s[:100] for s in removed))
+        return re.sub(r"\n{3,}", "\n\n", "".join(kept)).strip()
+    return text
+
+
 class CampaignScanner:
     """自动扫描币安官方最新活动、竞赛与上线公告，并交由 AI 理解提炼活动策略"""
 
@@ -10830,6 +10895,7 @@ class SquarePublisher(BasePublisher):
         # 看不见（R647 盲区同族：度量只覆盖半条链路）。在全文可得处算一个数，
         # 与 widget_count 同款口径（唯一有效标的、紧贴判定同 _pad 的对偶条件）。
         self.last_cashtag_tight = self._count_tight_cashtags(content)
+        content = _strip_expired_campaign_cta(content)
         _before_ct = content
         content = self._inject_campaign_tag(content, campaign_intel)
         # R291：显式记录注入的活动标签原文——旧 proxy（campaign_tag_count 计
@@ -11047,6 +11113,7 @@ class SquarePublisher(BasePublisher):
         self.last_widget_count = self._count_valid_widgets(content)
         # R780：视频路同补全文紧贴计数（视频无降级路径，挂件不可点击代价更高）
         self.last_cashtag_tight = self._count_tight_cashtags(content)
+        content = _strip_expired_campaign_cta(content)
         _before_ct = content
         content = self._inject_campaign_tag(content, campaign_intel)
         self.last_campaign_tag = None if content == _before_ct else content[len(_before_ct):].strip()
