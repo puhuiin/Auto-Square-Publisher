@@ -1,0 +1,43 @@
+{
+  "algorithm": "R936-v1",
+  "registered_at": "2026-12-13T05:07:16Z",
+  "mode": "shadow_only",
+  "production_consumed": false,
+  "confirmation_from_date": "2026-12-14",
+  "reference": "utc_bucket_leave_one_token_out",
+  "age_hours": [24.0, 72.0],
+  "buckets": [
+    ["00-02", 0, 2],
+    ["02-05", 2, 5],
+    ["05-08", 5, 8],
+    ["08-11", 8, 11],
+    ["11-14", 11, 14],
+    ["14-17", 14, 17],
+    ["17-20", 17, 20],
+    ["20-24", 20, 24]
+  ],
+  "languages": ["zh-CN", "zh-TW", "en"],
+  "min_bucket_n_excl": 20,
+  "min_positive_n_excl": 5,
+  "max_other_token_share": 0.35,
+  "min_token_n": 4,
+  "min_strong_tokens": 4,
+  "prior_strength": 4.0,
+  "high_mult": 1.3,
+  "low_mult": 0.7,
+  "guards": {
+    "spearman_min": 0.80,
+    "tier_agreement_min": 0.85,
+    "top10_overlap_min": 0.80,
+    "changed_tier_max": 0.15,
+    "coverage_min": 0.80
+  },
+  "notes": [
+    "R935-v2 的15个桶×语种层中9个单币主导、2个稀疏；全局参考又被BTC占比拖住。",
+    "v3主参考改为UTC小时桶，并在计算每个币种时排除该币种自身（leave-one-token-out）。",
+    "两段式估计保持：positive_rate与positive_median；币种rate_ratio/median_ratio几何合成后向1收缩。",
+    "桶参考要求排除本币后n>=20、positive_n>=5、其余任一币种占比<=35%；不稳定按全局LOO回退。",
+    "语种不进入主参考（与时段共线且层稀疏），仅作为样本描述；正式确认只收2026-12-14及之后新导出。",
+    "本文件不参与生产排序或限流；通过guard前不得替换token_engagement.json。"
+  ]
+}
