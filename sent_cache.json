@@ -1,15 +1,5 @@
 [
   {
-    "id": "49a898d9bee75d6a",
-    "title": "XRP Ledger 借貸上線前夕喊停!驗證者撤回支持、先修瑕疵",
-    "source": "BlockTempo (动区动趋中文/台湾繁体)",
-    "sent_at": "2026-12-04T01:44:04.596486+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "2dccef02f572d461",
     "title": "比特幣大跌,如何才能安全抄底?",
     "source": "深潮TechFlow (中文/繁体)",
@@ -5157,6 +5147,16 @@
     "title": "继Upbit和Bithumb后,Coinone也暂停CFX充提",
     "source": "金色财经快讯 (聚合·RSSHub)",
     "sent_at": "2026-12-13T04:24:44.977496+00:00",
+    "tokens": [
+      "CFX"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "7caf49b7e8ef9895",
+    "title": "Conflux确认主网出块异常,将发布紧急hardfork修复",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-13T04:44:14.655564+00:00",
     "tokens": [
       "CFX"
     ],
