@@ -1,15 +1,5 @@
 [
   {
-    "id": "2a186ad28a4ae2b5",
-    "title": "Jed McCaleb's Stellar (XLM) Just Landed the First SEC-Registered Sovereign Bond",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-04T18:24:10.846770+00:00",
-    "tokens": [
-      "XLM"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "71d2278871d77d0f",
     "title": "Lyn Alden:反对为维持币价冻结中本聪比特币",
     "source": "深潮TechFlow (中文/简体)",
@@ -5150,6 +5140,17 @@
       "XRP",
       "BTC",
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "c776f7a8945443a6",
+    "title": "损失2.82亿美元,Trezor用户向假客服透露助记词后被盗1459枚BTC与205万枚LTC",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-13T21:04:18.327870+00:00",
+    "tokens": [
+      "BTC",
+      "LTC"
     ],
     "lang": "en"
   }
