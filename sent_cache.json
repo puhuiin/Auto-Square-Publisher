@@ -1,15 +1,5 @@
 [
   {
-    "id": "365eaff43a9d2ecf",
-    "title": "Bitget PoolX:锁仓 XAUT,解锁 4 万 USDT 空投",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-04T11:04:05.993250+00:00",
-    "tokens": [
-      "XAUT"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "4c9add9def45b43c",
     "title": "前 Mt. Gox CEO:三种硬件钱包恶意植入程序存在共同特征,或来自同一攻击者",
     "source": "深潮TechFlow (中文/简体)",
@@ -5155,6 +5145,16 @@
     "sent_at": "2026-12-13T11:24:01.415960+00:00",
     "tokens": [
       "SHIB"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "cfba2e0b57b52a1f",
+    "title": "XRP Ledger came days away from activating lending software that could double-charge borrowers",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-13T12:04:05.227343+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "zh-CN"
   }
