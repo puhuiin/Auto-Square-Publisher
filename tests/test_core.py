@@ -16941,10 +16941,15 @@ class TestFngAnchorRegexPrecision(unittest.TestCase):
     """R10：锚点正则过宽会把正常行情句记成情绪锚点 → 误武装禁令 + 报表虚报违规"""
 
     TRUE_POSITIVES = ("贪婪指数 69", "情绪就干到 61", "情绪都 57",
-                      "情绪面,贪婪指数干到69", "情绪指数61", "情绪 61")
+                      "情绪面,贪婪指数干到69", "情绪指数61", "情绪 61",
+                      # R937：生产实录的一位数极端情绪（旧 \d{2} 全漏）
+                      "全网情绪才 7", "全网情绪 5/100", "情绪才 5 分",
+                      "情绪值只剩 7", "全网情绪跌到 7 的冰点")
     FALSE_POSITIVES = ("市场情绪偏谨慎，BTC 24 小时涨了 3%",
                        "市场情绪偏谨慎 BTC 24",
                        "情绪面还不错，涨了 12%",
+                       "情绪 5 天后修复",
+                       "情绪 7 小时内回暖",
                        "今天的行情")
 
     def test_true_positives_still_match(self):
@@ -16994,6 +16999,15 @@ class TestFngAnchorRegexPrecision(unittest.TestCase):
         cnt = sum(1 for r in rows if m._FNG_ANCHOR_RE.search(r["final_preview"]))
         self.assertEqual(cnt, 3, "5 窗里 3 篇英文引用必须被数到（旧正则为 0）")
         self.assertGreaterEqual(cnt, 2, "达到武装门槛 ⇒ 夜间英文窗不再恒不武装")
+
+    def test_single_digit_fng_counts_toward_ban(self):
+        """R937：5 窗里 2 篇单位数情绪引用必须进入武装计数（旧正则漏掉 0~9）。"""
+        with_fng = "全网情绪才 7，极度恐慌下 $BTC 却微涨。"
+        without = "$BTC 突破 $48,000，ETF 资金持续流入。"
+        rows = [{"final_preview": with_fng if i < 2 else without,
+                 "outcome": "binance_published"} for i in range(5)]
+        cnt = sum(1 for r in rows if m._FNG_ANCHOR_RE.search(r["final_preview"]))
+        self.assertEqual(cnt, 2, "单位数情绪引用必须被计数，达到 Ban 武装门槛")
 
     def test_report_side_in_sync(self):
         import importlib.util
