@@ -1,15 +1,5 @@
 [
   {
-    "id": "6f2f88a9c1d839e5",
-    "title": "Arthur Hayes: These 3 Assets Win When the AI Credit Machine Breaks",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-12-04T07:04:19.941319+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "1cba91ceedf06926",
     "title": "绝望与新生:比特币的 486 次死亡史",
     "source": "深潮TechFlow (中文/简体)",
@@ -5155,6 +5145,16 @@
     "sent_at": "2026-12-13T10:23:53.903748+00:00",
     "tokens": [
       "SHIB"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "f5d10969a8b48163",
+    "title": "Anthropic’s Claude AI Predicts a Monster PEPE Surge to $0.000035: Could This Happen?",
+    "source": "CryptoNews (全球快讯)",
+    "sent_at": "2026-12-13T10:44:34.744907+00:00",
+    "tokens": [
+      "PEPE"
     ],
     "lang": "zh-TW"
   }
