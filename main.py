@@ -391,22 +391,82 @@ TOKEN_CAP_EMPTY_ROUND_FLOOR = _env_int("TOKEN_CAP_EMPTY_ROUND_FLOOR", 0)
 #   ⚠️ 默认 0=关 ⇒ 未设仓库变量零影响；回滚=删变量。
 TOKEN_CAP_FLOOR_SLACK = _env_int("TOKEN_CAP_FLOOR_SLACK", 0)
 
+# ★★ R961（预注册）：slack 改成**节奏**约束，不再按 (count − cap) 判溢出。
+#   为什么必须换：档位是活的，而 R956 的判据把档位写进了分母。
+#   R960 把 BTC 的低档上限压到 5（12→5）后，BTC 已发 15 篇 ⇒ 溢出恒为 10 > slack 2
+#   ⇒ **保底在主角币上被结构性关死**：19:58 / 20:03 / 20:08 连续三轮、每轮 80 候选、
+#   发布 0，被拦的热度是 19 / 19 / 15，而 24h 总量只有 52/60（配额还有余量）。
+#   ⇒ 判据改为「同一代币在窗口内已保底几篇」——这才是 R956 想管的东西
+#     （1.7h 四次全 BTC），且与档位完全解耦。
+#   ⚠️ 窗口 120 分钟：R956 实录是 1.7h 内 4 次 ⇒ 2h 内 2 篇足以截住。
+TOKEN_CAP_FLOOR_WINDOW_MIN = _env_int("TOKEN_CAP_FLOOR_WINDOW_MIN", 120)
+_FLOOR_HITS_KEY = "_floor_hits"
+
 
 def _token_cap_empty_floor_hit(base_impact: int, posted_count: int,
-                               overflow: Optional[int] = None) -> bool:
-    """★ R953/R956 空轮保底判定。纯函数：闸门内联条件不可单测，抽出来才验得动。
+                               hits: Optional[int] = None) -> bool:
+    """★ R953/R956/R961 空轮保底判定。纯函数：闸门内联条件不可单测，抽出来才验得动。
     只在「开关打开 + 本轮尚未发出任何一篇」时成立 —— 正常轮流转后限流立即收紧。
 
-    ★ R956：`overflow` = 触顶代币的 (24h 已发数 − 该币档位)，由调用方算好传入；
-    `None` 表示调用方没算（旧路径/未启用 slack）⇒ 不做溢出约束。
+    ★ R956：限流自己的天花板；★ R961 把度量从「溢出篇数」换成「窗口内已保底篇数」
+    （`hits`，调用方算好传入）。`None` 表示调用方没算（旧路径/未启用 slack）⇒ 不做约束。
     """
     if not (TOKEN_CAP_EMPTY_ROUND_FLOOR > 0 and posted_count == 0
             and base_impact >= TOKEN_CAP_EMPTY_ROUND_FLOOR):
         return False
-    if (TOKEN_CAP_FLOOR_SLACK > 0 and overflow is not None
-            and overflow > TOKEN_CAP_FLOOR_SLACK):
+    if (TOKEN_CAP_FLOOR_SLACK > 0 and hits is not None
+            and hits >= TOKEN_CAP_FLOOR_SLACK):
         return False
     return True
+
+
+def _floor_hits_prune(raw: Any, now: Optional[datetime] = None,
+                      window_min: Optional[int] = None) -> Dict[str, list]:
+    """剪掉窗口外的保底时间戳（纯函数）。坏数据一律丢弃，不抛。"""
+    if not isinstance(raw, dict):
+        return {}
+    now = now or datetime.now(timezone.utc)
+    win = TOKEN_CAP_FLOOR_WINDOW_MIN if window_min is None else window_min
+    out: Dict[str, list] = {}
+    for tok, stamps in raw.items():
+        if not isinstance(stamps, list):
+            continue
+        kept = []
+        for s in stamps:
+            try:
+                dt = datetime.fromisoformat(str(s).replace("Z", "+00:00"))
+            except ValueError:
+                continue
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=timezone.utc)
+            if (now - dt).total_seconds() <= win * 60:
+                kept.append(str(s))
+        if kept:
+            out[str(tok).upper()] = kept[-8:]   # 有界：窗口内再多也只留 8 个
+    return out
+
+
+def _floor_hits_recent(tokens, now: Optional[datetime] = None) -> int:
+    """触顶代币在窗口内已保底的最大次数（纯读，不写盘）。"""
+    pruned = _floor_hits_prune(_read_intel_file().get(_FLOOR_HITS_KEY), now=now)
+    return max((len(pruned.get(str(t).upper(), [])) for t in tokens), default=0)
+
+
+def _floor_hits_record(tokens, now: Optional[datetime] = None) -> None:
+    """记一次保底（原子写；DRY_RUN 由 intel_state_update 自动跳过）。"""
+    toks = [str(t).upper() for t in (tokens or [])]
+    if not toks:
+        return
+    now = now or datetime.now(timezone.utc)
+    stamp = now.isoformat()
+
+    def _mut(raw):
+        pruned = _floor_hits_prune(raw, now=now)
+        for t in toks:
+            pruned.setdefault(t, []).append(stamp)
+        return pruned
+
+    intel_state_update(_FLOOR_HITS_KEY, _mut, default={})
 MAX_TOKENS_PER_POST = _env_int("MAX_TOKENS_PER_POST", 3)           # 单帖挂件标的上限（清单式行情日评可提取 9+ 币）
 
 # ══════════════════════════════════════════════════════════════
@@ -14045,11 +14105,11 @@ def _run_main():
                     # 种子照常放行（置顶本就是它的职责），只是不进校准口径；
                     # 每一次放行都有 logger.info 留痕，可追溯性不受影响。
                     _is_seed = str(item.get("source") or "").startswith("priority_seed:")
-                    # ★ R956：只有"空轮 + slack 已启用"才算溢出（token_posts_since 要扫盘）
-                    _floor_over = None
+                    # ★ R961：只算"窗口内这些币已保底几篇"（纯读 intel 状态，
+                    #   不扫 metrics 盘；R956 的溢出口径已废，见常量处注释）
+                    _floor_hits = None
                     if TOKEN_CAP_FLOOR_SLACK > 0 and posted_count == 0:
-                        _floor_over = max(
-                            cache_mgr.token_posts_since(t, 24) - _tok_lims[t] for t in capped)
+                        _floor_hits = _floor_hits_recent(capped)
                     if base_impact >= TOKEN_LIMIT_BYPASS_IMPACT:
                         if not _is_seed:
                             token_limit_bypassed += 1
@@ -14060,13 +14120,17 @@ def _run_main():
                         logger.info(
                             f"代币 {capped} 已达 24h 限流，但本条热度 {base_impact} "
                             f">= {TOKEN_LIMIT_BYPASS_IMPACT}（高影响放行）: {title[:50]}")
-                    elif _token_cap_empty_floor_hit(base_impact, posted_count, _floor_over):
+                    elif _token_cap_empty_floor_hit(base_impact, posted_count, _floor_hits):
                         # ★ R953：空轮保底——本轮一篇都没发时，允许"被限流但仍是
                         #   本轮最好"的条目发布（候选按热度降序 ⇒ 前段优于后段）。
                         token_limit_empty_floor += 1
+                        # R961：记进窗口，后续轮才知道这个币刚被保底过
+                        _floor_hits_record(capped)
                         logger.info(
                             f"代币 {capped} 已达 24h 限流，但本轮零产出且本条热度 {base_impact} "
-                            f">= 空轮保底 {TOKEN_CAP_EMPTY_ROUND_FLOOR}（保底放行）: {title[:50]}")
+                            f">= 空轮保底 {TOKEN_CAP_EMPTY_ROUND_FLOOR}（保底放行，"
+                            f"{TOKEN_CAP_FLOOR_WINDOW_MIN} 分钟内第 "
+                            f"{(0 if _floor_hits is None else _floor_hits) + 1} 篇）: {title[:50]}")
                     else:
                         # R216：拦截侧顶分留痕——多日后顶分仍只贴着 20~26 常规档
                         # 说明门槛健康；顶分频繁逼近门槛值即需复评（真事件被吞）。
@@ -14096,15 +14160,16 @@ def _run_main():
                         logger.info(f"代币 {capped} 24h 内已达限流上限（逐币档位 {_cap_lims}），"
                                     f"本条热度 {base_impact} 未达放行门槛，为避免刷屏跳过: {title}")
                         skip_counts["token_limit"] += 1
-                        # ★ R956：保底额度用尽要单独留痕——否则"这轮为什么又空了"
+                        # ★ R956/R961：保底额度用尽要单独留痕——否则"这轮为什么又空了"
                         #   只剩「未达放行门槛」一条日志，看不出是保底本来就该管、
-                        #   还是被溢出上限挡了（静默降级必须留日志）。
-                        if (_floor_over is not None and posted_count == 0
+                        #   还是被节奏上限挡了（静默降级必须留日志）。
+                        if (_floor_hits is not None and posted_count == 0
                                 and base_impact >= TOKEN_CAP_EMPTY_ROUND_FLOOR):
                             token_limit_floor_denied += 1
                             logger.info(
-                                f"空轮保底额度用尽（{capped} 已溢出 {_floor_over} 篇 > "
-                                f"slack {TOKEN_CAP_FLOOR_SLACK}），本轮保持静默: {title[:50]}")
+                                f"空轮保底额度用尽（{capped} 在 {TOKEN_CAP_FLOOR_WINDOW_MIN} "
+                                f"分钟内已保底 {_floor_hits} 篇 >= slack "
+                                f"{TOKEN_CAP_FLOOR_SLACK}），本轮保持静默: {title[:50]}")
                         # ★ R728：逐币记录「是哪个币被限流挡掉」。
                         # 为什么需要：R718 按**浏览价值**分档，却**没考虑候选供给**。
                         # 实测 XRP 浏览基线最低（56 ⇒ 低档收紧到 2 篇），而它恰是

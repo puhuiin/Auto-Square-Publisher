@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""R956：空轮保底要有自己的天花板（溢出上限 slack）。
+"""R956：空轮保底要有自己的天花板（slack）——R961 把度量换成窗口内保底篇数。
 
 R953 上线后 1.7 小时的生产实录（口径=run_summary/binance_published 的 24h 滑窗）：
 保底 4 次全部是 BTC ⇒ BTC 24h 从 12（档位上限）冲到 16，
@@ -7,7 +7,12 @@ R953 上线后 1.7 小时的生产实录（口径=run_summary/binance_published 
 同期 24h 总量 52/55，ETH/SOL/XRP/CFX 已各自触顶。
 
 ⇒ 保底只认"热度 ≥ 空轮保底"，不认自己已溢出多少；空轮一旦只剩 BTC 候选，
-每轮都会再发一篇 BTC。本轮给它加 slack：最多比档位多放 slack 篇。
+每轮都会再发一篇 BTC。R956 给它加 slack。
+
+★★ R961：slack 的度量从「24h 已发 − 档位（溢出）」换成「同一代币在 2h 内已保底篇数」。
+理由：档位是活的（R960 把 BTC 12→5），溢出恒为 10 > slack 2 ⇒ 保底被结构性关死，
+19:58/20:03/20:08 连续三轮 80 候选 0 发布，而被拦热度是 19/19/15。
+⇒ 纯函数第三个参数现在是 `hits`（None=调用方没算 ⇒ 不约束）。
 """
 import os
 import sys
@@ -34,16 +39,17 @@ class TestR956FloorSlack(unittest.TestCase):
         m.TOKEN_CAP_FLOOR_SLACK = 0
         self.assertTrue(m._token_cap_empty_floor_hit(22, 0, 99))
 
-    def test_overflow_within_slack_allowed(self):
+    def test_hits_below_slack_allowed(self):
         m.TOKEN_CAP_EMPTY_ROUND_FLOOR = 15
         m.TOKEN_CAP_FLOOR_SLACK = 2
-        self.assertTrue(m._token_cap_empty_floor_hit(19, 0, 0))   # 刚好触顶
-        self.assertTrue(m._token_cap_empty_floor_hit(19, 0, 2))   # 溢出=slack 仍放行
+        self.assertTrue(m._token_cap_empty_floor_hit(19, 0, 0))   # 窗口内还没保底过
+        self.assertTrue(m._token_cap_empty_floor_hit(19, 0, 1))   # 用了 1 篇，还剩 1
 
-    def test_overflow_beyond_slack_denied(self):
+    def test_hits_at_or_beyond_slack_denied(self):
+        # slack=2 ⇒ 窗口内最多 2 篇，第 3 次起拒绝
         m.TOKEN_CAP_EMPTY_ROUND_FLOOR = 15
         m.TOKEN_CAP_FLOOR_SLACK = 2
-        self.assertFalse(m._token_cap_empty_floor_hit(19, 0, 3))
+        self.assertFalse(m._token_cap_empty_floor_hit(19, 0, 2))
         self.assertFalse(m._token_cap_empty_floor_hit(31, 0, 9))  # 高分也救不了保底通道
 
     def test_slack_never_relaxes_other_conditions(self):
@@ -55,8 +61,8 @@ class TestR956FloorSlack(unittest.TestCase):
         m.TOKEN_CAP_EMPTY_ROUND_FLOOR = 0
         self.assertFalse(m._token_cap_empty_floor_hit(22, 0, 0))   # 保底关闭
 
-    def test_none_overflow_means_caller_did_not_compute(self):
-        # 旧调用路径/未算溢出 ⇒ 不做约束（不能因为传不进来就一律拒）
+    def test_none_hits_means_caller_did_not_compute(self):
+        # 旧调用路径/未算 hits ⇒ 不做约束（不能因为传不进来就一律拒）
         m.TOKEN_CAP_EMPTY_ROUND_FLOOR = 15
         m.TOKEN_CAP_FLOOR_SLACK = 2
         self.assertTrue(m._token_cap_empty_floor_hit(22, 0, None))
@@ -68,8 +74,8 @@ class TestR956FloorSlack(unittest.TestCase):
         i_bypass = src.index("if base_impact >= TOKEN_LIMIT_BYPASS_IMPACT:")
         i_floor = src.index("elif _token_cap_empty_floor_hit(")
         self.assertLess(i_bypass, i_floor)
-        # 保底分支必须把溢出算出来再传进去（否则 slack 永远不生效）
-        i_calc = src.index("_floor_over = max(")
+        # 保底分支必须先把窗口内保底次数算出来再传进去（否则 slack 永远不生效）
+        i_calc = src.index("_floor_hits = _floor_hits_recent(")
         self.assertLess(i_calc, i_floor)
         self.assertGreater(i_floor, i_bypass)
 
@@ -79,8 +85,9 @@ class TestR956FloorSlack(unittest.TestCase):
         self.assertIn("token_limit_floor_denied", src)
         self.assertIn("空轮保底额度用尽", src)
         self.assertIn('"token_limit_floor_denied"', src)
-        # 溢出必须由"逐币档位"算，不能拿全局档位当分母
-        self.assertIn("_tok_lims[t]", src)
+        # R961：放行时必须记进窗口，否则下一轮读到的永远是 0
+        self.assertIn("_floor_hits_record(capped)", src)
+        self.assertIn("_floor_hits_recent(capped)", src)
 
 
 if __name__ == "__main__":
