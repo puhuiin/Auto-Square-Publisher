@@ -42,7 +42,9 @@ class TestR933DailyReportIssueFallback(unittest.TestCase):
         os.unlink(self.tmp.name)
 
     def _run(self, *args):
-        sys.argv = ["daily_report.py", "--metrics", self.tmp.name, *args]
+        # ★ R959：这些用例测的是**发送行为**，与"今天是否已报过"无关；哨兵按墙上
+        #   时钟会直接跳过（生产每天都有成功运行）⇒ 一律 --force。
+        sys.argv = ["daily_report.py", "--metrics", self.tmp.name, "--force", *args]
         buf = io.StringIO()
         with contextlib.redirect_stdout(buf), contextlib.redirect_stderr(buf):
             self.dr.main()

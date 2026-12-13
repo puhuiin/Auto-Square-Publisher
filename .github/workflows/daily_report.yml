@@ -5,14 +5,23 @@ name: Daily Report
 #   这边是"**每天固定一份快照**"——哪怕一切正常也要报。语义不同，故独立 workflow。
 # ⚠️ 时刻选 8:23（北京时间）：错开整点（GitHub 高负载时段 cron 易被丢弃，
 #   同 auto_post 的 7/27/47 错峰理由）；且此时前一天的完整数据都已落盘。
+# ★★ R959：**第二条冗余槽**。单条日 cron 是单点——实测 17 天里整日无运行 **2 天**
+#   （12-01 / 12-10），且落点会从声明的 08:23 漂到 17:16~01:40Z（GH 调度积压）。
+#   丢点是静默的（不跑就没日志），故加一个下午槽兜底；重复投递由
+#   `daily_report._already_sent_today()` 挡（查 GH 运行历史，失败即照发 ⇒ 宁多勿漏）。
 on:
   schedule:
-    - cron: '23 8 * * *'   # UTC ⇒ 北京时间 16:23
+    - cron: '23 8 * * *'    # UTC ⇒ 北京时间 16:23（主槽）
+    - cron: '23 14 * * *'   # UTC ⇒ 北京时间 22:23（冗余槽，主槽被吞时补）
   workflow_dispatch:
 
 permissions:
   contents: write   # 只需读 metrics.jsonl + token_engagement.json
   issues: write     # R933：外部 webhook 全失效时 upsert 运维告警 Issue
+  # ★ R959：显式列 permissions 会**关掉默认权限**，而 `gh run list` 查运行历史
+  #   需要 actions:read。不补的话哨兵每次都走"查询失败 ⇒ 照发"的兜底分支，
+  #   去重静默失效（两个 cron 都成功 ⇒ 一天两份）。
+  actions: read
 
 concurrency:
   group: daily-report

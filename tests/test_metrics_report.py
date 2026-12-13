@@ -7809,7 +7809,7 @@ class TestR781DailyReportSendLoudly(unittest.TestCase):
             with contextlib.redirect_stdout(buf):
                 try:
                     dr.main.__wrapped__ if hasattr(dr.main, "__wrapped__") else None
-                    sys.argv = ["daily_report.py", "--metrics", tmp]
+                    sys.argv = ["daily_report.py", "--metrics", tmp, "--force"]  # R959：测发送行为，钉死绕过每日一次哨兵
                     dr.main()
                 except SystemExit as e:
                     code = e.code if isinstance(e.code, int) else 1
@@ -7881,7 +7881,7 @@ class TestR798FallbackHonesty(unittest.TestCase):
             buf = io.StringIO()
             with contextlib.redirect_stdout(buf), contextlib.redirect_stderr(buf):
                 try:
-                    sys.argv = ["daily_report.py", "--metrics", tmp]
+                    sys.argv = ["daily_report.py", "--metrics", tmp, "--force"]  # R959：测发送行为，钉死绕过每日一次哨兵
                     dr.main()
                 except SystemExit as e:
                     code = e.code if isinstance(e.code, int) else 1
@@ -12074,8 +12074,8 @@ class TestR850Preregistration(unittest.TestCase):
         dr.send_dingtalk = _boom
         old_argv, old_env = sys.argv, os.environ.get("WEBHOOK_URL")
         os.environ["WEBHOOK_URL"] = "https://fallback.test/hook"
-        sys.argv = ["daily_report.py", "--metrics", mpath,
-                    "--url", "https://primary.test/hook"]
+        sys.argv = ["daily_report.py", "--metrics", mpath, "--force",
+                    "--url", "https://primary.test/hook"]  # R959：绕过每日一次哨兵
         buf = io.StringIO()
         try:
             with contextlib.redirect_stdout(buf):

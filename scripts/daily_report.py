@@ -16,6 +16,7 @@ import datetime as dt
 import json
 import os
 import statistics as st
+import subprocess
 import sys
 import urllib.request
 from collections import Counter, defaultdict
@@ -706,6 +707,46 @@ def _issue_recover() -> None:
         print("关闭 GitHub Issue 兜底告警失败: %s" % type(e).__name__)
 
 
+GH_WORKFLOW_FILE = "daily_report.yml"
+
+
+def _runs_today(runs, now):
+    """★ R959 纯函数：返回"今天（UTC）已经**成功**跑完"的其它运行条数。
+
+    只认 completed + success（失败的一轮不算报过，否则一次失败会连带吃掉冗余槽）；
+    本次运行在列表里是 in_progress，天然不计入。
+    日期口径用 UTC —— cron 与 GH 时间戳都是 UTC，用本地时区会在换日处错判。
+    """
+    today = now.strftime("%Y-%m-%d")
+    return sum(1 for r in (runs or [])
+               if str(r.get("createdAt") or "")[:10] == today
+               and r.get("status", "completed") == "completed"
+               and r.get("conclusion", "success") == "success")
+
+
+def _already_sent_today(now=None, timeout=30):
+    """★ R959：今天是否已经报过。**真相源是 GitHub 运行历史**，不落盘、不提交状态
+    （沿用 R61 看门狗的"不依赖任何落盘状态"约束）。
+
+    为什么要它：日报只有一条日 cron，17 天里已丢 2 天（12-01 / 12-10 整日无运行）——
+    GitHub 调度投递会静默丢点。本轮加第二条 cron 做冗余，但两条都成功就会一天两份，
+    故用本哨兵去重。
+    ⚠️ 查询失败一律返回 0 条 ⇒ 照发：宁可多一份，也不要静默漏一天。
+    """
+    from datetime import datetime, timezone
+    now = now or datetime.now(timezone.utc)
+    try:
+        out = subprocess.run(
+            ["gh", "run", "list", f"--workflow={GH_WORKFLOW_FILE}", "--limit", "15",
+             "--json", "createdAt,status,conclusion"],
+            capture_output=True, text=True, check=True, timeout=timeout)
+        runs = json.loads(out.stdout or "[]")
+    except Exception as e:
+        print("哨兵查询失败（照发，宁可重发不漏发）: %s" % type(e).__name__)
+        return 0
+    return _runs_today(runs, now)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--hours", type=int, default=24)
@@ -713,7 +754,18 @@ def main():
     ap.add_argument("--url", default=os.environ.get("DINGTALK_WEBHOOK_URL",
                                                      os.environ.get("WEBHOOK_URL", "")).strip())
     ap.add_argument("--dry-run", action="store_true", help="只打印，不发送")
+    ap.add_argument("--force", action="store_true",
+                    help="忽略「今天已报过」的哨兵，强制再发一份（R959）")
     a = ap.parse_args()
+
+    # ★★ R959：冗余槽的去重哨兵。日报只有一条日 cron，17 天里已丢 2 天
+    #   （12-01 / 12-10 整日无运行），本轮加第二条 cron 兜住丢点；两条都成功时
+    #   这里挡住第二份。dry-run 不发所以不查；--force 给人留手动重发的口子。
+    if not a.dry_run and not a.force:
+        _n = _already_sent_today()
+        if _n:
+            print("今日（UTC）已有 %d 次成功日报 ⇒ 本条冗余槽跳过（要强发加 --force）" % _n)
+            return
 
     if not os.path.exists(a.metrics):
         sys.exit("找不到 %s" % a.metrics)
