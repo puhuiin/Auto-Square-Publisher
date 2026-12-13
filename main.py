@@ -1474,6 +1474,12 @@ def http_post(url: str, **kwargs) -> Optional[requests.Response]:
     return http_request("POST", url, **kwargs)
 
 
+# ★ R955：本次进程内已被"主机级"拒绝的币安域名（403/451）。runner 是固定 IP，
+#   451 是地域封锁、不随请求变化 ⇒ 第一次撞到后整轮直接跳过，别再白打。
+#   进程级（不持久化）：下一轮是新进程，若 IP/封锁变化会自动重新尝试。
+_BINANCE_DEAD_HOSTS: Set[str] = set()
+
+
 def http_get_binance(path: str, **kwargs) -> Optional[requests.Response]:
     """币安行情端点请求，带主机降级链（R184c）。
 
@@ -1482,14 +1488,23 @@ def http_get_binance(path: str, **kwargs) -> Optional[requests.Response]:
     data-api.binance.vision 是币安官方公共行情镜像（同 schema/同端点/免 Key），
     在主站不可达时接管。仅对"主机不可用"（451/403/超时/连接错误）降级：
     4xx 业务错误（如 400 参数非法）说明请求本身有问题，换主机也一样，不降级。
+    ★ R955：主机级拒绝（403/451）**进程内记住**——runner 是固定 IP，被拒不随请求变化，
+    生产日志每轮白打两次 451 才降级。记住后本次运行后续请求直接跳过该主机；
+    只记 403/451（确定性），超时/连接错误可能是抖动，仍照常逐次尝试。
     """
+    hosts = [h for h in MarketDataProvider._API_HOSTS
+             if h not in _BINANCE_DEAD_HOSTS] or list(MarketDataProvider._API_HOSTS)
     last: Optional[requests.Response] = None
-    for idx, host in enumerate(MarketDataProvider._API_HOSTS):
+    for idx, host in enumerate(hosts):
         resp = http_get(host + path, **kwargs)
         last = resp
         if resp is not None and resp.status_code < 400:
             return resp
-        is_last = idx == len(MarketDataProvider._API_HOSTS) - 1
+        if resp is not None and resp.status_code in (403, 451) \
+                and host not in _BINANCE_DEAD_HOSTS:
+            _BINANCE_DEAD_HOSTS.add(host)
+            logger.info(f"币安主机 {host} 被拒（{resp.status_code}），本次运行不再尝试它")
+        is_last = idx == len(hosts) - 1
         if is_last:
             break
         status = "无响应" if resp is None else resp.status_code

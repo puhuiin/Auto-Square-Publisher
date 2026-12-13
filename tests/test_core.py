@@ -1998,6 +1998,10 @@ class TestBinanceHostFallback(unittest.TestCase):
     """R184c：币安主机降级链——GitHub runner（美国 IP）访问 api.binance.com
     返 451，生产实录 `逐币行情获取失败 1/1: SOL(451)`，盘面行长期降级。"""
 
+    def setUp(self):
+        # R955：被拒主机是进程级记忆，逐用例清空，否则跨用例传染
+        m._BINANCE_DEAD_HOSTS.clear()
+
     class _R:
         def __init__(self, code):
             self.status_code = code
@@ -2050,6 +2054,43 @@ class TestBinanceHostFallback(unittest.TestCase):
             r = m.http_get_binance("/api/v3/klines")
         self.assertIsNotNone(r, "全部主机失败时返回最后一个响应，由上层降级")
         self.assertEqual(r.status_code, 451)
+
+    # ★ R955：451/403 记进进程级黑名单，后续请求直接跳过；超时（None）不记。
+    def test_451_is_remembered_and_skipped_next_call(self):
+        calls = []
+
+        def fake(url, **kw):
+            calls.append(url)
+            return self._R(451) if "api.binance.com" in url else self._R(200)
+
+        with patch.object(m, "http_get", side_effect=fake):
+            m.http_get_binance("/api/v3/ticker/24hr?symbol=BTCUSDT")
+            calls.clear()
+            m.http_get_binance("/api/v3/klines?symbol=BTCUSDT")
+        self.assertEqual(len(calls), 1, "第二次调用不该再撞已知被拒的主机")
+        self.assertIn("data-api.binance.vision", calls[0])
+        self.assertTrue(any("api.binance.com" in h for h in m._BINANCE_DEAD_HOSTS))
+
+    def test_403_also_remembered(self):
+        with patch.object(m, "http_get",
+                          side_effect=lambda url, **kw: (self._R(403) if "api.binance.com" in url
+                                                         else self._R(200))):
+            m.http_get_binance("/api/v3/klines")
+        self.assertTrue(any("api.binance.com" in h for h in m._BINANCE_DEAD_HOSTS))
+
+    def test_timeout_is_not_remembered(self):
+        """超时可能是抖动 ⇒ 本轮下次仍应尝试首主机。"""
+        with patch.object(m, "http_get", side_effect=lambda url, **kw: None):
+            m.http_get_binance("/api/v3/klines")
+        self.assertEqual(m._BINANCE_DEAD_HOSTS, set())
+
+    def test_all_hosts_dead_falls_back_to_full_list(self):
+        m._BINANCE_DEAD_HOSTS.update(m.MarketDataProvider._API_HOSTS)
+        calls = []
+        with patch.object(m, "http_get",
+                          side_effect=lambda url, **kw: (calls.append(url), self._R(200))[1]):
+            m.http_get_binance("/api/v3/klines")
+        self.assertEqual(len(calls), 1, "全黑名单时仍要退回首主机尝试，而不是一个都不打")
 
 
 class TestBatchTickerUrlEncoding(unittest.TestCase):
