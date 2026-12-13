@@ -1,0 +1,44 @@
+{
+  "algorithm": "R935-v1",
+  "registered_at": "2026-12-13T04:53:08Z",
+  "mode": "shadow_only",
+  "production_consumed": false,
+  "confirmation_from_date": "2026-12-14",
+  "age_hours": [24.0, 72.0],
+  "buckets": [
+    ["00-02", 0, 2],
+    ["02-05", 2, 5],
+    ["05-08", 5, 8],
+    ["08-11", 8, 11],
+    ["11-14", 11, 14],
+    ["14-17", 14, 17],
+    ["17-20", 17, 20],
+    ["20-24", 20, 24]
+  ],
+  "languages": ["zh-CN", "zh-TW", "en"],
+  "min_layer_n": 10,
+  "min_bucket_n": 20,
+  "min_positive_n": 5,
+  "min_token_n": 4,
+  "min_strong_tokens": 4,
+  "prior_strength": 4.0,
+  "max_token_share": 0.20,
+  "high_mult": 1.3,
+  "low_mult": 0.7,
+  "guards": {
+    "spearman_min": 0.80,
+    "tier_agreement_min": 0.85,
+    "top10_overlap_min": 0.80,
+    "changed_tier_max": 0.15,
+    "coverage_min": 0.80
+  },
+  "notes": [
+    "R934-v1 因零浏览层中位数为0导致317/406篇无稳定参考；v2改为两段式估计。",
+    "每层估计 positive_rate=正浏览篇数/n 与 positive_median=正浏览篇数的浏览中位数。",
+    "每币 rate_ratio=mean(该币是否正浏览/层positive_rate)；median_ratio=该币正浏览views/层positive_median的中位数。",
+    "aligned_score=sqrt(rate_ratio*median_ratio)，再以4篇先验向1收缩；零浏览不再把层参考打废。",
+    "参考稳定性要求 n与positive_n均达门槛、单币占比<=20%；稀疏/不稳定按层→桶→全局回退。",
+    "旧口径对照仍使用同一批合格样本的原始views中位数；正式确认只收2026-12-14及之后新导出。",
+    "本文件不参与生产排序或限流；通过guard前不得替换token_engagement.json。"
+  ]
+}
