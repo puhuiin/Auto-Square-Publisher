@@ -109,15 +109,16 @@ jobs:
       - name: Probe RSSHub aggregation routes (R932 · 中文候选供给)
         run: |
           set +e
-          echo "=== RSSHub 聚合：实例 × 路由矩阵 ==="
+          echo "=== RSSHub 聚合：实例 × 路由矩阵（v4：补 rc/stderr/DNS/代理诊断）==="
           echo "=== 背景：中文源直连全线失败（404/返网页/连不上），聚合是补 zh-CN 供给的路径 ==="
           echo "=== 判定标准：HTTP 200 + 条目>=1 + 近48h>=1（对照 MAX_NEWS_AGE_HOURS=48）==="
           python3 - <<'PY'
-          import subprocess, re, html, datetime
+          import subprocess, re, html, datetime, os, socket
 
           INSTANCES = [
               ("rsshub.app (官方)", "https://rsshub.app"),
               ("rsshub.rssforever.com", "https://rsshub.rssforever.com"),
+              ("rsshub.pujie.dev", "https://rsshub.pujie.dev"),
           ]
           ROUTES = [
               ("panewslab/news",          "PANews 资讯"),
@@ -135,6 +136,13 @@ jobs:
                 "(KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36")
           NOW = datetime.datetime.now(datetime.timezone.utc)
 
+          print("curl 版本:")
+          print("  " + subprocess.run(["curl", "--version"], capture_output=True,
+                                      text=True, errors="replace").stdout.splitlines()[0])
+          prox = {k: v for k, v in os.environ.items() if k.lower() in
+                  ("http_proxy", "https_proxy", "no_proxy", "all_proxy")}
+          print("代理环境: %s" % (prox if prox else "(无)"))
+
           def fetch(url):
               # 先清空输出文件：curl 失败(HTTP=000)时会读到上一次残留 body
               try:
@@ -142,7 +150,7 @@ jobs:
               except Exception:
                   pass
               p = subprocess.run(
-                  ["curl", "-sS", "-L", "--compressed", "-4", "-m", "30", "-o", "/tmp/f.out",
+                  ["curl", "-sS", "-L", "--compressed", "-4", "-m", "20", "-o", "/tmp/f.out",
                    "-w", "%{http_code} %{content_type} %{size_download}",
                    "-H", "User-Agent: " + UA,
                    "-H", "Accept: application/atom+xml, application/rss+xml, application/xml, */*"],
@@ -153,7 +161,7 @@ jobs:
                   body = open("/tmp/f.out", "rb").read()
               except Exception:
                   pass
-              return p.returncode, (meta + ["?", "?"])[:3], body
+              return p.returncode, (meta + ["?", "?"])[:3], body, (p.stderr or "").strip()
 
           def parse_ts(s):
               s = (s or "").strip()
@@ -167,9 +175,24 @@ jobs:
               return None
 
           for inst, base in INSTANCES:
-              print("\n############ 实例: %s ############" % inst)
+              host = base.split("//")[1]
+              try:
+                  ip = socket.getaddrinfo(host, 443, socket.AF_INET)[0][4][0]
+              except Exception as e:
+                  ip = "DNS失败: %s" % e
+              print("\n############ 实例: %s (DNS→%s) ############" % (inst, ip))
+              # 冒烟：一次带 -v 的裸请求，错误细节一次看清
+              p = subprocess.run(["curl", "-s", "-o", "/dev/null", "-4", "-m", "15",
+                                  "-w", "smoke HTTP=%{http_code}", base + "/",
+                                  "-H", "User-Agent: " + UA],
+                                 capture_output=True, text=True, errors="replace")
+              verr = [l for l in (p.stderr or "").splitlines() if "error" in l.lower()
+                      or "fail" in l.lower() or "resolve" in l.lower() or "connect" in l.lower()]
+              print("  smoke: %s %s" % (p.stdout.strip(),
+                                        (" | ".join(verr[-3:]) if verr else "")))
+              first_fail_shown = False
               for route, desc in ROUTES:
-                  rc, meta, body = fetch(base + "/" + route)
+                  rc, meta, body, err = fetch(base + "/" + route)
                   code, ctype = meta[0], meta[1]
                   txt = body.decode("utf-8", "replace")
                   n_entries = len(re.findall(r"<(entry|item)[ >]", txt, re.I))
@@ -189,13 +212,16 @@ jobs:
                                            txt, re.I | re.S)
                   with_body = sum(1 for _, c in body_blocks
                                   if len(re.sub(r"<[^>]+>|\s", "", c)) > 40)
-                  ok = (code == "200" and n_entries >= 1 and fresh >= 1)
-                  print("%-4s %-20s HTTP=%s type=%s bytes=%d 条目=%d 近48h=%d 有正文=%d 前2:%s"
-                        % ("OK" if ok else "--", desc, code, (ctype or "?")[:14],
+                  ok = (rc == 0 and code == "200" and n_entries >= 1 and fresh >= 1)
+                  print("%-4s %-20s rc=%d HTTP=%s type=%s bytes=%d 条目=%d 近48h=%d 有正文=%d 前2:%s"
+                        % ("OK" if ok else "--", desc, rc, code, (ctype or "?")[:14],
                            len(body), n_entries, fresh, with_body,
                            " | ".join(x[:36] for x in item_titles) if item_titles else "(无)"))
                   if not ok:
-                      print("      ↳ %s" % (re.sub(r"\s+", " ", txt[:120]).strip() or "(空)"))
+                      if err and not first_fail_shown:
+                          print("      ↳ curl stderr: %s" % err[:300])
+                          first_fail_shown = True
+                      print("      ↳ %s" % (re.sub(r"\s+", " ", txt[:100]).strip() or "(空)"))
                       if code == "429":
                           print("      ↳ 429 ⇒ 实例对 runner 限流/封禁，此实例不再多试")
                           break
