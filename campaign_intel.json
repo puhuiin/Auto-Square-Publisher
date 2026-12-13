@@ -16,12 +16,6 @@
   "strategy_guidance": "把日常快讯优先绑定仍在进行的 Binance Futures 目标活动、Spot Trading Tournament Season 16、On-Chain Trade & Win 和 Word of the Day，用教程拆解、活动复盘、冲刺清单和“抄作业”角度提升曝光，并引导读者参与评论与互动拿奖励。最紧迫的是 2026-12-14 JPY 新现货交易对上线与零挂单费促销，按“今日预热—明日上线快讯—首日复盘/教程”节奏优先追贴；同时盯住 Binance Wallet Gacha 零 Gas 的限时信号和 Year-End 零费活动，文案只强调参与评论/互动拿奖励与追当期活动热度。",
   "last_updated": "2026-12-13T19:58:33.833924Z",
   "_feed_health": {
-    "CryptoPotato (山寨币/Meme热点)": {
-      "fails": 2,
-      "chain_at": "2026-12-13T10:23:29.099656+00:00",
-      "last_fail": "2026-12-13T17:03:36.145340+00:00",
-      "reset_at": "2026-12-13T21:23:39.053064+00:00"
-    },
     "金色财经快讯 (聚合·RSSHub)": {
       "fails": 1,
       "chain_at": "2026-12-13T21:03:49.899228+00:00",
@@ -34,11 +28,17 @@
       "last_fail": "2026-12-13T18:21:12.227539+00:00",
       "reset_at": "2026-12-12T19:23:32.476446+00:00",
       "chain_at": "2026-12-13T17:43:32.988958+00:00"
+    },
+    "CryptoPotato (山寨币/Meme热点)": {
+      "fails": 2,
+      "chain_at": "2026-12-13T10:23:29.099656+00:00",
+      "last_fail": "2026-12-13T17:03:36.145340+00:00",
+      "reset_at": "2026-12-13T21:23:39.053064+00:00"
     }
   },
   "_fallback_image": {
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
-    "date": "2026-10-18"
+    "date": "2026-10-18",
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-12-13",
@@ -51,13 +51,13 @@
   },
   "notes": "已剔除标题日期早于 2026-11-25 的竞赛与理财活动（RIVER 11-24、PIEVERSE 11-20、Binance Earn USDC/USDT 灵活产品 11-22、KII 11-18）；11-25 的 bStocks 新增抵押资产与新交易对、11-20 的 TradFi 永续合约为公告日，仅作背景使用。",
   "_floor_hits": {
-    "ETH": [
+    "BTC": [
       "2026-12-13T20:43:41.598427+00:00"
     ],
     "XRP": [
       "2026-12-13T20:43:41.598427+00:00"
     ],
-    "BTC": [
+    "ETH": [
       "2026-12-13T20:43:41.598427+00:00"
     ]
   }
