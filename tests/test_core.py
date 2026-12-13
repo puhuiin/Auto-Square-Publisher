@@ -11792,6 +11792,11 @@ class TestDedupIndexEquivalence(unittest.TestCase):
                     return other
             if cls._is_cross_lang_dup(title, other):
                 return other
+            # ★ R962：逐对扫描侧同样要接通道 ④（品牌 ∧ 金额桶），否则与索引不一致
+            if m.DEDUP_BRAND_CHANNEL and cls._fingerprint_match(
+                    cls._title_amount_fingerprint(title), cls._title_amount_fingerprint(other),
+                    cls._title_brands(title), cls._title_brands(other)):
+                return other
         return None
 
     def test_index_matches_pairwise_scan(self):
@@ -22942,9 +22947,9 @@ class TestR745CjkDedupChannel(unittest.TestCase):
                           "0.6 < 0.65 的近题边界被误伤")
 
     def test_cjk_channel_is_third_channel_in_match(self):
-        """★ 通道接线：`_dedup_entry` 五元组含 CJK 指纹，`_match_dedup_index` 用它"""
+        """★ 通道接线：`_dedup_entry` 六元组含 CJK 指纹（R962 追加了品牌位），`_match_dedup_index` 用它"""
         e = m.NewsFetcher._dedup_entry(self.A)
-        self.assertEqual(len(e), 5, "指纹元组应为 (原文,词集,金额,符号,CJK二元组)")
+        self.assertEqual(len(e), 6, "指纹元组应为 (原文,词集,金额,符号,CJK二元组,品牌实体)")
         self.assertTrue(e[4], "CJK 二元组指纹为空 ⇒ 通道没接上")
         m._S2T_DEDUP_CONV = None
         m._S2T_DEDUP_TRIED = True

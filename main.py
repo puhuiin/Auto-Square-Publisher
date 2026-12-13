@@ -196,6 +196,19 @@ DUP_SIMILARITY_THRESHOLD = _clamp01("DUP_SIMILARITY_THRESHOLD", _env_float("DUP_
 #   交给 ②③ 通道；实测 14 例单实体低重合对里 5 例真重复（Ledger/ETH，CJK 0.23~0.25）
 #   全保住、9 例异故事全放开（阈值 0.15 落在两者之间）。
 DEDUP_ENTITY_ONLY_CJK_FLOOR = _clamp01("DEDUP_ENTITY_ONLY_CJK_FLOOR", _env_float("DEDUP_ENTITY_ONLY_CJK_FLOOR", 0.15))
+# ★ R962：品牌实体通道的虚词表。`_title_entities` 是"A-Z0-9 词 − 纯数字"，里面混着
+#   大量英文虚词（`to`/`a`/`the`/`million`）与 `$5`/`$0` 这类符号串：光靠它们相交
+#   不构成"同一件事"。剔掉后剩下的才是品牌/协议/项目名（`trezor`/`hylo`/`dory`）。
+#   ⚠️ 只用于**新通道 ④**（品牌 ∧ 金额桶），不改任何既有通道的实体集。
+DEDUP_BRAND_STOP = frozenset("""
+to s in a an for as and is are on the with could says said after before can of from its
+million billion trillion price market crypto post up down holds struggles nets exploit
+flash loan new near above below top now week day year about into over under than that
+this it at by or be has have will would may might more most less least
+""".split())
+# 通道 ④ 开关（0 = 关，回到 R961 的三通道口径）。回放精确率只有 ~75%，
+# 留一个不用改代码就能摘掉的闸。
+DEDUP_BRAND_CHANNEL = _env_int("DEDUP_BRAND_CHANNEL", 1)
 # ★ R949：同一事件的「后续进展」去重窗口（小时）。同币种 + 同动作在窗内已发过，
 #   新一篇按进展重发处理。0 = 关闭（故不走 _positive_int：它会把 0 也吃掉）。
 #   8h 取自 12-13 实测：Conflux 停充提事件被发了 6 篇、跨 5.3h；而「不同事件的
@@ -3993,7 +4006,10 @@ class NewsFetcher:
         je = (len(e & w) / len(e | w)) if (e and w) else 0.0
         a, b = cls._cjk_bigrams(title), cls._cjk_bigrams(other)
         jc = (len(a & b) / len(a | b)) if (a and b) else 0.0
-        return "实体%.2f/CJK%.2f" % (je, jc)
+        # ★ R962：品牌通道命中时也要能复核 —— 只看"实体/CJK"看不出是哪个品牌定的罪
+        br = sorted(cls._title_brands(title) & cls._title_brands(other))
+        tag = f"品牌{','.join(br)}/" if br else "品牌∅/"
+        return tag + "实体%.2f/CJK%.2f" % (je, jc)
 
     def _story_marks(self, item: Dict[str, Any]) -> Set[Tuple[str, str]]:
         """候选的 `(币种, 动作类)` 标记集；币种优先取自标题，标题无标的时退到摘要前 200 字。
@@ -4070,7 +4086,22 @@ class NewsFetcher:
         return frozenset()
 
     @classmethod
-    def _dedup_entry(cls, title: str) -> Tuple[str, frozenset, frozenset, frozenset, frozenset]:
+    def _title_brands(cls, title: str) -> frozenset:
+        """★ R962：品牌实体集 —— 判重**第四通道**的输入。
+
+        为什么需要：非代币项目名（Trezor / Hylo / Dory）不在币种表里，`_title_tokens_upper`
+        永远为空 ⇒ 金额指纹通道的「共享大写符号」前置条件恒不满足。生产实录
+        （12-13 21:04 / 21:24）：Trezor 被盗 2.82 亿同一件事连发两篇，两条金额桶**完全
+        相同**（8.5），却因为第二篇标题里没写币种而判不重；Hylo 一个闪电贷漏洞 12-12
+        一天发 6 篇同型。
+        口径：实体集 − `DEDUP_BRAND_STOP` 虚词 − `$` 开头符号串（`$5`、`$0` 是量词不是品牌）。"""
+        return frozenset(
+            x for x in cls._title_entities(title)
+            if x not in DEDUP_BRAND_STOP and not x.startswith("$"))
+
+    @classmethod
+    def _dedup_entry(cls, title: str) -> Tuple[str, frozenset, frozenset, frozenset, frozenset,
+                                             frozenset]:
         """预计算单条标题的判重指纹：(原文, 词集, 金额量级, 大写符号, CJK二元组)。
 
         跨源去重是 O(候选 × 历史)，历史侧每条都要跑 8 次正则。历史标题在整轮内
@@ -4080,10 +4111,11 @@ class NewsFetcher:
         # ★ R745：CJK 二元组（简繁归一后）——纯中文标题前三通道恒空集
         return (title, cls._title_entities(title),
                 cls._title_amount_fingerprint(title), cls._title_tokens_upper(title),
-                cls._cjk_bigrams(title))
+                cls._cjk_bigrams(title), cls._title_brands(title))
 
     @classmethod
-    def build_dedup_index(cls, titles: List[str]) -> List[Tuple[str, frozenset, frozenset, frozenset, frozenset]]:
+    def build_dedup_index(cls, titles: List[str]) -> List[Tuple[str, frozenset, frozenset,
+                                                                frozenset, frozenset, frozenset]]:
         """把历史标题列表编译成可复用的判重索引"""
         return [cls._dedup_entry(t) for t in titles]
 
@@ -4118,7 +4150,11 @@ class NewsFetcher:
         tok_b = cls._title_tokens_upper(title)
         # ★ R745：CJK 通道输入（简繁归一后的二元组）
         cjk_b = cls._cjk_bigrams(title)
-        for other, ow, amt_a, tok_a, cjk_a in index:
+        brand_b = cls._title_brands(title)
+        for entry in index:
+            # 兼容 5 元组旧索引（无品牌位）——缺位按空集处理，通道 ④ 自然不触发
+            other, ow, amt_a, tok_a, cjk_a = entry[:5]
+            brand_a = entry[5] if len(entry) > 5 else frozenset()
             if ow and ents:
                 inter = len(ents & ow)
                 # ① 实体通道：Jaccard 达标即认。
@@ -4134,6 +4170,17 @@ class NewsFetcher:
                     if not cls._entity_channel_blocked(ents, ow, inter, cjk_a, cjk_b):
                         return other
             if cls._fingerprint_match(amt_a, amt_b, tok_a, tok_b):
+                return other
+            # ④ 品牌实体通道（R962）：把金额指纹的"共享符号"从**币种**放宽到**品牌实体**。
+            #    非代币项目名（Trezor / Hylo / Dory）从不在币种表里 ⇒ 上面那条通道的
+            #    `tok_a & tok_b` 恒为空、整条通道对它们失效。生产实录 12-13 21:04/21:24：
+            #    Trezor 被盗 2.82 亿连发两篇，金额桶同为 8.5、实到品牌交集 {trezor}，
+            #    却因第二篇没写币种漏判；Hylo 同一漏洞 12-12 一天 6 篇。
+            #    金额护栏原样复用（必须含非 pct 桶或 ≥2 桶），虚词/`$5` 已由
+            #    `_title_brands` 剔掉 ⇒ 光靠 `to`/`million` 相交不触发。
+            #    回放 500 条：20 对命中（Hylo 10 / Dory 1 / Trezor 1 / 比特币期权到期 1，
+            #    误杀 3：quantum、bitcoin 宏观综述、solana），精确率 ≈75%。
+            if DEDUP_BRAND_CHANNEL and cls._fingerprint_match(amt_a, amt_b, brand_a, brand_b):
                 return other
             # ② 回退通道：原词集（含数字）Jaccard 达标且共享 ≥3
             #    ——保留旧口径的判重能力，不因新增实体通道而丢失。

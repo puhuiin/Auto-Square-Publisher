@@ -64,8 +64,14 @@ class TestR947EntityOnlyDupGuard(unittest.TestCase):
         self.assertAlmostEqual(m.DEDUP_ENTITY_ONLY_CJK_FLOOR, 0.15, places=3)
 
     def test_diag_string_exposes_both_channels(self):
+        # ★ R962 起诊断串带 `品牌…/` 前缀（新通道命中时要能看出是哪个品牌定的罪）
         s = m.NewsFetcher._dup_diag("BTC跌破48000美元", "13个复古比特币钱包移动550枚BTC")
-        self.assertRegex(s, r"^实体\d\.\d\d/CJK\d\.\d\d$")
+        self.assertRegex(s, r"^(品牌[^/]*/)?实体\d\.\d\d/CJK\d\.\d\d$")
+        self.assertEqual(s, "品牌btc/实体1.00/CJK0.00")
+
+    def test_diag_marks_empty_brand_set(self):
+        s = m.NewsFetcher._dup_diag("美股開啟 23/5 交易", "加密早報:英偉達將黃仁勳年基本薪資降至 1 美元")
+        self.assertRegex(s, r"^品牌∅/实体\d\.\d\d/CJK\d\.\d\d$")
 
 
 if __name__ == "__main__":
