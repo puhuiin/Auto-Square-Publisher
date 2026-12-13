@@ -1,0 +1,41 @@
+{
+  "algorithm": "R934-v1",
+  "registered_at": "2026-12-13T04:29:40Z",
+  "mode": "shadow_only",
+  "production_consumed": false,
+  "confirmation_from_date": "2026-12-14",
+  "age_hours": [24.0, 72.0],
+  "buckets": [
+    ["00-02", 0, 2],
+    ["02-05", 2, 5],
+    ["05-08", 5, 8],
+    ["08-11", 8, 11],
+    ["11-14", 11, 14],
+    ["14-17", 14, 17],
+    ["17-20", 17, 20],
+    ["20-24", 20, 24]
+  ],
+  "languages": ["zh-CN", "zh-TW", "en"],
+  "min_layer_n": 10,
+  "min_bucket_n": 20,
+  "min_token_n": 4,
+  "min_strong_tokens": 4,
+  "prior_strength": 4.0,
+  "max_token_share": 0.20,
+  "high_mult": 1.3,
+  "low_mult": 0.7,
+  "guards": {
+    "spearman_min": 0.80,
+    "tier_agreement_min": 0.85,
+    "top10_overlap_min": 0.80,
+    "changed_tier_max": 0.15
+  },
+  "notes": [
+    "发布时刻取 metrics.ts，观测时刻取 content_stats.ts；年龄=观测-发布，单位小时。",
+    "主分层=UTC小时桶×语种；稀疏/零中位/单币占比过高时按小时桶、全局顺序回退并记录。",
+    "每帖比值=views/参考层中位数；币种分数=median(比值)以4篇先验向1收缩。",
+    "旧口径对照使用同一批合格样本的原始views中位数，避免样本构成变化混入算法效应。",
+    "正式确认只使用2026-12-14及之后的新导出；当前历史数据仅作shadow sanity check。",
+    "本文件不参与生产排序或限流；通过guard前不得替换token_engagement.json。"
+  ]
+}
