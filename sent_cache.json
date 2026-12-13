@@ -1,15 +1,5 @@
 [
   {
-    "id": "adebe8253cda29a6",
-    "title": "Freezing Satoshi's Bitcoin: Will a Quantum Thief End Up Like the Bitfinex Hacker?",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-12-04T18:59:46.466128+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "a36fee4ca9a9f416",
     "title": "Dogecoin Price Prediction: Can DOGE Hold Above $0.05?",
     "source": "Bitcoinist (比特币向)",
@@ -5152,6 +5142,16 @@
     "tokens": [
       "BTC",
       "LTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "5ea2fda4e8042ad4",
+    "title": "Fed Rate-Setter Defends the AI Boom He Links to Higher Rates, Slams Crypto Instead",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-12-13T21:44:04.236072+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
