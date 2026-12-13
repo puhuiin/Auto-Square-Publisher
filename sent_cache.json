@@ -1,15 +1,5 @@
 [
   {
-    "id": "4d7a5be39624d449",
-    "title": "48 小時蒸發 2000 億美元,加密市場究竟在為怎樣的技術風險定價?",
-    "source": "深潮TechFlow (中文/繁体)",
-    "sent_at": "2026-12-04T16:04:02.231358+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "ab4537571c4d5f26",
     "title": "Tether CEO:中本聪钱包不应被冻结,可做量子计算威胁预警指标",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5148,6 +5138,16 @@
     "title": "V 神:AI 若真擊垮以太坊,身家縮水九成也不會賣",
     "source": "BlockTempo (动区动趋中文/台湾繁体)",
     "sent_at": "2026-12-13T18:03:57.116720+00:00",
+    "tokens": [
+      "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "00d222481830714f",
+    "title": "'I Am Not Selling': Vitalik Buterin Puts 90% of His Fortune on the Line Against AI Crypto Risks",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-13T18:21:35.869688+00:00",
     "tokens": [
       "ETH"
     ],
