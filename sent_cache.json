@@ -1,15 +1,5 @@
 [
   {
-    "id": "4c9add9def45b43c",
-    "title": "前 Mt. Gox CEO:三种硬件钱包恶意植入程序存在共同特征,或来自同一攻击者",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-04T11:44:27.269748+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "2489db34060658e9",
     "title": "XRP Posts First ETF Inflow of December Despite Price Crash",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5155,6 +5145,17 @@
     "sent_at": "2026-12-13T12:04:05.227343+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "2579fbaddd4bfb90",
+    "title": "BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40%",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-12-13T13:44:00.251279+00:00",
+    "tokens": [
+      "BTC",
+      "PREDICT"
     ],
     "lang": "zh-CN"
   }
