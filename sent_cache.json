@@ -1,16 +1,5 @@
 [
   {
-    "id": "fe10b687a92aca87",
-    "title": "Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares",
-    "source": "The Block (机构与政策)",
-    "sent_at": "2026-12-04T04:43:58.796454+00:00",
-    "tokens": [
-      "SOL",
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "277a47a870cbcd13",
     "title": "伯恩斯坦研报解读:量子焦虑未破比特币周期,2027 年仍看 15万美元",
     "source": "深潮TechFlow (中文/简体)",
@@ -5156,6 +5145,18 @@
     "tokens": [
       "ETH",
       "USDS"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "2158c6b55ddb9040",
+    "title": "Arthur Hayes’ $2.6 Million Crypto Move: Why HYPE, ENA and UNI?",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-13T09:04:45.222324+00:00",
+    "tokens": [
+      "HYPE",
+      "ENA",
+      "UNI"
     ],
     "lang": "zh-CN"
   }
