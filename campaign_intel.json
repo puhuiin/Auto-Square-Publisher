@@ -17,12 +17,6 @@
   "strategy_guidance": "优先追踪第15与16季现货交易赛及Futures奖励活动，通过分享参赛心得引导用户参与互动以赢取奖励。重点提示12月限定的Academy比特币测验与年底截止的非洲零手续费活动，结合 $PREDICT 恢复上线与 $SENT 交易赛热度，制作项目解析与Web3钱包任务教程。",
   "last_updated": "2026-12-13T07:43:50.844873Z",
   "_feed_health": {
-    "CryptoPotato (山寨币/Meme热点)": {
-      "fails": 1,
-      "chain_at": "2026-12-13T10:23:29.099656+00:00",
-      "last_fail": "2026-12-13T11:03:31.604153+00:00",
-      "reset_at": "2026-12-13T11:23:38.281338+00:00"
-    },
     "CoinJournal (山寨异动)": {
       "parked_until": "2026-12-13T17:23:39.339031+00:00",
       "fails": 3,
@@ -35,11 +29,17 @@
       "chain_at": "2026-12-13T06:23:42.822453+00:00",
       "last_fail": "2026-12-13T10:43:49.427202+00:00",
       "reset_at": "2026-12-13T11:23:42.750928+00:00"
+    },
+    "CryptoPotato (山寨币/Meme热点)": {
+      "fails": 1,
+      "chain_at": "2026-12-13T10:23:29.099656+00:00",
+      "last_fail": "2026-12-13T11:03:31.604153+00:00",
+      "reset_at": "2026-12-13T11:23:38.281338+00:00"
     }
   },
   "_fallback_image": {
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
-    "date": "2026-10-18"
+    "date": "2026-10-18",
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-12-13",
