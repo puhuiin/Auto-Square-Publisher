@@ -3061,6 +3061,14 @@ _TOKEN_CJK_ALIASES = {
 #   （CJK 无词边界），英文规则用 ASCII 环视（汉字相邻不算边界，与 R307/R308 同规约）。
 #   ⚠️ ETF 净流入/流出必须排在「新高」之前：「净流入创新高」若先命中「新高」，
 #      就会与「净流出创新高」误相交。
+
+# ★ R951：资金流键的「主角上下文」——只有提到 ETF 的资金流才算 ETF 事件。
+#   繁体「現貨ETF」经简繁归一后与简体同形；另两种写法兜住"交易所交易基金"释义稿。
+_ETF_CONTEXT = [
+    re.compile(r"ETF", re.I),
+    re.compile(r"交易所交易基金"),
+]
+
 _STORY_ACTION_LEXICON = [
     ("停充提", [
         re.compile(r"暂停[^，。；,;]{0,8}(?:充提|充值|提现)"),
@@ -3091,11 +3099,28 @@ _STORY_ACTION_LEXICON = [
         re.compile(r"解锁"),
         re.compile(r"(?<![A-Za-z])unlock(?:s|ed)?(?![A-Za-z])", re.I),
     ]),
+    # ★ R951：资金流拆「ETF」与「裸流入/流出」两档 —— 同一条目里混着两个主角。
+    #   12-13 13:43Z 实录：`BTC+ETF净流入` 在 8h 内一次吃掉三篇，
+    #   历史是「Short Term Holder Inflows Drop 77%」（**持币者**流入），
+    #   候选却是「How a Bitcoin ETF can record an inflow…」（ETF 机制解释）
+    #   和「ETFs snap six-week outflow streak with $571M inflow」——
+    #   主角不同（持币者 vs ETF），旧键名写着 ETF 却连裸 inflow 都收。
+    #   ⇒ 带 ETF 上下文的才进 ETF 键，否则落到「资金流入/流出」键，两边不再相交。
+    #   ⚠️ 顺序保持「流入」在「流出」前：同时出现两词时统一归流入（与旧行为一致）。
+    #   缓存 12 条资金流标题里 9 条带 ETF、3 条裸词 ⇒ 影响面窄。
     ("ETF净流入", [
         re.compile(r"净流入"),
         re.compile(r"(?<![A-Za-z])inflows?(?![A-Za-z])", re.I),
-    ]),
+    ], _ETF_CONTEXT),
     ("ETF净流出", [
+        re.compile(r"净流出"),
+        re.compile(r"(?<![A-Za-z])outflows?(?![A-Za-z])", re.I),
+    ], _ETF_CONTEXT),
+    ("资金净流入", [
+        re.compile(r"净流入"),
+        re.compile(r"(?<![A-Za-z])inflows?(?![A-Za-z])", re.I),
+    ]),
+    ("资金净流出", [
         re.compile(r"净流出"),
         re.compile(r"(?<![A-Za-z])outflows?(?![A-Za-z])", re.I),
     ]),
@@ -3867,9 +3892,16 @@ class NewsFetcher:
         被盗/上下架/解锁/ETF 净流入出/爆仓/升级）。
         ⚠️ 只取**第一个命中**的动作（有序），避免「净流入创新高」同时命中 流入+新高
         而与「净流出创新高」误相交。CJK 无词边界，中文规则一律子串匹配。
+        ★ R951：条目可带第三元素＝**主角上下文**（正则表），不满足就跳到下一条目。
+          资金流靠它把 ETF 与「持币者/交易所流入」分开——否则同币种一有 inflow
+          就互相吃掉，即便主角完全不同。
         繁体先经简繁归一（词表只写简体一套；归一缺失时按内置表降级，只是少命中）。"""
         t = _to_simplified_for_dedup(title or "")
-        for key, patterns in _STORY_ACTION_LEXICON:
+        for entry in _STORY_ACTION_LEXICON:
+            key, patterns = entry[0], entry[1]
+            ctx = entry[2] if len(entry) > 2 else None
+            if ctx is not None and not any(c.search(t) for c in ctx):
+                continue
             for p in patterns:
                 if p.search(t):
                     return frozenset((key,))
@@ -4884,7 +4916,8 @@ class NewsFetcher:
                     self._stat_feed_discard(_dsrc, "dup")
                 logger.info(
                     f"同故事进展已跳过: {item['title'][:60]} (≈ {_story[:60]}"
-                    f" | 同币种同动作 {STORY_REPEAT_HOURS}h 内已发)")
+                    f" | 同币种同动作 {STORY_REPEAT_HOURS}h 内已发"
+                    f" | {self._dup_diag(item['title'], _story)})")
                 continue
             unique_candidates.append(item)
             seen_titles.append(item["title"])
