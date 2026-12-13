@@ -196,6 +196,11 @@ DUP_SIMILARITY_THRESHOLD = _clamp01("DUP_SIMILARITY_THRESHOLD", _env_float("DUP_
 #   交给 ②③ 通道；实测 14 例单实体低重合对里 5 例真重复（Ledger/ETH，CJK 0.23~0.25）
 #   全保住、9 例异故事全放开（阈值 0.15 落在两者之间）。
 DEDUP_ENTITY_ONLY_CJK_FLOOR = _clamp01("DEDUP_ENTITY_ONLY_CJK_FLOOR", _env_float("DEDUP_ENTITY_ONLY_CJK_FLOOR", 0.15))
+# ★ R949：同一事件的「后续进展」去重窗口（小时）。同币种 + 同动作在窗内已发过，
+#   新一篇按进展重发处理。0 = 关闭（故不走 _positive_int：它会把 0 也吃掉）。
+#   8h 取自 12-13 实测：Conflux 停充提事件被发了 6 篇、跨 5.3h；而「不同事件的
+#   同币种稿」多数相隔更久或动作不同。
+STORY_REPEAT_HOURS = max(0, _env_int("STORY_REPEAT_HOURS", 8))
 MIN_IMPACT_SCORE = _env_int("MIN_IMPACT_SCORE", 0)                 # 最低热度分过滤，0 表示不过滤
 # ★ R709/R724：配额默认 12 → **25 → 40**（分两步，用户 2026-10-09/10-10 决策
 #   「先扩源再提量」，目标 70 但**不一次跳满**）。
@@ -2810,6 +2815,38 @@ class CacheManager:
                 titles.append(t.strip())
         return titles
 
+    def recent_story_keys(self, hours: float = 8.0) -> Dict[Tuple[str, str], str]:
+        """★ R949：近 N 小时内已发内容的 `(币种, 动作类)` → 代表标题。
+
+        给「同一事件的后续进展」用：12-13 一天里 Conflux 停充提这一件事发了 **6 篇**
+        （00:23 Upbit 停 / 00:43 Bithumb 停 / 01:46 两家 / 04:24 Coinone 也停 /
+        04:44 硬分叉 / 05:40 主网异常），标题两两 CJK Jaccard 只有 0.00~0.22，
+        判重阈值 0.65 完全看不见——每篇的措辞都被换过，但事件是同一件。
+        这里只负责把历史侧压成可 O(1) 查的键，动作词识别在
+        `NewsFetcher._story_action_keys`（纯函数、可单测）。"""
+        cutoff = datetime.now(timezone.utc).timestamp() - hours * 3600
+        out: Dict[Tuple[str, str], str] = {}
+        for item in reversed(self.cached_items):
+            if self._is_video_entry(item):
+                continue
+            try:
+                ts = datetime.fromisoformat(
+                    str(item.get("sent_at", "")).replace("Z", "+00:00"))
+            except Exception:
+                continue
+            if ts.timestamp() < cutoff:
+                continue
+            title = item.get("title")
+            if not isinstance(title, str):
+                continue
+            keys = NewsFetcher._story_action_keys(title)
+            if not keys:
+                continue
+            for tok in (item.get("tokens") or []):
+                for k in keys:
+                    out.setdefault((str(tok).upper(), k), title)
+        return out
+
     def reload(self) -> int:
         """★★ R698：重新从磁盘加载 `sent_cache.json` 并**合并**进内存视图。
 
@@ -3013,6 +3050,63 @@ _TOKEN_CJK_ALIASES = {
     "幣安幣": "BNB",
 }
 
+# ★ R949：「同故事进展」动作词表（有序，只取第一个命中）。用途见
+#   NewsFetcher._story_action_keys：同币种 + 同动作 = 同一件事的后续报告。
+#   收录标准：动作明确、方向明确、不与其他动作共现歧义。中文规则子串匹配
+#   （CJK 无词边界），英文规则用 ASCII 环视（汉字相邻不算边界，与 R307/R308 同规约）。
+#   ⚠️ ETF 净流入/流出必须排在「新高」之前：「净流入创新高」若先命中「新高」，
+#      就会与「净流出创新高」误相交。
+_STORY_ACTION_LEXICON = [
+    ("停充提", [
+        re.compile(r"暂停[^，。；,;]{0,8}(?:充提|充值|提现)"),
+        re.compile(r"(?:停掉|停止|暂停)[^，。；,;]{0,6}充提"),
+        re.compile(r"suspend(?:s|ed)?[^.]{0,24}(?:deposits?|withdrawals?)", re.I),
+    ]),
+    ("出块异常", [
+        re.compile(r"出块(?:异常|延迟|中断|缓慢|卡住)"),
+        re.compile(r"(?:主网|链上)[^，。；,;]{0,6}(?:卡块|异常|中断)"),
+        re.compile(r"block[^.]{0,12}(?:halt|outage|stall|delay)", re.I),
+    ]),
+    ("硬分叉", [re.compile(r"硬分叉"), re.compile(r"hard\s*fork", re.I)]),
+    ("被盗", [
+        re.compile(r"被盗"),
+        re.compile(r"遭(?:到)?(?:攻击|黑客)"),
+        re.compile(r"(?:黑客|攻击者)[^，。；,;]{0,8}(?:洗成|转走|搬走|清空)"),
+        re.compile(r"(?<![A-Za-z])(?:exploited?|hacked?)(?![A-Za-z])", re.I),
+    ]),
+    ("下架", [
+        re.compile(r"下架"),
+        re.compile(r"(?<![A-Za-z])delist(?:s|ed|ing)?(?![A-Za-z])", re.I),
+    ]),
+    ("上线", [
+        re.compile(r"上线|上架"),
+        re.compile(r"(?<![A-Za-z])(?:listed|listing)(?![A-Za-z])", re.I),
+    ]),
+    ("解锁", [
+        re.compile(r"解锁"),
+        re.compile(r"(?<![A-Za-z])unlock(?:s|ed)?(?![A-Za-z])", re.I),
+    ]),
+    ("ETF净流入", [
+        re.compile(r"净流入"),
+        re.compile(r"(?<![A-Za-z])inflows?(?![A-Za-z])", re.I),
+    ]),
+    ("ETF净流出", [
+        re.compile(r"净流出"),
+        re.compile(r"(?<![A-Za-z])outflows?(?![A-Za-z])", re.I),
+    ]),
+    ("爆仓", [
+        re.compile(r"爆仓|强平"),
+        re.compile(r"(?<![A-Za-z])liquidat(?:ed|ion|ions)(?![A-Za-z])", re.I),
+    ]),
+    ("升级", [
+        re.compile(r"升级"),
+        re.compile(r"(?<![A-Za-z])upgrades?(?![A-Za-z])", re.I),
+    ]),
+    # 价格方向放最后：它们最常见、最泛，让更具体的动作先命中。
+    ("价格跌破", [re.compile(r"跌破")]),
+    ("价格突破", [re.compile(r"突破")]),
+]
+
 
 def _cjk_pool_symbols(valid_symbols: Set[str]) -> List[str]:
     """池内非 ASCII 标的（币安中文 baseAsset：牛来/币安人生）。长代码优先，
@@ -3036,7 +3130,7 @@ class NewsFetcher:
 
     def __init__(self):
         # 运行统计器：供最终报告输出吞吐详情与可用性诊断
-        self.stats = {"fetched": 0, "stale": 0, "cached": 0, "near_dup": 0, "kept": 0,
+        self.stats = {"fetched": 0, "stale": 0, "cached": 0, "near_dup": 0, "story_dup": 0, "kept": 0,
                       # R277：R9 全局抓取 deadline 触发数与被放弃的迟到源名——deadline
                       # 触发时才赋真实值，未触发保持 0（与漏斗同口径：0=本轮评估过
                       # 且未触发）。迟到源不进 feeds_failed（future 未返回、_stat_fail
@@ -3708,6 +3802,61 @@ class NewsFetcher:
         a, b = cls._cjk_bigrams(title), cls._cjk_bigrams(other)
         jc = (len(a & b) / len(a | b)) if (a and b) else 0.0
         return "实体%.2f/CJK%.2f" % (je, jc)
+
+    def _story_marks(self, item: Dict[str, Any]) -> Set[Tuple[str, str]]:
+        """候选的 `(币种, 动作类)` 标记集；币种优先取自标题，标题无标的时退到摘要前 200 字。
+
+        分开取不是多余：源标题常把币种留在正文（"某交易所暂停充提" 的币种在摘要里），
+        只读标题会把整类进展判成「无标记」而漏放。"""
+        title = str(item.get("title") or "")
+        keys = self._story_action_keys(title)
+        if not keys:
+            return set()
+        universe = SymbolValidator.get_valid_symbols()
+        syms: Set[str] = set()
+        for text in (title, str(item.get("summary") or "")[:200]):
+            syms |= set(NewsFetcher.extract_tokens(text, universe))
+            if syms:
+                break
+        return {(s, k) for s in syms for k in keys}
+
+    def _story_repeat_hit(self, item: Dict[str, Any], story_keys: Dict[Tuple[str, str], str]) -> Optional[str]:
+        """★ R949：该候选是不是「同一事件的后续进展」？命中返回已发的代表标题。
+
+        判据是标记交集，不是文字相似度 —— 12-13 的 6 篇 Conflux 稿标题两两 CJK
+        Jaccard 只有 0.00~0.22，措辞被逐篇改写，相似度通道看不见同一件事。"""
+        title = str(item.get("title") or "")
+        for mark in self._story_marks(item):
+            hit = story_keys.get(mark)
+            if hit and hit != title:
+                return hit
+        return None
+
+    def _story_register(self, item: Dict[str, Any], story_keys: Dict[Tuple[str, str], str]) -> None:
+        """把本轮留下的候选也写进故事索引，使**同一轮内**的后续进展同样被拦。"""
+        title = str(item.get("title") or "")
+        for mark in self._story_marks(item):
+            story_keys.setdefault(mark, title)
+
+    @classmethod
+    def _story_action_keys(cls, title: str) -> frozenset:
+        """★ R949：标题里的「动作类」键（同币种 + 同动作 ⇒ 同一事件的进展）。
+
+        为什么需要这一层：12-13 一天里 Conflux「出块异常 → 交易所停充提 → 确认并
+        硬分叉」这一件事发了 **6 篇**，而标题两两 CJK Jaccard 只有 0.00~0.22——
+        模型把每篇的措辞都换了（Upbit停 / Bithumb停 / 两家 / Coinone也停 / 硬分叉 /
+        主网异常），0.65 的相似度阈值对「同一事件的后续进展」天然失明。
+        只认**语义动作**不认措辞：动作词表取明确、无歧义的（停充提/出块异常/硬分叉/
+        被盗/上下架/解锁/ETF 净流入出/爆仓/升级）。
+        ⚠️ 只取**第一个命中**的动作（有序），避免「净流入创新高」同时命中 流入+新高
+        而与「净流出创新高」误相交。CJK 无词边界，中文规则一律子串匹配。
+        繁体先经简繁归一（词表只写简体一套；归一缺失时按内置表降级，只是少命中）。"""
+        t = _to_simplified_for_dedup(title or "")
+        for key, patterns in _STORY_ACTION_LEXICON:
+            for p in patterns:
+                if p.search(t):
+                    return frozenset((key,))
+        return frozenset()
 
     @classmethod
     def _dedup_entry(cls, title: str) -> Tuple[str, frozenset, frozenset, frozenset, frozenset]:
@@ -4691,6 +4840,10 @@ class NewsFetcher:
         # 历史侧指纹预编译：候选逐个进来时只算自己的指纹，历史不再重复跑正则
         seen_titles = cache_mgr.recent_titles(150)
         dedup_index = self.build_dedup_index(seen_titles)
+        # ★ R949：同币种 + 同动作的「进展去重」索引（近 STORY_REPEAT_HOURS 小时）
+        # getattr：单测里的 _FakeCache 等轻量替身没有这个方法，缺了就退化成关闭。
+        _rsk = getattr(cache_mgr, "recent_story_keys", None)
+        story_keys = _rsk(STORY_REPEAT_HOURS) if (_rsk and STORY_REPEAT_HOURS > 0) else {}
         unique_candidates = []
         for item in candidates:
             dup_of = self._match_dedup_index(item["title"], dedup_index, DUP_SIMILARITY_THRESHOLD)
@@ -4705,9 +4858,22 @@ class NewsFetcher:
                     self._stat_feed_discard(_dsrc, "dup")
                 logger.info(f"近似重复热点已跳过: {item['title'][:60]} (≈ 历史: {dup_of[:60]} | {self._dup_diag(item['title'], dup_of)})")
                 continue
+            # ★ R949：同一事件的后续进展（同币种 + 同动作窗内已发）⇒ 跳过
+            _story = self._story_repeat_hit(item, story_keys) if story_keys else None
+            if _story is not None:
+                self.stats["story_dup"] = self.stats.get("story_dup", 0) + 1
+                _dsrc = item.get("source")
+                if _dsrc and _dsrc != "?":
+                    self._stat_feed_discard(_dsrc, "dup")
+                logger.info(
+                    f"同故事进展已跳过: {item['title'][:60]} (≈ {_story[:60]}"
+                    f" | 同币种同动作 {STORY_REPEAT_HOURS}h 内已发)")
+                continue
             unique_candidates.append(item)
             seen_titles.append(item["title"])
             dedup_index.append(self._dedup_entry(item["title"]))
+            if story_keys:
+                self._story_register(item, story_keys)
         candidates = unique_candidates
 
         # 排序键：热度分降序 → 时效升序（同无时间戳的新闻排在最后）→ 原始扫描顺序稳定
@@ -4739,7 +4905,7 @@ class NewsFetcher:
                 f"多源并发扫描完毕: 源在线 {feeds_ok} / 故障 {len(feeds_failed)}{extra}"
                 f"{f' ({feeds_failed})' if feeds_failed else ''} | "
                 f"扫描 {self.stats['fetched']} 条 → 过滤旧闻 {self.stats['stale']} / "
-                f"已发 {self.stats['cached']} / 近似重复 {self.stats['near_dup']} → 剩候选 {len(candidates)} 条"
+                f"已发 {self.stats['cached']} / 近似重复 {self.stats['near_dup']} / 同故事进展 {self.stats.get('story_dup', 0)} → 剩候选 {len(candidates)} 条"
                 # R273：注入截断数（只在 >0 时显形——源夹带注入 payload 必须显眼）
                 f"{f' | ⚠️ 注入截断 {inj_hits} 条{inj_detail}' if inj_hits else ''}。"
             )
@@ -12133,7 +12299,7 @@ def write_github_step_summary(fetcher: NewsFetcher, fng_index: str, campaign_int
             lines.append(f"- **本轮跳过**: {skipped_reason}（未进入抓取阶段）")
         else:
             lines.append(f"- **管线吞吐**: 扫描 {s['fetched']} 条 → 过滤旧闻 {s['stale']} / "
-                         f"已发 {s['cached']} / 近似重复 {s['near_dup']} → 候选 {s['kept']} 条")
+                         f"已发 {s['cached']} / 近似重复 {s['near_dup']} / 同故事进展 {s.get('story_dup', 0)} → 候选 {s['kept']} 条")
         # R330 续：被丢弃的错误报警进人类面。无通知渠道时 send_notification 只能把
         # 错误报警丢进 log+metrics（用户不翻全量日志就看不见）——这里把本轮丢掉的
         # 报警标题渲染成运行页第一屏的显式告警，直接回答"这轮为什么 0 发布/出故障"。
