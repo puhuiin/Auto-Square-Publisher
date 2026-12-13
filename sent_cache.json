@@ -1,16 +1,5 @@
 [
   {
-    "id": "c205cba71e069e20",
-    "title": "民主黨去信 OCC 與 CFTC!促查完 11/28 WLFI 與 USD1 波動再談 World Liberty 最終核准",
-    "source": "BlockTempo (动区动趋中文/台湾繁体)",
-    "sent_at": "2026-12-04T17:04:26.224967+00:00",
-    "tokens": [
-      "WLFI",
-      "USD1"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "615c560daafbdbd9",
     "title": "Mark Zuckerberg’s Meta AI Predicts a Monster Dogecoin Win Over XRP: Could It Happen?",
     "source": "CryptoNews (全球快讯)",
@@ -5150,6 +5139,16 @@
     "sent_at": "2026-12-13T19:03:53.727733+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "9d5a83b9d2fae450",
+    "title": "Bitcoin Options Expiry: $12.4 Billion on Christmas. Can BTC Hit $64K?",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-13T19:24:07.919410+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
