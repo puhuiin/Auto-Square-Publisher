@@ -201,6 +201,11 @@ DEDUP_ENTITY_ONLY_CJK_FLOOR = _clamp01("DEDUP_ENTITY_ONLY_CJK_FLOOR", _env_float
 #   8h 取自 12-13 实测：Conflux 停充提事件被发了 6 篇、跨 5.3h；而「不同事件的
 #   同币种稿」多数相隔更久或动作不同。
 STORY_REPEAT_HOURS = max(0, _env_int("STORY_REPEAT_HOURS", 8))
+# ★ R950：泛化动作（升级/跌破/突破）另需的最低 CJK 重合。实测分得干净：
+#   误拦对 0.05/0.06，真进展对 0.13~0.19（0.10 落在中间）。具体动作不设此闸。
+STORY_GENERIC_ACTION_CJK_FLOOR = _clamp01(
+    "STORY_GENERIC_ACTION_CJK_FLOOR", _env_float("STORY_GENERIC_ACTION_CJK_FLOOR", 0.10))
+_STORY_GENERIC_ACTIONS = frozenset(("升级", "价格跌破", "价格突破"))
 MIN_IMPACT_SCORE = _env_int("MIN_IMPACT_SCORE", 0)                 # 最低热度分过滤，0 表示不过滤
 # ★ R709/R724：配额默认 12 → **25 → 40**（分两步，用户 2026-10-09/10-10 决策
 #   「先扩源再提量」，目标 70 但**不一次跳满**）。
@@ -3824,12 +3829,24 @@ class NewsFetcher:
         """★ R949：该候选是不是「同一事件的后续进展」？命中返回已发的代表标题。
 
         判据是标记交集，不是文字相似度 —— 12-13 的 6 篇 Conflux 稿标题两两 CJK
-        Jaccard 只有 0.00~0.22，措辞被逐篇改写，相似度通道看不见同一件事。"""
+        Jaccard 只有 0.00~0.22，措辞被逐篇改写，相似度通道看不见同一件事。
+
+        ★ 泛化动作（升级/跌破/突破）另要文字支持：它们一周出现几十次，光靠
+        (币种,升级) 会误拦——实测 12-11「Lighter 完成证明系统升级」被「以太坊抗量子
+        共识升级」吃掉（两篇都含 ETH+升级，CJK 只有 0.05，但主角不同）。
+        具体动作（停充提/被盗/硬分叉…）不需要：Hylo 白帽赏金 vs 被盗金额那对 CJK 才
+        0.06，仍是真的同一件事。"""
         title = str(item.get("title") or "")
         for mark in self._story_marks(item):
             hit = story_keys.get(mark)
-            if hit and hit != title:
-                return hit
+            if not hit or hit == title:
+                continue
+            if mark[1] in _STORY_GENERIC_ACTIONS:
+                a, b = self._cjk_bigrams(title), self._cjk_bigrams(hit)
+                j = (len(a & b) / len(a | b)) if (a and b) else 0.0
+                if j < STORY_GENERIC_ACTION_CJK_FLOOR:
+                    continue
+            return hit
         return None
 
     def _story_register(self, item: Dict[str, Any], story_keys: Dict[Tuple[str, str], str]) -> None:
