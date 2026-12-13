@@ -1,25 +1,5 @@
 [
   {
-    "id": "bd55ccc78f6f26e9",
-    "title": "Algorand (ALGO) Defies the Crypto Carnage With a 30% Explosion: Is a Bigger Rally Next?",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-12-03T21:23:57.506867+00:00",
-    "tokens": [
-      "ALGO"
-    ],
-    "lang": "en"
-  },
-  {
-    "id": "f7486c8c2b08b366",
-    "title": "SOL突破70 USDT,24H跌幅收窄至3%",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-03T21:43:55.632717+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "29794a797ab255d8",
     "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
     "source": "Cointelegraph (全球综合快讯)",
@@ -5159,6 +5139,26 @@
     "sent_at": "2026-12-12T23:44:01.070252+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "abdf9bc537bcd1a9",
+    "title": "Upbit因Conflux eSpace出块延迟暂停CFX充提,交易不受影响",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-13T00:23:57.010290+00:00",
+    "tokens": [
+      "CFX"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "cd1cf02ad281d9f7",
+    "title": "Hyperliquid’s entry into crypto ETFs reveals who decides which tokens investors own",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-13T00:27:38.124530+00:00",
+    "tokens": [
+      "HYPE"
     ],
     "lang": "zh-CN"
   }
