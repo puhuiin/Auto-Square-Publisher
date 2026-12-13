@@ -17,7 +17,7 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - name: Probe RSS candidates
         run: |
@@ -104,4 +104,99 @@ jobs:
               if code != "200" or not is_feed:
                   snip = re.sub(r"\s+", " ", txt[:160]).strip()
                   print("    响应体前 160 字: %s" % (snip or "(空)"))
+          PY
+
+      - name: Probe RSSHub aggregation routes (R932 · 中文候选供给)
+        run: |
+          set +e
+          echo "=== RSSHub 聚合：实例 × 路由矩阵 ==="
+          echo "=== 背景：中文源直连全线失败（404/返网页/连不上），聚合是补 zh-CN 供给的路径 ==="
+          echo "=== 判定标准：HTTP 200 + 条目>=1 + 近48h>=1（对照 MAX_NEWS_AGE_HOURS=48）==="
+          python3 - <<'PY'
+          import subprocess, re, html, datetime
+
+          INSTANCES = [
+              ("rsshub.app (官方)", "https://rsshub.app"),
+              ("rsshub.rssforever.com", "https://rsshub.rssforever.com"),
+          ]
+          ROUTES = [
+              ("panewslab/news",          "PANews 资讯"),
+              ("chaincatcher/news",       "链捕手 最新资讯"),
+              ("foresightnews/news",      "Foresight 快讯"),
+              ("jinse/timeline",          "金色财经 头条"),
+              ("jinse/lives",             "金色财经 快讯"),
+              ("odaily/newsflash",        "Odaily 快讯"),
+              ("odaily/post",             "Odaily 最新文章"),
+              ("techflowpost/express",    "深潮 快讯"),
+              ("theblockbeats",           "律动 首页"),
+              ("tokeninsight/bulletin/zh","TokenInsight 快讯"),
+          ]
+          UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+                "(KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36")
+          NOW = datetime.datetime.now(datetime.timezone.utc)
+
+          def fetch(url):
+              # 先清空输出文件：curl 失败(HTTP=000)时会读到上一次残留 body
+              try:
+                  open("/tmp/f.out", "wb").close()
+              except Exception:
+                  pass
+              p = subprocess.run(
+                  ["curl", "-sS", "-L", "--compressed", "-4", "-m", "30", "-o", "/tmp/f.out",
+                   "-w", "%{http_code} %{content_type} %{size_download}",
+                   "-H", "User-Agent: " + UA,
+                   "-H", "Accept: application/atom+xml, application/rss+xml, application/xml, */*"],
+                  capture_output=True, text=True, errors="replace")
+              meta = (p.stdout or "").strip().split()
+              body = b""
+              try:
+                  body = open("/tmp/f.out", "rb").read()
+              except Exception:
+                  pass
+              return p.returncode, (meta + ["?", "?"])[:3], body
+
+          def parse_ts(s):
+              s = (s or "").strip()
+              for fmt in ("%a, %d %b %Y %H:%M:%S %z",
+                          "%Y-%m-%dT%H:%M:%S%z", "%Y-%m-%dT%H:%M:%SZ",
+                          "%Y-%m-%d %H:%M:%S"):
+                  try:
+                      return datetime.datetime.strptime(s, fmt)
+                  except Exception:
+                      continue
+              return None
+
+          for inst, base in INSTANCES:
+              print("\n############ 实例: %s ############" % inst)
+              for route, desc in ROUTES:
+                  rc, meta, body = fetch(base + "/" + route)
+                  code, ctype = meta[0], meta[1]
+                  txt = body.decode("utf-8", "replace")
+                  n_entries = len(re.findall(r"<(entry|item)[ >]", txt, re.I))
+                  titles = re.findall(r"<title[^>]*>(.*?)</title>", txt, re.S | re.I)
+                  item_titles = [html.unescape(re.sub(r"<!\[CDATA\[(.*?)\]\]>", r"\1", t, flags=re.S)).strip()
+                                 for t in titles[2:4]]
+                  stamps = []
+                  for m in re.finditer(r"<(published|updated|pubDate)[^>]*>(.*?)</\1>", txt, re.I | re.S):
+                      ts = parse_ts(m.group(2))
+                      if ts and ts.tzinfo is None:
+                          ts = ts.replace(tzinfo=datetime.timezone.utc)
+                      if ts:
+                          stamps.append(ts)
+                  fresh = sum(1 for t in stamps
+                              if 0 <= (NOW - t).total_seconds() <= 48 * 3600)
+                  body_blocks = re.findall(r"<(description|content|summary)[^>]*>(.*?)</\1>",
+                                           txt, re.I | re.S)
+                  with_body = sum(1 for _, c in body_blocks
+                                  if len(re.sub(r"<[^>]+>|\s", "", c)) > 40)
+                  ok = (code == "200" and n_entries >= 1 and fresh >= 1)
+                  print("%-4s %-20s HTTP=%s type=%s bytes=%d 条目=%d 近48h=%d 有正文=%d 前2:%s"
+                        % ("OK" if ok else "--", desc, code, (ctype or "?")[:14],
+                           len(body), n_entries, fresh, with_body,
+                           " | ".join(x[:36] for x in item_titles) if item_titles else "(无)"))
+                  if not ok:
+                      print("      ↳ %s" % (re.sub(r"\s+", " ", txt[:120]).strip() or "(空)"))
+                      if code == "429":
+                          print("      ↳ 429 ⇒ 实例对 runner 限流/封禁，此实例不再多试")
+                          break
           PY
