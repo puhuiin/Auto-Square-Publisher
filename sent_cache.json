@@ -1,16 +1,5 @@
 [
   {
-    "id": "818be754ec680e4c",
-    "title": "AI 对加密算法的威胁:一场被误读的密码学危机",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-04T06:04:18.820422+00:00",
-    "tokens": [
-      "BTC",
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "2caa00987b8eda6a",
     "title": "从盗币到劫持算力:加密行业的安全风险,正在如何演变?",
     "source": "深潮TechFlow (中文/简体)",
@@ -5156,6 +5145,16 @@
     "sent_at": "2026-12-13T09:24:15.149447+00:00",
     "tokens": [
       "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "54fe9c92a37bc767",
+    "title": "Binance Founder CZ Sets Christmas Deadline for BNB Chain Quantum Testnet",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-13T10:04:16.857707+00:00",
+    "tokens": [
+      "BNB"
     ],
     "lang": "zh-CN"
   }
