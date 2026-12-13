@@ -8752,8 +8752,16 @@ class CampaignScanner:
                     # 情报连续 14h+ 无法刷新，发布只能走 intel_degraded 降级。
                     # finish=length 属确定性预算耗尽——直接跳到新封顶 4500，不再 +1200 阶梯
                     # （两次尝试的阶梯从 1600 只能到 2800，到不了新封顶）。
-                    effective_max_tokens = 1600 if _is_reasoning_channel(provider.name, provider.model) else 900
-                    intel_budget_cap = 4500
+                    # R944 生产实锤（12-13 05:31Z–05:40Z）：4500 封顶也被思考链吃满 ——
+                    # deepseek-v4.1-flash 与 openrouter/free 各 2 次全部 finish=length、
+                    # 空内容（usage 5685 / 5668，completion 打满 4500），3 通道 6 次调用
+                    # 烧掉 510.9s 后整轮失败 → 2h 退避 → 活动标签降级成 2 个默认值
+                    # （返佣生命线）。成功样本 total 4503/4795/4956 ⇒ completion 约 3~3.4k，
+                    # 推理通道需要留出思考余量：封顶抬到 12000（非推理 6000）。
+                    # 仍是"上界不是预付"，自然结束的调用不会多花。
+                    _reasoning = _is_reasoning_channel(provider.name, provider.model)
+                    effective_max_tokens = 1600 if _reasoning else 900
+                    intel_budget_cap = 12000 if _reasoning else 6000
                     resp = None
                     for _intel_attempt in (0, 1):
                         resp = client.chat.completions.create(
