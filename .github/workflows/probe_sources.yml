@@ -153,7 +153,8 @@ jobs:
                   ["curl", "-sS", "-L", "--compressed", "-4", "-m", "20", "-o", "/tmp/f.out",
                    "-w", "%{http_code} %{content_type} %{size_download}",
                    "-H", "User-Agent: " + UA,
-                   "-H", "Accept: application/atom+xml, application/rss+xml, application/xml, */*"],
+                   "-H", "Accept: application/atom+xml, application/rss+xml, application/xml, */*",
+                   url],
                   capture_output=True, text=True, errors="replace")
               meta = (p.stdout or "").strip().split()
               body = b""
