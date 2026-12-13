@@ -74,6 +74,11 @@ _TITLE_BAN_DEPLOYED = "2026-09-21"
 #   现在：流水线的拒稿门、日报的合规扫描、验收脚本的旗标率**共用同一来源** ✓。
 from ai_flavor import AI_FLAVOR_HARD as _AI_FLAVOR_HARD  # noqa: E402
 QUALITY_SCAN_WINDOW = 20  # 最近 N 篇发布帖做合规扫描
+# ★ R957：零产出源告警的候选量下限。取 300（≈ 一天 12 轮 × 25 条）——新源第一天
+# 必然 0 篇，阈值低了全是噪声；高了会漏掉"一天灌上千条旧闻"的源（99Bitcoins 1080/天）。
+# 发布率门槛 0.5‰（1 篇/2000 条）：实测 1‰ 会把 Protos(0.78‰)、Bitcoin Magazine(0.90‰)
+# 这类还活着的源也报进来，天天上榜就成了背景噪声；0.5‰ 只留真死源（DailyHodl 0.09‰）。
+ZERO_YIELD_MIN_ENTRIES = 300
 # R603：操纵归因（万能阴谋论）扫描词——R596 用轮换 hedge 词+可观察驱动指导压
 # 「我猜这波是主力出货」的腔调，但实发验证（R596 后首 3 帖）显示：逐字「我猜」确实
 # 消失、hedge 已多样化，可**语义上的「利好不涨=有人出货/烟雾弹/送流动性」操纵叙事
@@ -3822,6 +3827,38 @@ def render_text(s, rows=None):
                 # 沉默不是通过）。
                 lines.append("     ℹ️ 丢弃归因暂无数据（本窗口遥测均为 R621 之前的历史行，"
                              "入选率低无法区分源劣化与跨源同题，暂勿据此换源）")
+        # ★★ R957：**零产出源点名**。此前"设置正确但从不产出"的源在报表里完全隐形：
+        #   · 入选率面板只看 `kept` ⇒ 把这类源当健康（DailyHodl kept 25.6%，看着很好）；
+        #   · 发布侧 `by_source` 只列**有发布**的源 ⇒ 0 篇的源直接不出现。
+        #   12-13 实测：DailyHodl 11 天 11701 条只发出 **1 篇**（11-25，距今 18 天）、
+        #   99Bitcoins 上线 54 轮 1080 条 **0 篇**（旧闻 90.3%）——两个都靠人工翻
+        #   原始 metrics.jsonl 才发现。判据：窗内 entries ≥ 300 且**发布率 < 0.5‰**（= 1 篇/2000 条）。
+        #   ⚠️ 不能用"发布恰好为 0"：DailyHodl 在 5000 行窗口里还留着 18 天前那 1 篇，
+        #     就会被判成"不是零产出"而漏报（实测踩到，第一版就是这么写的）。
+        #   ⚠️ 只用总量会误伤新源：新加源第一天必然 0 篇，所以门槛是"一天灌 300+ 条
+        #     候选还几乎不发"，且只报不做决定（换源/撤源仍要人工看 audit_perf ④）。
+        _bs_pub = s.get("by_source") or {}
+        _pub_base = {}
+        for _k, _n in _bs_pub.items():
+            _b = str(_k).split(" (")[0]
+            _pub_base[_b] = _pub_base.get(_b, 0) + int(_n or 0)
+        _zero = []
+        for _fname, _v in (runs.get("feed_yield") or {}).items():
+            _ents = int(_v[0]) if _v else 0
+            if _ents < ZERO_YIELD_MIN_ENTRIES:
+                continue
+            _np = _pub_base.get(_fname, 0)
+            if _np >= _ents / 2000.0:
+                continue
+            _zs = (_v + [0, 0, 0])[2]
+            _zero.append((_ents, _zs, _np, _fname))
+        if _zero:
+            _zero.sort(reverse=True)
+            _bits = ["%s %d 条→%d 篇（旧闻 %.0f%%）" % (_n, _e, _p, 100.0 * _zs / _e)
+                     for _e, _zs, _p, _n in _zero[:5]]
+            lines.append("  🕳 零产出/近零产出源（窗内 %d+ 条候选、发布率 <0.5‰）: %s —— "
+                         "请评估换源/撤源（判据见 R957，人工复核用 audit_perf ④）"
+                         % (ZERO_YIELD_MIN_ENTRIES, "、".join(_bits)))
         # R613：源健康告警的新鲜度。三类都是全史累计，缺时间维度时陈迹与活警
         # 同貌（生产：注入截断最后发生距今 49h、空 feed 67h、硬故障 42h，面板
         # 仍与事发当日完全一样）。这里按"距最后一次发生多久"给新鲜度标签：

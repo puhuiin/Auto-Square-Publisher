@@ -1743,11 +1743,18 @@ RSS_FEEDS = [
         "url": "https://u.today/rss",
         "lang": "en",
     },
-    {
-        "name": "DailyHodl (山寨异动与百倍币叙事)",
-        "url": "https://dailyhodl.com/feed/",
-        "lang": "en",
-    },
+    # ★★ R957：**撤掉 DailyHodl**——证据（12-13 线上 metrics.jsonl，1323 轮 ≈ 11 天）：
+    #   · 扫描 11701 条、`kept` 2992（25.6%，看着不低）、其中 **8352 条被判旧闻**
+    #     （71.4%）⇒ 每轮约 9 条要过一遍年龄/去重，绝大多数本来就是旧料；
+    #   · 最终**发布只有 1 篇**，而且是 11-25T14:04（距今 18 天，1323 轮全零）；
+    #   · 硬故障 0 ⇒ 既不是坏了，也不是没料，是**料进来永远赢不了**；
+    #     R922 撤 Watcher.Guru 的判据是 21 天 6 条，它比那还差一个量级。
+    #   ⚠️ 恢复只需取消下面 5 行注释。
+    # {
+    #     "name": "DailyHodl (山寨异动与百倍币叙事)",
+    #     "url": "https://dailyhodl.com/feed/",
+    #     "lang": "en",
+    # },
     {
         "name": "CryptoSlate (新赛道与代币经济)",
         "url": "https://cryptoslate.com/feed/",
@@ -1842,8 +1849,15 @@ RSS_FEEDS = [
     #   kept 长期为 0（全是旧闻/重复），照样撤掉（R922 的教训）。
     {"name": "Bitcoin.com (比特币主线与机构)", "url": "https://bitcoin.com/feed/",
      "lang": "en"},                                                  # 12
-    {"name": "99Bitcoins (监管与政策)", "url": "https://99bitcoins.com/feed/",
-     "lang": "en"},                                                  # 22
+    # ★★ R957：**撤掉 99Bitcoins**（R931 加的"CoinDesk 替代源"之一，没顶住）——
+    #   证据（12-12 20:02Z 上线后的 54 轮，12-13 线上件）：
+    #   扫描 1080 条、**975 条被判旧闻（90.3%）**、`kept` 只剩 105、**发布 0 篇**、
+    #   硬故障 0。R931 加源时写死的验收线正是"kept 长期为 0（全是旧闻）就撤掉"，
+    #   它命中得比 Watcher.Guru 更狠（陈旧率 90% vs 99.8%、但人家 21 天才 6 条料，
+    #   它 1 天就灌 1080 条）。
+    #   ⚠️ 与它同批补的 **Bitcoin.com 保留**（7 天 3 篇、陈旧率 0%）。
+    # {"name": "99Bitcoins (监管与政策)", "url": "https://99bitcoins.com/feed/",
+    #  "lang": "en"},                                                  # 22
     # ★★ R922：**撤掉 Watcher.Guru（快讯）**——证据（12-05 线上件，21 天 / 1659 轮）：
     #   · 硬故障 **1037 轮**，占**全部硬故障的 55%**（排在它后面的是吴说 593、
     #     Bitcoinist 99、CoinJournal 67）⇒ 源健康那行告警长期被它一个站主导，
