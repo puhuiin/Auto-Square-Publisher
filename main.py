@@ -11977,6 +11977,15 @@ class TelegramChannelPublisher(BasePublisher):
 # ---------------------------------------------------------------------------
 # 模块八：多渠道通知与异常报警系统 (Notifier)
 # ---------------------------------------------------------------------------
+class NotifyPermanentError(ValueError):
+    """★ R952：**配置级**投递失败（重试必然同样失败）。
+
+    生产实证（12-13 14:19Z）：WEBHOOK_URL 的钉钉 token 早已失效，每次投递都回
+    `{"errcode":300005,"errmsg":"token is not exist"}`。`_deliver` 照旧 sleep 2s 再试
+    一次 ⇒ 每篇帖子白烧 ~3s 与一个请求，而结果不可能变。
+    与瞬态错误（超时/5xx/限流）区分：那一类重试是有意义的，必须保留。"""
+
+
 class Notifier:
     """
     支持多渠道状态与错误报警通知：
@@ -11998,6 +12007,12 @@ class Notifier:
     # 本进程，由 write_github_step_summary 渲染成显式告警块（只在有丢警时显形）。
     # _run_main 启动时清空，保证只反映当前轮次。
     _dropped_error_titles: List[str] = []
+
+    # ★ R952：Webhook 本轮是否已因配置级错误（钉钉 token 失效）失败；
+    # 与该轮是否已就"渠道失效"发过 Issue 通知。后者防一次运行里每篇帖子各建一条 Issue
+    # （upsert 虽不重复建，但仍是每篇一次 API 调用），每轮提示一次足够。
+    _webhook_perm_failed = False
+    _perm_reported_this_run = False
 
     @classmethod
     def _alert_in_cooldown(cls, title: str) -> bool:
@@ -12153,10 +12168,14 @@ class Notifier:
         异常（HTTP 200 但 code != 成功）都只记一条 warning——而报警恰恰在系统
         出故障时发送，此时网络本就可疑，丢一条关键报警的代价远大于多一次请求。
         send_fn 负责把"HTTP 非 2xx / 业务码不对"转成异常，本函数只管重试与日志。
-        secrets：该渠道的密钥元组，用于异常文本遮蔽（密钥在 URL 的渠道必传）。"""
+        secrets：该渠道的密钥元组，用于异常文本遮蔽（密钥在 URL 的渠道必传）。
+        ★ R952：`NotifyPermanentError` 不重试——配置级失败重试必然同败，白等 2s。"""
         try:
             send_fn()
             return True
+        except NotifyPermanentError as e:
+            logger.warning(f"{channel}配置级失效，不重试: {Notifier._sanitize_exc(e, secrets)}")
+            return False
         except Exception as e:
             logger.debug(f"{channel}首次投递失败，2s 后重试一次: {Notifier._sanitize_exc(e, secrets)}")
         time.sleep(2)
@@ -12297,11 +12316,32 @@ class Notifier:
                     return          # 非 JSON 响应（代理页等）不误判
                 if isinstance(body, dict) and "errcode" in body \
                         and body.get("errcode") not in (0, None):
+                    # R952：300005 = token is not exist，**配置级**失败 ——
+                    # 重试同一 URL 必然同败，交给 _deliver 直接放弃（并置位供上层提示一次）。
+                    if body.get("errcode") == 300005:
+                        Notifier._webhook_perm_failed = True
+                        raise NotifyPermanentError(f"钉钉返回业务错误: {r.text[:150]}")
                     raise ValueError(f"钉钉返回业务错误: {r.text[:150]}")
 
             if Notifier._deliver("Webhook", _send_webhook, secrets=(webhook_url,)):
                 logger.info("已发送 Webhook 状态通知。")
                 delivered_any = True
+
+        # ★★ R952：成功通知撞上**配置级**失效 ⇒ 这条"发帖成功"永久无人接收。
+        #   错误路径有 R933 的 Issue 兜底，成功路径没有 ⇒ 死 token 可以静默很多天
+        #   （12-13 实测：每篇帖子一条 WARNING 后继续发帖，运营侧零可见）。
+        #   只在"所有外部渠道都没送达"且本轮首次时走 Issue —— upsert 不重复建题，
+        #   但每轮一次已足够把"渠道失效"变成用户看得见的事实。
+        if (not delivered_any and not is_error and Notifier._webhook_perm_failed
+                and not Notifier._perm_reported_this_run):
+            Notifier._perm_reported_this_run = True
+            if Notifier._issue_fallback(
+                    "通知渠道配置失效（钉钉 token is not exist）",
+                    "WEBHOOK_URL 每次投递返回 errcode=300005；"
+                    "请在仓库 Settings → Secrets and variables 更新钉钉机器人 token。"):
+                logger.warning("已就通知渠道配置失效建/更新 Issue（每轮一次）。")
+                append_metrics({"outcome": "notify_channel_permanent",
+                                "reason": "dingtalk_300005"})
 
         # R933：外部渠道全失败时，用 GitHub Issue 做最后兜底；成功才记 12h 冷却。
         issue_delivered = False
