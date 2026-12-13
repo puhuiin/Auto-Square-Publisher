@@ -1,17 +1,5 @@
 [
   {
-    "id": "91b74783b34d0e58",
-    "title": "Crypto Price Analysis Dec-04: ETH, XRP, ADA, BNB, and HYPE",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-12-04T13:04:20.793642+00:00",
-    "tokens": [
-      "ETH",
-      "XRP",
-      "ADA"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "e8f9cf136544a3ba",
     "title": "Michael Saylor:比特币量子计算恐慌是 Anthropic 和 Cloudflare 的营销胜利",
     "source": "深潮TechFlow (中文/简体)",
@@ -5156,6 +5144,17 @@
     "sent_at": "2026-12-13T14:44:02.505672+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "3831863f22a94ecb",
+    "title": "Why Loopscale paused two Solana vaults after the Hylo attack",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-13T15:23:57.569802+00:00",
+    "tokens": [
+      "USDC",
+      "SOL"
     ],
     "lang": "en"
   }
