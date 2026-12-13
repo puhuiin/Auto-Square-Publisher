@@ -2968,10 +2968,17 @@ TOKEN_NAME_ALIASES = {
     # 两天热搜第一——此前提取全靠标题恰带裸代码 "ZEC"（"Zcash (ZEC) soars..."
     # 式双写标题），纯全名引用会漏召回丢挂件。零撞词面（无英文词含 zcash）。
     "zcash": "ZEC",
+    # R948：生产实录 3 条 Kaspa 标题（"Kaspa Ledger Exploited, Funds Stolen…"、
+    # "Major Kaspa wallet emptied…"）在 no_token 门被拒——KAS 是币安现货标的，
+    # 但表里没有全名。零撞词面（无英文词含 kaspa）。
+    "kaspa": "KAS",
 }
-# 别名词预编译（ASCII 用 \b 整词边界，防 Bitcoiner/ethereum-killer 误匹配）
+# 别名词预编译（ASCII 侧用 ASCII 边界环视，防 Bitcoiner/ethereum-killer 误匹配）。
+# ★ R948：原先用 `\b`，而 `\b` 在「元Solana攻击」这类**汉字紧邻**处不成立（汉字是
+#   word char）⇒ 中文标题里的全名别名整条召回不到。生产实录：「…986万美元Solana
+#   攻击中净获利519万美元」被 no_token 门判死。与 R307/R308 同规约改环视。
 _TOKEN_ALIAS_PATTERNS = {
-    name: (re.compile(rf"\b{re.escape(name)}\b", re.IGNORECASE), ticker)
+    name: (re.compile(rf"(?<![A-Za-z0-9]){re.escape(name)}(?![A-Za-z0-9])", re.IGNORECASE), ticker)
     for name, ticker in TOKEN_NAME_ALIASES.items()
 }
 # CJK 全名别名：中文媒体（BlockTempo 等）写"比特币/以太坊"——同样漏召回。
