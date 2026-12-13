@@ -1,15 +1,5 @@
 [
   {
-    "id": "1dfc854fb7b7d071",
-    "title": "巨鲸将剩余约 15 万枚 HYPE 转入 Coinbase Prime",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-04T18:03:58.922682+00:00",
-    "tokens": [
-      "HYPE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "2a186ad28a4ae2b5",
     "title": "Jed McCaleb's Stellar (XLM) Just Landed the First SEC-Registered Sovereign Bond",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5148,6 +5138,18 @@
     "sent_at": "2026-12-13T20:24:07.858519+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "84fc66e69356f916",
+    "title": "Crypto Bloodbath Far From Over? Pundit Projects Bitcoin Could Crash to $27K, XRP to $0.16 in Worst-Case Scenario",
+    "source": "ZyCrypto (新币与空投)",
+    "sent_at": "2026-12-13T20:44:07.310349+00:00",
+    "tokens": [
+      "XRP",
+      "BTC",
+      "ETH"
     ],
     "lang": "en"
   }
