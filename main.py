@@ -365,6 +365,26 @@ def _token_daily_limit(token: str) -> int:
 # 穿透。真实市场级事件（加息/被盗/ETF 出逃）生产分布在 29~34 档；30 分界把
 # 常规帖还给限流（垂直度保护），事件帖仍放行。独立于长文门槛，可单独调。
 TOKEN_LIMIT_BYPASS_IMPACT = _env_int("TOKEN_LIMIT_BYPASS_IMPACT", 30)  # 限流绕过门槛：触顶代币的热度低于此值仍被限流
+
+# ★★ R953（预注册实验，默认 0 = 关闭）：**空轮保底放行**。
+#   12-13 15:03Z 生产实录：扫描 198 → 候选 90 → **发布 0 篇**，当日只用掉 18/60 配额。
+#   原因：BTC 已发 12/12（24h）、ETH 6/6、CFX 6/6，被拦条目的 base 热度最高只有 22
+#   （次高 19/19/18/18），全都低于 30 的高影响放行门槛；其余候选无标的直接跳过。
+#   ⇒ 限流在"正常轮"是垂直度保护（对），在"整轮无米"时把最好的稿也一起吞了（错）。
+#   候选按热度降序 ⇒ 列表前段被限流的条目本就该先于后段的弱条目发出，
+#   保底**不改变"选最好的"**，只是允许"被限流、但仍是本轮最好"的条目发布。
+#   ⚠️ 只在 `posted_count == 0` 时生效：正常轮一旦发出第一篇，限流照旧收紧。
+#   ⚠️ 与 30 的高影响放行分开计数（`token_limit_empty_floor`）——后者是"真实事件档"，
+#      掺进保底会污染 R216 的门槛复评口径。
+#   ⚠️ 默认 0=关 ⇒ 未设仓库变量零影响；回滚=删变量。
+TOKEN_CAP_EMPTY_ROUND_FLOOR = _env_int("TOKEN_CAP_EMPTY_ROUND_FLOOR", 0)
+
+
+def _token_cap_empty_floor_hit(base_impact: int, posted_count: int) -> bool:
+    """★ R953 空轮保底判定。纯函数：闸门内联条件不可单测，抽出来才验得动。
+    只在「开关打开 + 本轮尚未发出任何一篇」时成立 —— 正常轮流转后限流立即收紧。"""
+    return (TOKEN_CAP_EMPTY_ROUND_FLOOR > 0 and posted_count == 0
+            and base_impact >= TOKEN_CAP_EMPTY_ROUND_FLOOR)
 MAX_TOKENS_PER_POST = _env_int("MAX_TOKENS_PER_POST", 3)           # 单帖挂件标的上限（清单式行情日评可提取 9+ 币）
 
 # ══════════════════════════════════════════════════════════════
@@ -13750,6 +13770,8 @@ def _run_main():
     # R215：限流高影响放行计数——放行是限流决策的另一半，只记跳过会把
     # "限流正常工作"误读成"限流疯狂拦截"（生产 R208 时代 8 次放行零留痕）
     token_limit_bypassed = 0
+    # ★ R953：空轮保底放行计数（与高影响放行分开，避免污染门槛复评口径）
+    token_limit_empty_floor = 0
     # ★ R728：**逐币**记录限流拦截分布（`{代币: 次数}`）。
     # 为什么必须有：R718 按浏览价值分档限流，但档位是否与**候选供给**匹配，
     # 光看总数 `skipped_token_limit` 判断不了——总数上升可能是"候选变多"，
@@ -13934,6 +13956,13 @@ def _run_main():
                         logger.info(
                             f"代币 {capped} 已达 24h 限流，但本条热度 {base_impact} "
                             f">= {TOKEN_LIMIT_BYPASS_IMPACT}（高影响放行）: {title[:50]}")
+                    elif _token_cap_empty_floor_hit(base_impact, posted_count):
+                        # ★ R953：空轮保底——本轮一篇都没发时，允许"被限流但仍是
+                        #   本轮最好"的条目发布（候选按热度降序 ⇒ 前段优于后段）。
+                        token_limit_empty_floor += 1
+                        logger.info(
+                            f"代币 {capped} 已达 24h 限流，但本轮零产出且本条热度 {base_impact} "
+                            f">= 空轮保底 {TOKEN_CAP_EMPTY_ROUND_FLOOR}（保底放行）: {title[:50]}")
                     else:
                         # R216：拦截侧顶分留痕——多日后顶分仍只贴着 20~26 常规档
                         # 说明门槛健康；顶分频繁逼近门槛值即需复评（真事件被吞）。
@@ -14949,6 +14978,8 @@ def _run_main():
         "intel_degraded": campaign_intel_degraded,
         # R215：限流放行计数——与 skipped_token_limit 互补，放行/拦截两侧都可观测
         "token_limit_bypassed": token_limit_bypassed,
+        # ★ R953：空轮保底放行次数——与上面分开，用于判断"保底是否真在填空轮"
+        "token_limit_empty_floor": token_limit_empty_floor or None,
         # ★ R728：**逐币**限流拦截分布。判断"档位是否与候选供给匹配"的唯一数据面
         #（XRP 浏览基线最低⇒低档收紧，可它是候选高频币 ⇒ 需看它实际被拦多少）。
         # ⚠️ 空 dict 不落行（append_metrics 过滤）——多数轮无拦截，不该增行体积。

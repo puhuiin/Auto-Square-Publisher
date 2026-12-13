@@ -721,7 +721,7 @@ class TestR883ExperimentSwitchWiring(unittest.TestCase):
         for key in ("ZH_OFFWIN_CAP", "LOW_HOUR_CAP", "ZH_WINDOW_DOUBLE_PER_RUN",
                     "ZH_WINDOW_GAP_MIN", "ZH_WINDOW_MAX_PER_RUN",
                     "DEDUP_ENTITY_ONLY_CJK_FLOOR", "STORY_REPEAT_HOURS",
-                    "STORY_GENERIC_ACTION_CJK_FLOOR"):
+                    "STORY_GENERIC_ACTION_CJK_FLOOR", "TOKEN_CAP_EMPTY_ROUND_FLOOR"):
             self.assertIn("%s: ${{ vars.%s }}" % (key, key), wf,
                           f"{key} 没接 vars ⇒ 设仓库变量也不生效")
 
