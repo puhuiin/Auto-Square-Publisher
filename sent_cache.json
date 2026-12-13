@@ -1,15 +1,5 @@
 [
   {
-    "id": "2f24640cc5c007fc",
-    "title": "Zcash Price Breaks Above $900, $7.79 Million in Wallet Transfers Reported",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-12-04T17:44:21.235614+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "1dfc854fb7b7d071",
     "title": "巨鲸将剩余约 15 万枚 HYPE 转入 Coinbase Prime",
     "source": "深潮TechFlow (中文/简体)",
@@ -5148,6 +5138,16 @@
     "sent_at": "2026-12-13T19:43:11.574081+00:00",
     "tokens": [
       "ARK"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "fa2f9b61425884c2",
+    "title": "瑞士EFG银行联合SBI与Fireblocks完成Solana首笔代币化交易",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-13T20:24:07.858519+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "en"
   }
