@@ -1,15 +1,5 @@
 [
   {
-    "id": "25046f527bf7be0b",
-    "title": "留出 15% 卖币退路之后,比特币财库的高溢价还能撑多久?",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-04T12:24:10.252048+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "f3b0815c5f627917",
     "title": "留出 15% 賣幣退路之後,比特幣財庫的高溢價還能撐多久?",
     "source": "深潮TechFlow (中文/繁体)",
@@ -5156,6 +5146,16 @@
     "sent_at": "2026-12-13T14:04:13.195244+00:00",
     "tokens": [
       "SHIB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "cb35df3bd28fe2c7",
+    "title": "$1 XRP Comeback Is Troublesome With This Trading Volume",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-13T14:19:54.490501+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
