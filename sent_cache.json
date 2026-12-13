@@ -1,15 +1,5 @@
 [
   {
-    "id": "02836be9ca8665c9",
-    "title": "七张图表解读,为何我认为比特币已迎来本轮周期底部?",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-04T02:44:08.086751+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "a5fa8c62311c4a9d",
     "title": "STRK 过去 24 小时涨超 30%,现报 0.0331 美元",
     "source": "深潮TechFlow (中文/简体)",
@@ -5161,5 +5151,15 @@
       "CFX"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "c437fb40b5a1ba95",
+    "title": "XRP Privacy Amendment Nears Finish Line With Eight Votes Remaining",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-13T06:03:49.492087+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-TW"
   }
 ]

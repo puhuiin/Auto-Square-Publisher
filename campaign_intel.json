@@ -33,23 +33,23 @@
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
   "_llm_breaker": {
     "Preset-google": {
-      "cooldown_until": "2026-12-13T05:50:30.408714+00:00",
-      "fails": 1,
-      "last_fail": "2026-12-13T05:40:30.408730+00:00"
+      "cooldown_until": "2026-12-13T06:23:38.630373+00:00",
+      "fails": 2,
+      "last_fail": "2026-12-13T06:03:38.630390+00:00"
     }
   },
   "_article_sent_date": "2026-12-13",
   "_publish_park": {},
   "_intel_refresh_fail": {
-    "no_provider": false,
-    "cooldown_until": "2026-12-13T07:40:22.734296+00:00"
+    "cooldown_until": "2026-12-13T07:40:22.734296+00:00",
+    "no_provider": false
   },
-  "_img_rot": 1768,
+  "_img_rot": 1769,
   "_alert_state": {},
   "_risk_blocked": {
     "59c9313a0d31229b": "2026-10-15T02:05:13.455146+00:00"
