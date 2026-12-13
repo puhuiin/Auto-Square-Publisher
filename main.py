@@ -4231,6 +4231,33 @@ class NewsFetcher:
         return out
 
     @staticmethod
+    def _load_token_engagement_meta(path: str = None) -> Tuple[Optional[str], Optional[float]]:
+        """R945：加权基线的**新鲜度**（as_of, 已过小时数），只读不判断。
+
+        读侧（`_load_token_engagement`）只按 `min_n` 过滤、完全不看 `as_of`，日志
+        也只说"N 币有基线"。文件是创作者后台**手工导出**，停更时陈旧触达数据会一直
+        静默驱动排序 —— R818 只补了日报侧，运行时这行仍是盲的。这里只报事实，
+        该不该停用加权仍由运营按报表判断（不拍期限阈值，R670 教训）。
+        `as_of` 缺失/不可解析返回 (None, None)，调用方自行降级为原日志。
+        """
+        p = path or TOKEN_ENGAGEMENT_FILE
+        try:
+            with open(p, encoding="utf-8-sig") as f:
+                as_of = (json.load(f) or {}).get("as_of")
+        except (OSError, ValueError, AttributeError):
+            return None, None
+        if not isinstance(as_of, str) or not as_of.strip():
+            return None, None
+        try:
+            d = datetime.fromisoformat(as_of.strip().replace("Z", "+00:00"))
+        except ValueError:
+            return None, None
+        if d.tzinfo is None:
+            d = d.replace(tzinfo=timezone.utc)
+        age_h = (datetime.now(timezone.utc) - d).total_seconds() / 3600.0
+        return as_of.strip(), max(0.0, age_h)
+
+    @staticmethod
     def apply_hour_preference_boost(candidates: List[Dict[str, Any]],
                                     now_utc: Optional[datetime] = None
                                     ) -> Tuple[int, int, bool]:
@@ -13331,7 +13358,14 @@ def _run_main():
         if eng_up or eng_down:
             candidates.sort(key=lambda x: (-x["impact_score"],
                                            x["age_hours"] if x.get("age_hours") is not None else float("inf")))
-        logger.info(f"📊 浏览加权（{len(token_views)} 币有基线）: 高触达 +{ENGAGEMENT_VIEW_BOOST}×{eng_up} / "
+        # R945：基线是手工导出件，as_of 必须进日志——此前只有"N 币有基线"，
+        # 数据停更 10 天也看不出来（日报侧 R818 已有，运行时这行原先是盲的）。
+        _eng_asof, _eng_age_h = NewsFetcher._load_token_engagement_meta()
+        _eng_age_txt = ""
+        if _eng_asof:
+            _eng_age_txt = (f"，as_of {_eng_asof[:16]}（{_eng_age_h / 24.0:.1f} 天前）"
+                            if _eng_age_h >= 48 else f"，as_of {_eng_asof[:16]}（{_eng_age_h:.1f} 小时前）")
+        logger.info(f"📊 浏览加权（{len(token_views)} 币有基线{_eng_age_txt}）: 高触达 +{ENGAGEMENT_VIEW_BOOST}×{eng_up} / "
                     f"低触达 -{ENGAGEMENT_VIEW_BOOST}×{eng_down}（仅排序，不碰准入）")
     else:
         eng_up = eng_down = 0
