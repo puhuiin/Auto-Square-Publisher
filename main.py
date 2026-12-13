@@ -1047,6 +1047,10 @@ HOT_TOPIC_BOOST = 4                                                # 命中全�
 # 排序不碰 base_impact_score（准入）**，绝不盖过真突发、绝不饿死 $挂件（低浏览币照常
 # 可发、仍织挂件，只是边际靠后）。数据不足（无 token_engagement.json）时零行为变化。
 ENGAGEMENT_VIEW_BOOST = 5
+# ★ R960：基线观测超过 7 天 ⇒ 运行日志升 WARNING（不改变加权行为，只改日志级别）。
+#   取 7 天而不是导出节律（S1 要求 ≤2 天导一次）：基线不吃 24~72h 那么严的时效，
+#   而 12-13 实测停更是 10 天且全程无声——7 天能在停更中期就暴露，又不误报周末。
+ENGAGEMENT_STALE_DAYS = 7
 # ★ R722：弱样本（2 <= n < min_n）用**半权**——既不让高浏览新币完全失声，
 #   又不与足量样本同等对待（避免"两篇恰好都高 ⇒ 过度加权"）。
 ENGAGEMENT_VIEW_BOOST_WEAK = ENGAGEMENT_VIEW_BOOST // 2
@@ -4602,13 +4606,19 @@ class NewsFetcher:
         静默驱动排序 —— R818 只补了日报侧，运行时这行仍是盲的。这里只报事实，
         该不该停用加权仍由运营按报表判断（不拍期限阈值，R670 教训）。
         `as_of` 缺失/不可解析返回 (None, None)，调用方自行降级为原日志。
+
+        ★ R960：优先取 `data_as_of`（**观测**最晚时刻），`as_of` 只是**重建**时刻。
+        没有这条分离，任何一次重跑都会把停更十天写成"刚刚"——12-13 那次 `as_of`
+        停在 12-03 已 10 天，是靠人翻 commit 才发现的。老文件无 `data_as_of`
+        ⇒ 回退 `as_of`（那时两者本来就同义）。
         """
         p = path or TOKEN_ENGAGEMENT_FILE
         try:
             with open(p, encoding="utf-8-sig") as f:
-                as_of = (json.load(f) or {}).get("as_of")
+                _blob = json.load(f) or {}
         except (OSError, ValueError, AttributeError):
             return None, None
+        as_of = _blob.get("data_as_of") or _blob.get("as_of")
         if not isinstance(as_of, str) or not as_of.strip():
             return None, None
         try:
@@ -13779,15 +13789,24 @@ def _run_main():
         if eng_up or eng_down:
             candidates.sort(key=lambda x: (-x["impact_score"],
                                            x["age_hours"] if x.get("age_hours") is not None else float("inf")))
-        # R945：基线是手工导出件，as_of 必须进日志——此前只有"N 币有基线"，
+        # R945：基线是手工导出件，龄期必须进日志——此前只有"N 币有基线"，
         # 数据停更 10 天也看不出来（日报侧 R818 已有，运行时这行原先是盲的）。
+        # R960：龄期改成按**观测**时刻算（data_as_of），超过 7 天升 WARNING——
+        # 这和 R818/R670 的"报表不拍阈值"不冲突：报表仍是事实面板，
+        # 阈值只用来决定"这行日志是 INFO 还是 WARNING"，不改变任何加权行为。
         _eng_asof, _eng_age_h = NewsFetcher._load_token_engagement_meta()
         _eng_age_txt = ""
         if _eng_asof:
-            _eng_age_txt = (f"，as_of {_eng_asof[:16]}（{_eng_age_h / 24.0:.1f} 天前）"
-                            if _eng_age_h >= 48 else f"，as_of {_eng_asof[:16]}（{_eng_age_h:.1f} 小时前）")
-        logger.info(f"📊 浏览加权（{len(token_views)} 币有基线{_eng_age_txt}）: 高触达 +{ENGAGEMENT_VIEW_BOOST}×{eng_up} / "
+            _eng_age_txt = (f"，数据截止 {_eng_asof[:16]}（{_eng_age_h / 24.0:.1f} 天前）"
+                            if _eng_age_h >= 48 else f"，数据截止 {_eng_asof[:16]}（{_eng_age_h:.1f} 小时前）")
+            if _eng_age_h >= ENGAGEMENT_STALE_DAYS * 24:
+                _eng_age_txt += f" ⚠ 已超 {ENGAGEMENT_STALE_DAYS} 天，导出可能停更"
+        _eng_msg = (f"📊 浏览加权（{len(token_views)} 币有基线{_eng_age_txt}）: 高触达 +{ENGAGEMENT_VIEW_BOOST}×{eng_up} / "
                     f"低触达 -{ENGAGEMENT_VIEW_BOOST}×{eng_down}（仅排序，不碰准入）")
+        if _eng_asof and _eng_age_h >= ENGAGEMENT_STALE_DAYS * 24:
+            logger.warning(_eng_msg)
+        else:
+            logger.info(_eng_msg)
     else:
         eng_up = eng_down = 0
 

@@ -907,7 +907,12 @@ def _pure_ticker_pool():
     """
     if "pool" in _PURE_TICKER_CACHE:
         return _PURE_TICKER_CACHE["pool"]
-    pool = {"BTC", "ETH", "XRP", "SOL", "DOGE", "BNB"}
+    # ★ R960：种子不能只有六个币。`metrics.jsonl` 被 rotate_metrics_if_needed
+    #   裁到最近 5000 行 ⇒ 基线表的联表面只覆盖约三周，帖一滑出窗口，该币就
+    #   整条从表里消失（换版实测：COMP 从 n=1/中位 160 直接不见了）。检测池若
+    #   只跟文件走，覆盖面会随窗口滑动**静默变窄**——而 R648 的契约是"生产标题
+    #   里出现过的纯名必须被检出" ⇒ 把 R648 记录在案的那几个生产币钉进种子。
+    pool = {"BTC", "ETH", "XRP", "SOL", "DOGE", "BNB", "SHIB", "ZEC", "COMP"}
     try:
         with open(os.path.join(os.path.dirname(os.path.abspath(__file__)),
                                "..", "token_engagement.json"),

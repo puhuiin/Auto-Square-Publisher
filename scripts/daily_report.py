@@ -245,7 +245,10 @@ def build_report(rows, hours: int) -> str:
     try:
         import json as _json
         with open(_ENGAGEMENT_FILE, encoding="utf-8-sig") as _fh:
-            _asof = (_json.load(_fh) or {}).get("as_of")
+            _blob = _json.load(_fh) or {}
+        # ★ R960：龄期按**观测**时刻（data_as_of）算——as_of 只是重建时刻，
+        #   重跑一次就会把 10 天前的数据写成"刚刚"。老文件没有该字段时回退 as_of。
+        _asof = _blob.get("data_as_of") or _blob.get("as_of")
     except Exception:
         _asof = None
     if isinstance(_asof, str) and _asof.strip():
@@ -262,12 +265,16 @@ def build_report(rows, hours: int) -> str:
             _d = _d.replace(tzinfo=None)
             _h = (now - _d).total_seconds() / 3600.0
             _age = "（%.1f 天前）" % (_h / 24.0) if _h >= 48 else "（%.1f 小时前）" % _h
+            # R960：超 7 天打标——报表仍只陈述事实，⚠ 只是让人一眼看到，不自动停用
+            # （R670：阈值由运营拍，面板不替人决策）。
+            if _h >= 7 * 24:
+                _age += " ⚠ 已超 7 天，导出可能停更"
         except Exception:
             _age = ""
-        _fresh.append("浏览加权数据 as_of %s%s" % (_s[:16], _age))
+        _fresh.append("浏览加权数据 观测截止 %s%s" % (_s[:16], _age))
     else:
         # 未知不是 0：文件缺失/无 as_of 时必须明说，别让读者以为"数据很新"
-        _fresh.append("浏览加权数据 as_of 未知")
+        _fresh.append("浏览加权数据 观测截止 未知")
     if latest:
         _intel = _last_with("intel_age_hours")
         _gu = _intel.get("campaign_guidance_usable")

@@ -9501,7 +9501,7 @@ class TestR818InputFreshness(unittest.TestCase):
         mod = self._dr()
         mod._ENGAGEMENT_FILE = self._tmp_engagement({"as_of": _ago(96)})
         line = self._line(mod.build_report([], 24), "输入新鲜度")
-        self.assertIn("浏览加权数据 as_of ", line)
+        self.assertIn("浏览加权数据 观测截止 ", line)
         self.assertIn("4.0 天前", line, "必须把「多久以前」说出来，否则读者不知道数据已旧")
 
     def test_missing_input_says_unknown_not_silent(self):
@@ -9509,7 +9509,7 @@ class TestR818InputFreshness(unittest.TestCase):
         mod = self._dr()
         mod._ENGAGEMENT_FILE = os.path.join(os.path.dirname(__file__), "no_such_eng.json")
         line = self._line(mod.build_report([], 24), "输入新鲜度")
-        self.assertIn("as_of 未知", line)
+        self.assertIn("观测截止 未知", line)
 
 
 class TestR819EnWindowPreregistration(unittest.TestCase):

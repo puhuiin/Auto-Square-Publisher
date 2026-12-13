@@ -440,10 +440,30 @@ def rebuild_token_engagement(min_n: int = 4) -> int:
         「同语种内、控制批次」的显著正相关证据，而不是拿跨层相关当依据。
       ⚠️ 别把这段读成"R641 错了"：R641 修的是**报表速率**（同一面板内比较
         不同年龄的帖），那里必须归一；这里是**跨币种排序**，口径不同。
+
+    ★★ R960 预注册回测（决定换版，并证伪"时段混淆"这条推迟理由）：
+      12-12 那次导入没有推本文件，理由是"翻档由**发布时段**混淆驱动 ⇒ 须先
+      时段对齐再重建"。这句话当时只有档位翻转率（48~65%）做证据，
+      而**翻转率本身不是对错**——旧表也可能就是错的。改用**样本外可预测性**
+      当判据（训练段建表、测试段拿真实浏览中位算 Spearman），5 个切点：
+        · 现行 12-03 快照：−0.52 / −0.48 / −0.42 / −0.39 / −0.28 —— **全负**；
+        · 裸重建（本函数现状口径）：−0.02 / +0.29 / +0.32 / +0.41 / +0.27；
+        · 时段归一（每帖 ÷ 同小时桶中位）：−0.06 / +0.14 / +0.19 / +0.30 / +0.35；
+        · 只用高触达窗的帖建表：−0.16 / +0.02 / +0.06 / +0.18 / +0.25；
+        · 伪计数收缩 k=4：+0.24（12-04 单切点）· min_n=8：+0.30（同）
+      ⇒ 两种"纠时段"都**输给裸重建**，收缩也没赢 ⇒ 本次直接采用裸重建口径，
+        不再加分层。唯一失手是 12-01 切点（测试段跨 12-05/06 导出空档）。
+      回测脚本：`.tmp_analysis/r960_backtest.py`（只读，判据写在文件头）。
+
+    ⚠️ R960：`as_of` 是**重建时刻**，不是观测时刻——任何一次重跑都会把 10 天前的
+    数据写成"刚刚"。真正的停滞信号是观测最晚时刻，故另落 `data_as_of`（读侧优先
+    用它判龄期；老文件无此字段时回退 as_of）。没有这个字段，定期重跑会把停更
+    永久伪装成新鲜。
     """
     import statistics
     from collections import defaultdict
     cs = {}
+    obs_ts = {}
     if os.path.exists(OUT_PATH):
         with open(OUT_PATH, encoding="utf-8") as f:
             for line in f:
@@ -456,7 +476,10 @@ def rebuild_token_engagement(min_n: int = 4) -> int:
                     continue
                 v = d.get("views")
                 if isinstance(v, int) and v >= 0 and d.get("content_id"):
-                    cs[str(d["content_id"])] = v
+                    cid = str(d["content_id"])
+                    cs[cid] = v
+                    if isinstance(d.get("ts"), str) and d["ts"]:
+                        obs_ts[cid] = d["ts"]
     if not cs or not os.path.exists(METRICS_PATH):
         return 0
     tok_views = defaultdict(list)
@@ -480,13 +503,18 @@ def rebuild_token_engagement(min_n: int = 4) -> int:
                   "n": len(v)}
               for t, v in tok_views.items()}
     out = {"as_of": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
+           # R960：观测最晚时刻（只算真正进了表的记录）——判龄期用它，别用 as_of
+           "data_as_of": (max(obs_ts[c] for c in cs if c in obs_ts)
+                          if any(c in obs_ts for c in cs) else None),
            "min_n": min_n,
            "note": "per-token avg/median Square views (creator-center export); ranking-only "
                    "engagement boost (R608/R609; boost uses median_views for outlier robustness). "
                    "R820: values are RAW cumulative views, NOT normalized by exposure days — "
                    "per-post normalization flips 50% of token buckets (Spearman 0.494) because "
                    "the 'views grow with exposure' premise fails within language/batch strata; "
-                   "see rebuild_token_engagement docstring for the evidence.",
+                   "see rebuild_token_engagement docstring for the evidence. "
+                   "R960: plain rebuild beats hour-stratified / high-window-only / shrinkage "
+                   "estimators out-of-sample; as_of=rebuild time, data_as_of=newest observation.",
            "tokens": dict(sorted(tokens.items(), key=lambda x: -x[1]["median_views"]))}
     with open(TOKEN_ENG_PATH, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=2)
