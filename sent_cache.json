@@ -1,15 +1,5 @@
 [
   {
-    "id": "85f7151e4b157608",
-    "title": "美国 ZEC 现货 ETF 单日总净流入 1184.05 万美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-04T00:49:44.590810+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "74a9eb79d0f6a21e",
     "title": "Ripple Makes Quantum Safety for XRP a 2027 Priority",
     "source": "The Defiant (DeFi 深度)",
@@ -5159,5 +5149,17 @@
       "CFX"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "9726ee3c80c3a2cc",
+    "title": "Hylo:被盗资金已从Solana转移至以太坊,攻击者将1428枚ETH兑换为208万枚USDS",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-13T02:04:27.790300+00:00",
+    "tokens": [
+      "ETH",
+      "USDS",
+      "SOL"
+    ],
+    "lang": "zh-CN"
   }
 ]
