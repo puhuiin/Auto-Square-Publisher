@@ -24,23 +24,23 @@
       "reset_at": "2026-12-13T12:03:36.677387+00:00",
       "parked_until": "2026-12-13T20:19:37.666503+00:00"
     },
+    "CryptoPotato (山寨币/Meme热点)": {
+      "fails": 2,
+      "chain_at": "2026-12-13T10:23:29.099656+00:00",
+      "last_fail": "2026-12-13T17:03:36.145340+00:00",
+      "reset_at": "2026-12-13T18:21:11.409298+00:00"
+    },
     "CoinJournal (山寨异动)": {
       "parked_until": "2026-12-14T00:21:12.227539+00:00",
       "fails": 3,
       "last_fail": "2026-12-13T18:21:12.227539+00:00",
       "reset_at": "2026-12-12T19:23:32.476446+00:00",
       "chain_at": "2026-12-13T17:43:32.988958+00:00"
-    },
-    "CryptoPotato (山寨币/Meme热点)": {
-      "fails": 2,
-      "chain_at": "2026-12-13T10:23:29.099656+00:00",
-      "last_fail": "2026-12-13T17:03:36.145340+00:00",
-      "reset_at": "2026-12-13T18:21:11.409298+00:00"
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-12-13",
