@@ -247,18 +247,28 @@ class TestR930FeedParkRearm(unittest.TestCase):
         """★ 行为级接线测试（只 grep 源码不够——把接线拆了它照样全绿）：
         真的跑一遍 merge_intel：远端是"现场形状"的旧状态（fails=3 + 已过期停放、
         无 chain_at），本地是新一轮写出的新链（fails=1 + chain_at），
-        合并后 fails 必须是 1（旧链的 3 次不能复活）。"""
+        合并后 fails 必须是 1（旧链的 3 次不能复活）。
+
+        ⚠️ 时间戳必须**相对 now**：merge_intel 内部 _gc_streak_state 用墙上时钟，
+        6h 窗口外且非停放中的条目会被 GC 丢弃 ⇒ 夹具写死固定时间会在窗口过期后
+        KeyError（12-13 03:08 CI 实证：R930 验证时 last_fail 仅 1.7h 前，8 小时后
+        9.4h ⇒ CI 从绿变红，此前一直误以为"双绿"）。"""
         import json
         import tempfile
-        remote = {"last_updated": "2026-12-12T18:00:00+00:00",
+        now = dt.datetime.now(dt.timezone.utc)
+        park_old = (now - dt.timedelta(hours=30)).isoformat()    # 过期停放（仍参与链判定）
+        remote_last = (now - dt.timedelta(hours=2)).isoformat()  # 远端旧链最后失败（窗口内）
+        local_chain = (now - dt.timedelta(hours=1)).isoformat()  # 本地新链起点
+        local_last = now.isoformat()                             # 本地新链最后失败
+        remote = {"last_updated": now.isoformat(),
                   "_feed_health": {self.NAME: {"fails": 3,
-                                              "parked_until": "2026-12-05T06:03:33+00:00",
-                                              "last_fail": "2026-12-12T17:43:39+00:00"}}}
-        local = {"last_updated": "2026-12-12T18:00:00+00:00",
+                                              "parked_until": park_old,
+                                              "last_fail": remote_last}}}
+        local = {"last_updated": now.isoformat(),
                  "_feed_health": {self.NAME: {"fails": 1,
-                                             "chain_at": "2026-12-12T18:00:00+00:00",
-                                             "parked_until": "2026-12-05T06:03:33+00:00",
-                                             "last_fail": "2026-12-12T18:00:00+00:00"}}}
+                                             "chain_at": local_chain,
+                                             "parked_until": park_old,
+                                             "last_fail": local_last}}}
         with tempfile.TemporaryDirectory() as d:
             snap = os.path.join(d, "snap")
             os.makedirs(snap)
@@ -276,8 +286,8 @@ class TestR930FeedParkRearm(unittest.TestCase):
         e = merged["_feed_health"][self.NAME]
         self.assertEqual(e["fails"], 1,
                          "merge_intel 必须走链感知合并：旧链的 3 次不能被复活")
-        self.assertEqual(e["chain_at"], "2026-12-12T18:00:00+00:00")
-        self.assertEqual(e["last_fail"], "2026-12-12T18:00:00+00:00",
+        self.assertEqual(e["chain_at"], local_chain)
+        self.assertEqual(e["last_fail"], local_last,
                          "本地侧必须真的被合并进来（否则这个测试是空跑）")
 
     # ---------- ⑤ 发布侧同款语义 ----------

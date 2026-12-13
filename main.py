@@ -1798,6 +1798,16 @@ RSS_FEEDS = [
      "lang": "zh-TW"},                                                  # 50 条实测
     {"name": "Odaily星球日报 (中文快讯)", "url": "https://rss.odaily.news/rss/newsflash",
      "lang": "zh-CN"},                                                  # 10 条实测
+    # ★ R932：中文源直连全线失败（8btc/chaincatcher/PANews/jinse 实测
+    #   404/风控/连不上）⇒ zh-CN 供给是 S1 机制项「窗内 zh 帖/天 9<10」的瓶颈，
+    #   走 RSSHub 公开实例聚合补供给。实例筛选（probe-sources v5 实证）：
+    #   rsshub.app 对 runner 全路由 403（Cloudflare 挡数据中心 IP）、
+    #   pujie.dev DNS 已死 ⇒ 用 rsshub.rssforever.com。jinse/lives 100 条/轮、
+    #   有正文、本机 1.88s（远低于抓取超时 8s）；foresight 本机偶发 20s → 不选。
+    #   只先加这 1 个（R922 纪律：先看 kept 满 2 天再扩）。实例稳定性由
+    #   源健康/停放机制（R930）兜底。
+    {"name": "金色财经快讯 (聚合·RSSHub)", "url": "https://rsshub.rssforever.com/jinse/lives",
+     "lang": "zh-CN"},                                                  # R932 实测 100 条 ~1.9s
     # ⚠️ 以下 4 个本机 502(Tunnel) 无法验证，URL 有效，待线上源健康机制裁决
 ]
 
