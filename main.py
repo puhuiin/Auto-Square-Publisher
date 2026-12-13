@@ -190,6 +190,12 @@ def _positive_int(name: str, value: int, default: int) -> int:
 # ------------------------------ 可运营调优参数 (GitHub vars 可选覆盖) ------------------------------
 MAX_NEWS_AGE_HOURS = _positive_int("MAX_NEWS_AGE_HOURS", _env_int("MAX_NEWS_AGE_HOURS", 48), 48)  # 新闻最大时效(小时)，过期旧闻直接丢弃
 DUP_SIMILARITY_THRESHOLD = _clamp01("DUP_SIMILARITY_THRESHOLD", _env_float("DUP_SIMILARITY_THRESHOLD", 0.65))  # 跨源近似标题去重阈值 (0~1)
+# ★ R947：单实体条的 CJK 二元组下限。两条标题的实体集**都只有同一个宽泛词**
+#   （`btc` / `ai`）时，实体 Jaccard 恒等于 1.0 —— 于是「BTC跌破48000美元」被判成
+#   「13个复古比特币钱包…移动550枚BTC」的重复。此值以下视为「实体通道不足以单独定罪」，
+#   交给 ②③ 通道；实测 14 例单实体低重合对里 5 例真重复（Ledger/ETH，CJK 0.23~0.25）
+#   全保住、9 例异故事全放开（阈值 0.15 落在两者之间）。
+DEDUP_ENTITY_ONLY_CJK_FLOOR = _clamp01("DEDUP_ENTITY_ONLY_CJK_FLOOR", _env_float("DEDUP_ENTITY_ONLY_CJK_FLOOR", 0.15))
 MIN_IMPACT_SCORE = _env_int("MIN_IMPACT_SCORE", 0)                 # 最低热度分过滤，0 表示不过滤
 # ★ R709/R724：配额默认 12 → **25 → 40**（分两步，用户 2026-10-09/10-10 决策
 #   「先扩源再提量」，目标 70 但**不一次跳满**）。
@@ -3685,6 +3691,18 @@ class NewsFetcher:
         return cls._fingerprint_match(amt_a, amt_b, token_a, token_b)
 
     @classmethod
+    def _dup_diag(cls, title: str, other: str) -> str:
+        """★ R947：判重诊断串。日志只打印标题前 60 字，而「是不是真重复」取决于
+        **整条**标题的三通道重合度 —— 复核时既看不到被吃掉的全文，也算不出分数
+        （本次就是手工重建标题才判定出 9 例误杀）。这里把决定命中的通道与分数
+        随日志一起落盘，误杀可直接定位。"""
+        e, w = cls._title_entities(title), cls._title_entities(other)
+        je = (len(e & w) / len(e | w)) if (e and w) else 0.0
+        a, b = cls._cjk_bigrams(title), cls._cjk_bigrams(other)
+        jc = (len(a & b) / len(a | b)) if (a and b) else 0.0
+        return "实体%.2f/CJK%.2f" % (je, jc)
+
+    @classmethod
     def _dedup_entry(cls, title: str) -> Tuple[str, frozenset, frozenset, frozenset, frozenset]:
         """预计算单条标题的判重指纹：(原文, 词集, 金额量级, 大写符号, CJK二元组)。
 
@@ -3701,6 +3719,27 @@ class NewsFetcher:
     def build_dedup_index(cls, titles: List[str]) -> List[Tuple[str, frozenset, frozenset, frozenset, frozenset]]:
         """把历史标题列表编译成可复用的判重索引"""
         return [cls._dedup_entry(t) for t in titles]
+
+    @classmethod
+    def _entity_channel_blocked(cls, ents: Set[str], ow: Set[str], inter: int,
+                                cjk_a: frozenset, cjk_b: frozenset) -> bool:
+        """★ R947：实体通道只靠**一个**共享实体成立时，还不足以判重吗？
+
+        为什么要这一层：`_title_entities` 剔掉数字后，纯中文标题的词集只剩
+        ASCII 币种/品牌词，而 `btc`、`ai` 这类宽泛词在一天里出现几十次 ⇒
+        实体集双方都恰好={btc} 时 Jaccard=1.0 恒成立，与正文毫无关系。
+        生产实录（12-13 10:23 及此前共 9 例误杀）：
+          「BTC跌破48000美元」≈「13个复古比特币钱包…移动550枚BTC」（CJK 0.07）
+          「美國首部全 AI 院線片上映」≈「心痛!電腦因 AI 越賣越貴」（CJK 0.04）
+          「AI 翻譯完再捏造真人譯者」≈「易理華:…配置於AI領域」（CJK 0.00）
+        而真重复的单实体对 CJK 重合明显更高（Ledger 0.23 / ETH 0.25）⇒ 用
+        CJK 二元组做量刑。只共享 1 个实体时，CJK 低于下限就放行给 ②③ 通道；
+        ≥2 个共享实体、或任一侧无中文，一律保持旧行为（英文对不受影响）。"""
+        if inter != 1:
+            return False
+        if not (cjk_a and cjk_b):
+            return False
+        return (len(cjk_a & cjk_b) / len(cjk_a | cjk_b)) < DEDUP_ENTITY_ONLY_CJK_FLOOR
 
     @classmethod
     def _match_dedup_index(cls, title: str, index, threshold: float) -> Optional[str]:
@@ -3724,7 +3763,9 @@ class NewsFetcher:
                 #      （"ETH ETF inflows surge" vs "ETH ETF outflows surge"
                 #        交集 3、并集 5 ⇒ 0.6 < 0.65 ⇒ 不判重）。
                 if inter and (inter / len(ents | ow)) >= threshold:
-                    return other
+                    # ★ R947：单实体仅靠宽泛词撑着时不下结论（见 _entity_channel_blocked）
+                    if not cls._entity_channel_blocked(ents, ow, inter, cjk_a, cjk_b):
+                        return other
             if cls._fingerprint_match(amt_a, amt_b, tok_a, tok_b):
                 return other
             # ② 回退通道：原词集（含数字）Jaccard 达标且共享 ≥3
@@ -4655,7 +4696,7 @@ class NewsFetcher:
                 _dsrc = item.get("source")
                 if _dsrc and _dsrc != "?":
                     self._stat_feed_discard(_dsrc, "dup")
-                logger.info(f"近似重复热点已跳过: {item['title'][:60]} (≈ 历史: {dup_of[:60]})")
+                logger.info(f"近似重复热点已跳过: {item['title'][:60]} (≈ 历史: {dup_of[:60]} | {self._dup_diag(item['title'], dup_of)})")
                 continue
             unique_candidates.append(item)
             seen_titles.append(item["title"])
