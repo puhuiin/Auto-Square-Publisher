@@ -1,15 +1,5 @@
 [
   {
-    "id": "7fde9d10529b8c39",
-    "title": "Binance Claws Back $27.8M in Stolen USD1 From $6.3B Hack as Stablecoin Bleeds $331M",
-    "source": "CryptoNews (全球快讯)",
-    "sent_at": "2026-12-04T08:44:12.476651+00:00",
-    "tokens": [
-      "USD1"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "365eaff43a9d2ecf",
     "title": "Bitget PoolX:锁仓 XAUT,解锁 4 万 USDT 空投",
     "source": "深潮TechFlow (中文/简体)",
@@ -5155,6 +5145,16 @@
     "sent_at": "2026-12-13T11:03:59.078940+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "67a9d7ca23896057",
+    "title": "Shiba Inu Developer Addresses Shibarium Website Outage: Is Network Safe?",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-13T11:24:01.415960+00:00",
+    "tokens": [
+      "SHIB"
     ],
     "lang": "zh-CN"
   }
