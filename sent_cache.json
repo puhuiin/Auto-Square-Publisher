@@ -1,15 +1,5 @@
 [
   {
-    "id": "ab4537571c4d5f26",
-    "title": "Tether CEO:中本聪钱包不应被冻结,可做量子计算威胁预警指标",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-04T16:20:14.442176+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "0ca3e14cf2321f11",
     "title": "Shiba Inu (SHIB) Clings to $2 Billion Floor: Four Things to Watch in December",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5150,6 +5140,16 @@
     "sent_at": "2026-12-13T18:21:35.869688+00:00",
     "tokens": [
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "0a36e6582dc454f7",
+    "title": "Why Goldman Sachs Quietly Pulled the Plug on Its Bitcoin ETF Just Before Launch",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-13T18:44:06.086021+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
