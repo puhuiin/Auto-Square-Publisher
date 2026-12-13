@@ -3260,6 +3260,15 @@ def render_text(s, rows=None):
             f"（通知渠道 0 个{_note_d}，permanent 失败/崩溃等错误报警未能送达"
             f"——请配置 SERVERCHAN_KEY/PUSHPLUS_TOKEN/BARK_KEY/TELEGRAM_*/"
             f"WEBHOOK_URL 任一）")
+    # R933：Issue 兜底是"送达成功"，不能和上面的静默丢弃混为一谈。
+    if s['by_outcome'].get('alert_delivered_github_issue'):
+        _issue = [r for r in (rows or [])
+                  if r.get("outcome") == "alert_delivered_github_issue"]
+        _ts_i = max((str(r.get("ts") or "") for r in _issue), default="")
+        _note_i = f"，最后发生 {_ts_i[:16].replace('T', ' ')}" if _ts_i else ""
+        lines.append(
+            f"  🛟 GitHub Issue 兜底送达 ×{s['by_outcome']['alert_delivered_github_issue']}"
+            f"{_note_i}（外部通知渠道失效，但运维告警已持久化到仓库 Issue）")
     # R617：provider 默认模型名探针（R263 僵尸名检查）的结论消费面。
     # 放在报警静默丢弃行之后：两者是同一族缺口——「本该被看到的运维信号没有
     # 到达人」。R615 把僵尸名检查自动化了，但只 print 到 Actions 日志，而上一行

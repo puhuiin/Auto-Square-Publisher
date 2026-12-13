@@ -35,6 +35,7 @@ on:
 # 赋予工作流写入仓库代码的权限（用于 Git 回写 sent_cache.json）
 permissions:
   contents: write
+  issues: write  # R933：外部通知渠道全失败时 upsert 运维告警 Issue
 
 concurrency:
   group: binance-square-poster
@@ -146,6 +147,8 @@ jobs:
       - name: 执行自动化发帖脚本 (支持多模型故障转移)
         id: poster
         env:
+          # R933：内置 token，不新增 secret；仅用于外部通知全失败时的 Issue 兜底。
+          GH_TOKEN: ${{ github.token }}
           SQUARE_API_KEY: ${{ secrets.SQUARE_API_KEY }}
           
           # 主模型或自定义单一配置

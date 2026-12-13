@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: write   # 只需读 metrics.jsonl + token_engagement.json
+  issues: write     # R933：外部 webhook 全失效时 upsert 运维告警 Issue
 
 concurrency:
   group: daily-report
@@ -48,6 +49,8 @@ jobs:
         env:
           # ★ 不写仓库、不写明文：token 走 secret（R619 教训）
           DINGTALK_WEBHOOK_URL: ${{ secrets.DINGTALK_WEBHOOK_URL }}
+          # R933：内置 token，不新增 secret；仅用于外部通道全失败时创建/更新 Issue。
+          GH_TOKEN: ${{ github.token }}
           # ★★ R798：R781 在 daily_report.py 里设计了「主通道失败 → 试
           #   WEBHOOK_URL 兜底」的链，但本步骤只导出了 DINGTALK_WEBHOOK_URL
           #   ⇒ `if fallback` 恒假 ⇒ **兜底通道在生产上是死代码**，且收尾那句
@@ -57,11 +60,8 @@ jobs:
           #   daily_report.py 会识别并如实说明"无法独立兜底"）。
           WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
         run: |
-          if [ -z "$DINGTALK_WEBHOOK_URL" ]; then
-            echo "::warning::未配置 DINGTALK_WEBHOOK_URL，跳过发送（报告已打印在日志）"
-            python scripts/daily_report.py --dry-run
-            exit 0
-          fi
+          # R933：不再因未配钉钉而 dry-run 提前退出——脚本会用 GH_TOKEN 尝试
+          # GitHub Issue 兜底；真正 dry-run（Step Summary）仍无任何副作用。
           python scripts/daily_report.py --hours 24
 
       - name: 结果写回 Step Summary

@@ -220,6 +220,21 @@ class TestMetricsReport(unittest.TestCase):
         self.assertNotIn("运营报警静默丢弃", out2)
         self.assertEqual(mr._format_permanent_failures({}), ("", ""))
 
+    def test_alert_delivered_github_issue_rendered(self):
+        """R933：Issue 兜底是送达成功，必须与静默丢弃分开可见。"""
+        rows = [
+            {"ts": "2026-12-13T04:00:00+00:00",
+             "outcome": "alert_delivered_github_issue", "reason": "通知通道失效"},
+            {"ts": "2026-12-13T04:01:00+00:00", "outcome": "run_summary",
+             "candidates": 0, "published": 0},
+        ]
+        out = mr.render_text(mr.summarize(rows), rows)
+        self.assertIn("GitHub Issue 兜底送达", out)
+        self.assertIn("×1", out)
+        self.assertIn("最后发生 2026-12-13 04:00", out)
+        out2 = mr.render_text(mr.summarize([rows[1]]), [rows[1]])
+        self.assertNotIn("GitHub Issue 兜底送达", out2)
+
     def test_intel_degraded_counted_and_rendered(self):
         """R173：R171 写侧 intel_degraded 必须进报表——过期情报注入可聚合"""
         rows = [

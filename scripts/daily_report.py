@@ -21,6 +21,9 @@ import urllib.request
 from collections import Counter, defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if ROOT not in sys.path:
+    sys.path.insert(0, ROOT)
+import github_issue_alert  # noqa: E402  ← R933：外部通道全失效时的主动兜底
 CST = dt.timezone(dt.timedelta(hours=8))
 # ★ R818：浏览加权数据文件（相对仓库根读，便于测试注入）。它的 `as_of` 由创作者
 #   后台**手工导出**决定——导出停更时文件内容一天天变旧，而读侧不看 as_of，
@@ -679,6 +682,30 @@ def _notify_failed(msg: str) -> None:
     print("⚠️ " + msg, file=sys.stderr)
 
 
+# R933：外部通道全失效时的主动兜底。稳定 key/title ⇒ 持续失败只更新同一个 Issue；
+# 恢复成功关闭。正文只含通道状态，不含报告全文或 webhook 地址。
+_ISSUE_ALERT_KEY = "daily-report-delivery"
+_ISSUE_ALERT_TITLE = "日报通知通道失效"
+
+
+def _issue_fallback(detail: str = "") -> bool:
+    try:
+        if github_issue_alert.upsert_from_env(_ISSUE_ALERT_KEY, _ISSUE_ALERT_TITLE, detail):
+            print("GitHub Issue 兜底告警已创建/更新（持续失败将复用同一 Issue）")
+            return True
+    except Exception as e:
+        # 通知侧失败绝不能拖垮报告生成；只报异常类型，不把可能含 secret 的响应写进 Issue。
+        print("GitHub Issue 兜底告警失败: %s" % type(e).__name__)
+    return False
+
+
+def _issue_recover() -> None:
+    try:
+        github_issue_alert.close_from_env(_ISSUE_ALERT_KEY, _ISSUE_ALERT_TITLE)
+    except Exception as e:
+        print("关闭 GitHub Issue 兜底告警失败: %s" % type(e).__name__)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--hours", type=int, default=24)
@@ -716,16 +743,19 @@ def main():
     if a.dry_run:
         return
     if not a.url:
+        issue_ok = _issue_fallback("未配置外部 webhook；报告已保留在 Step Summary")
         _notify_failed("未配置 webhook（--url 或环境变量 DINGTALK_WEBHOOK_URL / WEBHOOK_URL）"
-                       "——报告已打印在上方日志里，本步不再判红")
+                       "——报告已打印在上方日志里，本步不再判红"
+                       + ("；GitHub Issue 兜底已送达" if issue_ok else "；GitHub Issue 兜底不可用"))
         return
     print("\n--- 发送 ---")
     # ★★ R781：主通道（DINGTALK_WEBHOOK_URL）失败必须**兜底 + 响**。
     # 生产实证：钉钉 token 失效连续 6 天，旧实现 print  errcode 300005 但
     # exit 0 ⇒ workflow 全绿而用户零日报。现：主通道失败 → 试 WEBHOOK_URL
-    # （同 payload，generic webhook 通道）→ 仍失败则 exit 1 让 workflow 红。
+    # （同 payload，generic webhook 通道）→ 仍失败则走 R933 GitHub Issue 兜底。
     try:
         print(send_dingtalk(a.url, text))
+        _issue_recover()
         return
     except Exception as e:
         print("主通道（DINGTALK_WEBHOOK_URL）发送失败: %s" % e)
@@ -739,20 +769,23 @@ def main():
         try:
             print("兜底通道（WEBHOOK_URL）重试...")
             print(send_dingtalk(fallback, text))
+            _issue_recover()
             return
         except Exception as e2:
             print("兜底通道也失败: %s" % e2)
+    issue_ok = _issue_fallback("日报外部通道投递失败；完整报告保留在 Step Summary")
+    issue_note = "；GitHub Issue 兜底已送达" if issue_ok else "；GitHub Issue 兜底不可用"
     if tried_fallback:
         _notify_failed("日报发送失败（主通道与兜底通道均失败）——请检查 "
-                       "DINGTALK_WEBHOOK_URL / WEBHOOK_URL 配置")
+                       "DINGTALK_WEBHOOK_URL / WEBHOOK_URL 配置" + issue_note)
         return
     if not fallback:
         _notify_failed("日报发送失败（主通道失败；环境里没有 WEBHOOK_URL，"
                        "兜底通道根本未尝试）——请检查 DINGTALK_WEBHOOK_URL 配置，"
-                       "或在仓库 secret 补一个独立的 WEBHOOK_URL 以获得兜底能力")
+                       "或在仓库 secret 补一个独立的 WEBHOOK_URL 以获得兜底能力" + issue_note)
         return
     _notify_failed("日报发送失败（主通道失败；WEBHOOK_URL 与主通道是同一个地址，"
-                   "无法独立兜底）——请检查 DINGTALK_WEBHOOK_URL 配置")
+                   "无法独立兜底）——请检查 DINGTALK_WEBHOOK_URL 配置" + issue_note)
     return
 
 

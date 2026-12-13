@@ -65,6 +65,7 @@ from datetime import date, datetime, timezone, timedelta
 
 # ★★★ R851：AI 腔扫描的唯一实现（门逻辑与清单都在这里，验收脚本共用同一口径）
 import ai_flavor as _ai_flavor
+import github_issue_alert as _github_issue_alert  # R933：外部通知全失效时的主动兜底
 
 import requests
 import feedparser
@@ -11667,6 +11668,32 @@ class Notifier:
         return ""
 
     @staticmethod
+    def _issue_alert_id(title: str):
+        """R933：同一报警标题对应稳定 Issue key/title（跨轮更新，不每天新建）。"""
+        digest = hashlib.sha256(title.encode("utf-8")).hexdigest()[:12]
+        return f"notifier-{digest}", f"通知通道失效：{title[:80]}"
+
+    @staticmethod
+    def _issue_fallback(title: str, detail: str = "") -> bool:
+        key, issue_title = Notifier._issue_alert_id(title)
+        try:
+            if _github_issue_alert.upsert_from_env(key, issue_title, detail):
+                logger.info("GitHub Issue 兜底告警已创建/更新: %s", issue_title)
+                return True
+        except Exception as e:
+            # 通知侧失败不能拖垮发帖；Issue 里也不回显可能含 secret 的原始异常。
+            logger.warning("GitHub Issue 兜底告警失败: %s", type(e).__name__)
+        return False
+
+    @staticmethod
+    def _issue_recover(title: str) -> None:
+        key, issue_title = Notifier._issue_alert_id(title)
+        try:
+            _github_issue_alert.close_from_env(key, issue_title)
+        except Exception as e:
+            logger.warning("关闭 GitHub Issue 兜底告警失败: %s", type(e).__name__)
+
+    @staticmethod
     def _any_channel_configured() -> bool:
         return any([
             os.getenv("SERVERCHAN_KEY", "").strip(),
@@ -11721,22 +11748,6 @@ class Notifier:
 
     @staticmethod
     def send_notification(title: str, message: str, is_error: bool = False):
-        # 无任何通知渠道时直接返回：避免空跑写入节流状态，消耗未来真实报警的额度。
-        # R330：错误报警被丢弃时必须留痕——生产 0 渠道实锤 R301 permanent 报警进黑洞
-        # （_alert_state 全史为空），logger.info 与「跳过推送」在运行日志里等同消失。
-        if not Notifier._any_channel_configured():
-            if is_error:
-                logger.warning(f"[通知未配置渠道，错误报警被丢弃] {title}")
-                # R330 续：除了 log+metrics，再攒进本进程列表，供 step summary 显形
-                Notifier._dropped_error_titles.append(title[:120])
-                append_metrics({
-                    "outcome": "alert_dropped_no_channel",
-                    "reason": title[:80],
-                })
-            else:
-                logger.info(f"[通知未配置渠道，跳过推送] {title}")
-            return
-
         # 错误报警 12h 同题节流（成功通知不去重，每条成功都有价值）。
         # 只判断不登记：登记推迟到确认至少一个渠道投递成功之后。
         if is_error and Notifier._alert_in_cooldown(title):
@@ -11748,6 +11759,28 @@ class Notifier:
         #   生产实证：13 轮 × 3 候选 = 37 次尝试（本应 14 次）。
         if is_error and Notifier._alert_seen_this_run(title):
             logger.info(f"[本轮已尝试过该报警，跳过重复投递] {title}")
+            return
+
+        # 无任何外部通知渠道时直接返回：避免空跑写入节流状态，消耗未来真实报警的额度。
+        # R330：错误报警被丢弃时必须留痕——生产 0 渠道实锤 R301 permanent 报警进黑洞
+        # （_alert_state 全史为空），logger.info 与「跳过推送」在运行日志里等同消失。
+        if not Notifier._any_channel_configured():
+            if is_error:
+                # R933：先尝试无需新 secret 的 GitHub Issue 兜底；成功才算真正送达。
+                if Notifier._issue_fallback(title, "未配置任何外部通知渠道；详情见运行日志"):
+                    Notifier._alert_mark(title)
+                    append_metrics({"outcome": "alert_delivered_github_issue",
+                                    "reason": title[:80]})
+                    return
+                logger.warning(f"[通知未配置渠道，错误报警被丢弃] {title}")
+                # R330 续：除了 log+metrics，再攒进本进程列表，供 step summary 显形
+                Notifier._dropped_error_titles.append(title[:120])
+                append_metrics({
+                    "outcome": "alert_dropped_no_channel",
+                    "reason": title[:80],
+                })
+            else:
+                logger.info(f"[通知未配置渠道，跳过推送] {title}")
             return
 
         delivered_any = False
@@ -11849,9 +11882,22 @@ class Notifier:
                 logger.info("已发送 Webhook 状态通知。")
                 delivered_any = True
 
-        # 报警投递确认后才登记冷却：全部渠道失败时不占用 12h 内的报警额度
+        # R933：外部渠道全失败时，用 GitHub Issue 做最后兜底；成功才记 12h 冷却。
+        issue_delivered = False
+        if is_error and not delivered_any:
+            issue_delivered = Notifier._issue_fallback(
+                title, "外部通知渠道全部失败；详情见运行日志")
+            delivered_any = issue_delivered
+            if issue_delivered:
+                append_metrics({"outcome": "alert_delivered_github_issue",
+                                "reason": title[:80]})
+
+        # 报警投递确认后才登记冷却：全部渠道失败时不占用 12h 内的报警额度。
         if is_error and delivered_any:
             Notifier._alert_mark(title)
+            if not issue_delivered:
+                # 外部通道已恢复 ⇒ 关闭此前持续失败留下的 Issue。
+                Notifier._issue_recover(title)
 
 
 # ---------------------------------------------------------------------------
