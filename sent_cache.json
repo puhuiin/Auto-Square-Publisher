@@ -1,15 +1,5 @@
 [
   {
-    "id": "0ca3e14cf2321f11",
-    "title": "Shiba Inu (SHIB) Clings to $2 Billion Floor: Four Things to Watch in December",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-04T16:43:56.090937+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "c205cba71e069e20",
     "title": "民主黨去信 OCC 與 CFTC!促查完 11/28 WLFI 與 USD1 波動再談 World Liberty 最終核准",
     "source": "BlockTempo (动区动趋中文/台湾繁体)",
@@ -5150,6 +5140,16 @@
     "sent_at": "2026-12-13T18:44:06.086021+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "a55fd4f0c5a3b0cd",
+    "title": "XRP Gets Mention in SanDisk’s New Hardware Wallet Patent",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-13T19:03:53.727733+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
