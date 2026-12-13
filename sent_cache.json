@@ -1,15 +1,5 @@
 [
   {
-    "id": "a36fee4ca9a9f416",
-    "title": "Dogecoin Price Prediction: Can DOGE Hold Above $0.05?",
-    "source": "Bitcoinist (比特币向)",
-    "sent_at": "2026-12-04T19:24:07.764256+00:00",
-    "tokens": [
-      "DOGE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "719c1c143597847e",
     "title": "AI threat is ‘equally, if not more worrisome’ than quantum threat, Aptos CEO says",
     "source": "The Block (机构与政策)",
@@ -5154,5 +5144,17 @@
       "BTC"
     ],
     "lang": "en"
+  },
+  {
+    "id": "ff4bce6e3d4ff141",
+    "title": "Bitcoin Gains 2.6% in Turbulent Week as Zcash Reverses Quantum Scare Rally",
+    "source": "Bitcoin.com (比特币主线与机构)",
+    "sent_at": "2026-12-13T23:04:22.456726+00:00",
+    "tokens": [
+      "BTC",
+      "ZEC",
+      "TRX"
+    ],
+    "lang": "zh-CN"
   }
 ]
