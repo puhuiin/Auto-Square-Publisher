@@ -1,15 +1,5 @@
 [
   {
-    "id": "2caa00987b8eda6a",
-    "title": "从盗币到劫持算力:加密行业的安全风险,正在如何演变?",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-04T06:24:43.248608+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "6f2f88a9c1d839e5",
     "title": "Arthur Hayes: These 3 Assets Win When the AI Credit Machine Breaks",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5157,5 +5147,15 @@
       "BNB"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "9ef77d04201880e6",
+    "title": "Shiba Inu (SHIB) Crosses 1 Billion Tokens Mark in Last 24 Hours",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-13T10:23:53.903748+00:00",
+    "tokens": [
+      "SHIB"
+    ],
+    "lang": "zh-TW"
   }
 ]
