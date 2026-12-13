@@ -24,31 +24,25 @@
       "reset_at": "2026-12-13T12:03:36.677387+00:00",
       "parked_until": "2026-12-13T20:19:37.666503+00:00"
     },
-    "CryptoPotato (山寨币/Meme热点)": {
-      "fails": 2,
-      "chain_at": "2026-12-13T10:23:29.099656+00:00",
-      "last_fail": "2026-12-13T17:03:36.145340+00:00",
-      "reset_at": "2026-12-13T16:23:33.007891+00:00"
-    },
     "CoinJournal (山寨异动)": {
       "parked_until": "2026-12-13T17:23:39.339031+00:00",
       "fails": 3,
       "last_fail": "2026-12-13T11:23:39.339031+00:00",
       "reset_at": "2026-12-12T19:23:32.476446+00:00",
       "chain_at": "2026-12-13T10:43:33.103749+00:00"
+    },
+    "CryptoPotato (山寨币/Meme热点)": {
+      "fails": 2,
+      "chain_at": "2026-12-13T10:23:29.099656+00:00",
+      "last_fail": "2026-12-13T17:03:36.145340+00:00",
+      "reset_at": "2026-12-13T17:21:29.367616+00:00"
     }
   },
   "_fallback_image": {
     "date": "2026-10-18",
     "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
-  "_llm_breaker": {
-    "Preset-google": {
-      "fails": 1,
-      "cooldown_until": "2026-12-13T17:13:41.546232+00:00",
-      "last_fail": "2026-12-13T17:03:41.546246+00:00"
-    }
-  },
+  "_llm_breaker": {},
   "_article_sent_date": "2026-12-13",
   "_publish_park": {},
   "_intel_refresh_fail": {},
