@@ -42,6 +42,21 @@ class TestR943ExpiredCampaignCta(unittest.TestCase):
             text = "%s 截止的 USDC/KGST 灵活理财记得核对官方条款,别错过时间。" % token
             self.assertNotIn(token, m._strip_expired_campaign_cta(text, NOW), token)
 
+    def test_production_spaced_rihao_sentence_is_detected(self):
+        # 02:04Z 生产长文原句：带空格且用“号”
+        text = "与其在二级乱撞,不如去盯着 12 月 12 号截止的 USDC/KGST 灵活理财,赚点稳的。"
+        out = m._strip_expired_campaign_cta(text, NOW)
+        self.assertNotIn("12 月 12 号", out)
+        self.assertNotIn("灵活理财", out)
+
+    def test_spaced_ri_sentence_is_detected(self):
+        text = "12 月 12 日截止的 USDC/KGST 灵活理财记得核对官方条款。"
+        self.assertNotIn("12 月 12 日", m._strip_expired_campaign_cta(text, NOW))
+
+    def test_spaced_traditional_hao_is_detected(self):
+        text = "USDC/KGST 理財 12 月 12 號截止,盈虧自負。"
+        self.assertNotIn("12 月 12 號", m._strip_expired_campaign_cta(text, NOW))
+
     def test_no_deadline_means_no_change(self):
         text = "Futures Treats 和 Spot Trading Tournament Season 16 用实盘验证判断框架。"
         self.assertEqual(m._strip_expired_campaign_cta(text, NOW), text)
