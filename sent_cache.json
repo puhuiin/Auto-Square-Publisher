@@ -1,15 +1,5 @@
 [
   {
-    "id": "f3b0815c5f627917",
-    "title": "留出 15% 賣幣退路之後,比特幣財庫的高溢價還能撐多久?",
-    "source": "深潮TechFlow (中文/繁体)",
-    "sent_at": "2026-12-04T12:43:55.295405+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "91b74783b34d0e58",
     "title": "Crypto Price Analysis Dec-04: ETH, XRP, ADA, BNB, and HYPE",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5154,6 +5144,16 @@
     "title": "$1 XRP Comeback Is Troublesome With This Trading Volume",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
     "sent_at": "2026-12-13T14:19:54.490501+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "37c4b419aed8c8ca",
+    "title": "XRP Ledger Post-Quantum Upgrade: Three Areas Ripple Is Working to Protect",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-13T14:44:02.505672+00:00",
     "tokens": [
       "XRP"
     ],
