@@ -1,16 +1,5 @@
 [
   {
-    "id": "70d51a494e43bb0e",
-    "title": "Sam Altman’s ChatGPT Predicts a Wild Reversal for Chainlink (LINK): Can It Hit $25?",
-    "source": "CryptoNews (全球快讯)",
-    "sent_at": "2026-12-05T17:24:06.293828+00:00",
-    "tokens": [
-      "LINK",
-      "MON"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "f8820f8b4e682723",
     "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
     "source": "Decrypt (Web3/AI/Meme)",
@@ -5163,6 +5152,16 @@
     "sent_at": "2026-12-14T18:44:05.817139+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "e52538d94a6fce2a",
+    "title": "美国小企业信贷通过 HastraFi 和 Kamino 在 Solana 上线",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-14T19:04:31.968082+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "en"
   }
