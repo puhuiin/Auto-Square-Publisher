@@ -1,15 +1,5 @@
 [
   {
-    "id": "54f26159f11a117b",
-    "title": "Liquidators Receive About 40,287 WETH From Two Aave Loans",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-05T01:43:56.395823+00:00",
-    "tokens": [
-      "AAVE"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "9380909a176e1036",
     "title": "How Bitwise plans to handle redemptions with 99.99% of its Solana ETF assets staked",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5162,6 +5152,16 @@
     "title": "一周内超 60 万枚 BTC 迁移至新地址,易受量子攻击的供应量占比降至 33%",
     "source": "深潮TechFlow (中文/简体)",
     "sent_at": "2026-12-14T04:43:59.104580+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "548fc4c5a12399ba",
+    "title": "Bitcoin Price Finally Breaks 9-Week Losing Streak: Is the Worst Over?",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-14T05:03:55.025585+00:00",
     "tokens": [
       "BTC"
     ],
