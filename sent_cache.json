@@ -1,15 +1,5 @@
 [
   {
-    "id": "f527583a1b6402a7",
-    "title": "STRK短时突破0.047 USDT,24小时涨幅33.68%",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-05T15:24:00.768309+00:00",
-    "tokens": [
-      "STRK"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "e350f3fd89ed0c8f",
     "title": "Inside Starknet’s rise today: A 2027 post-quantum plan and an exit from Ethereum L2",
     "source": "AMBCrypto (技术与链上)",
@@ -5168,6 +5158,17 @@
     "sent_at": "2026-12-14T16:44:12.859093+00:00",
     "tokens": [
       "ARK",
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "1d3f867b1e295b43",
+    "title": "Kraken’s New Bitcoin Loans Can Unlock $8,400 in USDC per $10,000 in BTC",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-14T17:06:28.125912+00:00",
+    "tokens": [
+      "USDC",
       "BTC"
     ],
     "lang": "en"
