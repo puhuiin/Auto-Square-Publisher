@@ -1,15 +1,5 @@
 [
   {
-    "id": "bb74184c0fabc1a5",
-    "title": "Cardano (ADA) Price Predictions for This Week (December 5th)",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-12-05T12:43:58.273695+00:00",
-    "tokens": [
-      "ADA"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "b9b7c3c2dc946b89",
     "title": "SOL 跌破 55 美元,24 小时跌幅 17.61%",
     "source": "深潮TechFlow (中文/简体)",
@@ -5163,6 +5153,17 @@
     "sent_at": "2026-12-14T14:24:37.202839+00:00",
     "tokens": [
       "HYPE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "4a232e1a5dd24d35",
+    "title": "巨鲸亏损744万美元清仓13051枚ETH,其ETH空单未实现盈利约2436万美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-14T14:44:08.813891+00:00",
+    "tokens": [
+      "ETH",
+      "BTC"
     ],
     "lang": "en"
   }
