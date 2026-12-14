@@ -1,15 +1,5 @@
 [
   {
-    "id": "dfa76b89a364e378",
-    "title": "Trump Media向Coinbase和Blockchain.com借入4.5亿美元等值比特币",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-05T00:44:18.512193+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "b5ae81bbecec8580",
     "title": "XRP is just 2.2% away from triggering a margin call on a $41.6 million Maple Finance loan",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5164,5 +5154,17 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "df55914b4653e4d4",
+    "title": "加密板块涨跌互现,DeFi板块涨近2%,Layer2 及NFT 板块小幅下跌",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-14T02:03:51.450429+00:00",
+    "tokens": [
+      "ENA",
+      "UNI",
+      "HYPE"
+    ],
+    "lang": "zh-TW"
   }
 ]
