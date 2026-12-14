@@ -1,15 +1,5 @@
 [
   {
-    "id": "93c062e6e5b3b384",
-    "title": "Cardano (ADA) Hit With 3474% Liquidation Imbalance Amid Longs Unwinding",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-05T18:03:57.901542+00:00",
-    "tokens": [
-      "ADA"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "4c8a718a76808c86",
     "title": "Paradigm 创始人 Matt Huang:椭圆曲线出现新理论攻击,加密货币应转向后量子密码",
     "source": "深潮TechFlow (中文/简体)",
@@ -5160,6 +5150,16 @@
     "title": "Bitcoin shorts have tripled, but two catalysts could turn the tables on the bears",
     "source": "CryptoSlate (新赛道与代币经济)",
     "sent_at": "2026-12-14T19:24:11.403250+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "08cc4b543e3570aa",
+    "title": "Jack Mallers:反对冻结中本聪的比特币",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-14T19:43:57.828375+00:00",
     "tokens": [
       "BTC"
     ],
