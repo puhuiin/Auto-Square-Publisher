@@ -1,15 +1,5 @@
 [
   {
-    "id": "2860ca9f8cd773fe",
-    "title": "Traders are dumping launchpad tokens, but where is the money going exactly?",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-12-05T07:23:48.087514+00:00",
-    "tokens": [
-      "UNI"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "b0d5be8d44f45673",
     "title": "NFTStrategy Exploit Drains Three Vaults, 344 Chimpers Frozen",
     "source": "The Defiant (DeFi 深度)",
@@ -5158,6 +5148,18 @@
     "sent_at": "2026-12-14T10:44:27.626147+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "1e46112a38e72013",
+    "title": "Bitwise 拟在意大利交易所面向散户推出 10 只加密 ETP",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-14T11:04:04.567794+00:00",
+    "tokens": [
+      "XRP",
+      "BTC",
+      "ETH"
     ],
     "lang": "zh-TW"
   }
