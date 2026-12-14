@@ -1,16 +1,5 @@
 [
   {
-    "id": "2838aaf71a5e1ac3",
-    "title": "'XRP Is Going Quantum,' Says XRP Ledger Validator Vet",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-05T23:04:47.761728+00:00",
-    "tokens": [
-      "XRP",
-      "MON"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "2665be8a65040afb",
     "title": "Shiba Inu (SHIB) Loses Nearly 5,000 Holders Amid Market Crash",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5158,5 +5147,15 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "870e8ece18106c5e",
+    "title": "金色晨讯 | 12月15日隔夜重要动态一览",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-14T23:44:27.016940+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
   }
 ]
