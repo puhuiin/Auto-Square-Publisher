@@ -1,15 +1,5 @@
 [
   {
-    "id": "6b0f3bd297b10970",
-    "title": "XRP Ledger Strengthens Network Security With New 3.5.0 Software Release",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-05T13:43:49.195564+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "2c438fce0891c9e6",
     "title": "Ripple (XRP) Price Predictions for This Week (December 5th)",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5165,6 +5155,18 @@
     "tokens": [
       "HYPE",
       "XRP",
+      "ETH",
+      "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "b4a1c322d2cc013c",
+    "title": "过去 24 小时全网爆仓 1.69 亿美元,主爆多单",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-14T15:44:28.010084+00:00",
+    "tokens": [
+      "BTC",
       "ETH",
       "SOL"
     ],
