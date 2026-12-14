@@ -1,15 +1,5 @@
 [
   {
-    "id": "6ac3ea276171497f",
-    "title": "比特币抗量子升级引爆潜在分歧:冻结沉睡币将成核心争议",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-05T15:03:59.404742+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "f527583a1b6402a7",
     "title": "STRK短时突破0.047 USDT,24小时涨幅33.68%",
     "source": "深潮TechFlow (中文/简体)",
@@ -5167,6 +5157,17 @@
     "source": "CryptoSlate (新赛道与代币经济)",
     "sent_at": "2026-12-14T16:24:01.507685+00:00",
     "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "561bf82f6e146b4d",
+    "title": "Cathie Wood:比特币核心开发者未获银行业同等前沿AI模型访问权限",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-14T16:44:12.859093+00:00",
+    "tokens": [
+      "ARK",
       "BTC"
     ],
     "lang": "en"
