@@ -1,15 +1,5 @@
 [
   {
-    "id": "93250de3de47a589",
-    "title": "+542 Billion Shiba Inu (SHIB) Added in 24 Hours: Market Does Not Calm Down",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-05T04:24:01.010704+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "4fb475d90d9be571",
     "title": "XRP Ledger's $3.2 Billion Tokenization Bull Run Continues Despite 25% XRP Slump",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5160,6 +5150,16 @@
     "sent_at": "2026-12-14T08:04:37.179920+00:00",
     "tokens": [
       "FF"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "49db52e21b99bcc0",
+    "title": "Crypto Fear and Greed Index Hits 6/100. Is Crypto a Good Investment?",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-14T08:24:00.720075+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-TW"
   }
