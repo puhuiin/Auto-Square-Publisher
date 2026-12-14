@@ -1,16 +1,5 @@
 [
   {
-    "id": "ae7dc4cfda25c3d5",
-    "title": "BNB Chain Targets December 8 for Major Token Standard Upgrade: What to Know",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-05T21:43:51.497279+00:00",
-    "tokens": [
-      "BNB",
-      "MON"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "c5aa02b098a22955",
     "title": "巨鲸从 Binance 累计提取约 87570 枚 HYPE",
     "source": "深潮TechFlow (中文/简体)",
@@ -5157,6 +5146,16 @@
     "sent_at": "2026-12-14T21:24:16.155801+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "76f28dccd02df988",
+    "title": "Google’s Gemini AI Predicts a Monster Sui (SUI) Reversal: Could $2.45 Happen?",
+    "source": "CryptoNews (全球快讯)",
+    "sent_at": "2026-12-14T21:44:23.933943+00:00",
+    "tokens": [
+      "SUI"
     ],
     "lang": "en"
   }
