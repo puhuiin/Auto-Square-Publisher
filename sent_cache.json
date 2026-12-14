@@ -1,15 +1,5 @@
 [
   {
-    "id": "9256f8abb44ba6f8",
-    "title": "Just 35 XRP? Ripple-Backed Evernorth Reveals Surprising Shift in XRPL Activity",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-04T22:04:03.035063+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "911ce45faa4e1ccc",
     "title": "巨鲸平仓 18,797 枚 ZEC 多单,获利 277 万美元",
     "source": "深潮TechFlow (中文/简体)",
@@ -5160,6 +5150,18 @@
     "sent_at": "2026-12-14T00:49:12.240349+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "bf0928682e88b14e",
+    "title": "某巨鲸在Hyperliquid持有460万美元仓位,累计盈利548万美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-14T01:04:00.008774+00:00",
+    "tokens": [
+      "BTC",
+      "TRUMP",
+      "STRK"
     ],
     "lang": "zh-CN"
   }
