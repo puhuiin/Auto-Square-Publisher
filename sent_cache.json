@@ -1,15 +1,5 @@
 [
   {
-    "id": "f60d34ad7c4b6209",
-    "title": "XRP Bulls Hit Hard With $64 Million Liquidations Amid AI and Quantum Computing Fears",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-05T18:43:59.980175+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "f77bbf8c841c7e6d",
     "title": "Eclair’s Lightning security patch requires Bitcoin Core 32.x",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5160,6 +5150,16 @@
     "sent_at": "2026-12-14T20:04:19.630247+00:00",
     "tokens": [
       "ADA"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "4e14f3435abe7492",
+    "title": "连续第14周增持,DeFi Development Corp持仓达263.9万枚SOL",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-14T20:24:41.873960+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "en"
   }
