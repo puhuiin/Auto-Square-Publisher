@@ -1,15 +1,5 @@
 [
   {
-    "id": "68bbe94126b57e06",
-    "title": "2027年3月31日前计划支持抗量子账户密钥,Akash发布后量子安全升级草案",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-05T06:43:57.209177+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "2860ca9f8cd773fe",
     "title": "Traders are dumping launchpad tokens, but where is the money going exactly?",
     "source": "AMBCrypto (技术与链上)",
@@ -5160,5 +5150,15 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "10d7496668a7b00e",
+    "title": "David Chaum发布Q-Proof:无需分叉为比特币地址绑定后量子密钥",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-14T10:44:27.626147+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
   }
 ]
