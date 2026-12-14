@@ -1,15 +1,5 @@
 [
   {
-    "id": "a07654367d234eb4",
-    "title": "富达申请推出追踪HYPE并纳入质押收益的基金,计划在纳斯达克上市",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-04T21:44:06.823200+00:00",
-    "tokens": [
-      "HYPE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "9256f8abb44ba6f8",
     "title": "Just 35 XRP? Ripple-Backed Evernorth Reveals Surprising Shift in XRPL Activity",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5160,6 +5150,16 @@
       "ZRO",
       "ARB",
       "STRK"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "a15bc5f4a3e8fff5",
+    "title": "Bitcoin Price Crash: What an 89% Drop in Trading Volume Really Means",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-14T00:49:12.240349+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-CN"
   }
