@@ -1,15 +1,5 @@
 [
   {
-    "id": "0823a8d27b69d867",
-    "title": "XRP ETFs Maintain Eight-Day Streak of Zero Withdrawals",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-05T12:23:52.391066+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "bb74184c0fabc1a5",
     "title": "Cardano (ADA) Price Predictions for This Week (December 5th)",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5163,6 +5153,16 @@
     "sent_at": "2026-12-14T14:04:11.241204+00:00",
     "tokens": [
       "SHIB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "47a53aa0c5cc754d",
+    "title": "HIP-4新增部署方Portals,已质押50万枚HYPE",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-14T14:24:37.202839+00:00",
+    "tokens": [
+      "HYPE"
     ],
     "lang": "en"
   }
