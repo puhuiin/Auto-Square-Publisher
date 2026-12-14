@@ -1,16 +1,5 @@
 [
   {
-    "id": "08762804117d0ce8",
-    "title": "Ansem展望2027年:最看好ZEC和HYPE",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-05T05:43:56.725985+00:00",
-    "tokens": [
-      "ZEC",
-      "HYPE"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "c3c06c30f02d6d65",
     "title": "PEAKDEFI旗下以太坊基金被盗约3.38万美元USDC,攻击者利用同区块推荐权重更新漏洞",
     "source": "深潮TechFlow (中文/简体)",
@@ -5158,6 +5147,16 @@
     "title": "A $185M Bitcoin Whale Just Woke Up After 6 Years, but Hasn’t Sold Yet",
     "source": "Bitcoin.com (比特币主线与机构)",
     "sent_at": "2026-12-14T09:24:45.190670+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "5c9d9def5873a60d",
+    "title": "Bitcoin and Gold Took the Same Fed Hit, but Only Gold Is Up for December",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-12-14T09:44:21.782412+00:00",
     "tokens": [
       "BTC"
     ],
