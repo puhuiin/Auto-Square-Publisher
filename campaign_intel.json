@@ -16,18 +16,18 @@
   "strategy_guidance": "把日常快讯优先绑定仍在进行的 Binance Futures 目标活动、Spot Trading Tournament Season 16、On-Chain Trade & Win 和 Word of the Day，用教程拆解、活动复盘、冲刺清单和“抄作业”角度提升曝光，并引导读者参与评论与互动拿奖励。最紧迫的是 2026-12-14 JPY 新现货交易对上线与零挂单费促销，按“今日预热—明日上线快讯—首日复盘/教程”节奏优先追贴；同时盯住 Binance Wallet Gacha 零 Gas 的限时信号和 Year-End 零费活动，文案只强调参与评论/互动拿奖励与追当期活动热度。",
   "last_updated": "2026-12-13T19:58:33.833924Z",
   "_feed_health": {
-    "金色财经快讯 (聚合·RSSHub)": {
-      "fails": 1,
-      "chain_at": "2026-12-13T21:03:49.899228+00:00",
-      "last_fail": "2026-12-13T23:23:46.178825+00:00",
-      "reset_at": "2026-12-13T23:43:37.402542+00:00"
-    },
     "CoinJournal (山寨异动)": {
       "parked_until": "2026-12-14T00:21:12.227539+00:00",
       "fails": 3,
       "last_fail": "2026-12-13T18:21:12.227539+00:00",
       "reset_at": "2026-12-12T19:23:32.476446+00:00",
       "chain_at": "2026-12-13T17:43:32.988958+00:00"
+    },
+    "金色财经快讯 (聚合·RSSHub)": {
+      "fails": 1,
+      "chain_at": "2026-12-13T21:03:49.899228+00:00",
+      "last_fail": "2026-12-13T23:23:46.178825+00:00",
+      "reset_at": "2026-12-14T00:03:43.830540+00:00"
     }
   },
   "_fallback_image": {
@@ -36,15 +36,15 @@
   },
   "_llm_breaker": {
     "Preset-google": {
-      "fails": 1,
-      "cooldown_until": "2026-12-13T23:53:44.590793+00:00",
-      "last_fail": "2026-12-13T23:43:44.590805+00:00"
+      "fails": 2,
+      "last_fail": "2026-12-14T00:03:46.542059+00:00",
+      "cooldown_until": "2026-12-14T00:23:46.542043+00:00"
     }
   },
-  "_article_sent_date": "2026-12-13",
+  "_article_sent_date": "2026-12-14",
   "_publish_park": {},
   "_intel_refresh_fail": {},
-  "_img_rot": 1788,
+  "_img_rot": 1789,
   "_alert_state": {},
   "_risk_blocked": {
     "59c9313a0d31229b": "2026-10-15T02:05:13.455146+00:00"

@@ -1,25 +1,5 @@
 [
   {
-    "id": "9fe7bb52c98e911b",
-    "title": "BNB Chain’s Quantum Resistance Plan Targets January 2027",
-    "source": "Bitcoinist (比特币向)",
-    "sent_at": "2026-12-04T20:24:24.857746+00:00",
-    "tokens": [
-      "BNB"
-    ],
-    "lang": "en"
-  },
-  {
-    "id": "85b395a34ab83080",
-    "title": "Fidelity 据报申请推出支持质押的 HYPE 现货 ETP",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-04T20:44:31.591912+00:00",
-    "tokens": [
-      "HYPE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "9b1b9813317c9a61",
     "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
     "source": "Cointelegraph (全球综合快讯)",
@@ -5154,6 +5134,28 @@
     "source": "金色财经快讯 (聚合·RSSHub)",
     "sent_at": "2026-12-13T23:44:05.198851+00:00",
     "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "c88f3e793ec03ac0",
+    "title": "Base合约管理员权限落入攻击者,Unlock Labs将于2027年1月15日关停托管服务",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-14T00:03:59.354133+00:00",
+    "tokens": [
+      "ETH",
+      "USDC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "014fe10b7885aa85",
+    "title": "Cathie Wood Keeps Selling Nvidia as Stock Gives Back Its 31% Huang Rally",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-12-14T00:06:39.119025+00:00",
+    "tokens": [
+      "ARK",
       "BTC"
     ],
     "lang": "zh-CN"
