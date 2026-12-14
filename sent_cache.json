@@ -1,15 +1,5 @@
 [
   {
-    "id": "8a1fba258ea109f0",
-    "title": "Martin Shkreli明确表示不会卖出BTC:可通过禁用P2PK转账应对量子风险",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-05T05:04:09.681772+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "f4b99465f7b6bda6",
     "title": "XRPL targets 2027 for quantum resistance as XRP ETF inflows defy price weakness",
     "source": "AMBCrypto (技术与链上)",
@@ -5162,5 +5152,15 @@
       "BTC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "abfe81abb3f6ba8c",
+    "title": "Bitcoin faces a new Fed independence test as Trump renews pressure on Lisa Cook",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-14T09:04:15.428143+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
   }
 ]
