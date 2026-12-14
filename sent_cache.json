@@ -1,15 +1,5 @@
 [
   {
-    "id": "f4b99465f7b6bda6",
-    "title": "XRPL targets 2027 for quantum resistance as XRP ETF inflows defy price weakness",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-12-05T05:23:55.217974+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "08762804117d0ce8",
     "title": "Ansem展望2027年:最看好ZEC和HYPE",
     "source": "深潮TechFlow (中文/简体)",
@@ -5158,6 +5148,16 @@
     "title": "Bitcoin faces a new Fed independence test as Trump renews pressure on Lisa Cook",
     "source": "CryptoSlate (新赛道与代币经济)",
     "sent_at": "2026-12-14T09:04:15.428143+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "2a1463e1a24dee2e",
+    "title": "A $185M Bitcoin Whale Just Woke Up After 6 Years, but Hasn’t Sold Yet",
+    "source": "Bitcoin.com (比特币主线与机构)",
+    "sent_at": "2026-12-14T09:24:45.190670+00:00",
     "tokens": [
       "BTC"
     ],
