@@ -1,16 +1,5 @@
 [
   {
-    "id": "2c438fce0891c9e6",
-    "title": "Ripple (XRP) Price Predictions for This Week (December 5th)",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-12-05T14:03:55.186183+00:00",
-    "tokens": [
-      "XRP",
-      "MON"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "124705a4cfee5b55",
     "title": "Bitcoin heads for its worst weekly drop since FTX collapse in 2022",
     "source": "Crypto Briefing (深度与研报)",
@@ -5169,6 +5158,16 @@
       "BTC",
       "ETH",
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "f52c492f5b328e5c",
+    "title": "Zoomex Launches BTC Airdrop Campaign With 2 BTC in Prize Pools",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-12-14T16:04:15.496525+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }

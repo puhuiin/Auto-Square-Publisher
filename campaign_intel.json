@@ -15,12 +15,24 @@
   ],
   "strategy_guidance": "优先追 Binance Wallet Gacha 的限时零 Gas 费活动：先发“活动冲刺”短贴，再补“操作复盘/抄作业”贴，并提醒读者以活动页规则与截止时间为准。将日常快讯挂到 Spot Trading Tournament Season 16、Binance Treats Futures、Word of the Day、Predict 上线/新增产品等当期活动上，正文引导读者参与评论与互动拿 Write2Earn 奖励，追当期活动热度而非写成交易回报承诺。发帖机器人按“先冲刺后复盘”的节奏排期，标签统一带 #Write2Earn #BinanceSquare #Futures #TradingTournament #WordOfTheDay，避免把活动参与写成任何交易回报承诺。",
   "last_updated": "2026-12-14T08:04:12.077101Z",
-  "_feed_health": {},
-  "_fallback_image": {
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
-    "date": "2026-10-18"
+  "_feed_health": {
+    "金色财经快讯 (聚合·RSSHub)": {
+      "fails": 1,
+      "chain_at": "2026-12-14T16:03:49.927449+00:00",
+      "last_fail": "2026-12-14T16:03:49.927449+00:00"
+    }
   },
-  "_llm_breaker": {},
+  "_fallback_image": {
+    "date": "2026-10-18",
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+  },
+  "_llm_breaker": {
+    "Preset-google": {
+      "fails": 1,
+      "cooldown_until": "2026-12-14T16:13:56.599403+00:00",
+      "last_fail": "2026-12-14T16:03:56.599417+00:00"
+    }
+  },
   "_article_sent_date": "2026-12-14",
   "_publish_park": {},
   "_intel_refresh_fail": {},
@@ -31,15 +43,15 @@
   },
   "notes": "已剔除标题日期早于 2026-11-25 的竞赛与理财活动（RIVER 11-24、PIEVERSE 11-20、Binance Earn USDC/USDT 灵活产品 11-22、KII 11-18）；11-25 的 bStocks 新增抵押资产与新交易对、11-20 的 TradFi 永续合约为公告日，仅作背景使用。",
   "_floor_hits": {
-    "BTC": [
-      "2026-12-13T20:43:41.598427+00:00",
-      "2026-12-13T21:43:39.203235+00:00"
-    ],
     "ETH": [
       "2026-12-13T20:43:41.598427+00:00"
     ],
     "XRP": [
       "2026-12-13T20:43:41.598427+00:00"
+    ],
+    "BTC": [
+      "2026-12-13T20:43:41.598427+00:00",
+      "2026-12-13T21:43:39.203235+00:00"
     ]
   }
 }
