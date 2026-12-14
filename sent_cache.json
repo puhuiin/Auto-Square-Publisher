@@ -1,16 +1,5 @@
 [
   {
-    "id": "46b4e1a0e265882a",
-    "title": "Bitcoin heads into Fed week with a quarter-point hike nearly priced in",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-05T16:43:57.624488+00:00",
-    "tokens": [
-      "BTC",
-      "MON"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "b6e3546144044339",
     "title": "Bitcoin’s quantum threat could expose a hidden weakness in BlackRock’s $38 billion ETF",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5163,6 +5152,16 @@
     "title": "Solana:目标于 2027 年 3 月底前实现主网后量子资产安全",
     "source": "深潮TechFlow (中文/简体)",
     "sent_at": "2026-12-14T18:03:59.107308+00:00",
+    "tokens": [
+      "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "23daa39dff0be427",
+    "title": "Velocity关停,Drift 2.95亿美元黑客事件受害者仅能按已核实损失1.04%获赔",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-14T18:24:06.552630+00:00",
     "tokens": [
       "SOL"
     ],
