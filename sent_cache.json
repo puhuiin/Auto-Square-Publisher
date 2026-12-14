@@ -1,15 +1,5 @@
 [
   {
-    "id": "124705a4cfee5b55",
-    "title": "Bitcoin heads for its worst weekly drop since FTX collapse in 2022",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-05T14:43:51.575340+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "6ac3ea276171497f",
     "title": "比特币抗量子升级引爆潜在分歧:冻结沉睡币将成核心争议",
     "source": "深潮TechFlow (中文/简体)",
@@ -5166,6 +5156,16 @@
     "title": "Zoomex Launches BTC Airdrop Campaign With 2 BTC in Prize Pools",
     "source": "BeInCrypto (山寨与行情)",
     "sent_at": "2026-12-14T16:04:15.496525+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "21905da1628e7b77",
+    "title": "Bitcoin miners escaped much of Texas’s grid review, but their AI ambitions are still at risk",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-14T16:24:01.507685+00:00",
     "tokens": [
       "BTC"
     ],
