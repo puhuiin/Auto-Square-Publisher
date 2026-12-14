@@ -1,15 +1,5 @@
 [
   {
-    "id": "9380909a176e1036",
-    "title": "How Bitwise plans to handle redemptions with 99.99% of its Solana ETF assets staked",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-05T02:24:07.700004+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "9cfc17ab48c7f258",
     "title": "累计达14亿美元,Hyperliquid永续合约收入全部用于回购HYPE",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5166,5 +5156,16 @@
       "BTC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "e222c529e191db31",
+    "title": "Crypto.com Exchange to Delist WBTC at 10 p.m. ET Dec. 17",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-14T05:24:17.221750+00:00",
+    "tokens": [
+      "WBTC",
+      "BTC"
+    ],
+    "lang": "zh-CN"
   }
 ]
