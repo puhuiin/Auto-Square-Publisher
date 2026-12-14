@@ -1,15 +1,5 @@
 [
   {
-    "id": "b0d5be8d44f45673",
-    "title": "NFTStrategy Exploit Drains Three Vaults, 344 Chimpers Frozen",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-05T08:23:46.772130+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "2e20274ef836afe7",
     "title": "OKX Ventures关联钱包近一年累计接收近4700万枚ENA,至今暂未出售",
     "source": "深潮TechFlow (中文/简体)",
@@ -5162,5 +5152,17 @@
       "ETH"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "4e85c4abd014a6bd",
+    "title": "Bitwise拟在Borsa Italiana上线10只加密ETP,面向意大利散户",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-14T11:24:28.802001+00:00",
+    "tokens": [
+      "XRP",
+      "BTC",
+      "ETH"
+    ],
+    "lang": "zh-CN"
   }
 ]
