@@ -1,17 +1,5 @@
 [
   {
-    "id": "e350f3fd89ed0c8f",
-    "title": "Inside Starknet’s rise today: A 2027 post-quantum plan and an exit from Ethereum L2",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-12-05T15:43:53.567481+00:00",
-    "tokens": [
-      "STRK",
-      "ETH",
-      "MON"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "ae4ac0c6759d8001",
     "title": "XRP Could Face Another Major Crash Because of Institutional Debt",
     "source": "BeInCrypto (山寨与行情)",
@@ -5169,6 +5157,16 @@
     "sent_at": "2026-12-14T17:06:28.125912+00:00",
     "tokens": [
       "USDC",
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "8d65f4b8d5e79eb7",
+    "title": "Fed Officials Call for More Rate Hikes as Kashkari Says Crypto Has ‘No Actual Use Case’",
+    "source": "Bitcoin Magazine (比特币核心)",
+    "sent_at": "2026-12-14T17:24:10.217873+00:00",
+    "tokens": [
       "BTC"
     ],
     "lang": "en"
