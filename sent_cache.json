@@ -1,18 +1,5 @@
 [
   {
-    "id": "be29ad300444f46f",
-    "title": "比特币跌破45K,当前加密项目抗量子进度全盘点",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-05T04:03:46.755435+00:00",
-    "tokens": [
-      "XRP",
-      "BTC",
-      "SOL",
-      "ALGO"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "93250de3de47a589",
     "title": "+542 Billion Shiba Inu (SHIB) Added in 24 Hours: Market Does Not Calm Down",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5163,6 +5150,16 @@
     "sent_at": "2026-12-14T07:23:58.341811+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "344a42389cffe90d",
+    "title": "贾跃亭,一个没有发币的币圈项目方",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-14T08:04:37.179920+00:00",
+    "tokens": [
+      "FF"
     ],
     "lang": "zh-TW"
   }
