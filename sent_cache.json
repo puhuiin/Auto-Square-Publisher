@@ -1,25 +1,5 @@
 [
   {
-    "id": "911ce45faa4e1ccc",
-    "title": "巨鲸平仓 18,797 枚 ZEC 多单,获利 277 万美元",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-04T22:45:38.830531+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
-    "id": "32217b4937e54758",
-    "title": "巨鲸两个地址再次被清算约 30,278 枚 ETH",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-05T00:03:58.639935+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "7651ac443fb66d54",
     "title": "Symbiosis brings private swaps and transfers to USDT on TRON",
     "source": "Crypto Briefing (深度与研报)",
@@ -5164,5 +5144,25 @@
       "STRK"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "9b3024b1f05e290a",
+    "title": "幣圈折戟,特朗普家族企業轉向「核聚變」",
+    "source": "深潮TechFlow (中文/繁体)",
+    "sent_at": "2026-12-14T01:24:28.188675+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "c65c1752f513cc7b",
+    "title": "10x Research:比特币抛售或已结束,但持续复苏尚待确认",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-14T01:28:17.507989+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
   }
 ]
