@@ -1,15 +1,5 @@
 [
   {
-    "id": "42ecca5ff353c18f",
-    "title": "Ripple (XRP) Nosedives to a 2-Year Low: Where is the Real Bottom?",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-12-05T13:23:45.213872+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "6b0f3bd297b10970",
     "title": "XRP Ledger Strengthens Network Security With New 3.5.0 Software Release",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5164,6 +5154,19 @@
     "sent_at": "2026-12-14T15:04:11.954671+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "6022815cb03c3f3a",
+    "title": "Why Is Hyperliquid (HYPE) Price Flat While ETF Money Returns?",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-12-14T15:25:40.332741+00:00",
+    "tokens": [
+      "HYPE",
+      "XRP",
+      "ETH",
+      "SOL"
     ],
     "lang": "en"
   }
