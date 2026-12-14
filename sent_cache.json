@@ -1,16 +1,5 @@
 [
   {
-    "id": "ae4ac0c6759d8001",
-    "title": "XRP Could Face Another Major Crash Because of Institutional Debt",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-12-05T16:04:07.840832+00:00",
-    "tokens": [
-      "XRP",
-      "MON"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "af53a34ea283231a",
     "title": "Ethereum Foundation researcher warns of elliptic curve attack risks to Zcash",
     "source": "Crypto Briefing (深度与研报)",
@@ -5166,6 +5155,16 @@
     "title": "Fed Officials Call for More Rate Hikes as Kashkari Says Crypto Has ‘No Actual Use Case’",
     "source": "Bitcoin Magazine (比特币核心)",
     "sent_at": "2026-12-14T17:24:10.217873+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "bb2c568e443fb08f",
+    "title": "比特币开发者提出 Golditree 升级草案,用户可自愿换用更难破解的新签名",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-14T17:44:12.758020+00:00",
     "tokens": [
       "BTC"
     ],
