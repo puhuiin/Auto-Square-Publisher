@@ -1,15 +1,5 @@
 [
   {
-    "id": "9cfc17ab48c7f258",
-    "title": "累计达14亿美元,Hyperliquid永续合约收入全部用于回购HYPE",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-05T02:43:48.201083+00:00",
-    "tokens": [
-      "HYPE"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "487e1f761c52832b",
     "title": "OKX Star提议成立行业专项基金推动后量子升级,OKX拟出资至少1000万美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5165,6 +5155,16 @@
     "tokens": [
       "WBTC",
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "2273af7dea77c741",
+    "title": "人工代码审计这门生意,被 AI 砸了饭碗",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-14T05:43:48.987762+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "zh-CN"
   }
