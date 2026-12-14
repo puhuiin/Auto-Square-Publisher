@@ -1,15 +1,5 @@
 [
   {
-    "id": "b5ae81bbecec8580",
-    "title": "XRP is just 2.2% away from triggering a margin call on a $41.6 million Maple Finance loan",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-05T01:03:54.596461+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "270d3343b868e893",
     "title": "美股潮向(12 月 5 日):英伟达重挫 7.8%,费城半导体指数暴跌 6.4%,非农意外减少 6000 人",
     "source": "深潮TechFlow (中文/简体)",
@@ -5166,5 +5156,15 @@
       "HYPE"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "12229adf59f1f45f",
+    "title": "Did AI really crack Bitcoin? The truth behind BTC’s 26% December slide",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-14T02:25:17.470974+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
   }
 ]
