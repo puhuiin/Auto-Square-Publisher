@@ -1,15 +1,5 @@
 [
   {
-    "id": "082b15a749b26d55",
-    "title": "Meme速递:Solana上P=NIS市值突破117万美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-05T12:03:22.380474+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "0823a8d27b69d867",
     "title": "XRP ETFs Maintain Eight-Day Streak of Zero Withdrawals",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5165,5 +5155,15 @@
       "DOGE"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "5792b27fcce4cce0",
+    "title": "Shiba Inu (SHIB) Back to Life as Netflows Surge 85%",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-14T14:04:11.241204+00:00",
+    "tokens": [
+      "SHIB"
+    ],
+    "lang": "en"
   }
 ]
