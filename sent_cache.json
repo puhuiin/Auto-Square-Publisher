@@ -1,17 +1,5 @@
 [
   {
-    "id": "4c8a718a76808c86",
-    "title": "Paradigm 创始人 Matt Huang:椭圆曲线出现新理论攻击,加密货币应转向后量子密码",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-05T18:23:58.941557+00:00",
-    "tokens": [
-      "ETH",
-      "SOL",
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "f60d34ad7c4b6209",
     "title": "XRP Bulls Hit Hard With $64 Million Liquidations Amid AI and Quantum Computing Fears",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5162,6 +5150,16 @@
     "sent_at": "2026-12-14T19:43:57.828375+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "707207cc5d2e0e90",
+    "title": "Can Cardano (ADA) Plunge to $0.10 by Christmas? 3 AIs Weigh In",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-14T20:04:19.630247+00:00",
+    "tokens": [
+      "ADA"
     ],
     "lang": "en"
   }
