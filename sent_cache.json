@@ -1,15 +1,5 @@
 [
   {
-    "id": "f8820f8b4e682723",
-    "title": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
-    "source": "Decrypt (Web3/AI/Meme)",
-    "sent_at": "2026-12-05T17:43:54.650745+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "93c062e6e5b3b384",
     "title": "Cardano (ADA) Hit With 3474% Liquidation Imbalance Amid Longs Unwinding",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5162,6 +5152,16 @@
     "sent_at": "2026-12-14T19:04:31.968082+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "4baf92a9ddd12828",
+    "title": "Bitcoin shorts have tripled, but two catalysts could turn the tables on the bears",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-14T19:24:11.403250+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
