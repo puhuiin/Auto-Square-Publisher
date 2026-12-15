@@ -1,15 +1,5 @@
 [
   {
-    "id": "bd58246dedd7b0d8",
-    "title": "Ledger CTO Challenges Ethereum’s BN254 Security Warning",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-06T18:43:55.536235+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "6d68818f1e11feb2",
     "title": "Will XRP Recover? $20.5 Million Debt Cut Eases Liquidation Risk",
     "source": "NewsBTC (比特币与山寨)",
@@ -5170,6 +5160,16 @@
     "tokens": [
       "BTC",
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "09701aa9836d935d",
+    "title": "比特幣 60.7% 供應陷虧損!K33:2015 年以來最慘熊市",
+    "source": "BlockTempo (动区动趋中文/台湾繁体)",
+    "sent_at": "2026-12-15T18:04:15.202584+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
