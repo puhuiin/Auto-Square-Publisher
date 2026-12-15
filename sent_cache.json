@@ -1,15 +1,5 @@
 [
   {
-    "id": "f4ee51c065db9630",
-    "title": "Arbitrum联创:过早将资产迁移至后量子(PQ)钱包可能降低安全性",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-06T13:00:35.567868+00:00",
-    "tokens": [
-      "ARB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "743addc022e686ae",
     "title": "Blockaid Estimates Dory Exploit on Arbitrum at $2.31 Million",
     "source": "The Defiant (DeFi 深度)",
@@ -5163,6 +5153,16 @@
     "sent_at": "2026-12-15T10:04:23.516055+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "c72ed443a8539f5c",
+    "title": "Ethlabs联创:以太坊验证者后量子迁移分三阶段,拟将最大有效余额提高4倍",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-15T10:26:45.316430+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "zh-CN"
   }
