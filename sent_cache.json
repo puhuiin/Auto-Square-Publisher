@@ -1,15 +1,5 @@
 [
   {
-    "id": "202c2273322d255e",
-    "title": "Saylor:支持开发比特币抗量子选项,现有签名仍安全",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-06T19:23:51.437327+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "2e580c4d39db1d1f",
     "title": "Stargate’s Official STG-to-ZRO Redemption Ends Dec. 15",
     "source": "The Defiant (DeFi 深度)",
@@ -5170,6 +5160,16 @@
     "sent_at": "2026-12-15T18:24:34.168103+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "e3db1fcb45867a3c",
+    "title": "幣安下架 PNUT 永續合約背後:專案遷往 Robinhood Chain,逾期認領扣 10%",
+    "source": "BlockTempo (动区动趋中文/台湾繁体)",
+    "sent_at": "2026-12-15T18:44:26.659224+00:00",
+    "tokens": [
+      "PNUT"
     ],
     "lang": "en"
   }
