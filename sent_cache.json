@@ -1,15 +1,5 @@
 [
   {
-    "id": "e1b8badcbb62d712",
-    "title": "马斯克对“比特币极其安全”观点表示认同,回应“True”",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-06T08:04:26.204525+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "fa5c19d41b4e001a",
     "title": "Ethereum Price Analysis: Can ETH Defend $1.4K or Is Another Crash Imminent?",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5159,6 +5149,16 @@
     "sent_at": "2026-12-15T07:43:55.631695+00:00",
     "tokens": [
       "ETH"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "190ec74d283dcc42",
+    "title": "Omnipair Halts New Borrows After Suspected V1 Exploit",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-15T08:06:44.021536+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "zh-TW"
   }
