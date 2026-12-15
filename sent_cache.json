@@ -1,25 +1,5 @@
 [
   {
-    "id": "7998aba6a79cf64b",
-    "title": "Firelight drew nearly $45 million in requests to renew DeFi protection as XRP fell",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-06T01:28:36.931153+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
-    "id": "4e1718b84d4b08be",
-    "title": "Ethereum staking exits outpace entries for the first time since December 2025",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-06T01:44:20.738078+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "9ac4adf39d2d6d0e",
     "title": "Zcash community holds expedited vote on post-quantum security measures",
     "source": "Crypto Briefing (深度与研报)",
@@ -5148,6 +5128,26 @@
     "sent_at": "2026-12-15T00:47:19.472455+00:00",
     "tokens": [
       "ENA"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "6652025118674a7d",
+    "title": "加密早报:韩国央行重启购金,DeepSeek 发布 V4.1-Flash-1214 模型",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-15T01:03:59.580657+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "cf63c6ae1e8b5a44",
+    "title": "BNB Chain Sets Its Sights on Private Crypto Payments With New 2027 Blockchain",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-15T01:06:55.256949+00:00",
+    "tokens": [
+      "BNB"
     ],
     "lang": "zh-CN"
   }
