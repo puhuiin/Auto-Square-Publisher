@@ -1,15 +1,5 @@
 [
   {
-    "id": "80ce56dd98d0e3c5",
-    "title": "Bitcoin options imply a $12,000 range for Friday’s post-Fed expiry",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-06T15:23:54.415603+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "ad1e07a7eb1fa5b5",
     "title": "Blip launches zero-fee white-label API for Solana crypto cards",
     "source": "Crypto Briefing (深度与研报)",
@@ -5165,6 +5155,16 @@
     "sent_at": "2026-12-15T14:06:37.134829+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "e8e9efb1afa9466b",
+    "title": "Chainlink Brings Live NYSE Stock and ETF Data Onchain",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-15T14:26:50.662915+00:00",
+    "tokens": [
+      "LINK"
     ],
     "lang": "en"
   }
