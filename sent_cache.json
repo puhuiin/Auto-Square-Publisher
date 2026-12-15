@@ -1,15 +1,5 @@
 [
   {
-    "id": "959ba49e790fd091",
-    "title": "Robert Kiyosaki Dumps All Crypto, Ending Years of Bitcoin Bullishness",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-12-06T05:24:24.497587+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "5ae17f2272e949e7",
     "title": "星球午讯",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5153,6 +5143,18 @@
       "SOL",
       "ETH",
       "ZEC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "8ed6e5c44a869e33",
+    "title": "某巨鲸质押2022万枚ASTER,并以20倍杠杆做空ETH等5种代币,盈利1516万美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-15T05:24:32.227255+00:00",
+    "tokens": [
+      "ASTER",
+      "ETH",
+      "BTC"
     ],
     "lang": "zh-TW"
   }
