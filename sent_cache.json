@@ -1,16 +1,5 @@
 [
   {
-    "id": "0ca5251b9755cd9d",
-    "title": "Aave USDC Borrow Rate Rises After 350 Million Exit",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-06T14:23:56.074531+00:00",
-    "tokens": [
-      "USDC",
-      "AAVE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "401ff04e02fab39e",
     "title": "Bittensor’s Post-Quantum Wallets Are Live Ahead of Chain Upgrade",
     "source": "The Defiant (DeFi 深度)",
@@ -5166,6 +5155,16 @@
     "tokens": [
       "SOL",
       "USDC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "54d9a85aae9b27a6",
+    "title": "Zcash plunges 12% as ETF outflows persist ahead of Bonsai post-quantum upgrade",
+    "source": "CoinJournal (山寨异动)",
+    "sent_at": "2026-12-15T12:03:58.928719+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "zh-CN"
   }
