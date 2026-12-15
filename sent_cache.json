@@ -1,15 +1,5 @@
 [
   {
-    "id": "ed9f4e8e8a895948",
-    "title": "Mert:Monero 活动将可被追踪",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-06T18:23:52.339726+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "bd58246dedd7b0d8",
     "title": "Ledger CTO Challenges Ethereum’s BN254 Security Warning",
     "source": "The Defiant (DeFi 深度)",
@@ -5169,6 +5159,17 @@
     "sent_at": "2026-12-15T17:24:16.335492+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "051942005a705632",
+    "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
+    "source": "Decrypt (Web3/AI/Meme)",
+    "sent_at": "2026-12-15T17:43:57.646756+00:00",
+    "tokens": [
+      "BTC",
+      "ETH"
     ],
     "lang": "en"
   }
