@@ -1,15 +1,5 @@
 [
   {
-    "id": "9ac4adf39d2d6d0e",
-    "title": "Zcash community holds expedited vote on post-quantum security measures",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-06T01:48:28.246101+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "9a5618a4959e9846",
     "title": "1011 內幕巨鯨轉入幣安 65 萬枚 UNI,價值縮水 56%",
     "source": "BlockTempo (动区动趋中文/台湾繁体)",
@@ -5148,6 +5138,16 @@
     "sent_at": "2026-12-15T01:06:55.256949+00:00",
     "tokens": [
       "BNB"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "cf0b4551e1eecd6e",
+    "title": "Dr. Komal Sri-Kumar: Fed “Pretending” Inflation is Fixed, Sees Large Correction for AI Stocks",
+    "source": "Bitcoin Magazine (比特币核心)",
+    "sent_at": "2026-12-15T01:24:13.189876+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-CN"
   }
