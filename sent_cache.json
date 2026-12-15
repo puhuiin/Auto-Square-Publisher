@@ -1,15 +1,5 @@
 [
   {
-    "id": "1c2f9a24579ab7dc",
-    "title": "ATOSHI宣布推出新代币ATOSHI作为重启方案,黑客事件前持币者将按1:1比例获赔",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-06T12:03:54.990175+00:00",
-    "tokens": [
-      "UNI"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "f239e42cf04892ca",
     "title": "Arbitrum生态项目Dory遭攻击,损失约231万美元",
     "source": "深潮TechFlow (中文/简体)",
@@ -5162,6 +5152,18 @@
     "tokens": [
       "BTC",
       "ZEC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "e89b9e4333c0fcce",
+    "title": "Lavarage:大部分被盗资金已流入Tornado Cash,要求攻击者17日前归还90% 资金",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-15T09:44:14.824464+00:00",
+    "tokens": [
+      "SOL",
+      "USDC",
+      "ETH"
     ],
     "lang": "zh-CN"
   }
