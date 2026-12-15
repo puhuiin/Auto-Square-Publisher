@@ -1,16 +1,5 @@
 [
   {
-    "id": "376014b1948d96b3",
-    "title": "Bitget UEX 日报|AI 密码学发现扰动加密市场,比特币反弹至 4.65 万美元,美国非农减少 6,000 人(2026 年 12 月 7 日)",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-07T01:44:18.029432+00:00",
-    "tokens": [
-      "BTC",
-      "ETH"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "1919377545aa5bf6",
     "title": "星球早讯",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5168,6 +5157,16 @@
     "sent_at": "2026-12-15T22:23:57.379112+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "e711a1cb141ec84b",
+    "title": "Shiba Inu (SHIB) Burn Rate Spikes 664% as Market Pressure Slows",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-15T23:44:25.363917+00:00",
+    "tokens": [
+      "SHIB"
     ],
     "lang": "zh-CN"
   }
