@@ -1,15 +1,5 @@
 [
   {
-    "id": "db1f1bfe7b60493c",
-    "title": "XRP Ledger Is On the Rise: Can XRP Defy Crypto Market?",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-06T06:04:37.451367+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "d1097e1fd1dcba0f",
     "title": "BNB Chain’s new L1 litepaper maps the full transaction lifecycle",
     "source": "Crypto Briefing (深度与研报)",
@@ -5153,6 +5143,18 @@
     "title": "韩国交易所 GOPAX 将于 12 月 21 日更换热钱包,涉及 BTC、ETH 等 6 种资产",
     "source": "深潮TechFlow (中文/简体)",
     "sent_at": "2026-12-15T05:44:13.711999+00:00",
+    "tokens": [
+      "BTC",
+      "ETH",
+      "XRP"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "84ddb7330b28da30",
+    "title": "12月21日起更换热钱包,GOPAX将逐步恢复加密货币充提服务",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-15T06:04:14.698858+00:00",
     "tokens": [
       "BTC",
       "ETH",
