@@ -1,15 +1,5 @@
 [
   {
-    "id": "401ff04e02fab39e",
-    "title": "Bittensor’s Post-Quantum Wallets Are Live Ahead of Chain Upgrade",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-06T14:43:46.388202+00:00",
-    "tokens": [
-      "TAO"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "8c6d064dfece856c",
     "title": "XRP Price Recovery Starts: Revealing Key Levels for the Asset",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5165,6 +5155,16 @@
     "sent_at": "2026-12-15T12:03:58.928719+00:00",
     "tokens": [
       "ZEC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "d66d4c6640e14f24",
+    "title": "Solana risks falling below $50 amid rising Fed rate hike expectations",
+    "source": "CoinJournal (山寨异动)",
+    "sent_at": "2026-12-15T12:26:48.082996+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "zh-CN"
   }
