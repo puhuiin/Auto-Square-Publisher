@@ -1,28 +1,5 @@
 [
   {
-    "id": "4779a783a1b1cb15",
-    "title": "Algorand Extends Rally to 71% in a Week as Bitcoin Sinks",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-06T00:46:31.082197+00:00",
-    "tokens": [
-      "ALGO",
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "f788a19eea74886e",
-    "title": "Paradigm联合创始人:所有加密货币均应转向后量子密码学,Tempo将于2027年第一季度完成迁移",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-06T01:04:38.099597+00:00",
-    "tokens": [
-      "ETH",
-      "SOL",
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "a53b231a1affd511",
     "title": "抗量子板块主流代币普涨,STRK 24H涨幅82.21%",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5156,5 +5133,26 @@
       "SHIB"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "a58cf72a7030a1d7",
+    "title": "Dymension Hub遭漏洞攻击,约37.9万美元跨链资产被盗",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-15T00:24:19.001239+00:00",
+    "tokens": [
+      "USDC",
+      "DYM"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "2d4b76ce4d9e1ea1",
+    "title": "XRP Price Faces Its Biggest Volatility Test in 3 Months After a 66.4% Surge",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-15T00:28:30.807697+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-TW"
   }
 ]
