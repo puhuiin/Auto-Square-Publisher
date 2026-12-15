@@ -1,15 +1,5 @@
 [
   {
-    "id": "794083836c53b3e1",
-    "title": "Galaxy研究主管反驳Tether抛售BTC传闻:链上持仓数据未变,暂无清算证据",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-06T04:04:17.007768+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "32124d28c3436787",
     "title": "Ripple accelerates quantum-safe upgrade plan to 2027",
     "source": "Crypto Briefing (深度与研报)",
@@ -5155,5 +5145,15 @@
       "ETH"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "33357419acbd5719",
+    "title": "Bitcoin’s current crash is worse than FTX – Here’s what BTC’s recovery needs",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-15T02:24:02.904060+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
   }
 ]
