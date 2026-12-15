@@ -1,15 +1,5 @@
 [
   {
-    "id": "042e622cacc4c0df",
-    "title": "Shiba Inu (SHIB) Crosses Historic 1 Trillion Threshold in Exchange Outflows",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-06T09:43:53.204247+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "1f38e6d2493291a8",
     "title": "ZODL Says Zcash Security Shouldn’t Be Put to a Vote",
     "source": "The Defiant (DeFi 深度)",
@@ -5158,6 +5148,18 @@
     "source": "Odaily星球日报 (中文快讯)",
     "sent_at": "2026-12-15T08:43:59.827377+00:00",
     "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "a70bc0c219972c0a",
+    "title": "72 个隐私项目全景扫描:市值缩水 41%,但真正的建设者仍在入场",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-15T09:04:03.400678+00:00",
+    "tokens": [
+      "ETH",
+      "ZEC",
       "BTC"
     ],
     "lang": "zh-TW"
