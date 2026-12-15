@@ -1,15 +1,5 @@
 [
   {
-    "id": "a39ddb47d250edfd",
-    "title": "Linea:已启动向RISC-V证明系统迁移,BN254风险不会单独导致伪造证明完成状态更新",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-06T16:43:57.126590+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "54eb445a23a5cb66",
     "title": "XRP Fix Upgrade Countdown: Will It Activate With 25 Days Left in 2026?",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5167,6 +5157,16 @@
       "GMX",
       "USDC",
       "ARB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "e849ecbeff93a7bd",
+    "title": "SHIB.CASH Selects DAT for Crypto Payments by X Username",
+    "source": "ZyCrypto (新币与空投)",
+    "sent_at": "2026-12-15T15:47:02.177649+00:00",
+    "tokens": [
+      "SHIB"
     ],
     "lang": "en"
   }
