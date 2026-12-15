@@ -1,15 +1,5 @@
 [
   {
-    "id": "442694897d2ab066",
-    "title": "Sky Proposal Would Limit Foundation SKY Sales and Votes",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-06T20:03:56.746375+00:00",
-    "tokens": [
-      "SKY"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "7e078b353f704b18",
     "title": "Rocket Pool’s staked Ether hit a 7% discount as Aave liquidators ran short of exits",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5168,6 +5158,16 @@
     "title": "AI & Quantum Fear Is Pushing Bitcoiners Onto Exchanges",
     "source": "ZyCrypto (新币与空投)",
     "sent_at": "2026-12-15T19:04:13.817345+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "38de117e6239d427",
+    "title": "Strategy承认过度发行STRC,比特币持仓浮亏260.6亿美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-15T19:24:16.073116+00:00",
     "tokens": [
       "BTC"
     ],
