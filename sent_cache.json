@@ -1,17 +1,5 @@
 [
   {
-    "id": "58aabde5b6675328",
-    "title": "Aave proposal would let Arbitrum borrowers replace Ether collateral without closing loans",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-06T05:04:17.523877+00:00",
-    "tokens": [
-      "USDC",
-      "AAVE",
-      "ARB"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "959ba49e790fd091",
     "title": "Robert Kiyosaki Dumps All Crypto, Ending Years of Bitcoin Bullishness",
     "source": "BeInCrypto (山寨与行情)",
@@ -5153,6 +5141,18 @@
     "sent_at": "2026-12-15T04:24:35.650733+00:00",
     "tokens": [
       "STRK"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "99d9424535d0fb4b",
+    "title": "Omnipair向攻击者提出白帽和解方案:返还90%资金可保留10%赏金",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-15T05:04:27.977800+00:00",
+    "tokens": [
+      "SOL",
+      "ETH",
+      "ZEC"
     ],
     "lang": "zh-TW"
   }
