@@ -1,15 +1,5 @@
 [
   {
-    "id": "7b2dc23f2505c962",
-    "title": "Fidelity Files for US Spot Hyperliquid and NEAR Funds",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-06T17:43:54.164797+00:00",
-    "tokens": [
-      "HYPE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "309e265ecc6b2562",
     "title": "‘Rich Dad Poor Dad’ Author Robert Kiyosaki Dumps Bitcoin Over AI Fears",
     "source": "Bitcoin Magazine (比特币核心)",
@@ -5168,6 +5158,17 @@
     "tokens": [
       "BNB",
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "b1f5c01d2f9db370",
+    "title": "Chainlink上线纽交所实时市场数据,覆盖超30万亿美元美股与ETF",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-15T17:03:59.424194+00:00",
+    "tokens": [
+      "LINK",
+      "AAVE"
     ],
     "lang": "en"
   }
