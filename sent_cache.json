@@ -1,15 +1,5 @@
 [
   {
-    "id": "2e580c4d39db1d1f",
-    "title": "Stargate’s Official STG-to-ZRO Redemption Ends Dec. 15",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-06T19:44:05.385346+00:00",
-    "tokens": [
-      "ZRO"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "442694897d2ab066",
     "title": "Sky Proposal Would Limit Foundation SKY Sales and Votes",
     "source": "The Defiant (DeFi 深度)",
@@ -5170,6 +5160,16 @@
     "sent_at": "2026-12-15T18:44:26.659224+00:00",
     "tokens": [
       "PNUT"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "381660132ff52f35",
+    "title": "AI & Quantum Fear Is Pushing Bitcoiners Onto Exchanges",
+    "source": "ZyCrypto (新币与空投)",
+    "sent_at": "2026-12-15T19:04:13.817345+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
