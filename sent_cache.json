@@ -1,15 +1,5 @@
 [
   {
-    "id": "fa5c19d41b4e001a",
-    "title": "Ethereum Price Analysis: Can ETH Defend $1.4K or Is Another Crash Imminent?",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-12-06T08:44:03.046581+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "042e622cacc4c0df",
     "title": "Shiba Inu (SHIB) Crosses Historic 1 Trillion Threshold in Exchange Outflows",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5159,6 +5149,16 @@
     "sent_at": "2026-12-15T08:06:44.021536+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "b3a04e45e1ffb428",
+    "title": "分析师:BTC近两日下跌约7%,现货卖压已超过永续合约",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-15T08:43:59.827377+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-TW"
   }
