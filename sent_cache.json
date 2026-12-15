@@ -1,26 +1,5 @@
 [
   {
-    "id": "2665be8a65040afb",
-    "title": "Shiba Inu (SHIB) Loses Nearly 5,000 Holders Amid Market Crash",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-06T00:24:28.195699+00:00",
-    "tokens": [
-      "SHIB",
-      "MON"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "39999ab2a0899121",
-    "title": "Zcash 加急投票抗量子:必要時暫停 Ironwood 池",
-    "source": "BlockTempo (动区动趋中文/台湾繁体)",
-    "sent_at": "2026-12-06T00:44:26.500365+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "4779a783a1b1cb15",
     "title": "Algorand Extends Rally to 71% in a Week as Bitcoin Sinks",
     "source": "The Defiant (DeFi 深度)",
@@ -5157,5 +5136,25 @@
       "BTC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "9913a6ff57982bb0",
+    "title": "The memecoin market cap fell 78% from September 2025 – Dogecoin leads the decline",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-15T00:05:49.733283+00:00",
+    "tokens": [
+      "DOGE"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "e62f16712959b427",
+    "title": "Shiba Inu Dev Warns: Hold Off on Etherscan Wallet Connections Amid Security Scare",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-15T00:10:37.406975+00:00",
+    "tokens": [
+      "SHIB"
+    ],
+    "lang": "zh-CN"
   }
 ]
