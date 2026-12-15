@@ -1,15 +1,5 @@
 [
   {
-    "id": "1495650b7820806c",
-    "title": "Ripple Price Analysis: Can XRP Sustain Its Recovery or Is $0.50 Next?",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-12-06T14:03:50.658061+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "0ca5251b9755cd9d",
     "title": "Aave USDC Borrow Rate Rises After 350 Million Exit",
     "source": "The Defiant (DeFi 深度)",
@@ -5167,5 +5157,16 @@
       "ZEC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "5a3870ad7bc99b9f",
+    "title": "Lavarage Says Stolen Funds Went Through Tornado Cash",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-15T11:44:07.003616+00:00",
+    "tokens": [
+      "SOL",
+      "USDC"
+    ],
+    "lang": "zh-CN"
   }
 ]
