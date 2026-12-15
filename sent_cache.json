@@ -1,15 +1,5 @@
 [
   {
-    "id": "8b7065cc51e50bbb",
-    "title": "Michael Saylor 新文:比特币的三大量子演进阶段,何时需要强制升级?",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-07T01:23:49.786500+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "dfee8f3d21c5c8cf",
     "title": "Coinbase黑客斥资2350万枚USDS买入16,272枚ETH",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5169,6 +5159,16 @@
       "AVAX",
       "BNB",
       "GNO"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "a65113fd3b4571f8",
+    "title": "Zcash基金会发布Zebra 8.0.0稳定版,NU8预计12月17日激活主网",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-15T21:44:01.844509+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "en"
   }
