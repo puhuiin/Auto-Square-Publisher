@@ -1,16 +1,5 @@
 [
   {
-    "id": "53cddea2a907534a",
-    "title": "XRP and Shiba Inu (SHIB) Price Analysis for December 7: Market's Chance to Make It Back",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-07T00:26:50.583741+00:00",
-    "tokens": [
-      "XRP",
-      "SHIB"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "1fb6e286d88c7757",
     "title": "分析:比特币“峰值遗憾”指标创新高,投资者未兑现收益差额超1126亿美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5169,6 +5158,16 @@
     "sent_at": "2026-12-15T20:24:06.844404+00:00",
     "tokens": [
       "ZEC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "de78bbf4e1ed9435",
+    "title": "Solana:上周代币化 Anthropic 股票 DEX 交易量 52% 在其链上",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-15T20:44:00.872196+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "en"
   }
