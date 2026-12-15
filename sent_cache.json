@@ -1,16 +1,5 @@
 [
   {
-    "id": "db2d6bef983349d6",
-    "title": "Hegic遭管理员权限密钥泄露攻击,损失约188万美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-07T00:24:37.077354+00:00",
-    "tokens": [
-      "USDC",
-      "ARB"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "53cddea2a907534a",
     "title": "XRP and Shiba Inu (SHIB) Price Analysis for December 7: Market's Chance to Make It Back",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5170,6 +5159,16 @@
     "sent_at": "2026-12-15T20:04:13.732210+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "23366165f8e6c7cd",
+    "title": "Tulip King Favors Zcash Over Monero, Says Privacy Maximalism Has Shut Monero Out of Institutional Adoption",
+    "source": "ZyCrypto (新币与空投)",
+    "sent_at": "2026-12-15T20:24:06.844404+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "en"
   }
