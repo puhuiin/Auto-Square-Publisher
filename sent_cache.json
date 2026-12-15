@@ -1,15 +1,5 @@
 [
   {
-    "id": "743addc022e686ae",
-    "title": "Blockaid Estimates Dory Exploit on Arbitrum at $2.31 Million",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-06T13:23:48.365572+00:00",
-    "tokens": [
-      "ARB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "ce03dc6cfdadc9ab",
     "title": "ZODL 拒背書 Zcash 抗量子投票:結果不算授權",
     "source": "BlockTempo (动区动趋中文/台湾繁体)",
@@ -5165,5 +5155,16 @@
       "ETH"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "121e9fcfca1f0593",
+    "title": "Why Is Litecoin Holding Up Better Than Bitcoin in December?",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-12-15T10:46:53.196869+00:00",
+    "tokens": [
+      "LTC",
+      "BTC"
+    ],
+    "lang": "zh-TW"
   }
 ]
