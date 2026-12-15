@@ -1,15 +1,5 @@
 [
   {
-    "id": "736f00ec4e38e111",
-    "title": "XRP's Return to $1 Could Take Months as Price Breaks Below Bollinger Bands at $0.76",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-06T20:44:01.913237+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "db2d6bef983349d6",
     "title": "Hegic遭管理员权限密钥泄露攻击,损失约188万美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5170,6 +5160,16 @@
     "sent_at": "2026-12-15T19:44:03.451997+00:00",
     "tokens": [
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "bd84102f601d8a9c",
+    "title": "Gemini May Sell Bitcoin as Shares Plunge Below $1",
+    "source": "Bitcoin.com (比特币主线与机构)",
+    "sent_at": "2026-12-15T20:04:13.732210+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
