@@ -1,15 +1,5 @@
 [
   {
-    "id": "ce03dc6cfdadc9ab",
-    "title": "ZODL 拒背書 Zcash 抗量子投票:結果不算授權",
-    "source": "BlockTempo (动区动趋中文/台湾繁体)",
-    "sent_at": "2026-12-06T13:44:24.054131+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "1495650b7820806c",
     "title": "Ripple Price Analysis: Can XRP Sustain Its Recovery or Is $0.50 Next?",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5164,6 +5154,17 @@
     "tokens": [
       "LTC",
       "BTC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "44e2cdbbfb197e60",
+    "title": "Gemini 将为比特币、Zcash 等引入新的找零地址机制,以降低量子攻击风险",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-15T11:23:59.942197+00:00",
+    "tokens": [
+      "BTC",
+      "ZEC"
     ],
     "lang": "zh-TW"
   }
