@@ -1,15 +1,5 @@
 [
   {
-    "id": "fda593376ce0bc0e",
-    "title": "前以太坊基金会成员Binji澄清普通钱包内ETH和代币资产不受BN254风险影响",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-06T16:03:55.327305+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "48f53fbd5d129319",
     "title": "Back to Testing? Shiba Inu’s Shytoshi Kusama Goes Quiet After Brief X Return",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5163,6 +5153,16 @@
     "title": "Bitrue AI Has Something Special for Traders as BTC Eyes Double Bottom",
     "source": "BeInCrypto (山寨与行情)",
     "sent_at": "2026-12-15T14:46:45.045267+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "43670b88e1ed2f99",
+    "title": "Bitcoin fell below $44,000 while Nasdaq’s options on BlackRock’s Bitcoin ETF were closed",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-15T15:06:35.364194+00:00",
     "tokens": [
       "BTC"
     ],
