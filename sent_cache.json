@@ -1,15 +1,5 @@
 [
   {
-    "id": "4bb07b9ef308d08a",
-    "title": "Robert Kiyosaki Says He Sold All His Crypto Over AI Hacking Fears",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-12-06T17:22:08.226056+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "7b2dc23f2505c962",
     "title": "Fidelity Files for US Spot Hyperliquid and NEAR Funds",
     "source": "The Defiant (DeFi 深度)",
@@ -5167,6 +5157,17 @@
     "sent_at": "2026-12-15T16:06:58.313025+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "3d9bc4b64cd0b4de",
+    "title": "Perplexity AI Predicts a Wild BNB vs Solana Showdown: Which Coin Wins by 2027?",
+    "source": "CryptoNews (全球快讯)",
+    "sent_at": "2026-12-15T16:44:07.912255+00:00",
+    "tokens": [
+      "BNB",
+      "SOL"
     ],
     "lang": "en"
   }
