@@ -1,15 +1,5 @@
 [
   {
-    "id": "54eb445a23a5cb66",
-    "title": "XRP Fix Upgrade Countdown: Will It Activate With 25 Days Left in 2026?",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-06T17:04:01.674081+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "4bb07b9ef308d08a",
     "title": "Robert Kiyosaki Says He Sold All His Crypto Over AI Hacking Fears",
     "source": "NewsBTC (比特币与山寨)",
@@ -5167,6 +5157,16 @@
     "sent_at": "2026-12-15T15:47:02.177649+00:00",
     "tokens": [
       "SHIB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "1bf36372f5ded97e",
+    "title": "Ledger发布漏洞复盘,Taproot持仓16天内净减少58,706枚比特币",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-15T16:06:58.313025+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
