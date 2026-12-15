@@ -1,15 +1,5 @@
 [
   {
-    "id": "8c6d064dfece856c",
-    "title": "XRP Price Recovery Starts: Revealing Key Levels for the Asset",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-06T15:03:50.081269+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "80ce56dd98d0e3c5",
     "title": "Bitcoin options imply a $12,000 range for Friday’s post-Fed expiry",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5167,5 +5157,15 @@
       "SOL"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "abae24d3a6daea1f",
+    "title": "Ledger Traces Bitcoin Taproot Flaw to Random-Number Bug in Its Operating System",
+    "source": "Bitcoin Magazine (比特币核心)",
+    "sent_at": "2026-12-15T14:06:37.134829+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
   }
 ]
