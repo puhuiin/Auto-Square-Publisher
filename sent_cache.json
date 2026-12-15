@@ -1,15 +1,5 @@
 [
   {
-    "id": "32124d28c3436787",
-    "title": "Ripple accelerates quantum-safe upgrade plan to 2027",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-06T04:21:40.199124+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "75c1d85aaac30f53",
     "title": "Algorand Price Jumps Nearly 50% in Three Days. Is ALGO Quantum Safe?",
     "source": "Bitcoinist (比特币向)",
@@ -5151,6 +5141,16 @@
     "title": "Bitcoin’s current crash is worse than FTX – Here’s what BTC’s recovery needs",
     "source": "AMBCrypto (技术与链上)",
     "sent_at": "2026-12-15T02:24:02.904060+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "e2495d87288ce72c",
+    "title": "Bitcoin Shorts Look Crowded as Bearish ETF Jumps 7.56%, Strategist Says",
+    "source": "Bitcoin.com (比特币主线与机构)",
+    "sent_at": "2026-12-15T02:44:05.620601+00:00",
     "tokens": [
       "BTC"
     ],
