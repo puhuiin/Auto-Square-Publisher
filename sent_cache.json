@@ -1,16 +1,5 @@
 [
   {
-    "id": "fea8305f93c5160a",
-    "title": "Aave Launches Gated GHO Stability Module on Avalanche",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-07T21:03:54.638792+00:00",
-    "tokens": [
-      "AAVE",
-      "AVAX"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "abed812feed0978e",
     "title": "Ripple’s Long: AI Will Drive Blockchain Adoption",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5175,6 +5164,16 @@
     "sent_at": "2026-12-16T17:24:41.382579+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "fc039de462fe8d15",
+    "title": "AI-Built Paper Claims New Method for Bitcoin’s Elliptic Curve Keys, Author Sees No Practical Threat",
+    "source": "Bitcoin Magazine (比特币核心)",
+    "sent_at": "2026-12-16T17:43:59.130948+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
