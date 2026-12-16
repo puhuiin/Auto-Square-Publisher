@@ -1,15 +1,5 @@
 [
   {
-    "id": "2b00c63314d6eb34",
-    "title": "BNB 跌破 450 美元,24 小時跌幅 2.22%",
-    "source": "深潮TechFlow (中文/繁体)",
-    "sent_at": "2026-12-08T01:04:05.571602+00:00",
-    "tokens": [
-      "BNB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "1701c12cb8d31c08",
     "title": "XRPL Begins Testing Quantum-Resistant Transactions on AlphaNet",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5171,6 +5161,16 @@
     "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
     "source": "Decrypt (Web3/AI/Meme)",
     "sent_at": "2026-12-16T20:44:32.695680+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "0deae3ec7ebaad8f",
+    "title": "Strive CEO Predicts Bitcoin Bottom in Early 2027 as Quantum Upgrades and Liquidity Spark Recovery Hopes",
+    "source": "ZyCrypto (新币与空投)",
+    "sent_at": "2026-12-16T21:04:00.064811+00:00",
     "tokens": [
       "BTC"
     ],
