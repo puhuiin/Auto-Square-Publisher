@@ -1,25 +1,5 @@
 [
   {
-    "id": "f5477de108c8d65a",
-    "title": "连续八周净流出遭终结,HYPE现货 ETF 本周净流入 76.49 万美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-07T04:04:01.183316+00:00",
-    "tokens": [
-      "HYPE"
-    ],
-    "lang": "zh-TW"
-  },
-  {
-    "id": "37e3970da4928dfa",
-    "title": "Crypto Volatility Index Drops From 143. Bitcoin ETF Options Face a Test",
-    "source": "Bitcoinist (比特币向)",
-    "sent_at": "2026-12-07T04:23:52.442144+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "3239127c61fe2ecd",
     "title": "Ansem:创作者代币是其当前重要的非共识押注",
     "source": "深潮TechFlow (中文/简体)",
@@ -5167,5 +5147,27 @@
       "ADA"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "035993a84f2c7e62",
+    "title": "加密早报:Gemini 发布后量子安全宣言,英伟达暂停向中国客户交付部分合规 AI 芯片",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-16T01:03:51.960631+00:00",
+    "tokens": [
+      "PNUT",
+      "BTC",
+      "ZEC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "94e8dec7e8a8e250",
+    "title": "某巨鲸/机构时隔1年半又出售 9,950 枚 ETH ,价值1400 万美元",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-16T01:07:14.855340+00:00",
+    "tokens": [
+      "ETH"
+    ],
+    "lang": "zh-TW"
   }
 ]
