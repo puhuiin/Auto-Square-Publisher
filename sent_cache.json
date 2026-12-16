@@ -1,15 +1,5 @@
 [
   {
-    "id": "7c26aec758642924",
-    "title": "BNB Chain proposes four-phase roadmap for post-quantum security",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-07T18:23:55.725451+00:00",
-    "tokens": [
-      "BNB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "19ee8bd181858b39",
     "title": "Ondo Perps opens Season 1 airdrop claims with pre-IPO OpenAI exposure",
     "source": "Crypto Briefing (深度与研报)",
@@ -5171,6 +5161,16 @@
     "title": "Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base",
     "source": "Bitcoin Magazine (比特币核心)",
     "sent_at": "2026-12-16T15:04:01.535055+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "569ab52f0d008ca1",
+    "title": "现货比特币 ETF 连续四日出现资金流出",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-16T15:24:54.986887+00:00",
     "tokens": [
       "BTC"
     ],
