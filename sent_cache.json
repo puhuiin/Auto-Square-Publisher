@@ -1,25 +1,5 @@
 [
   {
-    "id": "c9f2520576294bce",
-    "title": "BB84 launches QAddress, a quantum-resistant address system for Solana",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-07T03:23:52.784796+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "b944d539c2e27782",
-    "title": "SOL现货ETF上周净流出542万美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-07T03:44:01.908440+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "f5477de108c8d65a",
     "title": "连续八周净流出遭终结,HYPE现货 ETF 本周净流入 76.49 万美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5165,6 +5145,26 @@
     "sent_at": "2026-12-16T00:27:14.397782+00:00",
     "tokens": [
       "ZEC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "7c2b6404ca50f26f",
+    "title": "Gemini拟发行最高5000万美元浮动利率可赎回票据,必要时或出售BTC等数字资产以满足赎回需求",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-16T00:44:08.508803+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "2761a60dfa238f27",
+    "title": "Why Cardano’s 2026 upgrades haven’t stopped ADA crypto’s 10-week price slide",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-16T00:48:08.346185+00:00",
+    "tokens": [
+      "ADA"
     ],
     "lang": "zh-CN"
   }
