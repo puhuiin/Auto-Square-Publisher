@@ -1,15 +1,5 @@
 [
   {
-    "id": "bcbadce4e0e22374",
-    "title": "DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall",
-    "source": "The Block (机构与政策)",
-    "sent_at": "2026-12-07T20:43:59.213941+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "fea8305f93c5160a",
     "title": "Aave Launches Gated GHO Stability Module on Avalanche",
     "source": "The Defiant (DeFi 深度)",
@@ -5175,6 +5165,16 @@
       "BTC",
       "ETH",
       "AAVE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "e5b0ab46fc7ebdb4",
+    "title": "累计成交额突破100亿美元,Raydium代币化股票交易已覆盖超170只股票",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-16T17:24:41.382579+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "en"
   }
