@@ -1,15 +1,5 @@
 [
   {
-    "id": "bec939e51746dcf2",
-    "title": "Mark Zuckerberg’s Meta AI Predicts a Wild Reversal for SHIB: Could $0.00002 Happen?",
-    "source": "CryptoNews (全球快讯)",
-    "sent_at": "2026-12-08T00:04:12.924748+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "0ef757343d02390e",
     "title": "Zcash Labs Expects Public Test of Post-Quantum Addresses",
     "source": "The Defiant (DeFi 深度)",
@@ -5175,6 +5165,16 @@
     "tokens": [
       "LINK",
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "3ae0c05a2f7a87d3",
+    "title": "Why Bitcoin is The Cybersecurity Highground",
+    "source": "Bitcoin Magazine (比特币核心)",
+    "sent_at": "2026-12-16T19:04:34.816396+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
