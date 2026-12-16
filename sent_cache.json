@@ -1,15 +1,5 @@
 [
   {
-    "id": "c0e6f37da2bc2dd2",
-    "title": "SOL跌破60 USDT,24H跌幅3.95%",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-07T17:24:28.433729+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "796256aa60482940",
     "title": "Cardano rebounds above $0.13 as whales dump 190 million ADA",
     "source": "CoinJournal (山寨异动)",
@@ -5171,6 +5161,16 @@
     "title": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical",
     "source": "The Block (机构与政策)",
     "sent_at": "2026-12-16T14:04:43.128465+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "a4df59a679a29dc1",
+    "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+    "source": "Cointelegraph (全球综合快讯)",
+    "sent_at": "2026-12-16T14:24:15.713527+00:00",
     "tokens": [
       "BTC"
     ],
