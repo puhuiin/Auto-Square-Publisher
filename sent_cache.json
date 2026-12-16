@@ -1,15 +1,5 @@
 [
   {
-    "id": "f2a03fc0e00e18d4",
-    "title": "Brave Leo Added End-to-End Encryption for GLM 5.3 Flash in October",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-07T20:23:47.590121+00:00",
-    "tokens": [
-      "GLM"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "bcbadce4e0e22374",
     "title": "DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall",
     "source": "The Block (机构与政策)",
@@ -5173,6 +5163,18 @@
     "sent_at": "2026-12-16T16:24:09.018476+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "2d1240a5d2f40426",
+    "title": "三天清算 7.59 亿美元,坏账仅 0.29 美元:DeFi 如何扛住这轮暴跌?",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-16T17:04:19.871291+00:00",
+    "tokens": [
+      "BTC",
+      "ETH",
+      "AAVE"
     ],
     "lang": "en"
   }
