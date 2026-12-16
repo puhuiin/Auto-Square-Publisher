@@ -1,15 +1,5 @@
 [
   {
-    "id": "5bf70999474b1098",
-    "title": "DWF Labs 週報:比特幣隱含波動率創歷史新高,現貨 ETF 連六週流出近百億美元",
-    "source": "BlockTempo (动区动趋中文/台湾繁体)",
-    "sent_at": "2026-12-07T13:23:57.895090+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "203fa4b611f6630e",
     "title": "Shiba Inu (SHIB) to Come Back to 85 Trillion Level in Next 48 Hours",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5170,6 +5160,16 @@
     "sent_at": "2026-12-16T08:23:59.394741+00:00",
     "tokens": [
       "ZEC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "584bcce93701c521",
+    "title": "XRP Whale Withdrawals Crash 76% on Binance, Hitting a Six Year Low",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-16T09:04:23.837438+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "zh-TW"
   }
