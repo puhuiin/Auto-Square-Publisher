@@ -1,16 +1,5 @@
 [
   {
-    "id": "872fea4d82e7cf29",
-    "title": "Near Protocol (NEAR), Hyperliquid (HYPE) and XRP Price Analysis for December 8: Is Recovery Fuel Finally Found?",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-08T00:26:29.117189+00:00",
-    "tokens": [
-      "HYPE",
-      "XRP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "995a03be5e5d9d92",
     "title": "加密早報:Flood 建議馬斯克收購 Strategy,美國股市正式啟動 23 小時交易模式",
     "source": "深潮TechFlow (中文/繁体)",
@@ -5173,6 +5162,16 @@
     "title": "Strategy关联钱包转移26967枚BTC,或为降低公钥暴露的托管迁移",
     "source": "Odaily星球日报 (中文快讯)",
     "sent_at": "2026-12-16T19:43:54.659758+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "0f39c71d22adfb84",
+    "title": "Bitcoin Demand Turns Positive With 61% of Supply Underwater",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-16T20:03:53.680614+00:00",
     "tokens": [
       "BTC"
     ],
