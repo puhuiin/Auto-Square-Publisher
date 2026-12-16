@@ -1,16 +1,5 @@
 [
   {
-    "id": "1a06c4dece6f619b",
-    "title": "今日热门Meme:Solana上ETCHY市值突破112万美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-07T05:24:24.229591+00:00",
-    "tokens": [
-      "SOL",
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "2fe7aae3f1e9de5d",
     "title": "1.03 亿美元、5 笔原子交易,如何化解 Sky 的 DeFi 流动性危机?",
     "source": "深潮TechFlow (中文/简体)",
@@ -5166,6 +5155,16 @@
     "sent_at": "2026-12-16T01:28:43.450902+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "8ae4e15bba59d7ce",
+    "title": "别只靠嘴判中本聪的币:每人出 4.6%,买下来烧掉",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-16T01:43:56.474193+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-CN"
   }
