@@ -1,15 +1,5 @@
 [
   {
-    "id": "271162014d197125",
-    "title": "48小时内,Zcash抗量子透明地址预计上线公共测试网",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-07T16:44:17.086927+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "0d2bc281d0089abf",
     "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
     "source": "Decrypt (Web3/AI/Meme)",
@@ -5171,6 +5161,18 @@
     "sent_at": "2026-12-16T12:24:02.956920+00:00",
     "tokens": [
       "IOTA"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "ac119cd91d2ee258",
+    "title": "Drift:追回工作仍在进行,约 336 万枚 USDC 等被盗资产已冻结或受阻",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-16T12:43:56.481721+00:00",
+    "tokens": [
+      "USDC",
+      "WBTC",
+      "ETH"
     ],
     "lang": "zh-CN"
   }
