@@ -1,15 +1,5 @@
 [
   {
-    "id": "e948671ea4918a98",
-    "title": "Phoenix Trade 已在 MoonPay 的 PayBox 上线",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-07T16:03:52.616719+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "562dcd45c826054e",
     "title": "Ripple Partner Joins Morgan Stanley and Nasdaq in Blockchain Project Seturion",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5173,5 +5163,15 @@
       "AVAX"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "57e0cc8bad052d0c",
+    "title": "Once-Viral Meme Coin Crashes 50% in a Day: Is Binance to Blame?",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-16T12:04:08.224540+00:00",
+    "tokens": [
+      "PNUT"
+    ],
+    "lang": "zh-CN"
   }
 ]
