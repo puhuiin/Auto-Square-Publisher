@@ -1,15 +1,5 @@
 [
   {
-    "id": "d14ab0d6a5ec86c1",
-    "title": "Coinbase Holds 165 Million XRP. What Is It Being Used For?",
-    "source": "Bitcoinist (比特币向)",
-    "sent_at": "2026-12-07T18:04:14.632873+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "7c26aec758642924",
     "title": "BNB Chain proposes four-phase roadmap for post-quantum security",
     "source": "Crypto Briefing (深度与研报)",
@@ -5171,6 +5161,16 @@
     "title": "越南加密资产市场新规12月18日生效:平台须提前7天公告上币及下架信息",
     "source": "金色财经快讯 (聚合·RSSHub)",
     "sent_at": "2026-12-16T14:44:08.214285+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "1f3cd6d00e667c41",
+    "title": "Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base",
+    "source": "Bitcoin Magazine (比特币核心)",
+    "sent_at": "2026-12-16T15:04:01.535055+00:00",
     "tokens": [
       "BTC"
     ],
