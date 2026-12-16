@@ -1,15 +1,5 @@
 [
   {
-    "id": "19ee8bd181858b39",
-    "title": "Ondo Perps opens Season 1 airdrop claims with pre-IPO OpenAI exposure",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-07T18:44:00.475086+00:00",
-    "tokens": [
-      "ONDO"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "787b8afcbddf4239",
     "title": "Vitalik Buterin says AI doesn’t need to break cryptography to put crypto at risk",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5171,6 +5161,16 @@
     "title": "现货比特币 ETF 连续四日出现资金流出",
     "source": "深潮TechFlow (中文/简体)",
     "sent_at": "2026-12-16T15:24:54.986887+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "fb4ca863f3fd88e9",
+    "title": "Tom Lee:代币化仍在继续",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-16T15:44:09.138615+00:00",
     "tokens": [
       "BTC"
     ],
