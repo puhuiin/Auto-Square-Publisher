@@ -1,17 +1,5 @@
 [
   {
-    "id": "801a4214a769425d",
-    "title": "3 Altcoins to Watch Following the Recent Market Turbulence: Analyst",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-12-07T15:24:00.550161+00:00",
-    "tokens": [
-      "ALGO",
-      "STRK",
-      "CKB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "4a2755c2fde1e9c3",
     "title": "SHIB Burn Activity Revives With 3,005% Surge After Shiba Inu Rare Lows",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5175,5 +5163,15 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "74cabce31f630c23",
+    "title": "Peter Schiff Predicts Bitcoin Price Crash to $25,000 Before 2027",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-16T11:04:10.756072+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
   }
 ]
