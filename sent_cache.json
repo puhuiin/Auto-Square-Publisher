@@ -1,15 +1,5 @@
 [
   {
-    "id": "e32d57cfc4e749b2",
-    "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
-    "source": "Decrypt (Web3/AI/Meme)",
-    "sent_at": "2026-12-07T19:51:19.652425+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "f2a03fc0e00e18d4",
     "title": "Brave Leo Added End-to-End Encryption for GLM 5.3 Flash in October",
     "source": "The Defiant (DeFi 深度)",
@@ -5173,6 +5163,16 @@
     "sent_at": "2026-12-16T16:03:59.156221+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "c531e2f63ea57358",
+    "title": "微策略的(3,3)博弈:从无限飞轮到死亡螺旋",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-16T16:24:09.018476+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
