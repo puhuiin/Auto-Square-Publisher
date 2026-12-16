@@ -1,15 +1,5 @@
 [
   {
-    "id": "0d2bc281d0089abf",
-    "title": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
-    "source": "Decrypt (Web3/AI/Meme)",
-    "sent_at": "2026-12-07T17:04:10.967975+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "c0e6f37da2bc2dd2",
     "title": "SOL跌破60 USDT,24H跌幅3.95%",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5175,5 +5165,15 @@
       "ETH"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "792d1e4360ffe850",
+    "title": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical",
+    "source": "The Block (机构与政策)",
+    "sent_at": "2026-12-16T14:04:43.128465+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
   }
 ]
