@@ -1,15 +1,5 @@
 [
   {
-    "id": "4a2755c2fde1e9c3",
-    "title": "SHIB Burn Activity Revives With 3,005% Surge After Shiba Inu Rare Lows",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-07T15:43:59.351578+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "e948671ea4918a98",
     "title": "Phoenix Trade 已在 MoonPay 的 PayBox 上线",
     "source": "深潮TechFlow (中文/简体)",
@@ -5171,6 +5161,16 @@
     "sent_at": "2026-12-16T11:04:10.756072+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "882a8aaae84776de",
+    "title": "Avalanche Treasury 将回购额度提高至 2000 万美元,Galaxy 贷款增至 1500 万美元",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-16T11:43:55.115678+00:00",
+    "tokens": [
+      "AVAX"
     ],
     "lang": "zh-TW"
   }
