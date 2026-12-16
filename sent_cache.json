@@ -1,15 +1,5 @@
 [
   {
-    "id": "abed812feed0978e",
-    "title": "Ripple’s Long: AI Will Drive Blockchain Adoption",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-07T21:23:53.460424+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "59db8e94a506935f",
     "title": "比特币安全联盟:支持后量子签名方案不代表认可冻结现有比特币",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5172,6 +5162,16 @@
     "title": "AI-Built Paper Claims New Method for Bitcoin’s Elliptic Curve Keys, Author Sees No Practical Threat",
     "source": "Bitcoin Magazine (比特币核心)",
     "sent_at": "2026-12-16T17:43:59.130948+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "5c24987d6f90415d",
+    "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
+    "source": "Decrypt (Web3/AI/Meme)",
+    "sent_at": "2026-12-16T18:04:11.541483+00:00",
     "tokens": [
       "BTC"
     ],
