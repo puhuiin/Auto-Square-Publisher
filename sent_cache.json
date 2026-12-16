@@ -1,26 +1,5 @@
 [
   {
-    "id": "3239127c61fe2ecd",
-    "title": "Ansem:创作者代币是其当前重要的非共识押注",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-07T04:42:20.077670+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
-    "id": "52e014457276bffb",
-    "title": "对话 Elon Musk:我不是在替比特币站台,但你们真没必要为这事恐慌",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-07T05:04:22.374059+00:00",
-    "tokens": [
-      "DOGE",
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "1a06c4dece6f619b",
     "title": "今日热门Meme:Solana上ETCHY市值突破112万美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5169,5 +5148,25 @@
       "ETH"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "5d8227f7b5fd0b1c",
+    "title": "Glassnode:比特幣槓桿尚未出清,短期或創新低,但看好未來六個月",
+    "source": "深潮TechFlow (中文/繁体)",
+    "sent_at": "2026-12-16T01:24:22.886374+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "73c753e4d7ce98c7",
+    "title": "DeepSeek AI Predicts a Monster XRP Bull Run to $5.50: Could This Happen?",
+    "source": "CryptoNews (全球快讯)",
+    "sent_at": "2026-12-16T01:28:43.450902+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-CN"
   }
 ]
