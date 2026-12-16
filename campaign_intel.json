@@ -18,22 +18,22 @@
   "strategy_guidance": "优先追“Binance Wallet Gacha 限时零 Gas 费”这一最紧迫活动，按倒计时/冲刺节奏发贴，用“活动冲刺+亲测步骤/抄作业”角度切入，并引导读者参与评论互动拿奖励，而不是承诺交易收益。日常快讯可绑定 #Futures 和 #TradingTournament，把 Futures Treats、Spot Trading Tournament S16、PREDICT 上线/恢复 listing 与 JPY 零 maker 费整理成“今日可参与清单”，用官方活动入口和返佣链接承接关注。KGST/USDC 理财与 BTC 学院测验适合做“任务拆解+复盘”，提醒只做活动任务与互动，不暗示参与活动会带来交易收益。",
   "last_updated": "2026-12-15T21:04:08.493260Z",
   "_feed_health": {
+    "CoinJournal (山寨异动)": {
+      "fails": 2,
+      "chain_at": "2026-12-16T05:44:01.803144+00:00",
+      "last_fail": "2026-12-16T06:03:41.435631+00:00"
+    },
+    "金色财经快讯 (聚合·RSSHub)": {
+      "fails": 1,
+      "chain_at": "2026-12-16T01:23:52.514610+00:00",
+      "last_fail": "2026-12-16T06:03:28.974299+00:00",
+      "reset_at": "2026-12-16T05:43:40.627171+00:00"
+    },
     "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)": {
       "fails": 3,
       "chain_at": "2026-12-16T00:03:37.639864+00:00",
       "last_fail": "2026-12-16T00:43:33.829224+00:00",
       "parked_until": "2026-12-16T06:43:33.829224+00:00"
-    },
-    "CoinJournal (山寨异动)": {
-      "fails": 1,
-      "chain_at": "2026-12-16T05:44:01.803144+00:00",
-      "last_fail": "2026-12-16T05:44:01.803144+00:00"
-    },
-    "金色财经快讯 (聚合·RSSHub)": {
-      "fails": 1,
-      "chain_at": "2026-12-16T01:23:52.514610+00:00",
-      "last_fail": "2026-12-16T02:03:50.219382+00:00",
-      "reset_at": "2026-12-16T05:43:40.627171+00:00"
     }
   },
   "_fallback_image": {
@@ -42,15 +42,15 @@
   },
   "_llm_breaker": {
     "Preset-google": {
-      "fails": 1,
-      "cooldown_until": "2026-12-16T05:54:04.445009+00:00",
-      "last_fail": "2026-12-16T05:44:04.445023+00:00"
+      "fails": 2,
+      "last_fail": "2026-12-16T06:03:45.042307+00:00",
+      "cooldown_until": "2026-12-16T06:23:45.042289+00:00"
     }
   },
   "_article_sent_date": "2026-12-16",
   "_publish_park": {},
   "_intel_refresh_fail": {},
-  "_img_rot": 1856,
+  "_img_rot": 1857,
   "_alert_state": {},
   "_risk_blocked": {
     "59c9313a0d31229b": "2026-10-15T02:05:13.455146+00:00"

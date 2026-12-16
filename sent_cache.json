@@ -1,15 +1,5 @@
 [
   {
-    "id": "b0daa6b5a9d54e99",
-    "title": "Bitcoin ETF assets plunge 21% to $56B amid quantum fears",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-07T09:04:02.845785+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "cc8dbc8adb3445de",
     "title": "量子惊魂一周后:Anthropic 涨37%比特币跌25%,“恐慌套利”屡试不爽?",
     "source": "深潮TechFlow (中文/简体)",
@@ -5173,5 +5163,15 @@
       "USDC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "7165d99bf18ba396",
+    "title": "Why Bitcoin’s 2027 outlook darkens as Trump Media moves 600 BTC",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-16T06:03:56.011478+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
   }
 ]
