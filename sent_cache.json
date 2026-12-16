@@ -1,15 +1,5 @@
 [
   {
-    "id": "1701c12cb8d31c08",
-    "title": "XRPL Begins Testing Quantum-Resistant Transactions on AlphaNet",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-12-08T01:06:48.991869+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "36e6cd01322fb3a9",
     "title": "Glassnode:近六成比特币供应处于亏损状态,市场进入投降式出清阶段",
     "source": "深潮TechFlow (中文/简体)",
@@ -5173,6 +5163,17 @@
     "sent_at": "2026-12-16T21:04:00.064811+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "3ff9e3e9dfca2c45",
+    "title": "Why Binance Hackers Couldn’t Steal Cardano’s ADA: Charles Hoskinson Weighs In After $6.3 Billion Exploit",
+    "source": "ZyCrypto (新币与空投)",
+    "sent_at": "2026-12-16T21:23:59.303007+00:00",
+    "tokens": [
+      "ADA",
+      "NIGHT"
     ],
     "lang": "en"
   }
