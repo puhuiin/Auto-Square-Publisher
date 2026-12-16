@@ -1,27 +1,5 @@
 [
   {
-    "id": "1919377545aa5bf6",
-    "title": "星球早讯",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-07T01:47:09.292483+00:00",
-    "tokens": [
-      "BTC",
-      "USDS",
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "4d2c0b4a05430aa0",
-    "title": "XRP Ledger 在測試網完成兩輪抗量子換鑰演練",
-    "source": "BlockTempo (动区动趋中文/台湾繁体)",
-    "sent_at": "2026-12-07T02:04:54.811342+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "9630059ad26124af",
     "title": "加密市场全线反弹,Meme板块领涨超7%,BTC 突破4.6万美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5169,5 +5147,25 @@
       "SHIB"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "b5e0186e587195f9",
+    "title": "清华大学研究人员由 AI 撰写的论文声称发现针对比特币密码学及椭圆曲线的新型攻击方法",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-16T00:04:10.716369+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "0fdb3b52846bbab1",
+    "title": "Nearly 20 million XRP left Franklin Templeton’s ETF holdings and their destination remains unclear",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-16T00:06:57.535938+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-TW"
   }
 ]
