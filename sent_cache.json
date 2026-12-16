@@ -1,16 +1,5 @@
 [
   {
-    "id": "995a03be5e5d9d92",
-    "title": "加密早報:Flood 建議馬斯克收購 Strategy,美國股市正式啟動 23 小時交易模式",
-    "source": "深潮TechFlow (中文/繁体)",
-    "sent_at": "2026-12-08T00:44:01.014700+00:00",
-    "tokens": [
-      "BTC",
-      "ETH"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "7695ef6109c1150b",
     "title": "Chainlink advances post-quantum protections amid growing AI security concerns",
     "source": "Crypto Briefing (深度与研报)",
@@ -5172,6 +5161,16 @@
     "title": "Bitcoin Demand Turns Positive With 61% of Supply Underwater",
     "source": "Bitcoinist (比特币向)",
     "sent_at": "2026-12-16T20:03:53.680614+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "a9770d562730c6fa",
+    "title": "Bitcoin Group Sees No Practical Threat in AI Paper",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-16T20:24:03.873006+00:00",
     "tokens": [
       "BTC"
     ],
