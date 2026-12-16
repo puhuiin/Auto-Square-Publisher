@@ -1,15 +1,5 @@
 [
   {
-    "id": "0ef757343d02390e",
-    "title": "Zcash Labs Expects Public Test of Post-Quantum Addresses",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-08T00:08:04.738605+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "1c00481a9156def3",
     "title": "Chainlink moves to add post-quantum cryptography to DeFi infrastructure",
     "source": "Crypto Briefing (深度与研报)",
@@ -5175,6 +5165,16 @@
     "sent_at": "2026-12-16T19:04:34.816396+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "0a8640240e0193ae",
+    "title": "Chainlink just put NYSE data on-chain: LINK is still 70% below its ATH",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-16T19:24:01.530770+00:00",
+    "tokens": [
+      "LINK"
     ],
     "lang": "en"
   }
