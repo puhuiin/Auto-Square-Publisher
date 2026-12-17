@@ -1,16 +1,5 @@
 [
   {
-    "id": "6599ad805de84524",
-    "title": "Dogecoin, Shiba Inu must fall further before crypto bottoms? Analyst explains",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-12-09T00:06:47.279269+00:00",
-    "tokens": [
-      "DOGE",
-      "SHIB"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "cd233e22b7be3eb1",
     "title": "Could XRP Crash Again? A Key Liquidity Gauge Just Hit Its Lowest Since 2019",
     "source": "BeInCrypto (山寨与行情)",
@@ -5182,6 +5171,16 @@
       "USDC",
       "BTC",
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "e60d69b0151785b6",
+    "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
+    "source": "The Block (机构与政策)",
+    "sent_at": "2026-12-17T19:25:03.224633+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
