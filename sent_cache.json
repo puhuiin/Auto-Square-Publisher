@@ -1,16 +1,5 @@
 [
   {
-    "id": "b7daa477c1070c56",
-    "title": "标普首次为DeFi金库发布风险评估,Steakhouse旗下Prime USDC金库获BBB(v)评级",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-09T01:27:23.645782+00:00",
-    "tokens": [
-      "USDC",
-      "BBB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "08f33a6e748feb23",
     "title": "Cloudflare CEO 否认做空比特币,呼吁转向后量子算法",
     "source": "深潮TechFlow (中文/简体)",
@@ -5184,6 +5173,16 @@
     "title": "Joe Consorti: Fed Risks Massive Policy Error – Bitcoin to be the “Fastest Horse” in 2027",
     "source": "Bitcoin Magazine (比特币核心)",
     "sent_at": "2026-12-17T21:24:11.180675+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "3737b60866bed6f0",
+    "title": "3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-12-17T21:44:05.789507+00:00",
     "tokens": [
       "BTC"
     ],
