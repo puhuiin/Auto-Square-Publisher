@@ -1,15 +1,5 @@
 [
   {
-    "id": "338111aeba261740",
-    "title": "ARK Invest 旗下 ARKK 周一买入 61024 股 SpaceX",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-08T22:24:00.498843+00:00",
-    "tokens": [
-      "ARK"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "6599ad805de84524",
     "title": "Dogecoin, Shiba Inu must fall further before crypto bottoms? Analyst explains",
     "source": "AMBCrypto (技术与链上)",
@@ -5180,6 +5170,18 @@
     "sent_at": "2026-12-17T18:44:06.437267+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "a6be358f3c2732e5",
+    "title": "俄罗斯国家杜马通过法案,拟豁免部分稳定币交易22%增值税",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-17T19:04:47.772235+00:00",
+    "tokens": [
+      "USDC",
+      "BTC",
+      "ETH"
     ],
     "lang": "en"
   }
