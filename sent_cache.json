@@ -1,15 +1,5 @@
 [
   {
-    "id": "cd233e22b7be3eb1",
-    "title": "Could XRP Crash Again? A Key Liquidity Gauge Just Hit Its Lowest Since 2019",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-12-09T00:24:08.958325+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "7e26ff67b650209e",
     "title": "XRP’s quantum defense could hinge on a wallet feature that already exists",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5181,6 +5171,17 @@
     "sent_at": "2026-12-17T19:25:03.224633+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "088b132d0ae78aeb",
+    "title": "比特幣突破 4.6 萬美元!以太坊站上 $1500,晚間反彈延續空頭遭軋",
+    "source": "BlockTempo (动区动趋中文/台湾繁体)",
+    "sent_at": "2026-12-17T19:44:05.430038+00:00",
+    "tokens": [
+      "BTC",
+      "ETH"
     ],
     "lang": "en"
   }
