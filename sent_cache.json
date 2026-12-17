@@ -1,15 +1,5 @@
 [
   {
-    "id": "af702b0b3c6a06e6",
-    "title": "Polygon Moves Salvador Mainnet Fork Target to Dec. 14",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-08T07:23:55.823098+00:00",
-    "tokens": [
-      "POL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "ae7d4ed2d143aebb",
     "title": "HTX Research:美联储或在紧缩中释放流动性,比特币能否受益?",
     "source": "深潮TechFlow (中文/简体)",
@@ -5173,6 +5163,16 @@
     "title": "New AI Research Challenges Bitcoin Encryption, but Experts See No Threat",
     "source": "BeInCrypto (山寨与行情)",
     "sent_at": "2026-12-17T02:44:47.203442+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "46e699ad828309cd",
+    "title": "比特币核心开发者:ECDLP突破单密钥成本难批量化,2027年初启动迁移仍可化解比特币潜在风险",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-17T03:04:17.082452+00:00",
     "tokens": [
       "BTC"
     ],
