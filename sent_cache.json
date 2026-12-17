@@ -1,15 +1,5 @@
 [
   {
-    "id": "2d219263fc35d413",
-    "title": "Zcash holders back post-quantum upgrades and shielded pool safeguards in near-unanimous vote",
-    "source": "The Block (机构与政策)",
-    "sent_at": "2026-12-08T17:00:29.013087+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "c431ce5bb472d9fc",
     "title": "855 Billion Shiba Inu (SHIB) Leave Binance as Exchange Keeps 100% Backing",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5174,6 +5164,16 @@
     "sent_at": "2026-12-17T12:04:43.499876+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "d66e3082f99a64b5",
+    "title": "Quantum Fears Rattled Bitcoin in December. Experts Weigh What 2027 Holds",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-12-17T12:24:34.800495+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-CN"
   }
