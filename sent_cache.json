@@ -1,15 +1,5 @@
 [
   {
-    "id": "4c938e20c931d00e",
-    "title": "Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage",
-    "source": "The Block (机构与政策)",
-    "sent_at": "2026-12-08T18:23:53.183374+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "b93ad25f528d4c67",
     "title": "Manifest 稱 Jupiter 在成交問題投訴後停止向其路由訂單",
     "source": "深潮TechFlow (中文/繁体)",
@@ -5176,6 +5166,17 @@
     "sent_at": "2026-12-17T14:06:29.189195+00:00",
     "tokens": [
       "AVAX"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "699f9ea48cf3cb62",
+    "title": "比特幣 ETF 首度全年淨流出!2027 復甦要靠 AI 退燒",
+    "source": "BlockTempo (动区动趋中文/台湾繁体)",
+    "sent_at": "2026-12-17T14:26:57.471558+00:00",
+    "tokens": [
+      "BTC",
+      "ETH"
     ],
     "lang": "en"
   }
