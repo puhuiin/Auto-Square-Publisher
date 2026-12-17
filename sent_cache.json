@@ -1,26 +1,5 @@
 [
   {
-    "id": "1104475736cace5e",
-    "title": "Perplexity AI Predicts a Monster XRP Rebound to $3.25: Could This Happen?",
-    "source": "CryptoNews (全球快讯)",
-    "sent_at": "2026-12-08T01:46:48.370402+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "54ab9dbd509d0d08",
-    "title": "Bitget UEX 日报|特斯拉与 SpaceX 终止合并谈判;美股开启 23 小时交易;美联储议息在即(2026 年 12 月 8 日)",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-08T02:23:54.751663+00:00",
-    "tokens": [
-      "BTC",
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "75887a9b46672211",
     "title": "Starknet [STRK] rides post quantum hype with 86% rally – But THESE warn of pullback",
     "source": "AMBCrypto (技术与链上)",
@@ -5176,5 +5155,26 @@
       "SOL"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "4d0524668c28bb15",
+    "title": "PoolTogether Users Urged to Revoke Old Pod Approvals",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-17T00:04:06.743004+00:00",
+    "tokens": [
+      "USDC",
+      "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "e8fff066b0bc9863",
+    "title": "Zebra 8.0.0: What Zcash Users Need to Know Before NU8",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-17T00:07:08.816311+00:00",
+    "tokens": [
+      "ZEC"
+    ],
+    "lang": "zh-TW"
   }
 ]
