@@ -1,15 +1,5 @@
 [
   {
-    "id": "5ae2c650d9316aec",
-    "title": "DeepSeek AI Predicts a Wild Cardano ADA Rebound to $0.30: Can It Happen?",
-    "source": "CryptoNews (全球快讯)",
-    "sent_at": "2026-12-08T18:04:00.245414+00:00",
-    "tokens": [
-      "ADA"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "4c938e20c931d00e",
     "title": "Solana-based prediction markets platform Proto raises $5 million to offer up to 10x leverage",
     "source": "The Block (机构与政策)",
@@ -5178,5 +5168,15 @@
       "WLFI"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "8c60a8a3b49adb66",
+    "title": "Avalanche测试网上线后量子安全方案Quill,多签钱包无需迁移资产即可升级抗量子保护",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-17T14:06:29.189195+00:00",
+    "tokens": [
+      "AVAX"
+    ],
+    "lang": "en"
   }
 ]
