@@ -1,15 +1,5 @@
 [
   {
-    "id": "7ee5c00852fc54a4",
-    "title": "Lil Pump thinks Anthropic should short bitcoin with $10B",
-    "source": "Protos (隐私与合规)",
-    "sent_at": "2026-12-09T01:09:17.816881+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "24f6ab600ed7234e",
     "title": "FTX / Alameda Research地址向币安转入25.845万枚SOL",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5185,6 +5175,17 @@
     "tokens": [
       "BTC",
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "135a367c9b95b21c",
+    "title": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
+    "source": "The Block (机构与政策)",
+    "sent_at": "2026-12-17T21:04:01.029771+00:00",
+    "tokens": [
+      "ONDO",
+      "LINK"
     ],
     "lang": "en"
   }
