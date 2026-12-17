@@ -1,29 +1,5 @@
 [
   {
-    "id": "b0968806f3eb306f",
-    "title": "币安将于 12 月 22 日下架 GLMR、GNS、HEI、MOVR,合约及杠杆交易提前终止",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-08T03:44:03.604882+00:00",
-    "tokens": [
-      "GLMR",
-      "GNS",
-      "HEI"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "f2b9853300b953da",
-    "title": "火币 HTX 资产一周回顾(11.30 至 12.06):抗量子叙事逆势崛起,STRK 上涨 172%",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-08T04:03:52.902317+00:00",
-    "tokens": [
-      "STRK",
-      "ALGO",
-      "TRX"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "06842cb6fbf8e594",
     "title": "Forward Industries Says It Isn’t Selling Deposited SOL",
     "source": "The Defiant (DeFi 深度)",
@@ -5178,5 +5154,25 @@
       "SOL"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "7ea35029f8adaada",
+    "title": "Strive CEO:比特币正“按计划推进网络升级”,预计明年年中价格将走高",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-17T00:44:01.763542+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "be0551dd60e4b72b",
+    "title": "Dogecoin holds near $0.044 as futures OI surges by 610 million DOGE",
+    "source": "CoinJournal (山寨异动)",
+    "sent_at": "2026-12-17T00:47:10.212110+00:00",
+    "tokens": [
+      "DOGE"
+    ],
+    "lang": "zh-TW"
   }
 ]
