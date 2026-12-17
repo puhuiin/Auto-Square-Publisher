@@ -1,15 +1,5 @@
 [
   {
-    "id": "263d6858c5d8637e",
-    "title": "加密早报:美国国务院海外支付系统遭黑客入侵,Anthropic 禁止用 Claude 开发破解加密技术的新方法",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-09T01:04:45.473962+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "7ee5c00852fc54a4",
     "title": "Lil Pump thinks Anthropic should short bitcoin with $10B",
     "source": "Protos (隐私与合规)",
@@ -5184,6 +5174,17 @@
       "BTC",
       "ETH",
       "TRX"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "25b863a3d29f876f",
+    "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+    "source": "Decrypt (Web3/AI/Meme)",
+    "sent_at": "2026-12-17T20:44:35.031682+00:00",
+    "tokens": [
+      "BTC",
+      "ETH"
     ],
     "lang": "en"
   }
