@@ -1,15 +1,5 @@
 [
   {
-    "id": "95d11f2d53bc1e65",
-    "title": "Sui crypto’s ‘product-market fit’ push meets growing quantum fears: Here’s why",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-12-08T14:03:52.456524+00:00",
-    "tokens": [
-      "SUI"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "09eb4313227ffafa",
     "title": "从「左脚踩右脚」到集体破净:盘点囤币财库公司现状",
     "source": "深潮TechFlow (中文/简体)",
@@ -5174,6 +5164,16 @@
     "tokens": [
       "USDC",
       "INIT"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "18742afd968a79bb",
+    "title": "分析师:比特币反弹导致空头清算创一周新高,未平仓合约减少1.4万枚BTC",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-17T08:44:08.061111+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-TW"
   }
