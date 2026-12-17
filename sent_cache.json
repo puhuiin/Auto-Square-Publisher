@@ -1,15 +1,5 @@
 [
   {
-    "id": "7e26ff67b650209e",
-    "title": "XRP’s quantum defense could hinge on a wallet feature that already exists",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-09T00:43:52.970106+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "61ac43dc051d9b21",
     "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
     "source": "Cointelegraph (全球综合快讯)",
@@ -5182,6 +5172,16 @@
     "tokens": [
       "BTC",
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "a1c0e00f9de1d210",
+    "title": "Eigen Labs 喊停 EIGEN 增發!擬銷毀近 6000 萬枚,主力轉向 AI",
+    "source": "BlockTempo (动区动趋中文/台湾繁体)",
+    "sent_at": "2026-12-17T20:03:56.308817+00:00",
+    "tokens": [
+      "EIGEN"
     ],
     "lang": "en"
   }
