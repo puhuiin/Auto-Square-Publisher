@@ -1,15 +1,5 @@
 [
   {
-    "id": "09eb4313227ffafa",
-    "title": "从「左脚踩右脚」到集体破净:盘点囤币财库公司现状",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-08T14:24:03.311328+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "c1cacfe341cd4feb",
     "title": "Dogecoin struggles near $0.049 as whales shed 130 million DOGE",
     "source": "CoinJournal (山寨异动)",
@@ -5174,6 +5164,16 @@
     "sent_at": "2026-12-17T08:44:08.061111+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "7b2e33df434f459a",
+    "title": "Kabila公布安全事件进展:完成HBAR退款,仍有26枚被盗NFT无法追回",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-17T09:06:45.499714+00:00",
+    "tokens": [
+      "HBAR"
     ],
     "lang": "zh-TW"
   }
