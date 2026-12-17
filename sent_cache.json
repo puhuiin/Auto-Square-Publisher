@@ -1,15 +1,5 @@
 [
   {
-    "id": "754808fa35a97af1",
-    "title": "Anthropic Bans Claude From Breaking Cryptography, Including Bitcoin’s Post-Quantum Replacements",
-    "source": "Bitcoin Magazine (比特币核心)",
-    "sent_at": "2026-12-08T19:43:57.130629+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "75edf44836b016a5",
     "title": "Helius moves API traffic off Cloudflare to its own Gatekeeper gateway",
     "source": "Crypto Briefing (深度与研报)",
@@ -5178,6 +5168,16 @@
     "sent_at": "2026-12-17T15:44:04.762010+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "515aae534ccd54d6",
+    "title": "Omnipair发布V1漏洞攻击报告:波及27个流动性池及16笔借款,承诺全额赔偿受影响用户",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-17T16:04:13.406064+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "en"
   }
