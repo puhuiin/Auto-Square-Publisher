@@ -1,15 +1,5 @@
 [
   {
-    "id": "35d907335a03e6d5",
-    "title": "Alice Liu:较高利率可能对比特币、黄金和 AI 造成压力",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-08T13:43:54.239106+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "95d11f2d53bc1e65",
     "title": "Sui crypto’s ‘product-market fit’ push meets growing quantum fears: Here’s why",
     "source": "AMBCrypto (技术与链上)",
@@ -5173,6 +5163,17 @@
     "sent_at": "2026-12-17T07:04:12.191084+00:00",
     "tokens": [
       "ETH"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "d28340031e3ef256",
+    "title": "Third Hack in 54 Days: Initia Loses About 3.5M USDC but INIT Jumps 25%",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-17T08:07:31.334094+00:00",
+    "tokens": [
+      "USDC",
+      "INIT"
     ],
     "lang": "zh-TW"
   }
