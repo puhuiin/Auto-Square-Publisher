@@ -1,15 +1,5 @@
 [
   {
-    "id": "febfa987841c123e",
-    "title": "Wallet moves 3,940 ETH tied to Binance hack 2026",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-08T13:23:56.202909+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "35d907335a03e6d5",
     "title": "Alice Liu:较高利率可能对比特币、黄金和 AI 造成压力",
     "source": "深潮TechFlow (中文/简体)",
@@ -5175,5 +5165,15 @@
       "SOL"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "2539c52dd658ea80",
+    "title": "Agent 或能让 NFT 复苏",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-17T07:04:12.191084+00:00",
+    "tokens": [
+      "ETH"
+    ],
+    "lang": "zh-TW"
   }
 ]
