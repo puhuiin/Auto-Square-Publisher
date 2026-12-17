@@ -1,25 +1,5 @@
 [
   {
-    "id": "06842cb6fbf8e594",
-    "title": "Forward Industries Says It Isn’t Selling Deposited SOL",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-08T04:24:06.762544+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
-    "id": "710f6463e7bc6fca",
-    "title": "Flare CEO on How Wrapped XRP Holds Up Under Extreme Conditions",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-08T04:43:49.902036+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "36a548876e80b3d4",
     "title": "波場TRON榮獲2026港股100強「全球區塊鏈生態增長之星」獎項",
     "source": "BlockTempo (动区动趋中文/台湾繁体)",
@@ -5174,5 +5154,25 @@
       "DOGE"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "740cfc6414f02463",
+    "title": "美股潮向(12 月 17 日):芯片股強勢反彈,費半大漲近 6%,美光與蘋果簽下 85 億美元大單",
+    "source": "深潮TechFlow (中文/繁体)",
+    "sent_at": "2026-12-17T01:04:11.267678+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "6fb02084026ced70",
+    "title": "XRP Whale Deposits Nearly Vanish on Upbit: 6.46 Billion XRP Still on the Exchange",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-17T01:08:31.760871+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-CN"
   }
 ]
