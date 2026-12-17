@@ -1,15 +1,5 @@
 [
   {
-    "id": "61ac43dc051d9b21",
-    "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
-    "source": "Cointelegraph (全球综合快讯)",
-    "sent_at": "2026-12-09T00:47:39.721366+00:00",
-    "tokens": [
-      "ENA"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "263d6858c5d8637e",
     "title": "加密早报:美国国务院海外支付系统遭黑客入侵,Anthropic 禁止用 Claude 开发破解加密技术的新方法",
     "source": "深潮TechFlow (中文/简体)",
@@ -5182,6 +5172,18 @@
     "sent_at": "2026-12-17T20:03:56.308817+00:00",
     "tokens": [
       "EIGEN"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "ed347ef2d549ff49",
+    "title": "Mercado Bitcoin遭黑客攻击45天后恢复188种加密货币提现,损失估值最高4900万美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-17T20:24:00.972018+00:00",
+    "tokens": [
+      "BTC",
+      "ETH",
+      "TRX"
     ],
     "lang": "en"
   }
