@@ -1,15 +1,5 @@
 [
   {
-    "id": "24f6ab600ed7234e",
-    "title": "FTX / Alameda Research地址向币安转入25.845万枚SOL",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-09T01:24:07.995234+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "b7daa477c1070c56",
     "title": "标普首次为DeFi金库发布风险评估,Steakhouse旗下Prime USDC金库获BBB(v)评级",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5186,6 +5176,16 @@
     "tokens": [
       "ONDO",
       "LINK"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "aaf9fda8064383a4",
+    "title": "Joe Consorti: Fed Risks Massive Policy Error – Bitcoin to be the “Fastest Horse” in 2027",
+    "source": "Bitcoin Magazine (比特币核心)",
+    "sent_at": "2026-12-17T21:24:11.180675+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
