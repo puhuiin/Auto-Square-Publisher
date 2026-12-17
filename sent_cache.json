@@ -1,15 +1,5 @@
 [
   {
-    "id": "c1cacfe341cd4feb",
-    "title": "Dogecoin struggles near $0.049 as whales shed 130 million DOGE",
-    "source": "CoinJournal (山寨异动)",
-    "sent_at": "2026-12-08T14:44:04.761122+00:00",
-    "tokens": [
-      "DOGE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "90e5713913c9c810",
     "title": "Delphi Digital 2027 年度展望:被定价出局,只能孤注一掷",
     "source": "深潮TechFlow (中文/简体)",
@@ -5174,6 +5164,16 @@
     "sent_at": "2026-12-17T09:06:45.499714+00:00",
     "tokens": [
       "HBAR"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "50e607d3fad6637b",
+    "title": "Pepe extends recovery as futures inflows hit $40 million",
+    "source": "CoinJournal (山寨异动)",
+    "sent_at": "2026-12-17T09:26:27.748611+00:00",
+    "tokens": [
+      "PEPE"
     ],
     "lang": "zh-TW"
   }
