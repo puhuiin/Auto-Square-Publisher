@@ -1,15 +1,5 @@
 [
   {
-    "id": "9e2696334f461f99",
-    "title": "韩国投行拟于 2027 年 2 月推出首批全类型代币化证券,涵盖债券、MMF 和碳信用",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-08T07:04:08.751311+00:00",
-    "tokens": [
-      "STO"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "af702b0b3c6a06e6",
     "title": "Polygon Moves Salvador Mainnet Fork Target to Dec. 14",
     "source": "The Defiant (DeFi 深度)",
@@ -5175,6 +5165,16 @@
       "HYPE",
       "SENT",
       "STRK"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "da6ba3700750c879",
+    "title": "New AI Research Challenges Bitcoin Encryption, but Experts See No Threat",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-12-17T02:44:47.203442+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-CN"
   }
