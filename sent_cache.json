@@ -1,15 +1,5 @@
 [
   {
-    "id": "3077ad8dffa10f0e",
-    "title": "3 Altcoins Crash Hard After Binance Says Goodbye: Details Inside",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-12-08T21:43:59.270023+00:00",
-    "tokens": [
-      "MOVR"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "0b6fb467c4504f83",
     "title": "Bitcoin’s crash cost one treasury firm $5.3 million and the next market test is hours away",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5179,6 +5169,17 @@
     "sent_at": "2026-12-17T18:04:23.639042+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "95253f519ba933f6",
+    "title": "Ondo Perps 采用 Chainlink 数据为 16 个美股永续市场定价",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-17T18:24:07.121415+00:00",
+    "tokens": [
+      "ONDO",
+      "LINK"
     ],
     "lang": "en"
   }
