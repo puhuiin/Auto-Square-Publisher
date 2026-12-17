@@ -1,16 +1,5 @@
 [
   {
-    "id": "eaaadb20d72e4d8b",
-    "title": "Jed McCaleb's Stellar Nears $5 Billion in Tokenized Assets, XRPL Up 15%: Main Crypto News This Morning",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-08T21:04:19.815108+00:00",
-    "tokens": [
-      "XLM",
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "5c85e298ff94e962",
     "title": "Bitwise Sells XRP Despite Major Price Rebound",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5178,6 +5167,16 @@
     "title": "Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI",
     "source": "The Block (机构与政策)",
     "sent_at": "2026-12-17T17:06:30.231173+00:00",
+    "tokens": [
+      "EIGEN"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "0cb072cd75fea559",
+    "title": "Eigen Labs Seeks End to Scheduled EIGEN Issuance in AI Shift",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-17T17:26:36.671183+00:00",
     "tokens": [
       "EIGEN"
     ],
