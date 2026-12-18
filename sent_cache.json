@@ -1,15 +1,5 @@
 [
   {
-    "id": "1333738a45d024bd",
-    "title": "Cardano Eyes Global Breakthrough as UN Partnerships Expand and Quantum-Resistant Upgrade Targets 2027",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-12-10T00:06:32.007158+00:00",
-    "tokens": [
-      "ADA"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "e4bf6c281bf1a2a2",
     "title": "Ethena surges 25% following Tether partnership as ENA bulls target $0.13",
     "source": "CoinJournal (山寨异动)",
@@ -5192,6 +5182,16 @@
     "sent_at": "2026-12-18T19:45:27.240034+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "744a9eb592542413",
+    "title": "Sky foundation moved tokens 3 hours before governance restriction",
+    "source": "Protos (隐私与合规)",
+    "sent_at": "2026-12-18T20:29:18.721816+00:00",
+    "tokens": [
+      "SKY"
     ],
     "lang": "en"
   }
