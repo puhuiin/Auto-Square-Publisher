@@ -1,15 +1,5 @@
 [
   {
-    "id": "d82b6cf38ac3af48",
-    "title": "Solana’s third rent cut live on mainnet, halves token-account deposit",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-09T20:24:01.912768+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "6429472040feee27",
     "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
     "source": "Decrypt (Web3/AI/Meme)",
@@ -5190,6 +5180,16 @@
     "sent_at": "2026-12-18T15:44:11.894444+00:00",
     "tokens": [
       "IOTA"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "2064f013af76f6aa",
+    "title": "灰度称HYPE抛售后估值更具吸引力,预计Hyperliquid明年盈利约15亿美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-18T16:04:31.011455+00:00",
+    "tokens": [
+      "HYPE"
     ],
     "lang": "en"
   }
