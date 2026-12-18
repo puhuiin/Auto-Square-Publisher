@@ -1,15 +1,5 @@
 [
   {
-    "id": "8f05d431ffcec886",
-    "title": "FET keeps bleeding despite ASI’s new AI agent testnet – Watch the $0.10 level next",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-12-09T20:03:58.370521+00:00",
-    "tokens": [
-      "FET"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "d82b6cf38ac3af48",
     "title": "Solana’s third rent cut live on mainnet, halves token-account deposit",
     "source": "Crypto Briefing (深度与研报)",
@@ -5190,6 +5180,16 @@
     "sent_at": "2026-12-18T15:24:31.097684+00:00",
     "tokens": [
       "MON"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "41c704cf2a2831a5",
+    "title": "IOTA EVM 恢复上线并将于 2027 年 1 月 31 日永久关闭,用户资产损失由基金会全额承担",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-18T15:44:11.894444+00:00",
+    "tokens": [
+      "IOTA"
     ],
     "lang": "en"
   }
