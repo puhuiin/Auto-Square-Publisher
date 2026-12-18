@@ -1,15 +1,5 @@
 [
   {
-    "id": "6429472040feee27",
-    "title": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
-    "source": "Decrypt (Web3/AI/Meme)",
-    "sent_at": "2026-12-09T20:44:06.330937+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "3b20aee53bbcb738",
     "title": "Coinbase、Mastercard 和 Stripe 加入 Solana 后量子工作组",
     "source": "深潮TechFlow (中文/简体)",
@@ -5190,6 +5180,16 @@
     "sent_at": "2026-12-18T16:04:31.011455+00:00",
     "tokens": [
       "HYPE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "ec5f29bf4db8297e",
+    "title": "Google’s Gemini AI Predicts a Monster Cardano Reversal: Could ADA Hit $0.85?",
+    "source": "CryptoNews (全球快讯)",
+    "sent_at": "2026-12-18T16:24:41.050777+00:00",
+    "tokens": [
+      "ADA"
     ],
     "lang": "en"
   }
