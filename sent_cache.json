@@ -1,15 +1,5 @@
 [
   {
-    "id": "da4f46405d6a9696",
-    "title": "Cardano faces an infrastructure shakeup as Blockfrost prepares to shut down its API",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-09T22:43:55.460162+00:00",
-    "tokens": [
-      "ADA"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "a7fb6bfac37c95e3",
     "title": "Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter",
     "source": "The Block (机构与政策)",
@@ -5192,6 +5182,16 @@
     "sent_at": "2026-12-18T18:06:36.284460+00:00",
     "tokens": [
       "TRX"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "36dd91d07a213387",
+    "title": "Ripple CTO David Schwartz Backs Open-Source Pioneer’s Attack on AI Coding Bans",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-18T19:24:30.731627+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
