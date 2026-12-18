@@ -1,15 +1,5 @@
 [
   {
-    "id": "760c295c80ce17e4",
-    "title": "ZetaChain Targets Midnight ET for Solana Migration",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-09T18:44:02.610398+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "4ced60800df0b1f5",
     "title": "Using Privacy Coins Could Carry a 5 Year Prison Term in France",
     "source": "NewsBTC (比特币与山寨)",
@@ -5188,6 +5178,17 @@
     "sent_at": "2026-12-18T14:04:21.681550+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "9a36d161673c9bde",
+    "title": "Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-18T14:24:05.220514+00:00",
+    "tokens": [
+      "BTC",
+      "ETH"
     ],
     "lang": "en"
   }
