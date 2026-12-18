@@ -1,15 +1,5 @@
 [
   {
-    "id": "206f3d79281a641a",
-    "title": "Shiba Inu (SHIB) Back at $2 Billion: Is a Santa Rally Next?",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-09T16:44:06.067903+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "7366aea2688cf6a1",
     "title": "Phantom joins Solana’s Post-Quantum Working Group to prepare wallet security",
     "source": "Crypto Briefing (深度与研报)",
@@ -5189,5 +5179,15 @@
       "SOL"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "6c96edd6a32586e4",
+    "title": "观点:比特币近期下跌主要受流动性驱动,逐步增持理由仍然充分",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-18T11:44:19.468258+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
   }
 ]
