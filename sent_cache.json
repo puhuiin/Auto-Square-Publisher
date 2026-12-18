@@ -1,15 +1,5 @@
 [
   {
-    "id": "4cd3041a6031572c",
-    "title": "Zcash answers the NSA’s quantum warning with live Bonsai testnet: What’s next?",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-12-09T14:44:02.990000+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "9d46c9f5149fc60b",
     "title": "Cboe and Ondo explore bringing listed stocks and ETFs onchain",
     "source": "Crypto Briefing (深度与研报)",
@@ -5187,6 +5177,16 @@
       "MON",
       "BTC",
       "SOL"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "746187525d69d91a",
+    "title": "AI 能偷走比特幣?Adam Back 拆解抗量子升級:我還在買",
+    "source": "BlockTempo (动区动趋中文/台湾繁体)",
+    "sent_at": "2026-12-18T09:24:08.563093+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-TW"
   }
