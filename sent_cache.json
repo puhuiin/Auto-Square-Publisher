@@ -1,15 +1,5 @@
 [
   {
-    "id": "9d46c9f5149fc60b",
-    "title": "Cboe and Ondo explore bringing listed stocks and ETFs onchain",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-09T15:03:57.443776+00:00",
-    "tokens": [
-      "ONDO"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "220eca61f559d0a6",
     "title": "stUSDS Holder Urges Sky to Liquidate Six Vaults",
     "source": "The Defiant (DeFi 深度)",
@@ -5186,6 +5176,17 @@
     "source": "BlockTempo (动区动趋中文/台湾繁体)",
     "sent_at": "2026-12-18T09:24:08.563093+00:00",
     "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "88c6d5054dbec86d",
+    "title": "Gate亮相Allium 2027年展望报告,聚焦传统金融与链上金融融合趋势",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-18T09:43:58.215874+00:00",
+    "tokens": [
+      "ARK",
       "BTC"
     ],
     "lang": "zh-TW"
