@@ -1,15 +1,5 @@
 [
   {
-    "id": "06470df5c33589a6",
-    "title": "XRP at 90.77% Implied Volatility Loss, Put Premiums to Blame",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-09T10:44:07.482805+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "b9421c6b316de40a",
     "title": "受Upbit上线IOTX韩元交易对影响,IOTX短时涨超60%",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5185,6 +5175,16 @@
     "tokens": [
       "USDC",
       "AAVE"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "4f6cec6cb32a6d26",
+    "title": "10x Research:比特币ETF 33个交易日卖出85亿美元比特币",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-18T06:23:57.720129+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-TW"
   }
