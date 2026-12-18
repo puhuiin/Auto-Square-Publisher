@@ -1,17 +1,5 @@
 [
   {
-    "id": "1f794e8dd7c838a5",
-    "title": "Cyber 宣布关闭 Cyber L2,用户需于 2027 年 1 月 5 日前提取跨链资产",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-09T05:24:09.125887+00:00",
-    "tokens": [
-      "ID",
-      "CYBER",
-      "BNB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "527a6ec16d7ab74a",
     "title": "星球午讯",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5184,6 +5172,17 @@
     "sent_at": "2026-12-18T00:55:38.467247+00:00",
     "tokens": [
       "GRAM"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "a3c77584160baad5",
+    "title": "Arbitrum 公布 2027 年后量子安全路线图,拟升级账户签名与数据可用性机制",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-18T01:06:27.207076+00:00",
+    "tokens": [
+      "ARB",
+      "ETH"
     ],
     "lang": "zh-CN"
   }
