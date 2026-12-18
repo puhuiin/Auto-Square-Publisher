@@ -1,15 +1,5 @@
 [
   {
-    "id": "a7fb6bfac37c95e3",
-    "title": "Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter",
-    "source": "The Block (机构与政策)",
-    "sent_at": "2026-12-10T00:03:48.911213+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "1333738a45d024bd",
     "title": "Cardano Eyes Global Breakthrough as UN Partnerships Expand and Quantum-Resistant Upgrade Targets 2027",
     "source": "ZyCrypto (新币与空投)",
@@ -5192,6 +5182,16 @@
     "sent_at": "2026-12-18T19:24:30.731627+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "d91dfdc699e3edc0",
+    "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
+    "source": "Decrypt (Web3/AI/Meme)",
+    "sent_at": "2026-12-18T19:45:27.240034+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
