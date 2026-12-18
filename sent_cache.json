@@ -1,15 +1,5 @@
 [
   {
-    "id": "1ddb631c3fbc340f",
-    "title": "Zcash holds above $750 as community backs quantum security upgrades",
-    "source": "CoinJournal (山寨异动)",
-    "sent_at": "2026-12-09T09:44:01.189680+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "06470df5c33589a6",
     "title": "XRP at 90.77% Implied Volatility Loss, Put Premiums to Blame",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5184,6 +5174,17 @@
       "SUI",
       "BTC",
       "ETH"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "45c80e324273ce22",
+    "title": "收益率是 Aave 的两倍,3Jane 正在链上重建一家怎样的银行?",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-18T06:04:07.112607+00:00",
+    "tokens": [
+      "USDC",
+      "AAVE"
     ],
     "lang": "zh-TW"
   }
