@@ -1,16 +1,5 @@
 [
   {
-    "id": "da128cfd89370f9d",
-    "title": "Shiba Inu Eyes Quantum-Safe Future as Ethereum Ramps Up Security Push",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-09T17:43:53.856248+00:00",
-    "tokens": [
-      "SHIB",
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "d23a5c577281eec5",
     "title": "Chainlink 将标普稳定币评估引入 Canton Network",
     "source": "深潮TechFlow (中文/简体)",
@@ -5189,6 +5178,16 @@
     "sent_at": "2026-12-18T12:44:00.712069+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "43e46781b8201e24",
+    "title": "Bitcoin Price Could Be Stuck Near $40,000 Well Into 2027",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-18T13:04:02.018050+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-CN"
   }
