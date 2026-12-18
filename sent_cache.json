@@ -1,16 +1,5 @@
 [
   {
-    "id": "c54611aaf75d51b6",
-    "title": "Ethereum (ETH) Flashes Major Rebound Signal: Where is ETH Headed Next?",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-12-09T16:04:01.292371+00:00",
-    "tokens": [
-      "ETH",
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "26ae2d5a8b14202d",
     "title": "XRP Price Predicted to Reclaim $0.9 This Month: Kalshi",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5188,6 +5177,16 @@
     "tokens": [
       "SCR",
       "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "83f0b48ded48d2cd",
+    "title": "WLFI同意支付孙宇晨律师团队3.65万美元,双方请求撤销联邦诉讼",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-18T11:04:13.336055+00:00",
+    "tokens": [
+      "WLFI"
     ],
     "lang": "zh-CN"
   }
