@@ -1,15 +1,5 @@
 [
   {
-    "id": "cf32fdb0b504ad05",
-    "title": "Bonk Guy:USELESS、PONS、MARSCOIN、Super Inu和MASK均有至少10倍上涨空间",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-10T00:43:54.734604+00:00",
-    "tokens": [
-      "MARSCOIN"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "575777f7768e2a92",
     "title": "加密早报:英伟达将黄仁勋年基本薪资降至 1 美元,加密货币进入退休账户",
     "source": "深潮TechFlow (中文/简体)",
@@ -5192,6 +5182,16 @@
     "sent_at": "2026-12-18T21:08:33.257700+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "47aef311ae3b199b",
+    "title": "Texas regulators approve grid fee rules that could raise costs for Bitcoin miners and AI data centers",
+    "source": "Crypto Briefing (深度与研报)",
+    "sent_at": "2026-12-18T21:31:11.378397+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
