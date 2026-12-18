@@ -1,15 +1,5 @@
 [
   {
-    "id": "6e722648da2abbcd",
-    "title": "美国 401(k)向另类资产开闸:为什么钱先流向私募,而不是比特币?",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-09T15:44:07.155331+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "c54611aaf75d51b6",
     "title": "Ethereum (ETH) Flashes Major Rebound Signal: Where is ETH Headed Next?",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5187,6 +5177,17 @@
     "sent_at": "2026-12-18T10:04:12.580323+00:00",
     "tokens": [
       "BNB"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "d0d0fc49b6a08f19",
+    "title": "Scroll拟将SCR迁移至以太坊主网,总供应量维持不变",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-18T10:44:49.160577+00:00",
+    "tokens": [
+      "SCR",
+      "ETH"
     ],
     "lang": "zh-CN"
   }
