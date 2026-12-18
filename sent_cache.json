@@ -1,15 +1,5 @@
 [
   {
-    "id": "d23a5c577281eec5",
-    "title": "Chainlink 将标普稳定币评估引入 Canton Network",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-09T18:03:59.079456+00:00",
-    "tokens": [
-      "LINK"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "c50109e0003c6553",
     "title": "ZetaLabs 在 Solana 上线,提供市场私密 AI 服务",
     "source": "深潮TechFlow (中文/简体)",
@@ -5190,5 +5180,15 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "482edeb0374cdcc5",
+    "title": "每位入选验证者固定获得1000万枚STRK,Starknet基金会调整委托计划",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-18T13:24:11.319264+00:00",
+    "tokens": [
+      "STRK"
+    ],
+    "lang": "zh-TW"
   }
 ]
