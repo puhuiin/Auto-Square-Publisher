@@ -1,16 +1,5 @@
 [
   {
-    "id": "220eca61f559d0a6",
-    "title": "stUSDS Holder Urges Sky to Liquidate Six Vaults",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-09T15:24:00.564905+00:00",
-    "tokens": [
-      "SKY",
-      "USDS"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "6e722648da2abbcd",
     "title": "美国 401(k)向另类资产开闸:为什么钱先流向私募,而不是比特币?",
     "source": "深潮TechFlow (中文/简体)",
@@ -5190,5 +5179,15 @@
       "BTC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "b1df491eabdde002",
+    "title": "BNB Standard董事会批准YZi Labs最多增持约1%股份",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-18T10:04:12.580323+00:00",
+    "tokens": [
+      "BNB"
+    ],
+    "lang": "zh-CN"
   }
 ]
