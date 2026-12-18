@@ -1,15 +1,5 @@
 [
   {
-    "id": "103baac558a8be72",
-    "title": "BNB Chain发布面向稳定币和RWA的CAS20代币标准",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-09T13:04:10.473992+00:00",
-    "tokens": [
-      "BNB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "044e36d36d2394b7",
     "title": "XRP Prints 3,053% Liquidation Imbalance as Short Sellers Scramble Before Fed Decision",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5186,6 +5176,16 @@
     "tokens": [
       "BTC",
       "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "8d46668ce3f2b003",
+    "title": "花旗:黄金并非对冲加密下跌的理想工具,AI 解密担忧或支撑实物黄金",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-18T07:03:59.952531+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-CN"
   }
