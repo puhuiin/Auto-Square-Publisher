@@ -1,15 +1,5 @@
 [
   {
-    "id": "c54d6bbed69965f0",
-    "title": "Aptos 抗量子签名方案已上线开发测试网,将提交链上治理审批",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-09T06:44:10.345578+00:00",
-    "tokens": [
-      "APT"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "53345ba2a9f2df9f",
     "title": "Anza 執行長:Solana 抗量子時程太保守,要提前打爆",
     "source": "BlockTempo (动区动趋中文/台湾繁体)",
@@ -5184,5 +5174,15 @@
       "LINK"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "a757122b3474b5fa",
+    "title": "House of Doge 放弃纳斯达克退市上诉,另遭 580 万美元贷款追偿",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-18T02:24:48.792612+00:00",
+    "tokens": [
+      "DOGE"
+    ],
+    "lang": "zh-CN"
   }
 ]
