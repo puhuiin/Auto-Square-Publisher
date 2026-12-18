@@ -1,15 +1,5 @@
 [
   {
-    "id": "b9421c6b316de40a",
-    "title": "受Upbit上线IOTX韩元交易对影响,IOTX短时涨超60%",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-09T12:23:52.168698+00:00",
-    "tokens": [
-      "IOTX"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "103baac558a8be72",
     "title": "BNB Chain发布面向稳定币和RWA的CAS20代币标准",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5187,5 +5177,16 @@
       "BTC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "8291e2b1c9af7f64",
+    "title": "花旗研究:黄金是对冲加密货币下跌的理想工具吗?",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-18T06:44:06.366185+00:00",
+    "tokens": [
+      "BTC",
+      "ETH"
+    ],
+    "lang": "zh-CN"
   }
 ]
