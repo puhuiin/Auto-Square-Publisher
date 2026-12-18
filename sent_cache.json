@@ -1,15 +1,5 @@
 [
   {
-    "id": "6cdbffba31f6f1a9",
-    "title": "Wall Street is buying Bitcoin’s historic crash, but the Fed could ruin the rebound",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-09T09:03:56.568577+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "1ddb631c3fbc340f",
     "title": "Zcash holds above $750 as community backs quantum security upgrades",
     "source": "CoinJournal (山寨异动)",
@@ -5184,5 +5174,17 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "b07f5e6d115feb03",
+    "title": "流动性池可获交易手续费及借款费用80%,Scallop Perps交易者盈利或亏损影响SPLP价值",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-18T05:24:04.213796+00:00",
+    "tokens": [
+      "SUI",
+      "BTC",
+      "ETH"
+    ],
+    "lang": "zh-TW"
   }
 ]
