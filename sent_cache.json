@@ -1,15 +1,5 @@
 [
   {
-    "id": "26ae2d5a8b14202d",
-    "title": "XRP Price Predicted to Reclaim $0.9 This Month: Kalshi",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-09T16:24:23.736919+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "206f3d79281a641a",
     "title": "Shiba Inu (SHIB) Back at $2 Billion: Is a Santa Rally Next?",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5189,5 +5179,15 @@
       "WLFI"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "11f64119087aa0fe",
+    "title": "Forward Industries第三季度SOL持仓增至847.6万枚,已偿还Galaxy 1.775亿美元保证金贷款",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-18T11:24:35.021404+00:00",
+    "tokens": [
+      "SOL"
+    ],
+    "lang": "zh-TW"
   }
 ]
