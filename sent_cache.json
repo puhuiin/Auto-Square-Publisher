@@ -1,15 +1,5 @@
 [
   {
-    "id": "5d9293b86e1f3e23",
-    "title": "XRP Whales Stay Calm As Binance Inflows Drop 97% Despite 50% Price Slide",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-12-09T22:24:20.590041+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "da4f46405d6a9696",
     "title": "Cardano faces an infrastructure shakeup as Blockfrost prepares to shut down its API",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5192,6 +5182,16 @@
     "sent_at": "2026-12-18T17:46:10.546461+00:00",
     "tokens": [
       "HYPE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "58856c092692ed1e",
+    "title": "TRON and Axiym Launch TRON Payment Alliance to Scale Institutional Stablecoin Settlement",
+    "source": "Bitcoin.com (比特币主线与机构)",
+    "sent_at": "2026-12-18T18:06:36.284460+00:00",
+    "tokens": [
+      "TRX"
     ],
     "lang": "en"
   }
