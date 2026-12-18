@@ -1,15 +1,5 @@
 [
   {
-    "id": "53345ba2a9f2df9f",
-    "title": "Anza 執行長:Solana 抗量子時程太保守,要提前打爆",
-    "source": "BlockTempo (动区动趋中文/台湾繁体)",
-    "sent_at": "2026-12-09T07:04:23.915908+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "97a4c58a570e821d",
     "title": "Claude to No Longer Let You Hack Bitcoin",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5182,6 +5172,16 @@
     "sent_at": "2026-12-18T02:24:48.792612+00:00",
     "tokens": [
       "DOGE"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "e1dff6a5389fdaf3",
+    "title": "Brazil's Largest Crypto Exchange Resumes Withdrawals After $49 Million Hack",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-12-18T02:44:20.563198+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-CN"
   }
