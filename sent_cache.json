@@ -1,15 +1,5 @@
 [
   {
-    "id": "3b20aee53bbcb738",
-    "title": "Coinbase、Mastercard 和 Stripe 加入 Solana 后量子工作组",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-09T21:04:01.385829+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "b638f2b28e808a26",
     "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
     "source": "Decrypt (Web3/AI/Meme)",
@@ -5190,6 +5180,16 @@
     "sent_at": "2026-12-18T16:24:41.050777+00:00",
     "tokens": [
       "ADA"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "280d11186b0a404e",
+    "title": "Bitcoin Stuck in a Range? Bitrue AI Has Something Special for Traders",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-12-18T16:47:38.371289+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
