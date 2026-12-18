@@ -1,17 +1,5 @@
 [
   {
-    "id": "527a6ec16d7ab74a",
-    "title": "星球午讯",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-09T05:44:07.199079+00:00",
-    "tokens": [
-      "BTC",
-      "ZEC",
-      "ENA"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "2afe539c095b8f10",
     "title": "XRP Payouts Hit 70% Claim Rate at SBI Unit: CEO Speaks Out on What's Next",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5183,6 +5171,16 @@
     "tokens": [
       "ARB",
       "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "4965b5108f2b5c60",
+    "title": "憨巴龙王:4.3万美元的BTC虽便宜但缺乏上涨动力,当前更倾向于买入美股AI板块",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-18T01:24:13.770950+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-CN"
   }
