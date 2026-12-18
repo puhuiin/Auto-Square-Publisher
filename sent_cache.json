@@ -1,16 +1,5 @@
 [
   {
-    "id": "39ff10b3a5ca52bb",
-    "title": "Starknet says L1 testnet launches in 40 days, STRK up 7.8%",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-09T14:24:06.849268+00:00",
-    "tokens": [
-      "STRK",
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "4cd3041a6031572c",
     "title": "Zcash answers the NSA’s quantum warning with live Bonsai testnet: What’s next?",
     "source": "AMBCrypto (技术与链上)",
@@ -5185,6 +5174,18 @@
     "source": "深潮TechFlow (中文/简体)",
     "sent_at": "2026-12-18T08:24:01.648887+00:00",
     "tokens": [
+      "SOL"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "d785804f8ea8dd86",
+    "title": "Monad’s MON Jumps 34% in a Week Ahead of Token Unlock",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-18T09:04:15.785628+00:00",
+    "tokens": [
+      "MON",
+      "BTC",
       "SOL"
     ],
     "lang": "zh-TW"
