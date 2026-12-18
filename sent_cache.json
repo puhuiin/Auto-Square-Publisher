@@ -1,15 +1,5 @@
 [
   {
-    "id": "044e36d36d2394b7",
-    "title": "XRP Prints 3,053% Liquidation Imbalance as Short Sellers Scramble Before Fed Decision",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-09T13:43:47.172955+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "b989b0ce7cc461b9",
     "title": "Shiba Inu (SHIB) Most Bearish Metric Tumbles 88% Hinting at Recovery",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5188,5 +5178,15 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "de69b27bb1c5f693",
+    "title": "Balchunas Likens Bitcoin ETF Slump to QQQ in 2002 as Fed Rattles Stocks",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-12-18T07:23:57.233302+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
   }
 ]

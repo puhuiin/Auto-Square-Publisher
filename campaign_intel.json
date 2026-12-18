@@ -18,17 +18,17 @@
   "strategy_guidance": "优先追更“Year-End Exclusive: Deposit Fiat or Buy Crypto to Share $20,000 in USDC Token Vouchers!”的年末节奏，用活动冲刺、进度复盘和抄作业角度拆解参与步骤与时间节点，并引导读者在评论区互动获取 Write to Earn 评论互动奖励。日常快讯可结合 12/17、12/18 TradFi USDⓈ-Margined 永续合约上线和 Spot Trading Tournament Season 18，用 #Futures #TradingTournament 解读新合约、竞赛规则与风险提示；涉及 RLUSD、KITE、BNB、BTC 等活动时只做规则和进度复盘，不把活动参与与交易结果挂钩。",
   "last_updated": "2026-12-17T22:24:16.529518Z",
   "_feed_health": {
-    "金色财经快讯 (聚合·RSSHub)": {
-      "fails": 1,
-      "chain_at": "2026-12-18T03:43:51.442991+00:00",
-      "last_fail": "2026-12-18T03:43:51.442991+00:00",
-      "reset_at": "2026-12-18T07:03:36.878957+00:00"
-    },
     "CoinJournal (山寨异动)": {
       "fails": 3,
       "chain_at": "2026-12-18T01:44:03.889144+00:00",
       "last_fail": "2026-12-18T02:44:08.202855+00:00",
       "parked_until": "2026-12-18T08:44:08.202855+00:00"
+    },
+    "金色财经快讯 (聚合·RSSHub)": {
+      "fails": 1,
+      "chain_at": "2026-12-18T03:43:51.442991+00:00",
+      "last_fail": "2026-12-18T03:43:51.442991+00:00",
+      "reset_at": "2026-12-18T07:23:39.501813+00:00"
     },
     "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)": {
       "fails": 3,
@@ -40,19 +40,19 @@
       "fails": 1,
       "chain_at": "2026-12-18T03:23:46.638259+00:00",
       "last_fail": "2026-12-18T03:23:46.638259+00:00",
-      "reset_at": "2026-12-18T07:03:35.884708+00:00"
+      "reset_at": "2026-12-18T07:23:36.405744+00:00"
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
   "_llm_breaker": {
     "Preset-opencsg-agentic": {
       "last_fail": "2026-12-18T01:46:07.741639+00:00",
-      "permanent": true,
+      "fails": 1,
       "cooldown_until": "2026-12-19T01:46:07.741624+00:00",
-      "fails": 1
+      "permanent": true
     }
   },
   "_article_sent_date": "2026-12-18",
@@ -77,11 +77,11 @@
       "2026-12-14T19:04:01.063232+00:00",
       "2026-12-14T20:24:16.039323+00:00"
     ],
-    "ETH": [
-      "2026-12-13T20:43:41.598427+00:00"
-    ],
     "USDC": [
       "2026-12-17T01:23:42.382599+00:00"
+    ],
+    "ETH": [
+      "2026-12-13T20:43:41.598427+00:00"
     ],
     "XRP": [
       "2026-12-13T20:43:41.598427+00:00"
