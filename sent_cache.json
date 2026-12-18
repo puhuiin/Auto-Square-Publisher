@@ -1,25 +1,5 @@
 [
   {
-    "id": "2afe539c095b8f10",
-    "title": "XRP Payouts Hit 70% Claim Rate at SBI Unit: CEO Speaks Out on What's Next",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-09T06:04:30.259488+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
-    "id": "803bccd3827fe4de",
-    "title": "密码学这次到底出了什么事:写给普通人的冷静说明书",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-09T06:23:48.920511+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "c54d6bbed69965f0",
     "title": "Aptos 抗量子签名方案已上线开发测试网,将提交链上治理审批",
     "source": "深潮TechFlow (中文/简体)",
@@ -5183,5 +5163,26 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "14b10c77c4522514",
+    "title": "某巨鲸增持价值1,496万美元HYPE",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-18T01:46:22.373749+00:00",
+    "tokens": [
+      "HYPE"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "68700e1ba5260222",
+    "title": "创历史新高,Aave DAO 12月收入达1756万美元,清算相关收入占79.7%",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-18T01:50:16.461229+00:00",
+    "tokens": [
+      "AAVE",
+      "LINK"
+    ],
+    "lang": "zh-TW"
   }
 ]
