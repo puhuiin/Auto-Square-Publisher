@@ -1,15 +1,5 @@
 [
   {
-    "id": "db26694b2d9bd773",
-    "title": "Mark Zuckerberg’s Meta AI Predicts a Wild Solana (SOL) Reversal: Is It Close?",
-    "source": "CryptoNews (全球快讯)",
-    "sent_at": "2026-12-09T17:23:59.003747+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "da128cfd89370f9d",
     "title": "Shiba Inu Eyes Quantum-Safe Future as Ethereum Ramps Up Security Push",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5189,6 +5179,16 @@
       "ETH",
       "AAVE",
       "LINK"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "c0ce9595af2d59ee",
+    "title": "数据:Solana链上代币化股票持有者年内增长23倍,突破235万",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-18T12:44:00.712069+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "zh-CN"
   }
