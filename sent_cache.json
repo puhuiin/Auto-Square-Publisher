@@ -1,16 +1,5 @@
 [
   {
-    "id": "b638f2b28e808a26",
-    "title": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
-    "source": "Decrypt (Web3/AI/Meme)",
-    "sent_at": "2026-12-09T21:24:10.696627+00:00",
-    "tokens": [
-      "XRP",
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "95e4ea96a9564c9c",
     "title": "Ondo Finance Teams Up With Cboe to Bring Wall Street Stocks On Chain",
     "source": "Bitcoinist (比特币向)",
@@ -5190,6 +5179,18 @@
     "sent_at": "2026-12-18T16:47:38.371289+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "9a496987df463c60",
+    "title": "Pantera Capital:AI加速密码学研究或推动区块链加快向后量子安全体系迁移",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-18T17:04:06.401599+00:00",
+    "tokens": [
+      "BTC",
+      "ETH",
+      "SOL"
     ],
     "lang": "en"
   }
