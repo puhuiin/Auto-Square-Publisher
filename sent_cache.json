@@ -1,28 +1,5 @@
 [
   {
-    "id": "5cb38505fa708667",
-    "title": "量子计算还没攻破,区块链可能先被自己的治理难住",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-09T03:04:24.361215+00:00",
-    "tokens": [
-      "BTC",
-      "SOL",
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "c38290c77248d8ad",
-    "title": "Arthur Hayes 新文:AI 密码学恐慌或成美联储放水的新借口,比特币已接近底部",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-09T03:24:41.176951+00:00",
-    "tokens": [
-      "BTC",
-      "ZEC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "0ab4c862caaec446",
     "title": "BTC 多空大分歧:12 位大佬的最新观点,谁在买入,谁在卖出?",
     "source": "深潮TechFlow (中文/简体)",
@@ -5187,6 +5164,28 @@
       "BTC",
       "USD1",
       "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "5d36a278ab13f438",
+    "title": "Drift Protocol旧版V1程序遭攻击,约54万枚USDC退款资金被盗",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-18T00:24:03.229291+00:00",
+    "tokens": [
+      "USDC",
+      "LUNA",
+      "SOL"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "3e9918fd40a73113",
+    "title": "Senators press OCC’s Gould on World Liberty bank charter after USD1 depeg",
+    "source": "CryptoNews (全球快讯)",
+    "sent_at": "2026-12-18T00:28:04.369496+00:00",
+    "tokens": [
+      "USD1"
     ],
     "lang": "zh-CN"
   }
