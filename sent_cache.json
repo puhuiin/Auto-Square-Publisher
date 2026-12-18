@@ -1,15 +1,5 @@
 [
   {
-    "id": "4ced60800df0b1f5",
-    "title": "Using Privacy Coins Could Carry a 5 Year Prison Term in France",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-12-09T19:04:01.748088+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "f88fe521c90497c4",
     "title": "Meteora launches DLMM Pro liquidity management platform on Solana",
     "source": "Crypto Briefing (深度与研报)",
@@ -5189,6 +5179,17 @@
     "tokens": [
       "BTC",
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "b8897d3c26986b44",
+    "title": "USD.AI Moves to Replace LayerZero With Chainlink CCIP",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-18T14:44:02.022689+00:00",
+    "tokens": [
+      "LINK",
+      "BTC"
     ],
     "lang": "en"
   }
