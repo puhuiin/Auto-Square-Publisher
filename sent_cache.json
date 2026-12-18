@@ -1,15 +1,5 @@
 [
   {
-    "id": "e4bf6c281bf1a2a2",
-    "title": "Ethena surges 25% following Tether partnership as ENA bulls target $0.13",
-    "source": "CoinJournal (山寨异动)",
-    "sent_at": "2026-12-10T00:24:02.028569+00:00",
-    "tokens": [
-      "ENA"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "cf32fdb0b504ad05",
     "title": "Bonk Guy:USELESS、PONS、MARSCOIN、Super Inu和MASK均有至少10倍上涨空间",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5192,6 +5182,16 @@
     "sent_at": "2026-12-18T20:29:18.721816+00:00",
     "tokens": [
       "SKY"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "23918aef124570fa",
+    "title": "Forward Industries’ Solana Treasury Loses $518 Million in Just 72 Days",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-18T21:08:33.257700+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "en"
   }
