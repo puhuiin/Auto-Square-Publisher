@@ -1,15 +1,5 @@
 [
   {
-    "id": "c50109e0003c6553",
-    "title": "ZetaLabs 在 Solana 上线,提供市场私密 AI 服务",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-09T18:23:55.803349+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "760c295c80ce17e4",
     "title": "ZetaChain Targets Midnight ET for Solana Migration",
     "source": "The Defiant (DeFi 深度)",
@@ -5190,5 +5180,15 @@
       "STRK"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "f96b56009e1f9a8b",
+    "title": "2029年起荷兰将对未实现比特币收益征税,最高税率38.5%",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-18T14:04:21.681550+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
   }
 ]
