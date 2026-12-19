@@ -415,6 +415,17 @@ TOKEN_CAP_FLOOR_SLACK = _env_int("TOKEN_CAP_FLOOR_SLACK", 0)
 TOKEN_CAP_FLOOR_WINDOW_MIN = _env_int("TOKEN_CAP_FLOOR_WINDOW_MIN", 120)
 _FLOOR_HITS_KEY = "_floor_hits"
 
+# ★★ R963（预注册）：高影响绕过（热度 ≥ TOKEN_LIMIT_BYPASS_IMPACT）也要节奏窗口。
+#   R961 只关住了保底那扇门，绕过仍是"无限通行证"：今日 8 次、占当日 16%、零节奏约束，
+#   且**不占** `_floor_hits`。BTC 因此穿档 3.2×（16 篇 / 档位 5）。同币 2h 内 ≥3 篇的
+#   窗口 8 天里有 95 个、≥4 篇 32 个（最高 6 篇/2h）。
+#   slack=1/120min 只作用于"绕过"这一小撮（今日口径下最多掉 4 篇）；
+#   被窗口挡下的仍可掉进空轮保底（门槛 15、另有自己的窗口），两条都满才按原样拒绝。
+#   ⚠️ 与保底用同一套机制但不同 key，互不占用。
+TOKEN_CAP_BYPASS_SLACK = _env_int("TOKEN_CAP_BYPASS_SLACK", 1)
+TOKEN_CAP_BYPASS_WINDOW_MIN = _env_int("TOKEN_CAP_BYPASS_WINDOW_MIN", 120)
+_BYPASS_HITS_KEY = "_bypass_hits"
+
 
 def _token_cap_empty_floor_hit(base_impact: int, posted_count: int,
                                hits: Optional[int] = None) -> bool:
@@ -435,7 +446,9 @@ def _token_cap_empty_floor_hit(base_impact: int, posted_count: int,
 
 def _floor_hits_prune(raw: Any, now: Optional[datetime] = None,
                       window_min: Optional[int] = None) -> Dict[str, list]:
-    """剪掉窗口外的保底时间戳（纯函数）。坏数据一律丢弃，不抛。"""
+    """剪掉窗口外的保底时间戳（纯函数）。坏数据一律丢弃，不抛。
+
+    R963 起同款剪枝也给"绕过"复用（`window_min` 显式传入即可），故不再是保底专用。"""
     if not isinstance(raw, dict):
         return {}
     now = now or datetime.now(timezone.utc)
@@ -459,14 +472,16 @@ def _floor_hits_prune(raw: Any, now: Optional[datetime] = None,
     return out
 
 
-def _floor_hits_recent(tokens, now: Optional[datetime] = None) -> int:
-    """触顶代币在窗口内已保底的最大次数（纯读，不写盘）。"""
-    pruned = _floor_hits_prune(_read_intel_file().get(_FLOOR_HITS_KEY), now=now)
+def _hits_recent(key: str, tokens, now: Optional[datetime] = None,
+                 window_min: Optional[int] = None) -> int:
+    """触顶代币在窗口内的最大命中次数（纯读，不写盘）。R963 起 key/window 参数化。"""
+    pruned = _floor_hits_prune(_read_intel_file().get(key), now=now, window_min=window_min)
     return max((len(pruned.get(str(t).upper(), [])) for t in tokens), default=0)
 
 
-def _floor_hits_record(tokens, now: Optional[datetime] = None) -> None:
-    """记一次保底（原子写；DRY_RUN 由 intel_state_update 自动跳过）。"""
+def _hits_record(key: str, tokens, now: Optional[datetime] = None,
+                 window_min: Optional[int] = None) -> None:
+    """记一次命中（原子写；DRY_RUN 由 intel_state_update 自动跳过）。"""
     toks = [str(t).upper() for t in (tokens or [])]
     if not toks:
         return
@@ -474,12 +489,35 @@ def _floor_hits_record(tokens, now: Optional[datetime] = None) -> None:
     stamp = now.isoformat()
 
     def _mut(raw):
-        pruned = _floor_hits_prune(raw, now=now)
+        pruned = _floor_hits_prune(raw, now=now, window_min=window_min)
         for t in toks:
             pruned.setdefault(t, []).append(stamp)
         return pruned
 
-    intel_state_update(_FLOOR_HITS_KEY, _mut, default={})
+    intel_state_update(key, _mut, default={})
+
+
+def _floor_hits_recent(tokens, now: Optional[datetime] = None) -> int:
+    """触顶代币在窗口内已保底的最大次数（纯读，不写盘）。"""
+    return _hits_recent(_FLOOR_HITS_KEY, tokens, now=now)
+
+
+def _floor_hits_record(tokens, now: Optional[datetime] = None) -> None:
+    """记一次保底（原子写；DRY_RUN 由 intel_state_update 自动跳过）。"""
+    _hits_record(_FLOOR_HITS_KEY, tokens, now=now)
+
+
+def _bypass_hits_recent(tokens, now: Optional[datetime] = None) -> int:
+    """触顶代币在绕过窗口内已放行（高影响绕过）的最大次数。"""
+    return _hits_recent(_BYPASS_HITS_KEY, tokens, now=now,
+                        window_min=TOKEN_CAP_BYPASS_WINDOW_MIN)
+
+
+def _bypass_hits_record(tokens, now: Optional[datetime] = None) -> None:
+    """记一次高影响绕过。"""
+    _hits_record(_BYPASS_HITS_KEY, tokens, now=now,
+                 window_min=TOKEN_CAP_BYPASS_WINDOW_MIN)
+
 MAX_TOKENS_PER_POST = _env_int("MAX_TOKENS_PER_POST", 3)           # 单帖挂件标的上限（清单式行情日评可提取 9+ 币）
 
 # ══════════════════════════════════════════════════════════════
@@ -13978,6 +14016,8 @@ def _run_main():
     token_limit_empty_floor = 0
     # ★ R956：保底因"溢出已超 slack"被拒的次数——gate 咬合强度的唯一决策面
     token_limit_floor_denied = 0
+    # ★ R963：高影响绕过因节奏窗口被拒的次数（与上面分开：一个是保底、一个是绕过）
+    token_limit_bypass_denied = 0
     # ★ R728：**逐币**记录限流拦截分布（`{代币: 次数}`）。
     # 为什么必须有：R718 按浏览价值分档限流，但档位是否与**候选供给**匹配，
     # 光看总数 `skipped_token_limit` 判断不了——总数上升可能是"候选变多"，
@@ -14157,8 +14197,27 @@ def _run_main():
                     _floor_hits = None
                     if TOKEN_CAP_FLOOR_SLACK > 0 and posted_count == 0:
                         _floor_hits = _floor_hits_recent(capped)
-                    if base_impact >= TOKEN_LIMIT_BYPASS_IMPACT:
+                    # ★ R963：高影响绕过也要节奏。此前热度 ≥30 就是"无限通行证"：
+                    #   今日 8 次绕过零节奏（BTC 因此穿档 3.2×），且绕过**不占**
+                    #   `_floor_hits` ⇒ 保底窗口看不见它。现在同币在绕过窗口内已放行
+                    #   ≥ slack 篇就先让路 —— 被挡下的继续走空轮保底（门槛 15、
+                    #   另有自己的窗口），两条都满才真拒绝并单独留痕。
+                    #   ⚠️ 种子不参与窗口：置顶是人工强制放行（PRESEED 999 分），
+                    #      不该被"刚发过"挡住；它**也不记账**（否则会顺手吞掉同一轮
+                    #      里真实的高影响事件——那时 posted_count 已 >0，保底接不住）。
+                    #   ⚠️ 中文目标窗内不压：窗内设计上就是「6 轮 × 2 篇」的爆发流量，
+                    #      容量 12 是 S1 实验的判据基数（R912/R914 已把它固化成测试），
+                    #      再叠一把节奏闸会把窗口容量打成个位数。
+                    _bypass_hits = None
+                    if (TOKEN_CAP_BYPASS_SLACK > 0 and not _is_seed
+                            and not _in_zh_target_window()):
+                        _bypass_hits = _bypass_hits_recent(capped)
+                    if base_impact >= TOKEN_LIMIT_BYPASS_IMPACT and (
+                            _bypass_hits is None or _bypass_hits < TOKEN_CAP_BYPASS_SLACK):
                         if not _is_seed:
+                            # 种子**不占**窗口：人工置顶已是刻意决策，不该反过来把
+                            # 同一轮里真实的高影响事件挤掉（posted_count 已 >0 时保底接不住）
+                            _bypass_hits_record(capped)
                             token_limit_bypassed += 1
                             if token_limit_bypass_top is None or base_impact > token_limit_bypass_top:
                                 token_limit_bypass_top = base_impact
@@ -14166,7 +14225,8 @@ def _run_main():
                                 token_limit_bypass_top_title = str(title)[:80]
                         logger.info(
                             f"代币 {capped} 已达 24h 限流，但本条热度 {base_impact} "
-                            f">= {TOKEN_LIMIT_BYPASS_IMPACT}（高影响放行）: {title[:50]}")
+                            f">= {TOKEN_LIMIT_BYPASS_IMPACT}（高影响放行"
+                            f"{'' if _bypass_hits is None else f'，{TOKEN_CAP_BYPASS_WINDOW_MIN} 分钟内第 {_bypass_hits + 1} 篇'}）: {title[:50]}")
                     elif _token_cap_empty_floor_hit(base_impact, posted_count, _floor_hits):
                         # ★ R953：空轮保底——本轮一篇都没发时，允许"被限流但仍是
                         #   本轮最好"的条目发布（候选按热度降序 ⇒ 前段优于后段）。
@@ -14207,6 +14267,14 @@ def _run_main():
                         logger.info(f"代币 {capped} 24h 内已达限流上限（逐币档位 {_cap_lims}），"
                                     f"本条热度 {base_impact} 未达放行门槛，为避免刷屏跳过: {title}")
                         skip_counts["token_limit"] += 1
+                        # ★ R963：绕过被节奏窗口挡下要单独留痕（静默降级必须留日志）——
+                        #   否则"热度 30+ 也发不出去"和"本来就没到 30"在日志里长得一样。
+                        if _bypass_hits is not None and _bypass_hits >= TOKEN_CAP_BYPASS_SLACK:
+                            token_limit_bypass_denied += 1
+                            logger.info(
+                                f"高影响放行被节奏窗口挡下（{capped} 在 {TOKEN_CAP_BYPASS_WINDOW_MIN} "
+                                f"分钟内已放行 {_bypass_hits} 篇 >= slack "
+                                f"{TOKEN_CAP_BYPASS_SLACK}），本轮保持静默: {title[:50]}")
                         # ★ R956/R961：保底额度用尽要单独留痕——否则"这轮为什么又空了"
                         #   只剩「未达放行门槛」一条日志，看不出是保底本来就该管、
                         #   还是被节奏上限挡了（静默降级必须留日志）。
@@ -15206,6 +15274,8 @@ def _run_main():
         # ★ R953：空轮保底放行次数——与上面分开，用于判断"保底是否真在填空轮"
         "token_limit_empty_floor": token_limit_empty_floor or None,
         "token_limit_floor_denied": token_limit_floor_denied or None,
+        # ★ R963：绕过被节奏窗口挡下的次数（0 = 本轮没有触到绕过窗口）
+        "token_limit_bypass_denied": token_limit_bypass_denied or None,
         # ★ R728：**逐币**限流拦截分布。判断"档位是否与候选供给匹配"的唯一数据面
         #（XRP 浏览基线最低⇒低档收紧，可它是候选高频币 ⇒ 需看它实际被拦多少）。
         # ⚠️ 空 dict 不落行（append_metrics 过滤）——多数轮无拦截，不该增行体积。

@@ -68,10 +68,11 @@ class TestR956FloorSlack(unittest.TestCase):
         self.assertTrue(m._token_cap_empty_floor_hit(22, 0, None))
 
     def test_high_impact_bypass_is_not_slack_gated(self):
-        # 30 分高影响放行排在保底**之前**，不受 slack 管（真事件仍该破例）。
+        # 30 分高影响放行排在保底**之前**，不受**保底** slack 管（真事件仍该破例）——
+        # R963 起它有**自己的**窗口（`_bypass_hits`），但仍先于保底判定。
         # 顺序只能从源码核对：纯函数看不到调用方的 if/elif 次序。
         src = open(os.path.join(ROOT, "main.py"), encoding="utf-8").read()
-        i_bypass = src.index("if base_impact >= TOKEN_LIMIT_BYPASS_IMPACT:")
+        i_bypass = src.index("if base_impact >= TOKEN_LIMIT_BYPASS_IMPACT and (")
         i_floor = src.index("elif _token_cap_empty_floor_hit(")
         self.assertLess(i_bypass, i_floor)
         # 保底分支必须先把窗口内保底次数算出来再传进去（否则 slack 永远不生效）

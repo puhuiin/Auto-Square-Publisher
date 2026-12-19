@@ -1513,7 +1513,9 @@ class TestPastDateRefs(unittest.TestCase):
         """R281 联动：紧凑过期日期必须让"时间戳新鲜"的情报被 R206 判为不可用——
         否则探测到也白探（get_campaign_intel 只认 is_fresh 门的返回值）。"""
         fresh = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
-        intel = {"strategy_guidance": "XPIN 竞赛 9-18 截止，抓紧", "last_updated": fresh}
+        past = datetime.now(timezone.utc) - timedelta(days=5)
+        compact = f"{past.month}-{past.day}"
+        intel = {"strategy_guidance": f"XPIN 竞赛 {compact} 截止，抓紧", "last_updated": fresh}
         eng = m.MultiLLMEngine.__new__(m.MultiLLMEngine)
         self.assertTrue(m._intel_is_degraded(intel),
                         "紧凑过期日期必须让新鲜情报判为降级")
