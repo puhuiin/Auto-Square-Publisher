@@ -2,20 +2,29 @@
   "active_tags": [
     "#Write2Earn",
     "#BinanceSquare",
-    "#Futures",
-    "#TradingTournament"
+    "#TradingTournament",
+    "#BinanceFutures",
+    "#BinanceEarn"
   ],
   "incentivized_tokens": [
-    "$KITE",
     "$MON",
     "$RLUSD",
-    "$BTC",
+    "$KITE",
     "$BNB",
-    "$USDC"
+    "$BTC",
+    "$KGST",
+    "$SENT",
+    "$MU"
   ],
-  "strategy_guidance": "Binance Futures 将于 12-21 上线多个 TradFi 永续合约，是当前最紧迫的上线节奏，建议以“活动冲刺”角度快速跟进，结合 Spot Trading Tournament Season 18（$KITE）在 Binance Square 发布合约交易观点与赛事复盘，引导用户参与评论互动获取 Write to Earn 奖励；所有文案仅说明活动参与规则，不得暗示参与活动可获得任何收益。",
-  "last_updated": "2026-12-18T23:04:34.076081Z",
+  "strategy_guidance": "重点追踪 12 月 21 日即将上线的 TradFi 永续合约预热，并结合 S15-S18 现货交易赛对 $KITE、$SENT 等代币进行行情复盘，引导用户参与竞赛分享奖励。利用年末理财与 P2P 新客活动作为切入点，通过‘活动冲刺’视角鼓励读者在评论区互动以提升 Write to Earn 权重，严禁暗示任何交易收益承诺。",
+  "last_updated": "2026-12-19T11:23:53.852485Z",
   "_feed_health": {
+    "CoinJournal (山寨异动)": {
+      "fails": 1,
+      "chain_at": "2026-12-19T07:00:50.599941+00:00",
+      "last_fail": "2026-12-19T07:00:50.599941+00:00",
+      "reset_at": "2026-12-19T11:23:54.661495+00:00"
+    },
     "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)": {
       "fails": 3,
       "chain_at": "2026-12-19T07:43:37.951388+00:00",
@@ -26,30 +35,24 @@
       "fails": 1,
       "chain_at": "2026-12-19T09:43:54.124465+00:00",
       "last_fail": "2026-12-19T09:43:54.124465+00:00",
-      "reset_at": "2026-12-19T11:03:34.182443+00:00"
-    },
-    "CoinJournal (山寨异动)": {
-      "fails": 1,
-      "chain_at": "2026-12-19T07:00:50.599941+00:00",
-      "last_fail": "2026-12-19T07:00:50.599941+00:00",
-      "reset_at": "2026-12-19T11:03:34.403356+00:00"
+      "reset_at": "2026-12-19T11:23:54.501835+00:00"
     },
     "金色财经快讯 (聚合·RSSHub)": {
       "fails": 2,
       "chain_at": "2026-12-18T03:43:51.442991+00:00",
       "last_fail": "2026-12-19T10:03:51.465948+00:00",
-      "reset_at": "2026-12-19T11:03:35.404313+00:00"
+      "reset_at": "2026-12-19T11:23:55.253440+00:00"
     }
   },
   "_fallback_image": {
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
-    "date": "2026-10-18"
+    "date": "2026-10-18",
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-12-19",
   "_publish_park": {},
   "_intel_refresh_fail": {},
-  "_img_rot": 1936,
+  "_img_rot": 1937,
   "_alert_state": {},
   "_risk_blocked": {
     "59c9313a0d31229b": "2026-10-15T02:05:13.455146+00:00"
@@ -64,11 +67,11 @@
       "2026-12-14T19:04:01.063232+00:00",
       "2026-12-14T20:24:16.039323+00:00"
     ],
-    "XRP": [
-      "2026-12-13T20:43:41.598427+00:00"
-    ],
     "USDC": [
       "2026-12-17T01:23:42.382599+00:00"
+    ],
+    "XRP": [
+      "2026-12-13T20:43:41.598427+00:00"
     ],
     "ETH": [
       "2026-12-19T01:43:45.102546+00:00",
