@@ -1,15 +1,5 @@
 [
   {
-    "id": "3dc19c8ce9fb2e98",
-    "title": "Dogecoin struggles below $0.05 as whale confidence weakens",
-    "source": "CoinJournal (山寨异动)",
-    "sent_at": "2026-12-10T15:24:16.903705+00:00",
-    "tokens": [
-      "DOGE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "447b428d0aba3396",
     "title": "Shytoshi Kusama’s X Comeback Takes Strange Turn, SHIB Community Reacts",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5204,6 +5194,16 @@
       "ARB",
       "ETH",
       "UNI"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "5b40be6d6d913283",
+    "title": "比特币核心开发者发文回应争议:后量子升级目标并非淘汰secp256k1,而是提供迁移选项",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-19T15:44:01.968379+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
