@@ -86,8 +86,8 @@ class TestR956FloorSlack(unittest.TestCase):
         self.assertIn("token_limit_floor_denied", src)
         self.assertIn("空轮保底额度用尽", src)
         self.assertIn('"token_limit_floor_denied"', src)
-        # R961：放行时必须记进窗口，否则下一轮读到的永远是 0
-        self.assertIn("_floor_hits_record(capped)", src)
+        # R961/R964：放行时必须标记并在发布成功后记进窗口，否则下一轮读到的永远是 0
+        self.assertIn("_floor_hits_record(", src)
         self.assertIn("_floor_hits_recent(capped)", src)
 
 

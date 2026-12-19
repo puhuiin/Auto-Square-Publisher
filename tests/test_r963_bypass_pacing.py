@@ -111,23 +111,25 @@ class TestR963BypassPacing(unittest.TestCase):
         self.assertIn('_BYPASS_HITS_KEY = "_bypass_hits"', src)
 
     def test_gate_is_window_gated_and_seed_exempt(self):
-        # 顺序 + 种子豁免 + 目标窗豁免 + 落盘记录：闸门内联在大函数里，只能从源码核对
+        # 顺序 + 种子豁免 + 目标窗豁免 + 延后落盘记录：闸门内联在大函数里，只能从源码核对
         src = open(os.path.join(ROOT, "main.py"), encoding="utf-8").read()
         i_check = src.index("_bypass_hits = _bypass_hits_recent(capped)")
         i_gate = src.index("if base_impact >= TOKEN_LIMIT_BYPASS_IMPACT and (")
-        i_record = src.index("_bypass_hits_record(capped)")
+        i_pending = src.index("_pending_bypass_capped = list(capped)")
+        i_record = src.index("_bypass_hits_record(_pending_bypass_capped)")
         i_floor = src.index("elif _token_cap_empty_floor_hit(")
         i_exempt = src.index("if (TOKEN_CAP_BYPASS_SLACK > 0 and not _is_seed")
         self.assertLess(i_exempt, i_check)            # 先判豁免条件再读窗口
         self.assertLess(i_check, i_gate)              # 读窗口在放行判定之前
         self.assertLess(i_gate, i_floor)              # 绕过仍先于保底
-        self.assertLess(i_gate, i_record)             # 放行即记账
+        self.assertLess(i_gate, i_pending)            # 放行先标记待记账
+        self.assertLess(i_pending, i_record)          # 真正发布成功后才记账
 
     def test_seed_does_not_consume_the_window(self):
         # 种子不记账：否则人工置顶会顺手吞掉同一轮里真实的高影响事件
         src = open(os.path.join(ROOT, "main.py"), encoding="utf-8").read()
         i_gate = src.index("if base_impact >= TOKEN_LIMIT_BYPASS_IMPACT and (")
-        i_rec = src.index("_bypass_hits_record(capped)")
+        i_rec = src.index("_pending_bypass_capped = list(capped)")
         i_seed = src.rindex("if not _is_seed:", 0, i_rec)
         self.assertGreater(i_seed, i_gate)
         self.assertLess(i_seed, i_rec)

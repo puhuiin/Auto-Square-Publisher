@@ -14161,6 +14161,11 @@ def _run_main():
                                     "tokens": list(detected_tokens)[:4]}
                 continue
 
+            # ★ R964：窗口记账延后到真正发布成功后（posted_count += 1），
+            #   避免 LLM 429/冷却或风控/发布失败时白白烧掉 120 分钟额度。
+            _pending_bypass_capped = None
+            _pending_floor_capped = None
+
             # 单代币 24h 限流：BTC 热点刷屏会拉低账号垂直度画像
             if TOKEN_DAILY_LIMIT > 0:
                 # ★ R718：限流**按浏览基线分档**（高浏览币 ×2 / 低浏览币收紧）。
@@ -14217,7 +14222,7 @@ def _run_main():
                         if not _is_seed:
                             # 种子**不占**窗口：人工置顶已是刻意决策，不该反过来把
                             # 同一轮里真实的高影响事件挤掉（posted_count 已 >0 时保底接不住）
-                            _bypass_hits_record(capped)
+                            _pending_bypass_capped = list(capped)
                             token_limit_bypassed += 1
                             if token_limit_bypass_top is None or base_impact > token_limit_bypass_top:
                                 token_limit_bypass_top = base_impact
@@ -14231,8 +14236,8 @@ def _run_main():
                         # ★ R953：空轮保底——本轮一篇都没发时，允许"被限流但仍是
                         #   本轮最好"的条目发布（候选按热度降序 ⇒ 前段优于后段）。
                         token_limit_empty_floor += 1
-                        # R961：记进窗口，后续轮才知道这个币刚被保底过
-                        _floor_hits_record(capped)
+                        # R961/R964：先标记待记账，真正发布成功后再落盘
+                        _pending_floor_capped = list(capped)
                         logger.info(
                             f"代币 {capped} 已达 24h 限流，但本轮零产出且本条热度 {base_impact} "
                             f">= 空轮保底 {TOKEN_CAP_EMPTY_ROUND_FLOOR}（保底放行，"
@@ -14555,6 +14560,10 @@ def _run_main():
                     "elapsed_sec": None,
                 })
                 posted_count += 1
+                if _pending_bypass_capped:
+                    _bypass_hits_record(_pending_bypass_capped)
+                if _pending_floor_capped:
+                    _floor_hits_record(_pending_floor_capped)
             else:
                 draft_meta = {"news_id": news_id, "title": title, "source": source,
                               "link": item.get("link", ""), "impact_score": score,
@@ -15078,6 +15087,10 @@ def _run_main():
                         "elapsed_sec": round(publish_elapsed, 1),
                     })
                     posted_count += 1
+                    if _pending_bypass_capped:
+                        _bypass_hits_record(_pending_bypass_capped)
+                    if _pending_floor_capped:
+                        _floor_hits_record(_pending_floor_capped)
                     if not persisted:
                         # 去重链已断：继续发只会制造更多无法登记的重复帖，立即止损并大声报警
                         logger.error("🛑 去重缓存落盘失败（已重试），本轮停止后续发帖以避免重复发布。")
@@ -15132,6 +15145,10 @@ def _run_main():
                         "elapsed_sec": None,
                     })
                     posted_count += 1
+                    if _pending_bypass_capped:
+                        _bypass_hits_record(_pending_bypass_capped)
+                    if _pending_floor_capped:
+                        _floor_hits_record(_pending_floor_capped)
                     consecutive_mirror_failures = 0
                     logger.info(f"📮 副平台投递完成 ({delivered_by}): {title}")
                     if not persisted:
