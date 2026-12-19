@@ -1,15 +1,5 @@
 [
   {
-    "id": "d723b403a6b0445b",
-    "title": "Bloomberg Strategist Warns Bitcoin Faces Do-or-Die $60K Resistance as Fed Rate Hikes Threaten 2027 Rally",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-12-10T16:24:39.570348+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "157a15475d2339d6",
     "title": "Cardano Unveils ADA Payments as x402 Mainnet Settlement Launches",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5204,6 +5194,16 @@
     "sent_at": "2026-12-19T16:24:15.301244+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "7741e14b9b96c592",
+    "title": "Solana Eyes Explosive $100 Comeback as Co-Founder Sets Q1 2027 Target for Quantum-Resistant Network Upgrade",
+    "source": "ZyCrypto (新币与空投)",
+    "sent_at": "2026-12-19T16:44:07.925975+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "en"
   }
