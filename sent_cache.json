@@ -1,15 +1,5 @@
 [
   {
-    "id": "edab8c74e9e5139a",
-    "title": "股價逼近 1 美元下市線!Cypherpunk 反向分割救股價",
-    "source": "BlockTempo (动区动趋中文/台湾繁体)",
-    "sent_at": "2026-12-10T01:27:31.032489+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "092e08783f3736b2",
     "title": "谷歌最新研究:破解比特币私钥需 13 台量子计算机协调,最早也要 2030 年",
     "source": "深潮TechFlow (中文/简体)",
@@ -5194,6 +5184,17 @@
     "tokens": [
       "ETH",
       "GALA"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "e475ca0750630ba2",
+    "title": "美国 HYPE 现货 ETF 单日总净流入 229.81 万美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-19T03:03:58.048358+00:00",
+    "tokens": [
+      "HYPE",
+      "KITE"
     ],
     "lang": "zh-CN"
   }
