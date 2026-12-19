@@ -1,16 +1,5 @@
 [
   {
-    "id": "446c24b426ee605a",
-    "title": "Sam Altman’s ChatGPT Predicts a Wild BNB vs Dogecoin Showdown: Who Wins?",
-    "source": "CryptoNews (全球快讯)",
-    "sent_at": "2026-12-10T19:44:18.006140+00:00",
-    "tokens": [
-      "BNB",
-      "DOGE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "4ff5daecaecff091",
     "title": "STARKraft 在 Solana 開發網上線,探索抗量子錢包所有權證明",
     "source": "深潮TechFlow (中文/繁体)",
@@ -5205,6 +5194,16 @@
     "sent_at": "2026-12-19T19:44:11.962533+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "c2f0a0b0232fe2d1",
+    "title": "获批作为USDe储备资产,SAFO 2026年与2027年配置上限分别为5亿和10亿美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-19T20:04:22.796927+00:00",
+    "tokens": [
+      "ENA"
     ],
     "lang": "en"
   }
