@@ -1,17 +1,5 @@
 [
   {
-    "id": "c000599df948b208",
-    "title": "Bitwise CIO:比特币三天暴跌 31%,为何这反而是加密行业最好的剧本?",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-10T06:24:30.107830+00:00",
-    "tokens": [
-      "BTC",
-      "SOL",
-      "ETH"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "e9d39db4a01d7128",
     "title": "用户付费超 2 亿美元,Jupiter 的商业飞轮如何运转,又有多少价值流向 JUP?",
     "source": "深潮TechFlow (中文/简体)",
@@ -5199,6 +5187,16 @@
     "tokens": [
       "TAO",
       "KITE"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "fb27a9966780ee9a",
+    "title": "分析师:比特币衍生品市场深度去杠杆,币安未平仓合约量反超CME",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-19T09:44:42.163173+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-TW"
   }
