@@ -1,15 +1,5 @@
 [
   {
-    "id": "cb7efd1c4882ec21",
-    "title": "把机构智能搬上链,Ondo OIPs 用“一币一策略”破局 RWA 下半场",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-10T02:43:45.207593+00:00",
-    "tokens": [
-      "ONDO"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "a87e540118d61855",
     "title": "Solana Mainnet to Require sBPFv3 for Program Deploys",
     "source": "The Defiant (DeFi 深度)",
@@ -5193,6 +5183,17 @@
     "sent_at": "2026-12-19T03:43:59.597831+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "f49926c560fb01a2",
+    "title": "交易员altoshi向Hyperliquid存入245万枚USDC,并以20倍杠杆做多价值1923万美元ETH",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-19T04:03:57.281212+00:00",
+    "tokens": [
+      "USDC",
+      "ETH"
     ],
     "lang": "zh-CN"
   }
