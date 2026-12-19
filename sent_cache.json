@@ -1,15 +1,5 @@
 [
   {
-    "id": "c454ec7c3229992e",
-    "title": "Matt Corallo:比特币若不防范密码学威胁或面临大规模盗窃",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-10T15:04:10.986283+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "3dc19c8ce9fb2e98",
     "title": "Dogecoin struggles below $0.05 as whale confidence weakens",
     "source": "CoinJournal (山寨异动)",
@@ -5202,6 +5192,18 @@
     "sent_at": "2026-12-19T15:04:16.235682+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "83cabbb12ef0e268",
+    "title": "Base与Arbitrum公布抗量子钱包计划,目标2027年",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-19T15:24:14.909686+00:00",
+    "tokens": [
+      "ARB",
+      "ETH",
+      "UNI"
     ],
     "lang": "en"
   }
