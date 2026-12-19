@@ -1,15 +1,5 @@
 [
   {
-    "id": "56df5ae715aaf483",
-    "title": "阿联酋央行持牌迪拉姆稳定币DDSC采用Chainlink进行储备验证和链上分发",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-10T19:04:31.701282+00:00",
-    "tokens": [
-      "LINK"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "753bac5dcacb753e",
     "title": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
     "source": "The Block (机构与政策)",
@@ -5203,6 +5193,16 @@
     "title": "McGlone Doubles Down on $10K Bitcoin Crash Call for 2027",
     "source": "Bitcoin.com (比特币主线与机构)",
     "sent_at": "2026-12-19T19:04:32.093570+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "85e1d0a5925636cc",
+    "title": "Bitcoin options expire 16 hours apart this Christmas. When does your hedge end?",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-19T19:24:11.171378+00:00",
     "tokens": [
       "BTC"
     ],
