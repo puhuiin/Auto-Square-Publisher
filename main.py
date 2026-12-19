@@ -11099,6 +11099,15 @@ class SquarePublisher(BasePublisher):
         if len(content) > budget:
             content = cls._enforce_max_chars(content, budget)
 
+        # 4.5 ★ R965：清洗英文 Hashtag 粘连中文/全角标点后缀（生产实录：
+        #     `#Security故障`、`#Security保护数据安全性很重要。`）—— 粘连会被当作
+        #     单个畸形标签，既破坏观感又导致广场标签索引失效。
+        content = re.sub(
+            r"#([A-Za-z][A-Za-z0-9_]{1,30})[\u4e00-\u9fff\u3000-\u303f\uff00-\uffef]+",
+            r"#\1",
+            content,
+        )
+
         # 5. Hashtag 上限 `MAX_HASHTAGS`（R843 从 3 提到 4，证据见常量处）：
         #    #Write2Earn/#BinanceSquare 保底优先保留（Write to Earn 收益归因就靠它们；
         #    此前纯位置优先，模型自带 3 个标签时会把保底全切掉），其余按出现顺序补足；
