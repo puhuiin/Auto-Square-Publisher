@@ -1220,7 +1220,28 @@ LOW_HOUR_CAP = _env_int("LOW_HOUR_CAP", 0)
 #   只是把 ~6 篇从次优时段搬进窗口。**这是"搬家"不是"加量"**。
 #
 # ⚠️ 默认 0 = 关闭；未设变量的仓库行为逐条不变。回滚 = 设回 0（或删变量）。
-ZH_WINDOW_UTC = (0, 2)                    # 目标窗（UTC）：00–02 = 北京 08–10
+#
+# ★★★ R967：**目标窗从 2h 收窄到 1h**（UTC 00–01 = 北京 08:00–09:00）。
+#   依据（2026-12-19 创作者中心导出，**已按曝光天数匹配**，n=754 联表）：
+#     BJ 08 时 篇均浏览 **39.0**（中位 35，n=66）
+#     BJ 09 时 篇均浏览 **10.2**（中位  5，n=61）  ⇒ 08 时是 09 时的 **3.8×**
+#     逐日符号检验：**08 时优于 09 时 11/11 天，单侧 p=0.0005**
+#   ⇒ 原窗口 (0,2) 把**一半容量投在只有 1/4 产出的 09 时**，是纯浪费。
+#
+#   ⚠️ **排除了"故事质量"这个混淆**（否则只是把"09h 发的是弱故事"当成时段效应）：
+#     BJ 08 时 base_impact 中位 19.0 / 均值 24.2；BJ 09 时 中位 20.0 / 均值 **32.3**
+#     ⇒ 09 时的故事分**更高**，浏览却**低 7 倍**（低分档 35 vs 5、高分档 33 vs 4）。
+#     字数中位 302 vs 305、长文占比 15% vs 2% ⇒ 不是长度/体裁差异，是**纯时段效应**。
+#   ⚠️ **排除了曝光偏倚**：按曝光天数分层后（1/2/3/4 天），08 时中位 33/32/32/28，
+#     09 时 2/5/5/8 ⇒ 差距**随曝光拉长而扩大**，不是"老帖浏览多"。
+#
+#   ⚠️ **代价要说清**：窗内从 6 轮/天降到 3 轮/天 ⇒ 每轮必须吃满 2 篇才不丢量。
+#     现状 08 时轮次供给 76~93 候选却只发 1~2 篇（撞 `ZH_WINDOW_MAX_PER_RUN`=2），
+#     所以真正的瓶颈是**每轮上限**，不是窗口宽度 —— 配套动作见 `ZH_WINDOW_MAX_PER_RUN`。
+#   ⚠️ 默认值改这里 = 改线上行为（R724 纪律）⇒ 用**仓库变量** `ZH_WINDOW_UTC_END`
+#     覆盖，未设变量的用户行为逐条不变；回滚 = 设回 2 或删变量。
+ZH_WINDOW_UTC_END = _env_int("ZH_WINDOW_UTC_END", 2)
+ZH_WINDOW_UTC = (0, ZH_WINDOW_UTC_END)      # 目标窗（UTC）：00–02 = 北京 08–10
 ZH_WINDOW_LANGS = ("zh-CN", "zh-TW")      # 只动中文帖；英文夜窗（R710）不碰
 ZH_OFFWIN_CAP = _env_int("ZH_OFFWIN_CAP", 0)
 
@@ -1236,6 +1257,14 @@ ZH_WINDOW_GAP_MIN = _env_int("ZH_WINDOW_GAP_MIN", 0)
 #    任何 >0 的下限都会继续拦（首版试 2 就被自己的读数挡住）。
 # ⚠️ 因此必须配一个**每轮硬顶**（见 `ZH_WINDOW_MAX_PER_RUN`），否则 workflow_dispatch
 #    把 max_posts 调到 50 时会在一轮里连发。
+# ★★★ R967：每轮硬顶改为**仓库变量可调**（`ZH_WINDOW_MAX_PER_RUN`）。
+#   为什么必须可调：R967 把目标窗从 2h 收窄到 1h（BJ 08:00–09:00），窗内轮次从
+#   ~6 轮/天降到 ~3 轮/天 ⇒ 若每轮仍封顶 2 篇，窗内日产量就从 ~12 篇掉到 ~6 篇，
+#   **等于把"搬家"变成"减量"**。实测 08 时轮次候选 76~93 条（供给充裕），
+#   真正的瓶颈是每轮上限而不是候选不足 ⇒ 收窄窗口的同时把每轮上限提到 4，
+#   窗内日产量 ≈ 3 轮 × 4 篇 = 12 篇（与原 2h 窗口持平），而每篇的时段价值高 3.8×。
+#   ⚠️ 代价：窗内会出现「一轮连发最多 4 篇」（R578 当初要压的连发刷屏感）。
+#      上限可调 = 可随时撤；默认 2 = 行为逐条不变。
 ZH_WINDOW_MAX_PER_RUN = _env_int("ZH_WINDOW_MAX_PER_RUN", 2)
 
 # ★★ R886：闸门只能作用在**中文输出时段**（北京 06–22，与 R710 的 `LANG_DAY_START/END` 同源）。
@@ -11107,6 +11136,31 @@ class SquarePublisher(BasePublisher):
             r"#\1",
             content,
         )
+
+        # 4.6 ★ R966：**去重重复 Hashtag**（生产实录：`#Write2Earn` 在尾行出现两次）。
+        #     重复标签既占掉 MAX_HASHTAGS 名额（R843 的上限是"每帖 3~5 个**不同**标签"，
+        #     官方风格帖明确说 "fewer rather than spammier"），又让广场标签索引把同一
+        #     个词当成两个条目。做法：同段内**保留第一次出现**，后续重复项脱壳为裸词
+        #     （与第 5 步"精确脱壳"同语义，不删词、只去 `#`，避免动正文语义）。
+        #     ⚠️ **只作用于标签行**：标签行 = 含 #Write2Earn / #BinanceSquare 的那一行
+        #     （或整行以 # 开头）。正文中间的 `#BTC` 是内容语义（同一行两次提及也是
+        #     正常行文），不该被去重。
+        #     实测：2026-12-14~12-19 的 296 篇里 2 篇有 `#Write2Earn` 重复（0.7%）。
+        _tag_line_parts = []
+        for _line in content.split("\n"):
+            if ("#Write2Earn" in _line or "#BinanceSquare" in _line
+                    or _line.lstrip().startswith("#")):
+                _local = set()
+
+                def _dedup_tw(m):
+                    key = m.group(0)[1:].lower()
+                    if key in _local:
+                        return m.group(0)[1:]
+                    _local.add(key)
+                    return m.group(0)
+                _line = re.sub(r"#[^\s#]+", _dedup_tw, _line)
+            _tag_line_parts.append(_line)
+        content = "\n".join(_tag_line_parts)
 
         # 5. Hashtag 上限 `MAX_HASHTAGS`（R843 从 3 提到 4，证据见常量处）：
         #    #Write2Earn/#BinanceSquare 保底优先保留（Write to Earn 收益归因就靠它们；

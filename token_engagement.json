@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-13T19:27:02.134080Z",
-  "data_as_of": "2026-12-12T18:25:06.751836Z",
+  "as_of": "2026-12-19T10:34:19.871340Z",
+  "data_as_of": "2026-12-19T10:34:19.723372Z",
   "min_n": 4,
   "note": "per-token avg/median Square views (creator-center export); ranking-only engagement boost (R608/R609; boost uses median_views for outlier robustness). R820: values are RAW cumulative views, NOT normalized by exposure days — per-post normalization flips 50% of token buckets (Spearman 0.494) because the 'views grow with exposure' premise fails within language/batch strata; see rebuild_token_engagement docstring for the evidence. R960: plain rebuild beats hour-stratified / high-window-only / shrinkage estimators out-of-sample; as_of=rebuild time, data_as_of=newest observation.",
   "tokens": {

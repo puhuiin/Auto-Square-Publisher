@@ -720,6 +720,7 @@ class TestR883ExperimentSwitchWiring(unittest.TestCase):
         wf = self._wf()
         for key in ("ZH_OFFWIN_CAP", "LOW_HOUR_CAP", "ZH_WINDOW_DOUBLE_PER_RUN",
                     "ZH_WINDOW_GAP_MIN", "ZH_WINDOW_MAX_PER_RUN",
+                    "ZH_WINDOW_UTC_END",
                     "DEDUP_ENTITY_ONLY_CJK_FLOOR", "STORY_REPEAT_HOURS",
                     "STORY_GENERIC_ACTION_CJK_FLOOR", "TOKEN_CAP_EMPTY_ROUND_FLOOR",
                     "TOKEN_CAP_FLOOR_SLACK"):

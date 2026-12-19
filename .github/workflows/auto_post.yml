@@ -266,6 +266,10 @@ jobs:
           ZH_WINDOW_DOUBLE_PER_RUN: ${{ vars.ZH_WINDOW_DOUBLE_PER_RUN }}
           ZH_WINDOW_GAP_MIN: ${{ vars.ZH_WINDOW_GAP_MIN }}
           ZH_WINDOW_MAX_PER_RUN: ${{ vars.ZH_WINDOW_MAX_PER_RUN }}
+          # ★ R967：目标窗右边界（UTC，左闭右开）。默认空 = 2（北京 08–10，行为不变）；
+          #   设 1 = 收窄到北京 08:00–09:00（实测峰值时段，11/11 天 p=0.0005）。
+          #   回滚 = 删变量或设 2。
+          ZH_WINDOW_UTC_END: ${{ vars.ZH_WINDOW_UTC_END }}
 
           # CI 环境无 localhost，显式关闭 Reasonix 本地网关探测（本地跑时自动启用）
           REASONIX_GW_OFF: "1"
