@@ -1,15 +1,5 @@
 [
   {
-    "id": "ccdee64149f15015",
-    "title": "XRP Traders Pull Back Hard: Binance Leverage Sinks 42.5% in a Month",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-10T21:04:35.801047+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "15d4a266921baa84",
     "title": "Chainlink Targets New Prediction Markets After $11 Billion Polymarket Run",
     "source": "Bitcoinist (比特币向)",
@@ -5205,6 +5195,16 @@
     "sent_at": "2026-12-19T21:04:35.924774+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "79ca5b48bc3d86af",
+    "title": "不设最低法定人数,LayerZero拟就费用开关举行链上投票",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-19T21:23:58.879310+00:00",
+    "tokens": [
+      "ZRO"
     ],
     "lang": "en"
   }
