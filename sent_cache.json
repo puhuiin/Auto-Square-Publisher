@@ -1,15 +1,5 @@
 [
   {
-    "id": "15d4a266921baa84",
-    "title": "Chainlink Targets New Prediction Markets After $11 Billion Polymarket Run",
-    "source": "Bitcoinist (比特币向)",
-    "sent_at": "2026-12-10T21:24:33.300748+00:00",
-    "tokens": [
-      "LINK"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "6d9b1bfe99e5b4a8",
     "title": "Solana Scores Another MoneyGram Win",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5203,6 +5193,16 @@
     "title": "不设最低法定人数,LayerZero拟就费用开关举行链上投票",
     "source": "Odaily星球日报 (中文快讯)",
     "sent_at": "2026-12-19T21:23:58.879310+00:00",
+    "tokens": [
+      "ZRO"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "6133f821ccfd974e",
+    "title": "LayerZero拟就Zero费用开关投票,不设法定人数",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-19T21:44:15.681004+00:00",
     "tokens": [
       "ZRO"
     ],
