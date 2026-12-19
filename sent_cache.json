@@ -1,15 +1,5 @@
 [
   {
-    "id": "d6bd05b2f7ed2b80",
-    "title": "Aptos Labs names new CTO to lead post-quantum push",
-    "source": "Cointelegraph (全球综合快讯)",
-    "sent_at": "2026-12-10T18:24:40.799463+00:00",
-    "tokens": [
-      "APT"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "fb527e34766eeb98",
     "title": "Cynthia Lummis提出HOLD法案,拟要求单一资产现货加密产品持有分叉币180天",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5205,6 +5195,16 @@
     "tokens": [
       "USD1",
       "KITE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "8be0e4c432c0456d",
+    "title": "出资1亿美元,TeraWulf拟为肯塔基州住宅用户提供冬季电费抵扣,协议待批准",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-19T18:44:01.745033+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
