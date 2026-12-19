@@ -1,16 +1,5 @@
 [
   {
-    "id": "d0da9d4d66fcb222",
-    "title": "加密早報:英偉達將黃仁勳年基本薪資降至 1 美元,加密貨幣進入退休賬戶",
-    "source": "深潮TechFlow (中文/繁体)",
-    "sent_at": "2026-12-10T01:07:03.104693+00:00",
-    "tokens": [
-      "BTC",
-      "TRX"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "31bf165902881f99",
     "title": "Zcash holds near $769 as ETF inflows hit $47 million",
     "source": "CoinJournal (山寨异动)",
@@ -5195,5 +5184,16 @@
       "KITE"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "8cc05b23713ee699",
+    "title": "金色晨讯 | 12月19日隔夜重要动态一览",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-19T00:09:01.079957+00:00",
+    "tokens": [
+      "SOL",
+      "GALA"
+    ],
+    "lang": "zh-TW"
   }
 ]
