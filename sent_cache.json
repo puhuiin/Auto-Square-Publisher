@@ -1,15 +1,5 @@
 [
   {
-    "id": "e74d6c2828da0d63",
-    "title": "Ripple ally SBI down $113M in XRP treasury stock Evernorth",
-    "source": "Protos (隐私与合规)",
-    "sent_at": "2026-12-10T20:24:24.435026+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "5aafa65f2fda6b6f",
     "title": "Cardano’s next big leap? Leios hits 30x mainnet data rate, but security tests await",
     "source": "AMBCrypto (技术与链上)",
@@ -5205,6 +5195,16 @@
     "tokens": [
       "ENA",
       "USDE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "f2bd1b8681094767",
+    "title": "How Solana lost market share even as its tokenized stock trading grew 28-fold",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-19T20:44:31.463626+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "en"
   }
