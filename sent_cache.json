@@ -1,16 +1,5 @@
 [
   {
-    "id": "7c9700d6c3271608",
-    "title": "美资交易所「华丽」转身,Coinbase 与 Kraken 为何又想起了华人市场",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-10T08:04:06.258656+00:00",
-    "tokens": [
-      "USDC",
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "f8974f215734748c",
     "title": "Cardano’s Intersect Discloses Member Portal Breach",
     "source": "The Defiant (DeFi 深度)",
@@ -5197,5 +5186,18 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "d8f59e59ababc046",
+    "title": "Gala Games桥黑客增发35亿枚GALA并向Tornado Cash存入2974枚ETH,涉及约580万美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-19T11:44:13.507718+00:00",
+    "tokens": [
+      "ETH",
+      "BTC",
+      "XRP",
+      "GALA"
+    ],
+    "lang": "zh-TW"
   }
 ]
