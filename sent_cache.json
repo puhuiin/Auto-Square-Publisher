@@ -1,16 +1,5 @@
 [
   {
-    "id": "bf4df7d664e2c242",
-    "title": "Ansem:HYPE 守住 50 美元低位区间,建议未来 6 个月分批定投",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-10T05:24:09.507795+00:00",
-    "tokens": [
-      "HYPE",
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "95a7cced73b0158e",
     "title": "Why Forward Industries’ $38M SOL move raises concerns amid Solana’s DeFi surge",
     "source": "AMBCrypto (技术与链上)",
@@ -5200,5 +5189,15 @@
       "ETH"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "6492da5d9f8af96d",
+    "title": "分析师看涨比特币:小时图头肩底形态显现,5万美元成潜在目标",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-19T07:43:54.136778+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
   }
 ]
