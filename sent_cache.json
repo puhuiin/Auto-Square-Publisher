@@ -1,15 +1,5 @@
 [
   {
-    "id": "a87e540118d61855",
-    "title": "Solana Mainnet to Require sBPFv3 for Program Deploys",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-10T03:23:50.835283+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "c14dc64a9ddda355",
     "title": "Tether announces strategic investment in Ethena – Can ENA sustain its 24% rally?",
     "source": "AMBCrypto (技术与链上)",
@@ -5193,6 +5183,17 @@
     "sent_at": "2026-12-19T04:03:57.281212+00:00",
     "tokens": [
       "USDC",
+      "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "082e84b426a5c4cc",
+    "title": "星球午讯",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-19T05:44:17.189577+00:00",
+    "tokens": [
+      "BTC",
       "ETH"
     ],
     "lang": "zh-CN"
