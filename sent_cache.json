@@ -1,15 +1,5 @@
 [
   {
-    "id": "6eb1db66e2801ca7",
-    "title": "Bitget Plans ACE Refunds and Delisting After Bridge Hack",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-10T11:04:08.011171+00:00",
-    "tokens": [
-      "ACE"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "aa4be4db08934c9e",
     "title": "公链抗量子竞赛的认知误区:为什么不能只看时间表?以太坊又难在哪里?",
     "source": "深潮TechFlow (中文/简体)",
@@ -5202,6 +5192,18 @@
     "tokens": [
       "SOL",
       "USDC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "fe08b29f2b1fa872",
+    "title": "Gala与Fusionist跨链桥攻击或由同一攻击者实施,10个地址资金提取关联金额占疑似存款90.26%",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-19T13:24:01.637772+00:00",
+    "tokens": [
+      "ACE",
+      "ETH",
+      "SOL"
     ],
     "lang": "zh-CN"
   }
