@@ -1,15 +1,5 @@
 [
   {
-    "id": "5aafa65f2fda6b6f",
-    "title": "Cardano’s next big leap? Leios hits 30x mainnet data rate, but security tests await",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-12-10T20:44:28.744453+00:00",
-    "tokens": [
-      "ADA"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "ccdee64149f15015",
     "title": "XRP Traders Pull Back Hard: Binance Leverage Sinks 42.5% in a Month",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5205,6 +5195,16 @@
     "sent_at": "2026-12-19T20:44:31.463626+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "fb03cf14497cd26e",
+    "title": "Flare is retiring two XRP payment routes at year-end. Which addresses change?",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-19T21:04:35.924774+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
