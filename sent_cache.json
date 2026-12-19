@@ -1,15 +1,5 @@
 [
   {
-    "id": "9f27d9ee66690c74",
-    "title": "Spark Replaces Points With Liquid SPK Staking Rewards",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-10T17:44:30.095818+00:00",
-    "tokens": [
-      "SPK"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "0e9f9bd49f61356f",
     "title": "Ethereum fails to hold above $1,500 amid a hawkish Fed outlook",
     "source": "CoinJournal (山寨异动)",
@@ -5204,6 +5194,16 @@
     "sent_at": "2026-12-19T17:44:21.894351+00:00",
     "tokens": [
       "ID"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "580b4994979746cc",
+    "title": "Gala Hacker Mints 3.5B Tokens and Sends $4.6M to Tornado Cash",
+    "source": "Bitcoin.com (比特币主线与机构)",
+    "sent_at": "2026-12-19T18:03:53.783230+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "en"
   }
