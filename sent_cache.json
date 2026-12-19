@@ -1,15 +1,5 @@
 [
   {
-    "id": "f8974f215734748c",
-    "title": "Cardano’s Intersect Discloses Member Portal Breach",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-10T08:44:07.977530+00:00",
-    "tokens": [
-      "ADA"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "9219e824b4e8f8b4",
     "title": "易理华:加息周期下应坚持现金策略,建议将一半资金和精力配置于AI领域",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5199,5 +5189,17 @@
       "GALA"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "81fa9761fc537c3c",
+    "title": "星球晚讯",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-19T12:03:59.116836+00:00",
+    "tokens": [
+      "HYPE",
+      "BTC",
+      "LINK"
+    ],
+    "lang": "zh-CN"
   }
 ]
