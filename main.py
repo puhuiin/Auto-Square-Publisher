@@ -8910,6 +8910,17 @@ class MultiLLMEngine:
                 # R331：_BudgetExhaustedError（残句到顶截断）是确定性失败，首挂即进
                 # 断路器——同预算重试必现，按偶发空包原谅只会让每条故事白烧扩容链。
                 is_budget_exhausted = isinstance(e, _BudgetExhaustedError)
+                # ★★ R968：路由通道（openrouter/free 等）的"预算到顶"不是确定性失败。
+                #   生产实录（12-18：16 次、12-19：7 次，全部 Preset-openrouter /
+                #   openrouter/free）：`预算 9000（封顶 9000）到顶仍 finish=length 吐空`。
+                #   路由每次调用**随机抽一个免费后端**（R264「随机样本独立」），撞上
+                #   "思考链吃满 9000"的重推理后端不等于通道坏了 —— 重抽一次是独立样本。
+                #   ⇒ 与质量门同款：写进 reroll_quality_ok（链尾再抽一次），且**首挂
+                #   不立刻进断路器**（按偶发空包规则 fails>=2 才冷；否则 10→20→40 分钟
+                #   冷却在 12-19 把整条链锁死：BJ 08:25–09:43 六轮 0 发布，08 时窗口只剩 1 篇）。
+                _router_budget = is_budget_exhausted and _is_router_model(provider.model)
+                if _router_budget:
+                    reroll_quality_ok.add(provider.name)
                 fails = self._fail_counts.get(provider.name, 0) + 1
                 self._fail_counts[provider.name] = fails
                 # R170：空回也带 finish_reason——区分「思考链吃满预算」(length)
@@ -8934,12 +8945,13 @@ class MultiLLMEngine:
                                  budget_cap=budget_cap,
                                  lang=out_lang)
                 fail_reason = str(e)
-                enter_breaker = is_budget_exhausted or fails >= 2
+                enter_breaker = (is_budget_exhausted and not _router_budget) or fails >= 2
                 if enter_breaker:
                     self._breaker_record_failure(provider.name)
                 logger.warning(f"提供商 [{provider.name}] "
                                f"{'预算截断' if is_budget_exhausted else '空回'}: {e}"
-                               f"（{'已计入断路器' if enter_breaker else '孤立事件，不计入断路器'}）")
+                               f"（{'已计入断路器' if enter_breaker else '孤立事件，不计入断路器'}"
+                               f"{'，路由通道链尾重抽一次' if _router_budget else ''}）")
             except Exception as e:
                 err_msg = str(e)
                 # ★★ R877：网关**内容审核**拒稿 = 内容侧问题，不是通道故障 ⇒ 走

@@ -3713,6 +3713,36 @@ R963 上线后一并观察。
 3. 机制：窗内 zh 帖/天中位 ≥ 6（收窄后 3 轮 × 2 篇 = 6 是下限；若把 MAX 设 4 则应回到 ~12）；
 4. 失败即回滚：删 `ZH_WINDOW_UTC_END`，行为逐条退回 (0,2)。
 
+## 2026-12-20 本轮（三十六）：R968（路由通道预算到顶要重抽 / 不首挂进断路器）
+
+**触发（12-19 生产实录，时段 00:25–01:43Z = BJ 08:25–09:43，正是最高价值的 08 时窗口）**：
+- 18 条 `全部提供商处于冷却期，无可用通道`，**6 轮窗口 0 发布** ⇒ 08 时窗口只剩 1 篇（平时 9–12）；
+- `openrouter/free` 连撞 `预算 9000（封顶 9000）到顶仍 finish=length 吐空`（12-18：16 次、
+  12-19：7 次，**全是** Preset-openrouter / openrouter/free；耗 14838–16701 token）；
+- `Preset-google` 429 ×11、`Preset-opencsg` 401 ×1。
+
+**根因**：`openrouter/free` 是**聚合路由**，每次调用随机抽一个免费后端（R264「随机样本独立」）。
+撞上"思考链吃满 9000"的重推理后端 = 这次抽签差，不是通道坏了。旧实现按 R331 的"确定性预算耗尽"
+处理：首挂即进断路器（10min 起指数到 4h）且**不重抽** ⇒ 一次坏抽签把唯一的兜底通道也冷却掉。
+
+**修复**（只在路由通道生效；具体模型行为逐条不变）：
+1. `_BudgetExhaustedError` 且 `_is_router_model(provider.model)` ⇒ `reroll_quality_ok.add`（链尾重抽一次）；
+2. `enter_breaker = (is_budget_exhausted and not _router_budget) or fails >= 2`（首挂不计；重抽再挂才进）；
+3. 日志加 `，路由通道链尾重抽一次` 后缀（静默降级必须留痕）。
+
+**测试**：新增 3 例 `tests/test_r968_router_budget_reroll.py`。
+⚠️ 全量首跑挂 2 例：`DRY_RUN` 被前序用例留成 `1` ⇒ intel 写闸门关闭、`_breaker_state()` 恒空
+（单跑绿、全量红）⇒ setUp 清 `DRY_RUN`、tearDown 恢复。全量 **2674 passed**。
+
+**预注册判据**（3 个完整日后）：
+1. 主判据：`预算 9000…到顶仍 finish=length` 的**每日条数**从 12-18/19 的 16/7 降到 ≤2；
+2. 次判据：`全部提供商处于冷却期` 次数下降（12-18/19：9/18 → ≤3/日）；
+3. 护栏：总发布/天中位 ≥ 50；08 时窗口篇数不低于同期；**不得**出现路由通道反复吐空把
+   一轮耗时推出 30min（看 `run_elapsed_sec` p95）；
+4. 失败即回滚：该分支只在 `_BudgetExhaustedError` 且 router 时生效，回滚 = 把
+   `_router_budget` 置 False（改回 `enter_breaker = is_budget_exhausted or fails>=2` 且
+   不 add reroll）。
+
 ## 🔜 已并入 R963（原候题）：高影响绕过也需要节奏窗口
 
 R961 只关住了保底那扇门，绕过（热度 ≥30）仍是"无限通行证"（今日 8 次、占 16%，
