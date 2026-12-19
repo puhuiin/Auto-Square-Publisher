@@ -1,15 +1,5 @@
 [
   {
-    "id": "fb527e34766eeb98",
-    "title": "Cynthia Lummis提出HOLD法案,拟要求单一资产现货加密产品持有分叉币180天",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-10T18:44:28.180922+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "56df5ae715aaf483",
     "title": "阿联酋央行持牌迪拉姆稳定币DDSC采用Chainlink进行储备验证和链上分发",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5203,6 +5193,16 @@
     "title": "出资1亿美元,TeraWulf拟为肯塔基州住宅用户提供冬季电费抵扣,协议待批准",
     "source": "Odaily星球日报 (中文快讯)",
     "sent_at": "2026-12-19T18:44:01.745033+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "c351b5b3178c8535",
+    "title": "McGlone Doubles Down on $10K Bitcoin Crash Call for 2027",
+    "source": "Bitcoin.com (比特币主线与机构)",
+    "sent_at": "2026-12-19T19:04:32.093570+00:00",
     "tokens": [
       "BTC"
     ],
