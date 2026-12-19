@@ -1,16 +1,5 @@
 [
   {
-    "id": "6d9b1bfe99e5b4a8",
-    "title": "Solana Scores Another MoneyGram Win",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-10T21:44:27.491917+00:00",
-    "tokens": [
-      "USDC",
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "f75b4022b0dc23b7",
     "title": "Aave Proposal Would Raise GHO Swap Caps, Burn 54M Tokens",
     "source": "The Defiant (DeFi 深度)",
@@ -5207,5 +5196,15 @@
       "ZRO"
     ],
     "lang": "en"
+  },
+  {
+    "id": "7eb9870df402d4fa",
+    "title": "Elon Musk’s Grok AI Predicts a Monster Cardano ADA Rally to $4.75: Could This Happen?",
+    "source": "CryptoNews (全球快讯)",
+    "sent_at": "2026-12-19T23:24:07.220068+00:00",
+    "tokens": [
+      "ADA"
+    ],
+    "lang": "zh-CN"
   }
 ]
