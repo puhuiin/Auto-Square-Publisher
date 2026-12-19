@@ -1,15 +1,5 @@
 [
   {
-    "id": "99b09d28e6f385cf",
-    "title": "Bitget to Delist ACE, Plans Refunds for Users After Bridge Hack",
-    "source": "Bitcoinist (比特币向)",
-    "sent_at": "2026-12-10T14:43:53.784274+00:00",
-    "tokens": [
-      "ACE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "c454ec7c3229992e",
     "title": "Matt Corallo:比特币若不防范密码学威胁或面临大规模盗窃",
     "source": "深潮TechFlow (中文/简体)",
@@ -5200,6 +5190,16 @@
     "title": "Why Are Lawsuit-Tagged Bitcoin Wallets From 2016 Suddenly Moving? 6 Have Now Emptied",
     "source": "CryptoPotato (山寨币/Meme热点)",
     "sent_at": "2026-12-19T14:44:27.091071+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "bec21c201582f393",
+    "title": "交易员Killa:比特币短线结构出现转变,关注47,500至48,000美元能否有效突破",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-19T15:04:16.235682+00:00",
     "tokens": [
       "BTC"
     ],
