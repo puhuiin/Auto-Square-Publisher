@@ -1,15 +1,5 @@
 [
   {
-    "id": "95a7cced73b0158e",
-    "title": "Why Forward Industries’ $38M SOL move raises concerns amid Solana’s DeFi surge",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-12-10T05:43:58.301774+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "b91f195b44c04cdb",
     "title": "孙宇晨父亲旗下公司出售价值约1.08亿美元的TRON Inc.股份",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5197,6 +5187,17 @@
     "sent_at": "2026-12-19T07:43:54.136778+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "aa7aa027911cc3c8",
+    "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+    "source": "Cointelegraph (全球综合快讯)",
+    "sent_at": "2026-12-19T08:44:01.839952+00:00",
+    "tokens": [
+      "BTC",
+      "KITE"
     ],
     "lang": "zh-TW"
   }
