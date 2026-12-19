@@ -1,15 +1,5 @@
 [
   {
-    "id": "4ff5daecaecff091",
-    "title": "STARKraft 在 Solana 開發網上線,探索抗量子錢包所有權證明",
-    "source": "深潮TechFlow (中文/繁体)",
-    "sent_at": "2026-12-10T20:04:20.040181+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "e74d6c2828da0d63",
     "title": "Ripple ally SBI down $113M in XRP treasury stock Evernorth",
     "source": "Protos (隐私与合规)",
@@ -5204,6 +5194,17 @@
     "sent_at": "2026-12-19T20:04:22.796927+00:00",
     "tokens": [
       "ENA"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "f5317eacc513246e",
+    "title": "Spiko代币化基金获批用于USDe,或限制Ethena提款",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-19T20:24:24.553508+00:00",
+    "tokens": [
+      "ENA",
+      "USDE"
     ],
     "lang": "en"
   }
