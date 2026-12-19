@@ -1,16 +1,5 @@
 [
   {
-    "id": "e9d39db4a01d7128",
-    "title": "用户付费超 2 亿美元,Jupiter 的商业飞轮如何运转,又有多少价值流向 JUP?",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-10T06:44:02.406358+00:00",
-    "tokens": [
-      "JUP",
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "eeef2570bdcb5675",
     "title": "抗量子官宣與美聯儲降息,我為何看好比特幣 27 年的劇本",
     "source": "深潮TechFlow (中文/繁体)",
@@ -5197,6 +5186,16 @@
     "sent_at": "2026-12-19T09:44:42.163173+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "8a2a9ecb2339e0ea",
+    "title": "SEC staff’s new crypto lending position puts Aave and Morpho’s control over yields in focus",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-19T10:04:20.460694+00:00",
+    "tokens": [
+      "AAVE"
     ],
     "lang": "zh-TW"
   }
