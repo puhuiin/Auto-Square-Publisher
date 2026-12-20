@@ -2879,7 +2879,8 @@ class CacheManager:
         """R662：统计最近 N 小时内**落在高/低浏览窗**的发布条数。
 
         给 `LOW_HOUR_CAP`（低窗子配额）用。`in_pref=True` 只数高浏览窗
-        （北京 06-12），`False` 只数低窗。
+        （★ R977：北京 **08–10**，`_in_low_hour_pref_window`；旧实现硬编码 06-12），
+        `False` 只数低窗。
 
         ⚠️ **口径与 `count_since` 完全一致**（同一个 `_count_since` 内核、
         同样的 `sent_at` 解析、同样的异常跳过、**同样排除视频帖**）⇒ 两者可相加校验：
@@ -2896,9 +2897,10 @@ class CacheManager:
         """`count_since` / `count_since_in_window` 的共同内核。
 
         `in_pref is None` 表示不限时段（总量口径）。
-        判定"高浏览窗"用**北京时小时**（UTC+8）落在 [6,12)，
-        与 R650 `apply_hour_preference_boost` 的 `in_pref`
-        （UTC 22-04）**同一窗口的两半**（R643教训：两套口径必然漂移）。
+        判定"高浏览窗"用**北京时小时**（UTC+8）落在 **08–10**（★ R977 起；
+        与 `_in_low_hour_pref_window` **同一实现**——此前这里硬编码 6-12，
+        R706 收窄到 09-12 / R973 改到 08-10 时都没同步到内核 ⇒ 外层闸门用 08-10、
+        内层计数却用 6-12：`LOW_HOUR_CAP` 一旦启用，两边会各说各话（R643 同族）。
         """
         cutoff = datetime.now(timezone.utc).timestamp() - hours * 3600
         count = 0
@@ -2915,8 +2917,8 @@ class CacheManager:
             if ts.timestamp() < cutoff:
                 continue
             if in_pref is not None:
-                bj_hour = (ts.hour + 8) % 24
-                if (6 <= bj_hour < 12) != bool(in_pref):
+                # ★ R977：改调单一实现（08–10），不再用 6-12 的本地字面量
+                if _in_low_hour_pref_window(ts) != bool(in_pref):
                     continue
             count += 1
         return count

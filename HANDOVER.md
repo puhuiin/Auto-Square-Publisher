@@ -3869,6 +3869,16 @@ USDC 12-17；当天 **11 次保底放行**、state 里一条 12-20 都没有。
 **效果**：全量 1150 篇已发帖里「判未提及」**313 → 286**（新命中 27，抽检全为真）；负例全仍 False。
 **测试**：新增 3 例 `tests/test_r976_vocab_year_end.py`，全量 **2703 passed**。
 
+## 2026-12-20 本轮（四十五）：R977（`_count_since` 的高浏览窗内核 6–12 → 08–10）
+
+**缺口（R973 的最后一处残留）**：`CacheManager._count_since`（`count_since_in_window` 内核，
+给 `LOW_HOUR_CAP` 的 `low_hour_sent` 用）硬编码 `6 <= bj_hour < 12` —— R706 收窄 09-12 /
+R973 改 08-10 都没同步到这里 ⇒ 一旦 `LOW_HOUR_CAP` 启用，外层 gate（08-10）与内层计数
+（6-12）各说各话（R643 同族）。
+**修复**：`_count_since` 改调 `_in_low_hour_pref_window(ts)`；docstring 同步；
+`test_pref_window_is_bj_0600_1200` → `test_pref_window_is_bj_0800_1000`（in_win=(8,9)）。
+**测试**：新增 3 例 `tests/test_r977_window_kernel.py`。全量 **2706 passed**。
+
 ## 🔜 已并入 R963（原候题）：高影响绕过也需要节奏窗口
 
 R961 只关住了保底那扇门，绕过（热度 ≥30）仍是"无限通行证"（今日 8 次、占 16%，

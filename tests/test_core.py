@@ -19257,10 +19257,14 @@ class TestLowHourCapQuota(unittest.TestCase):
         self.assertGreater(pref, 0)
         self.assertGreater(low, 0)
 
-    def test_pref_window_is_bj_0600_1200(self):
-        """高浏览窗口径 = **北京 06-12**（与 R650 `in_pref` 同一窗口两半）。"""
-        in_win = [self._at_bj_hour(h, 1) for h in (6, 7, 8, 9, 10, 11)]
-        out_win = [self._at_bj_hour(h, 1) for h in (12, 13, 18, 20, 23, 0, 3)]
+    def test_pref_window_is_bj_0800_1000(self):
+        """★ R977：高浏览窗口径 = **北京 08–10**（`_in_low_hour_pref_window` 同一实现）。
+
+        旧实现硬编码 6-12（R706 收窄 09-12 / R973 改 08-10 都没同步到内核）。
+        """
+        in_win = [self._at_bj_hour(h, 1) for h in (8, 9)]
+        out_win = [self._at_bj_hour(h, 1)
+                   for h in (6, 7, 10, 11, 12, 13, 18, 20, 23, 0, 3)]
         mgr = self._mgr([{"id": str(i), "title": "t", "source": "s",
                           "sent_at": t.isoformat()}
                          for i, t in enumerate(in_win + out_win)])
