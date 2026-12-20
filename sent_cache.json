@@ -1,15 +1,5 @@
 [
   {
-    "id": "cd4d4bdc8dfbac4b",
-    "title": "83 Firms Unite to Protect Crypto From Quantum Computing Threats",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-12-11T01:28:35.102448+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "94e408251d2b551e",
     "title": "第二阶段提前至2027年第一季度,Stellar传统账户将支持添加后量子签名者",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5203,6 +5193,18 @@
     "sent_at": "2026-12-20T01:27:59.490001+00:00",
     "tokens": [
       "BNB"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "541002fa0a946cac",
+    "title": "星球早讯",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-20T01:44:49.754949+00:00",
+    "tokens": [
+      "SOL",
+      "USDC",
+      "BTC"
     ],
     "lang": "zh-CN"
   }
