@@ -1,15 +1,5 @@
 [
   {
-    "id": "86a19b2416fc8003",
-    "title": "Jupiter Lend Plans Loans Against Tokenized Bullish Shares",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-11T16:04:39.521686+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "ff4ea4c765aae142",
     "title": "支持现有钱包切换抗量子密钥,Bittensor主网升级无需转移TAO",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5206,6 +5196,17 @@
     "source": "Bitcoin.com (比特币主线与机构)",
     "sent_at": "2026-12-20T15:44:18.296946+00:00",
     "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "aa9931a78ec85ff8",
+    "title": "Bitcoin ETFs Turn Red Again, but Ethereum Funds Finally Break 11-Week Slump",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-20T16:04:06.458551+00:00",
+    "tokens": [
+      "ETH",
       "BTC"
     ],
     "lang": "en"
