@@ -1,15 +1,5 @@
 [
   {
-    "id": "2a4e4d327721978b",
-    "title": "Nillion 为 Hyperliquid 引入隐私订单,止损、止盈指令可在触发前隐藏",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-11T13:03:53.092385+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "ab1ad202fa41333e",
     "title": "以太坊核心开发者移除FOCIL等四项EIP,加速后量子共识升级",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5208,6 +5198,16 @@
     "sent_at": "2026-12-20T13:03:59.217936+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "d1a388e784f25c7b",
+    "title": "XRP to $27? Trader Sets Sights on Stunning Target as David Schwartz Warns Freezing XRP Could Destroy Its Value",
+    "source": "ZyCrypto (新币与空投)",
+    "sent_at": "2026-12-20T13:24:14.849669+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "zh-CN"
   }
