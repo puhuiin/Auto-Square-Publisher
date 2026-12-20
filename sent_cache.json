@@ -1,25 +1,5 @@
 [
   {
-    "id": "65b6f2a3046b40e7",
-    "title": "XRP Open Interest on Binance Plunges 22%: Is the Sell Off Losing Steam?",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-12-10T22:43:52.199586+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
-    "id": "74fafa4a8ec62acb",
-    "title": "Is Ripple CTO Emeritus David Schwartz Satoshi? Hoskinson Reveals One Explosive Clue — Details",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-12-10T23:03:50.548652+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "cd54f374115c09a5",
     "title": "Binance ends Cyber mainnet CYBER support after network wind-down",
     "source": "CryptoNews (全球快讯)",
@@ -5206,5 +5186,25 @@
       "PAXG"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "a0a85a4e9a9cd027",
+    "title": "以太坊核心开发者将密钥退役提案排入Hegotá",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-20T00:24:00.226584+00:00",
+    "tokens": [
+      "ETH"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "53defc14f354d941",
+    "title": "XRP ETFs Record Their Worst Month. Will Price Drop Lower?",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-12-20T00:26:42.624068+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-TW"
   }
 ]
