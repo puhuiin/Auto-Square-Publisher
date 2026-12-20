@@ -1,26 +1,5 @@
 [
   {
-    "id": "4e8189187bd2edfe",
-    "title": "Pump.fun更新Callout Rewards奖励算法,综合交易量及代币短长期表现计算奖励",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-11T00:27:25.920155+00:00",
-    "tokens": [
-      "SOL",
-      "USDC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
-    "id": "97ad2642f73a7ef2",
-    "title": "Chainlink’s Sergey Nazarov says post-quantum security could spare blockchains a card-replacement headache",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-11T00:44:08.655340+00:00",
-    "tokens": [
-      "LINK"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "aa25e1adf5cf0fe5",
     "title": "SEC创新豁免为代币化股票交易场所设定新模式,要求在公链上采用AMM",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5204,6 +5183,26 @@
     "sent_at": "2026-12-20T00:47:08.558313+00:00",
     "tokens": [
       "XLM"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "285a03ef3b31dae2",
+    "title": "某巨鲸从币安提取约1923枚ETH,价值297万美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-20T01:04:02.356306+00:00",
+    "tokens": [
+      "ETH"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "a15aa401c39a3639",
+    "title": "Why Evernorth needed 20 million more XRP just to stand still",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-20T01:06:25.022493+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "zh-CN"
   }
