@@ -1,15 +1,5 @@
 [
   {
-    "id": "211a7f48aa3f4b06",
-    "title": "Lighter完成证明系统升级,BN254替换为BLS12-381并更换紧急提款验证器",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-11T19:44:13.630590+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "d8816d0ab396d8d7",
     "title": "Astroport Patches 166 Terra Pools After Oracle Attack",
     "source": "The Defiant (DeFi 深度)",
@@ -5206,6 +5196,16 @@
     "sent_at": "2026-12-20T19:24:12.162462+00:00",
     "tokens": [
       "ZEC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "6df2b7598c28031e",
+    "title": "Fake DOGE Floods Market",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-20T19:44:05.039836+00:00",
+    "tokens": [
+      "DOGE"
     ],
     "lang": "en"
   }
