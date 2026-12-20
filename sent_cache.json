@@ -1,15 +1,5 @@
 [
   {
-    "id": "2bae1eafeff56704",
-    "title": "BitGo CEO:若中本聪持币被盗抛售,比特币将较快恢复",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-11T18:43:50.400531+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "c967ad66723c4ced",
     "title": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
     "source": "Cointelegraph (全球综合快讯)",
@@ -5206,6 +5196,16 @@
     "sent_at": "2026-12-20T18:24:20.658297+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "a80a2fdc13e9ff77",
+    "title": "Blockaid公布BNB Chain上MYTH攻击事件攻击者地址、示例交易及受害者金库",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-20T18:44:09.351972+00:00",
+    "tokens": [
+      "BNB"
     ],
     "lang": "en"
   }
