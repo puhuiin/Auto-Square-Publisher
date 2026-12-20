@@ -1,15 +1,5 @@
 [
   {
-    "id": "0ad94739d21d8f89",
-    "title": "HTX DeepThink:高利率加重 AI 融资压力,比特币 ETF 资金短暂回流尚难确认周期底部",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-11T09:44:43.726866+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "49139b512aedd0db",
     "title": "Primal Patches Web Exploit That Exposed Nostr Keys",
     "source": "The Defiant (DeFi 深度)",
@@ -5210,5 +5200,16 @@
       "ADA"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "0ff16dc09a8c2560",
+    "title": "SBF 与 CZ 在 FTX 崩盘前夕 Signal 聊天记录曝光,前 FTX COO 证实属实",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-20T12:04:18.238308+00:00",
+    "tokens": [
+      "FTT",
+      "BNB"
+    ],
+    "lang": "zh-TW"
   }
 ]
