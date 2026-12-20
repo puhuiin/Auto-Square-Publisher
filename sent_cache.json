@@ -1,16 +1,5 @@
 [
   {
-    "id": "a5e1d3a0025ecb7f",
-    "title": "三只Hyperliquid ETF合计持有2.7亿美元资产,其中2.13亿美元HYPE已质押",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-11T17:04:06.751772+00:00",
-    "tokens": [
-      "HYPE",
-      "PREDICT"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "f28017955c12f312",
     "title": "高盛撤回比特币溢价收益ETF注册文件,距完成22.5亿美元NEOS收购八天",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5206,6 +5195,16 @@
     "title": "XRP to $1? December Prediction Odds Drop to 7%",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
     "sent_at": "2026-12-20T16:43:59.918258+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "7771fbc78a681b77",
+    "title": "'Very Cool!': Ripple's David Schwartz Backs Plan to Fix XRP Ledger Sister Chain Bugs",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-20T17:03:55.369829+00:00",
     "tokens": [
       "XRP"
     ],
