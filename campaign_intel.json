@@ -19,22 +19,22 @@
   "strategy_guidance": "重点关注12月21日即将上线的TradFi永续合约及多赛季现货交易赛（KITE/BNB/SENT），通过解析新资产波动引导用户参与交易并互动。结合圣诞季BALLER SQUAD预测活动与年终入金奖励，利用限时任务热度提升帖子的评论活跃度以获取Write to Earn奖励。",
   "last_updated": "2026-12-20T11:43:46.412367Z",
   "_feed_health": {
-    "ZyCrypto (新币与空投)": {
-      "fails": 1,
-      "chain_at": "2026-12-20T19:43:34.087767+00:00",
-      "last_fail": "2026-12-20T19:43:34.087767+00:00",
-      "reset_at": "2026-12-20T22:03:35.919384+00:00"
-    },
     "金色财经快讯 (聚合·RSSHub)": {
       "fails": 1,
       "chain_at": "2026-12-20T21:03:55.096301+00:00",
       "last_fail": "2026-12-20T21:03:55.096301+00:00",
       "reset_at": "2026-12-20T22:03:51.188140+00:00"
+    },
+    "ZyCrypto (新币与空投)": {
+      "fails": 1,
+      "chain_at": "2026-12-20T19:43:34.087767+00:00",
+      "last_fail": "2026-12-20T19:43:34.087767+00:00",
+      "reset_at": "2026-12-20T22:03:35.919384+00:00"
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
   "_llm_breaker": {
     "Preset-google": {
