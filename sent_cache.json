@@ -1,15 +1,5 @@
 [
   {
-    "id": "9ff37e448edc326d",
-    "title": "Bitcoin’s Q4 losses top 44% – Can BTC avoid another red January?",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-12-11T09:03:56.255585+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "0ad94739d21d8f89",
     "title": "HTX DeepThink:高利率加重 AI 融资压力,比特币 ETF 资金短暂回流尚难确认周期底部",
     "source": "深潮TechFlow (中文/简体)",
@@ -5208,6 +5198,16 @@
     "sent_at": "2026-12-20T11:24:14.937035+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "aa7df73441abff20",
+    "title": "DeepSeek AI Predicts a Monster Bull Run for Cardano ADA to $1.85: Could This Happen?",
+    "source": "CryptoNews (全球快讯)",
+    "sent_at": "2026-12-20T11:44:10.582035+00:00",
+    "tokens": [
+      "ADA"
     ],
     "lang": "zh-CN"
   }
