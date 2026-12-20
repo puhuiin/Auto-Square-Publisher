@@ -1,25 +1,5 @@
 [
   {
-    "id": "cd54f374115c09a5",
-    "title": "Binance ends Cyber mainnet CYBER support after network wind-down",
-    "source": "CryptoNews (全球快讯)",
-    "sent_at": "2026-12-11T00:04:08.149761+00:00",
-    "tokens": [
-      "CYBER"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "42e65e2df485048f",
-    "title": "Ansem:长期看好 SOL,仍持有 ANT 空头和看跌期权",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-11T00:24:07.351314+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "4e8189187bd2edfe",
     "title": "Pump.fun更新Callout Rewards奖励算法,综合交易量及代币短长期表现计算奖励",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5206,5 +5186,25 @@
       "XRP"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "c44dfbc50295d199",
+    "title": "Solana Opens Public Testnet for Post-Quantum Signing",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-20T00:44:19.760911+00:00",
+    "tokens": [
+      "SOL"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "b96a09d29a3cc9d7",
+    "title": "Velo Halts Bridge With Partner After Unauthorized Transfers",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-20T00:47:08.558313+00:00",
+    "tokens": [
+      "XLM"
+    ],
+    "lang": "zh-CN"
   }
 ]
