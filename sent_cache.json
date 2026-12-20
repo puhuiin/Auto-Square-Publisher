@@ -1,15 +1,5 @@
 [
   {
-    "id": "0125eb0aa4a5b45f",
-    "title": "Ethena 牽手 MoonPay,USDe 直通銀行存提款",
-    "source": "BlockTempo (动区动趋中文/台湾繁体)",
-    "sent_at": "2026-12-11T22:43:56.964791+00:00",
-    "tokens": [
-      "ENA"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "9d1ae85ba6298009",
     "title": "Big Week for Cardano: ADA Futures Listed on Robinhood and Revolut X",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5207,5 +5197,15 @@
       "ONDO"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "9759177222f2c851",
+    "title": "法院裁定Kathleen Allman任命自己为CEO有效,Ondo创始人11亿美元遗产争议明年1月开庭",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-20T23:43:50.273945+00:00",
+    "tokens": [
+      "ONDO"
+    ],
+    "lang": "zh-CN"
   }
 ]
