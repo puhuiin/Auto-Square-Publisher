@@ -1,15 +1,5 @@
 [
   {
-    "id": "b3ed066b43a3b28f",
-    "title": "Important Ripple News and XRP Price Update: December 11",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-12-11T21:24:00.210336+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "befdf08b9f617024",
     "title": "3 Reasons Why Chainlink Could Rally By 40%",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5206,6 +5196,17 @@
     "sent_at": "2026-12-20T21:04:27.655255+00:00",
     "tokens": [
       "WLFI"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "034a3b4d35a7217c",
+    "title": "Blockaid:DexFi 用户金库遭攻击,涉及三条链",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-20T21:24:00.855860+00:00",
+    "tokens": [
+      "ARB",
+      "UNI"
     ],
     "lang": "en"
   }
