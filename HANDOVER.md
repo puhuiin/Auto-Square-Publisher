@@ -3855,6 +3855,18 @@ USDC 12-17；当天 **11 次保底放行**、state 里一条 12-20 都没有。
 **上线后看**：state 出现 12-20 后戳；`token_limit_floor_denied` 开始 >0；总发布/天中位 ≥50；
 空轮率不恶化；若保底被压太狠需考虑 slack 校准。
 
+**✅ 产线实证（12-20 11:44Z，R975 推送后 3.5h）**：
+- state 新戳累累：`_floor_hits.ETH` 09:44:02 / 10:44:01，`_bypass_hits.BTC` 10:04:02，
+  `_floor_hits.BTC` 08:01:19 / 10:24:32 / 11:24:14（并集合并在两个键上都生效）；
+- **首个拒绝实录**（11:44 round：`flr_d=2`、`byp_d=2`，blocked_by BTC:2）：
+  ```
+  高影响放行被节奏窗口挡下（['BTC'] 在 120 分钟内已放行 1 篇 >= slack 1），本轮保持静默: CryptoQuant CEO:比特币最坏情境底部为3万美元
+  空轮保底额度用尽（['BTC'] 在 120 分钟内已保底 2 篇 >= slack 2），本轮保持静默: CryptoQuant CEO:…
+  ```
+  同轮后续候选 ADA 正常发布 1 篇 ⇒ 被拒后链路未断。
+  数字与 state 完全对上（BTC floor 10:24+11:24 = 2 篇；bypass 10:04 = 1 篇）。
+- ⇒ **R961（保底窗口）与 R963（绕过窗口）首次真正咬合**。
+
 ## 2026-12-20 本轮（四十四）：R976（词表第 15 次补漏：年末入金/USDC 瓜分/Year-End Exclusive/BALLER SQUAD/Binance Treats/圣诞）
 
 **取证**：12-18~12-19 已发帖 43 篇 `campaign_mention=False` 里 **21 篇正文真写着活动**，
