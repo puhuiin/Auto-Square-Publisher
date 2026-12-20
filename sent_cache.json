@@ -1,16 +1,5 @@
 [
   {
-    "id": "7660376d71369a59",
-    "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
-    "source": "The Block (机构与政策)",
-    "sent_at": "2026-12-11T18:04:11.340457+00:00",
-    "tokens": [
-      "BTC",
-      "PREDICT"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "396586afb78cc868",
     "title": "Solana:WSOP 巴哈马站 18% 的参赛买入通过 Solana 完成",
     "source": "深潮TechFlow (中文/简体)",
@@ -5207,6 +5196,16 @@
     "sent_at": "2026-12-20T17:44:16.468951+00:00",
     "tokens": [
       "ADA"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "07e7da091971c130",
+    "title": "Lummis与Scott提出美联储改革法案,拟要求12家地区联储银行行长经参议院确认",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-20T18:04:05.847436+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
