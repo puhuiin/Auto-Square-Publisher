@@ -1,15 +1,5 @@
 [
   {
-    "id": "0ea85016d72b00fe",
-    "title": "Cramer's Margin Warning Extends to Bitcoin as Leverage Meets a Hiking Fed",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-12-11T08:03:55.379073+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "030942012f31c8e5",
     "title": "今日热门Meme:Solana上Punch市值突破357万美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5208,5 +5198,17 @@
       "BTC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "eb1466510977df0c",
+    "title": "Metis公布Andromeda安全事件调查结果:确认资产遭非授权增发,跨链桥恢复时间未定",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-20T10:44:01.030398+00:00",
+    "tokens": [
+      "METIS",
+      "USDC",
+      "ETH"
+    ],
+    "lang": "zh-CN"
   }
 ]
