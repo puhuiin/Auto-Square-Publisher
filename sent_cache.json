@@ -1,15 +1,5 @@
 [
   {
-    "id": "5537c9ce4aaebaca",
-    "title": "Zcash测试网NU8升级已激活,启用后量子透明地址Bonsai和V7交易",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-11T06:44:01.854441+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "84493b6cb21722e5",
     "title": "Sovra 用户可在超 150 个国家通过 MoneyGram 提取 USDC 现金",
     "source": "深潮TechFlow (中文/简体)",
@@ -5205,6 +5195,16 @@
     "sent_at": "2026-12-20T08:01:19.892401+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "dd1563c1993b0d4a",
+    "title": "观点:AI或将驱动超90%的链上流量,DeFi行业增长转向存量竞争",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-20T08:45:30.452889+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "zh-TW"
   }
