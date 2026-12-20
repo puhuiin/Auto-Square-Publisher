@@ -1,15 +1,5 @@
 [
   {
-    "id": "322d669ae899548c",
-    "title": "FWDI’s Solana holdings are 73% underwater – It needs a 272% SOL rally to break even",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-12-11T15:04:15.648526+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "5f340ae79da1327d",
     "title": "Bitwise 推 AI 基建債 ETF,比特幣礦企債券入列",
     "source": "BlockTempo (动区动趋中文/台湾繁体)",
@@ -5207,6 +5197,16 @@
     "sent_at": "2026-12-20T14:44:36.468999+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "7ab4869a116ca702",
+    "title": "Shiba Inu Burn Rate Crash: Just $7 of SHIB Goes Up in Flames",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-20T15:03:57.728687+00:00",
+    "tokens": [
+      "SHIB"
     ],
     "lang": "en"
   }
