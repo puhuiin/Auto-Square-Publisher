@@ -333,6 +333,31 @@ def _merge_chain_state(remote: dict, local: dict, now=None) -> dict:
     return out
 
 
+# ★★ R975：时间戳列表型状态键（`main.py` 的 `_FLOOR_HITS_KEY` / `_BYPASS_HITS_KEY`）
+#   合并必须用**并集**，不能用 merge_state 的"取较长 list"规则（见 merge_intel 注释）。
+_HIT_STAMP_KEYS = ("_floor_hits", "_bypass_hits")
+
+
+def _merge_hit_stamps(a, b) -> dict:
+    """`{token: [iso 时间戳...]}` 并集合并：去重 + 升序 + 每币留最新 8 条（纯函数）。
+
+    ⚠️ 不能用 merge_state 的 list 规则（取较长者）：main 写前按窗口 prune ⇒
+    本地列表通常比远端旧列表短 ⇒ 旧值胜出、新戳丢失（R975 生产实录）。"""
+    out = {}
+    for src in (a, b):
+        if not isinstance(src, dict):
+            continue
+        for tok, stamps in src.items():
+            if not isinstance(stamps, list):
+                continue
+            key = str(tok).upper()
+            cur = out.setdefault(key, [])
+            for s in stamps:
+                if isinstance(s, str) and s and s not in cur:
+                    cur.append(s)
+    return {k: sorted(v)[-8:] for k, v in out.items() if v}
+
+
 def merge_sent_cache(local_snapshot_path: str, remote_path: str) -> int:
     """并集远端+本地 sent_cache，返回合并后总条数。
 
@@ -368,6 +393,21 @@ def merge_intel(local_snapshot_path: str, remote_path: str) -> bool:
         l_chain = states[1].get(chain_key) if len(states) > 1 and isinstance(states[1].get(chain_key), dict) else {}
         if r_chain or l_chain:
             merged_state[chain_key] = _merge_chain_state(r_chain, l_chain)
+    # ★★ R975：时间戳列表型状态（`_floor_hits` / `_bypass_hits`）**不能**用通用
+    #   `merge_state` 的 list 规则（取较长者）。main 写前按窗口 prune 会让本地列表
+    #   比远端旧列表**短** ⇒ 合并时远端旧值胜出 ⇒ **新时间戳永远写不进去**。
+    #   生产实证（12-20 origin campaign_intel.json）：`_floor_hits` 里 BTC 还是 12-13
+    #   的两条、SOL 12-14、USDC 12-17；而 12-20 当天有 11 次保底放行，state 里一条
+    #   12-20 的都没有 ⇒ `_floor_hits_recent` 恒 0 ⇒ R961/R963 的节奏窗口**从未生效**
+    #   （`token_limit_floor_denied` / `token_limit_bypass_denied` 至今全 0）。
+    #   ⇒ 这两键改为**并集去重 + 每币留最新 8 条**（与 main `_floor_hits_prune`
+    #     的 `kept[-8:]` 同界）；旧值仍留在并集里但 main 读时按窗口 prune 会滤掉。
+    for _hk in _HIT_STAMP_KEYS:
+        _r = states[0].get(_hk) if isinstance(states[0].get(_hk), dict) else {}
+        _l = (states[1].get(_hk)
+              if len(states) > 1 and isinstance(states[1].get(_hk), dict) else {})
+        if _r or _l:
+            merged_state[_hk] = _merge_hit_stamps(_r, _l)
     if isinstance(merged_state.get(_BREAKER_KEY), dict):
         merged_state[_BREAKER_KEY] = _gc_expired_breaker(merged_state[_BREAKER_KEY])
     # R86：并集语义会让本地删除被远端复活（孤儿键清理后仍存在的根因）。

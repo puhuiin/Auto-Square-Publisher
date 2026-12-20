@@ -3837,6 +3837,24 @@ render 临界行补「门槛 ≥10 贴着供给上限」提醒；返回 dict 加
 **测试**：新增 4 例 `tests/test_r974_report_pref_hour.py`（与 main 源码同口径 / 边界 / 6 点不算 /
 8 点算）。全量 **2695 passed**。
 
+## 2026-12-20 本轮（四十三）：R975（`_floor_hits`/`_bypass_hits` 被 git 合并规则吃掉 → 节奏窗口从未生效）
+
+**发现**（12-20 origin campaign_intel.json）：`_floor_hits` 里 BTC 还是 **12-13** 两条、SOL 12-14、
+USDC 12-17；当天 **11 次保底放行**、state 里一条 12-20 都没有。
+
+**根因**：`git_state_merge.merge_intel` 对 `_` 键用通用 `merge_state`；list 规则是
+`len(va) >= len(vb)` 取长（va=远端）。main 写前按 120 分钟 `_floor_hits_prune` 剪枝 ⇒
+本地列表通常**比远端旧列表短** ⇒ 远端旧值胜出 ⇒ **新戳永远写不进去** ⇒
+`_floor_hits_recent()` 恒 0 ⇒ R961 保底 slack / R963 绕过窗口从未生效（denied 计数至今 0）。
+`_bypass_hits` 同理。
+
+**修复**：`_HIT_STAMP_KEYS = ("_floor_hits", "_bypass_hits")` + `_merge_hit_stamps(a,b)`
+（并集去重 + 升序 + 每币留最新 8 条，同 main `kept[-8:]`）；`merge_intel` 在链感知合并后生效。
+
+**测试**：新增 5 例 `tests/test_r975_merge_hit_stamps.py`。全量 **2700 passed**。
+**上线后看**：state 出现 12-20 后戳；`token_limit_floor_denied` 开始 >0；总发布/天中位 ≥50；
+空轮率不恶化；若保底被压太狠需考虑 slack 校准。
+
 ## 🔜 已并入 R963（原候题）：高影响绕过也需要节奏窗口
 
 R961 只关住了保底那扇门，绕过（热度 ≥30）仍是"无限通行证"（今日 8 次、占 16%，
