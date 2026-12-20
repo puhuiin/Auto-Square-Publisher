@@ -1527,6 +1527,13 @@ def summarize(rows):
         "no_token_top_title": None, "no_token_top_kind": None,
         "no_token_top_source": None,
         "token_limit_bypass": 0,  # R215：限流高影响放行计数（拦截的另一半）
+        # ★ R971：R953/R956/R961/R963 的**闸门侧**计数此前只落 metrics、报表零出口
+        #   ⇒ 「空轮保底放行几次 / 保底节奏窗口拒几次 / 高影响绕过窗口拒几次」
+        #   在巡检面上完全看不见（R276「有数据无出口」同族）。三项分开计：
+        #   一个是**放行**（保底），两个是**拒绝**（节奏窗口）。
+        "token_limit_empty_floor": 0,
+        "token_limit_floor_denied": 0,
+        "token_limit_bypass_denied": 0,
         # R216：门槛校准两端顶分（窗口内最大，None=窗口内没有该类候选）
         "token_limit_capped_top": None, "token_limit_bypass_top": None,
         # ★ R879：顶分**故事**（与顶分同源的那一条）——只有分数时，R216 的
@@ -2375,6 +2382,13 @@ def summarize(rows):
             _tlb = _num(r.get("token_limit_bypassed"))
             if _tlb is not None and _tlb > 0:
                 runs_tmp["token_limit_bypass"] += int(_tlb)
+            # ★ R971：闸门侧计数（R953/R961/R963）—— 有数据无出口会让人看不见
+            #   闸门到底有没有咬合（放行几次 / 拒绝几次）。
+            for _fld in ("token_limit_empty_floor", "token_limit_floor_denied",
+                         "token_limit_bypass_denied"):
+                _v = _num(r.get(_fld))
+                if _v is not None and _v > 0:
+                    runs_tmp[_fld] += int(_v)
             # R216：门槛校准两端顶分——窗口内取最大（有则收，历史行无字段不进）
             _ct = _num(r.get("token_limit_capped_top"))
             if _ct is not None and (runs_tmp["token_limit_capped_top"] is None
@@ -3756,6 +3770,15 @@ def render_text(s, rows=None):
         # 阈值经 main.py --healthcheck 的「运行策略」行可见
         if runs.get("token_limit_bypass"):
             lines.append(f"  ⭕ 限流高影响放行 {runs['token_limit_bypass']} 次（热度达标绕过单币上限）")
+        # ★ R971：闸门侧计数上报表——此前只落 metrics、巡检面看不见（R276 同族）
+        if runs.get("token_limit_empty_floor"):
+            lines.append(f"  🧯 空轮保底放行 {runs['token_limit_empty_floor']} 次（本轮零产出、触顶但热度达标）")
+        if runs.get("token_limit_floor_denied"):
+            lines.append(f"  🧯 空轮保底节奏窗口拒绝 {runs['token_limit_floor_denied']} 次"
+                         f"（同币窗口内已保底达上限）")
+        if runs.get("token_limit_bypass_denied"):
+            lines.append(f"  🧯 高影响放行节奏窗口拒绝 {runs['token_limit_bypass_denied']} 次"
+                         f"（同币窗口内已放行达上限）")
         # R216：门槛校准行——拦截顶分贴门槛 = 真事件被吞需复评；稳居 20~26
         # 常规档 = 门槛健康。门槛数值不在此硬编码（R106：双份事实源会漂移），
         # 经 main.py --healthcheck 的「运行策略」行可见。

@@ -3784,6 +3784,19 @@ python scripts/zh_window_prereg.py --stats content_stats.jsonl \
 **测试**：新增 3 例 `tests/test_r970_prior_metrics.py`（无 prior ⇒ 基线臂 0 天 / 有 prior ⇒ 12 天且 TVD 有值 /
 重复行不重复计）。全量 **2682 passed**。
 
+## 2026-12-20 本轮（三十九）：R971（闸门侧计数上报表）
+
+**缺口**（R276「有数据无出口」同族）：`token_limit_empty_floor` / `token_limit_floor_denied` /
+`token_limit_bypass_denied` 自 R953/R956/R961/R963 起逐轮落 metrics.jsonl，但
+`scripts/metrics_report.py` 的 `runs` 聚合与 `render_text` 里**一个都没有** ⇒ 巡检面看不到
+「空轮保底放行几次 / 节奏窗口拒几次」。
+
+**改动**：`runs_tmp` 初始化三项；逐 run 累加；`render_text` 在「⭕ 限流高影响放行」后新增
+三行（>0 才渲染，缺字段不伪造 0）。实测（`m_now4.jsonl`）：空轮保底放行 **191** 次、
+空轮保底节奏窗口拒绝 **52** 次、高影响放行节奏窗口拒绝 **0** 次、高影响放行 291 次。
+
+**测试**：新增 5 例 `tests/test_r971_gate_counters_report.py`。全量 **2687 passed**。
+
 ## 🔜 已并入 R963（原候题）：高影响绕过也需要节奏窗口
 
 R961 只关住了保底那扇门，绕过（热度 ≥30）仍是"无限通行证"（今日 8 次、占 16%，
