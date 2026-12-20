@@ -1,15 +1,5 @@
 [
   {
-    "id": "ae02a283afb72af6",
-    "title": "Zcash’s emergency vote exposes a divide over who controls its network during a crisis",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-11T05:44:31.532267+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "6b0917603af389c4",
     "title": "Top Ripple Price Predictions as XRP Hovers Around $0.80",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5208,5 +5198,15 @@
       "SOL"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "4ee379d8271c00ab",
+    "title": "彭博年终盘点加密股2026年表现:前20大公司股价中位数跌近45%",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-20T07:24:13.742986+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
   }
 ]
