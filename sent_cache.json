@@ -1,15 +1,5 @@
 [
   {
-    "id": "d8816d0ab396d8d7",
-    "title": "Astroport Patches 166 Terra Pools After Oracle Attack",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-11T20:04:14.362680+00:00",
-    "tokens": [
-      "LUNA"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "2e4171f320ecdf17",
     "title": "Aptos Labs outlines security roadmap with post-quantum accounts and MonoMove engine",
     "source": "Crypto Briefing (深度与研报)",
@@ -5206,6 +5196,16 @@
     "sent_at": "2026-12-20T19:44:05.039836+00:00",
     "tokens": [
       "DOGE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "528935a33132bb1b",
+    "title": "Court Backs Allman as Ondo CEO; De Bode Stays for Now",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-20T20:03:58.009298+00:00",
+    "tokens": [
+      "ONDO"
     ],
     "lang": "en"
   }
