@@ -1,15 +1,5 @@
 [
   {
-    "id": "f28017955c12f312",
-    "title": "高盛撤回比特币溢价收益ETF注册文件,距完成22.5亿美元NEOS收购八天",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-11T17:23:56.184500+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "c866f5f9c6af6c7c",
     "title": "Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch",
     "source": "Bitcoin Magazine (比特币核心)",
@@ -5207,6 +5197,17 @@
     "sent_at": "2026-12-20T17:03:55.369829+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "0a173ec1a9169dad",
+    "title": "套现约208万美元,Doge代币桥攻击者出售约1000亿枚铸造DOGE",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-20T17:24:05.260515+00:00",
+    "tokens": [
+      "DOGE",
+      "ETH"
     ],
     "lang": "en"
   }
