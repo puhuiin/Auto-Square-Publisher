@@ -1,16 +1,5 @@
 [
   {
-    "id": "c866f5f9c6af6c7c",
-    "title": "Goldman Sachs Withdraws Planned Bitcoin Premium Income ETF Before Launch",
-    "source": "Bitcoin Magazine (比特币核心)",
-    "sent_at": "2026-12-11T17:44:03.506358+00:00",
-    "tokens": [
-      "BTC",
-      "PREDICT"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "7660376d71369a59",
     "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
     "source": "The Block (机构与政策)",
@@ -5208,6 +5197,16 @@
     "tokens": [
       "DOGE",
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "6592164bf71c1026",
+    "title": "'It's Literally Unwinnable': Cardano (ADA) Founder Responds to Critics Amid 60x Testnet Speedup",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-20T17:44:16.468951+00:00",
+    "tokens": [
+      "ADA"
     ],
     "lang": "en"
   }
