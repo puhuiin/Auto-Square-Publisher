@@ -1,15 +1,5 @@
 [
   {
-    "id": "8b8e33a1d0f1e914",
-    "title": "Aptos activates quantum-resistant signatures on testnet",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-11T20:43:59.028605+00:00",
-    "tokens": [
-      "APT"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "5a2123f06e95a096",
     "title": "XRP Community Indignant Over BlackRock Snub",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5204,6 +5194,16 @@
     "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
     "source": "Cointelegraph (全球综合快讯)",
     "sent_at": "2026-12-20T20:24:09.980149+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "5f9772ec425da640",
+    "title": "Michael Saylor:中本聪约110万枚BTC构成比特币“安全预警系统”,近18年来无人破解",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-20T20:44:08.964999+00:00",
     "tokens": [
       "BTC"
     ],
