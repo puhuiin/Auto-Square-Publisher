@@ -468,11 +468,23 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description="R883 中文帖窗口倾斜 · 预注册判据（只读）")
     ap.add_argument("--stats", default="content_stats.jsonl")
     ap.add_argument("--metrics", default="metrics.jsonl")
+    ap.add_argument("--prior-metrics", default=None,
+                    help="★ R970：基线臂（2026-11-17~11-28）的旧 metrics 快照（JSONL）。"
+                         "metrics.jsonl 被 rotate 裁到 5000 行后基线臂掉出窗口 ⇒ en TVD 无法评估。"
+                         "用 `git show <旧 commit>:metrics.jsonl > prior.jsonl` 取回；"
+                         "与 --metrics 按整行去重合并。")
     ap.add_argument("--json", action="store_true")
     args = ap.parse_args(argv)
 
     stats = pr.load_jsonl(args.stats)
     metrics = pr.load_jsonl(args.metrics)
+    if args.prior_metrics:
+        # ★ R970：基线臂补偿。按整行去重（旧快照与当前转轮窗可能重叠 11-28 一天）。
+        _seen = {json.dumps(r, sort_keys=True, ensure_ascii=False) for r in metrics}
+        _prior = pr.load_jsonl(args.prior_metrics)
+        _added = [r for r in _prior
+                  if json.dumps(r, sort_keys=True, ensure_ascii=False) not in _seen]
+        metrics = _added + metrics
     joined = pr.join_stats(stats, pr.index_published(metrics))
     lo_h, hi_h = ZW_EXPOSURE_HOURS
     # ⚠️ `age_days` 单位是**天**：不换算会把样本全滤光，脚本还"正常"打印没有样本
