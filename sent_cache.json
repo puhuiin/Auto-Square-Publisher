@@ -1,15 +1,5 @@
 [
   {
-    "id": "5f340ae79da1327d",
-    "title": "Bitwise 推 AI 基建債 ETF,比特幣礦企債券入列",
-    "source": "BlockTempo (动区动趋中文/台湾繁体)",
-    "sent_at": "2026-12-11T15:24:02.853193+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "d78084265e048f0d",
     "title": "Elon Musk’s Grok AI Predicts a Monster Dogecoin Bull Run: Could DOGE Hit $0.32?",
     "source": "CryptoNews (全球快讯)",
@@ -5205,6 +5195,16 @@
     "title": "Shiba Inu Burn Rate Crash: Just $7 of SHIB Goes Up in Flames",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
     "sent_at": "2026-12-20T15:03:57.728687+00:00",
+    "tokens": [
+      "SHIB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "9361b56ee6e5e7b1",
+    "title": "Shiba Inu (SHIB) $2 Billion Christmas Comeback Faces First Real Test",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-20T15:24:23.416601+00:00",
     "tokens": [
       "SHIB"
     ],
