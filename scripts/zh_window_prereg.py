@@ -131,9 +131,16 @@ def confound_breakdown(joined):
         w = [r for r in rs if _in_window(r["meta"].get("ts"))]
         o = [r for r in rs if not _in_window(r["meta"].get("ts"))]
         wm, om = _med(w), _med(o)
+        # ★ R969：与 evaluate 的 ratio 同一修正（分母 0 ⇒ ∞，不是 None）
+        if wm is None or om is None:
+            _r = None
+        elif om == 0:
+            _r = float("inf") if wm > 0 else 0.0
+        else:
+            _r = wm / om
         out.append({"subset": name, "win_n": len(w), "out_n": len(o),
                     "win_med": wm, "out_med": om,
-                    "ratio": (wm / om) if (wm is not None and om) else None})
+                    "ratio": _r})
     return out
 
 
@@ -290,8 +297,19 @@ def evaluate(joined, pub_rows):
     #   把它从"总量护栏"里剔掉等于给自己放宽回滚线（那是移动球门）。
     total_med = _med([len(days[d]["pub"]) for d in treat_all]) if treat_all else None
     win_med_pool, out_med_pool = _med(win_vpds), _med(out_vpds)
-    ratio = (win_med_pool / out_med_pool) if (win_med_pool is not None
-                                             and out_med_pool) else None
+    # ★★ R969：**分母为 0 时比值是 ∞（通过），不是「算不出来 ⇒ 失败」**。
+    #   预注册原文是「窗内中位 ≥ 窗外中位 × 2.0」——窗外中位恰为 0.00 时右边是 0，
+    #   左边 3.70 ≥ 0 恒成立（效应无穷大）。旧写法 `win/out if out else None`
+    #   把 None 喂给 `ratio is not None and ratio >= ZW_MIN_RATIO` ⇒ **假阴性**：
+    #   当前数据 out_med_pool 正是 0.00，再攒到 6 个有效日会直接判
+    #   「未通过（关闸，不改其他时段）」，把一条 5/5 全胜、p=0.0312、
+    #   窗内 3.70 vs 窗外 0.00 的闸门关掉。这是**方向性错判**（把 ∞ 信号当失败）。
+    if win_med_pool is None or out_med_pool is None:
+        ratio = None
+    elif out_med_pool == 0:
+        ratio = float("inf") if win_med_pool > 0 else 0.0
+    else:
+        ratio = win_med_pool / out_med_pool
     p = sign_test_p(wins_better, valid)
 
     base_en = [m for d in base_days for m in days[d]["pub"] if m.get("lang") == "en"]
@@ -319,6 +337,14 @@ def evaluate(joined, pub_rows):
         verdict = "通过"
     elif valid < ZW_MIN_VALID_DAYS:
         verdict = "数据不足（有效日 %d < %d，不下任何结论）" % (valid, ZW_MIN_VALID_DAYS)
+    elif not base_days:
+        # ★ R969：基线臂（2026-11-17~11-28）的发布行已被 `rotate_metrics_if_needed`
+        #   的 5000 行窗裁掉 ⇒ `en_tvd` None ⇒ 「护栏·en分布≤0.25」判 ✗ ⇒ 旧逻辑
+        #   会直接落进「未通过（关闸，不改其他时段）」。**依据缺失 ≠ 未通过**：
+        #   把一条 5/5 全胜、p=0.0312、窗内 3.70 vs 窗外 0.00 的闸门关掉。
+        verdict = ("数据不足（基线臂 %s~%s 的数据已被 metrics 5000 行轮转裁掉 ⇒ "
+                   "en 小时分布 TVD 无法评估；不得据此关闸或改窗口）"
+                   % (ZW_BASELINE_FROM, ZW_BASELINE_TO))
     else:
         verdict = "未通过（关闸，不改其他时段）"
 
@@ -373,10 +399,12 @@ def render(res):
     if cf:
         L.append("  混淆拆解（同一口径，逐子样本；看窗内外比是否在每个子集里都成立）：")
         for c in cf:
+            _cr = c["ratio"]
+            _cr_txt = ("∞" if _cr == float("inf")
+                       else (f(_cr) + "×") if _cr else "-")
             L.append("     %-8s 窗内 n=%-2d 中位 %-6s ｜ 窗外 n=%-3d 中位 %-6s ｜ %s"
                      % (c["subset"], c["win_n"], f(c["win_med"], "%.1f"),
-                        c["out_n"], f(c["out_med"], "%.1f"),
-                        (f(c["ratio"]) + "×") if c["ratio"] else "-"))
+                        c["out_n"], f(c["out_med"], "%.1f"), _cr_txt))
         subs = [c for c in cf if c["subset"] != "全部"]
         if subs and all((c["ratio"] or 0) >= 1.5 for c in subs):
             L.append("     ↳ 子样本 **都成立** ⇒ 不是长文/首发等其他子集驱动的假象")
@@ -417,9 +445,12 @@ def render(res):
     L.append("  有效日 %d/%d ｜ 窗好于外 %d/%d ｜ 符号检验 p=%.4f（<%.2f 才算过）"
              % (res["valid"], ZW_MIN_VALID_DAYS, res["wins_better"], res["valid"],
                 res["p"], ZW_ALPHA))
+    _ratio = res["ratio"]
+    _ratio_txt = ("∞（窗外中位 0）" if _ratio == float("inf")
+                  else (f(_ratio) + "×") if _ratio else "-")
     L.append("  合并：窗内 %s ｜ 窗外 %s ｜ 比值 %s（门槛 ≥%.1f×）"
              % (f(res["win_med_pool"]), f(res["out_med_pool"]),
-                (f(res["ratio"]) + "×") if res["ratio"] else "-", ZW_MIN_RATIO))
+                _ratio_txt, ZW_MIN_RATIO))
     L.append("  机制：窗内 zh 帖/天 中位 %s（门槛 ≥%.0f）｜ 总量/天 中位 %s（护栏 ≥%d）"
              % (res["win_posts_med"], ZW_MIN_WINDOW_POSTS, res["total_med"],
                 ZW_ROLLBACK_TOTAL_BELOW))
