@@ -5203,19 +5203,18 @@ class TestR823HourWindowLogMatchesCode(unittest.TestCase):
     def test_log_window_matches_actual_condition(self):
         import re
         src = self._src()
-        # 取实际判定条件
-        m = re.search(r"in_pref\s*=\s*(\d+)\s*<=\s*now_utc\.hour\s*<\s*(\d+)", src)
-        self.assertIsNotNone(m, "找不到 in_pref 的窗口判定（R706 的实现形态变了？）")
-        lo_utc, hi_utc = int(m.group(1)), int(m.group(2))
-        # UTC → 北京（+8）
-        lo_bj, hi_bj = (lo_utc + 8) % 24, (hi_utc + 8) % 24
+        # ★ R973：窗口现在只有一处定义（`_in_low_hour_pref_window`，北京小时字面量）
+        m = re.search(r"return\s+(\d+)\s*<=\s*_bj_hour_now\(now\)\s*<\s*(\d+)", src)
+        self.assertIsNotNone(m, "找不到高浏览窗的单一实现（_in_low_hour_pref_window）")
+        lo_bj, hi_bj = int(m.group(1)), int(m.group(2))
+        self.assertIn("in_pref = _in_low_hour_pref_window(now_utc)", src,
+                      "排序加权必须调用同一窗口函数（不得再内联 UTC 字面量）")
         # 取日志文案里的窗口描述
         log = re.search(r"高浏览窗=([^〕，]+)", src)
         self.assertIsNotNone(log, "找不到时段偏置的日志文案")
         text = log.group(1)
         self.assertIn("%02d-%02d" % (lo_bj, hi_bj), text,
                       "日志文案的窗口（%s）必须等于代码实际窗口（北京 %02d-%02d）"
-                      "——R706 改代码时漏改文案，导致日志说 06-12 而代码是 09-12"
                       % (text, lo_bj, hi_bj))
 
     def test_log_no_longer_claims_06_12(self):
@@ -5829,8 +5828,8 @@ class TestR918QuotaFromRunSummary(unittest.TestCase):
         """★ 天花板提示的篇数必须按当前配额：60 篇/天 ⇒ 窗内理论上限 ≈15 篇。"""
         rows = self._rows(60, pref_fields=True)
         text = mr.render_text(mr.summarize(rows), rows)
-        # R920：窗口实际是 3h（京 09-12），60×3/24 = 7.5 ⇒ 约 8 篇（旧值 15 是 6h 窗的）
-        self.assertIn("60 篇/天最多约 8 篇", text)
+        # R973：窗口现在是 2h（京 08-10），60×2/24 = 5 ⇒ 约 5 篇
+        self.assertIn("60 篇/天最多约 5 篇", text)
         self.assertNotIn("12 篇/天最多约 3 篇", text,
                          "12 篇时代的天花板数字不得再出现在 60 篇配额下")
 
@@ -6076,10 +6075,11 @@ class TestR920ReportWindowMatchesCode(unittest.TestCase):
         src = io.open(os.path.join(
             os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
             "main.py"), encoding="utf-8").read()
+        # ★ R973：窗口只有一处定义 `_in_low_hour_pref_window`（北京小时）
         m = __import__("re").search(
-            r"in_pref\s*=\s*(\d+)\s*<=\s*now_utc\.hour\s*<\s*(\d+)", src)
-        self.assertIsNotNone(m, "main.py 里找不到时段偏置窗口（in_pref = a <= hour < b）")
-        return int(m.group(1)) + 8, int(m.group(2)) + 8   # UTC → 北京
+            r"return\s+(\d+)\s*<=\s*_bj_hour_now\(now\)\s*<\s*(\d+)", src)
+        self.assertIsNotNone(m, "main.py 里找不到高浏览窗的单一实现（_in_low_hour_pref_window）")
+        return int(m.group(1)), int(m.group(2))   # 已是北京小时
 
     def test_report_label_matches_code_window(self):
         bs, be = self._code_window_bj()

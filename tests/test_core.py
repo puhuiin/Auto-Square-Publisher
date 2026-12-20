@@ -19050,8 +19050,8 @@ class TestR650HourPreferenceBoost(unittest.TestCase):
         return _dt.datetime(2026, 10, 5, h, tzinfo=_dt.timezone.utc)
 
     def test_in_pref_window_untouched(self):
-        """UTC 01-04 == 北京 09-12（R706 收窄后），窗内**不得有任何改动**"""
-        for h in (1, 2, 3):
+        """★★ R973：高浏览窗 = 北京 08–10（UTC 00–02，= 中文目标窗），窗内**不得有任何改动**"""
+        for h in (0, 1):
             c = self._cands(20, 15)
             n, _, in_win = m.NewsFetcher.apply_hour_preference_boost(
                 c, now_utc=self._utc(h))
@@ -19059,13 +19059,13 @@ class TestR650HourPreferenceBoost(unittest.TestCase):
             self.assertEqual(n, 0)
             self.assertEqual([x["impact_score"] for x in c], [20, 15])
 
-    def test_r706_early_morning_is_now_penalized(self):
-        """★★ R706：北京 06-09 **不再**算高浏览窗（实测中位 53，全时段最低）
+    def test_old_window_09_12_now_penalized(self):
+        """★★ R973：旧窗口「北京 09–12」（UTC 1–4）不再是高窗 —— 实测 vpd 已塌。
 
-        这是 R706 的核心行为改动：原实现把 06-12 整段当高窗，
-        导致 06-09（实测最差）反而免于惩罚，与 R650 本意相反。
+        依据：12-19 导出 n=754：BJ 08=13.3 ｜ 09=1.9 ｜ 10=1.0 ｜ 11=0.4；
+        R883 11-22 数据同样显示 UTC 00=28.3 峰值、02 点起塌。
         """
-        for h, bj in ((22, 6), (23, 7), (0, 8)):
+        for h, bj in ((22, 6), (23, 7), (2, 10), (3, 11)):
             c = self._cands(20, 15)
             n, _, in_win = m.NewsFetcher.apply_hour_preference_boost(
                 c, now_utc=self._utc(h))
@@ -19078,18 +19078,16 @@ class TestR650HourPreferenceBoost(unittest.TestCase):
         ① `apply_hour_preference_boost`（排序加权）
         ② `LOW_HOUR_CAP` 的低窗判定（北京时间直接比较）
         ⇒ 用**行为**验证：对同一时刻，两处的"是否高窗"结论必须一致。
+        ★ R973：两个调用点现在都调 `_in_low_hour_pref_window`（单一实现，无内联字面量）。
         """
         import inspect
         src = inspect.getsource(m)
-        # ② 的口径：R883 把「9 <= 北京小时 < 12」收进**单点函数** `_in_low_hour_pref_window`
-        #    ——两个调用点都走它，比"两处各写一份字面量"更不容易漂移（R643 的加强版）。
-        self.assertIn("9 <= _bj_hour_now(now) < 12", src,
-                      "低窗口径必须仍是北京 09-12（现收在 _in_low_hour_pref_window）")
+        self.assertIn("8 <= _bj_hour_now(now) < 10", src,
+                      "高浏览窗口径必须是北京 08-10（收在 _in_low_hour_pref_window）")
         self.assertIn("_in_pref = _in_low_hour_pref_window()", src,
                       "闸门必须调用同一个窗口函数，不许再各写一份")
-        # ① 的口径：UTC 01-04
-        i = src.find("in_pref = 1 <= now_utc.hour < 4")
-        self.assertGreater(i, 0, "排序加权的窗口未同步为 UTC 01-04")
+        self.assertIn("in_pref = _in_low_hour_pref_window(now_utc)", src,
+                      "R973：排序加权也必须调同一个窗口函数（不再内联 UTC 数值）")
 
     def test_out_window_penalized(self):
         """窗外每个候选 -TIME_PREF_PENALTY（只排序，不筛除）"""
