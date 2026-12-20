@@ -3827,6 +3827,16 @@ render 临界行补「门槛 ≥10 贴着供给上限」提醒；返回 dict 加
 **测试**：`test_core.py`（窗内 UTC 0/1 untouched；旧窗 09–12 现被罚；单一实现源码核对）+
 `test_metrics_report.py`（R823 / R920 / ceiling 5 篇）。全量 **2691 passed**。
 
+## 2026-12-20 本轮（四十二）：R974（报表侧高浏览窗计算统一到 08–10）
+
+**缺口**：R973 改完 main.py 后，`scripts/metrics_report.py` 里还残留 **4 处** `6 <= h < 12`
+（`by_hour_sel`、`quota_window_occupancy` pref/other、`last_slot_pref`、`slot_release_pref_share`）
+⇒ 文字写 08-10、计算仍用 6–12（R731 同族）。
+**改动**：单点常量 `_PREF_HOUR_LO, _PREF_HOUR_HI = 8, 10` + `_in_pref_hour(h)`，4 处全改走它；
+注释里的旧 09-12 数字更新（避开 "06-12" 字面量，R920 assertNotIn 守卫会红）。
+**测试**：新增 4 例 `tests/test_r974_report_pref_hour.py`（与 main 源码同口径 / 边界 / 6 点不算 /
+8 点算）。全量 **2695 passed**。
+
 ## 🔜 已并入 R963（原候题）：高影响绕过也需要节奏窗口
 
 R961 只关住了保底那扇门，绕过（热度 ≥30）仍是"无限通行证"（今日 8 次、占 16%，

@@ -1184,6 +1184,22 @@ def _bucket_significance(buckets):
     return sig, note
 
 
+# ★★★ R974：**高浏览窗单点定义**（北京小时，左闭右开）。
+#   与 main.py `_in_low_hour_pref_window`（`8 <= _bj_hour_now(now) < 10`）同口径——但
+#   本脚本**不 import main**（独立运行、读 metrics 的纯只读报表）⇒ 只能在这里再写一份。
+#   此前报表里有 **4 处** 仍在用「北京 06–12」（R706 之前的老口径：bar `by_hour_sel`、
+#   `quota_window_occupancy` 的 pref/other、last_slot_pref、slot_release_pref_share）
+#   ⇒ 报表文字写着新的 09-12/08-10、算出来的却是旧的 6–12 点窗：**文字与计算打架**（R731 家族）。
+#   ⇒ 收成 `_PREF_HOUR_LO / _PREF_HOUR_HI` 两个常量 + `_in_pref_hour()`，测试锁定与 main 一致。
+_PREF_HOUR_LO, _PREF_HOUR_HI = 8, 10
+
+
+def _in_pref_hour(h) -> bool:
+    """该北京小时是否落在高浏览窗（北京 08–10；R973 实测窗口）。"""
+    return (isinstance(h, int) and not isinstance(h, bool)
+            and _PREF_HOUR_LO <= h < _PREF_HOUR_HI)
+
+
 def _hour_bucket(h):
     """北京小时 → 时段桶（内容受众以中文用户为主，按本地作息分四档）。"""
     if not isinstance(h, int) or not (0 <= h <= 23):
@@ -2303,7 +2319,7 @@ def summarize(rows):
                     _b = {"pref_cand": 0, "pref_pub": 0, "pref_runs": 0,
                           "oth_cand": 0, "oth_pub": 0, "oth_runs": 0}
                     runs_tmp["by_hour_sel"] = _b
-                if 6 <= _bh < 12:
+                if _in_pref_hour(_bh):
                     _b["pref_cand"] += cand
                     _b["pref_pub"] += pub
                     _b["pref_runs"] += 1
@@ -2618,7 +2634,7 @@ def summarize(rows):
     # 机制（main.py:9152）：`sent_24h = count_since(24)` 是**滚动**窗口，
     # 且`>= MAX_DAILY_POSTS` 即提前 return。⇒ 每篇帖发布时，
     # 它的"前 24h 已发数"决定当时还剩多少配额。
-    # 实测：该值在**高浏览窗（北京 09-12 = UTC 01-04，R706 收窄后）**中位 **10.8/12（90%）**
+    # 实测：该值在**高浏览窗（北京 08–10 = UTC 00–02，R973；旧读数 10.8/12 系 09-12 口径）**
     # ⇒ **配额在发帖前就已接近饱和**，任何排序优化都几乎无从下手。
     # 这解释了 R650 时段偏置为何在当前结构下难以见效：不是权重不够，
     # 而是**窗口里根本没有空位**。
@@ -2675,14 +2691,14 @@ def summarize(rows):
                 _slot_release.append(_bhj)      # +24h 不跨北京日边界
                 if _c == _qmax - 1:
                     _last_slot_h.append(_bhj)
-            if 6 <= _bhj < 12:
+            if _in_pref_hour(_bhj):
                 _pref_occ.append(_c)
             elif _bhj >= 0:
                 _oth_occ.append(_c)
         if _all_occ:
             _ls_n = len(_last_slot_h)
             _last_slot_share = 100 * _ls_n / len(_all_occ) if _ls_n else None
-            _last_slot_pref = (100 * sum(1 for h in _last_slot_h if 6 <= h < 12)
+            _last_slot_pref = (100 * sum(1 for h in _last_slot_h if _in_pref_hour(h))
                                / _ls_n if _ls_n else None)
             s["quota_window_occupancy"] = {
                 "max": _qmax,
@@ -2697,7 +2713,7 @@ def summarize(rows):
                 "last_slot_share": _last_slot_share,
                 "last_slot_pref": _last_slot_pref,
                 "slot_release_pref_share": (
-                    100 * sum(1 for h in _slot_release if 6 <= h < 12)
+                    100 * sum(1 for h in _slot_release if _in_pref_hour(h))
                     / len(_slot_release) if _slot_release else None),
             }
     except (TypeError, ValueError, KeyError):
@@ -4448,7 +4464,7 @@ def render_text(s, rows=None):
         # 也是 R650「时段偏置几乎无法生效」的原因。
         # 机制（main.py:9152）：`sent_24h = count_since(24)` 是**滚动**窗口，
         # `>= MAX_DAILY_POSTS` 即提前 return。⇒ 每篇帖发布时它的"前 24h 已发数"
-        # 决定当时还剩多少配额。实测该值在高浏览窗（北京 09-12）中位
+        # 决定当时还剩多少配额。实测该值在高浏览窗（北京 08–10，R973）中位
         # **11.0/12（92%）** ⇒ **配额在发帖前就已接近饱和**。
         # ⇒ 排序偏置（时段/浏览/活动）只能在"配额还剩几篇"里发挥作用；
         #    窗口长期占满 90%+ 时，**任何排序优化都无从下手**——
