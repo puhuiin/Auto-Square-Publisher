@@ -1,15 +1,5 @@
 [
   {
-    "id": "c967ad66723c4ced",
-    "title": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
-    "source": "Cointelegraph (全球综合快讯)",
-    "sent_at": "2026-12-11T19:04:17.854949+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "40959d5ef860481e",
     "title": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
     "source": "Decrypt (Web3/AI/Meme)",
@@ -5204,6 +5194,16 @@
     "title": "Blockaid公布BNB Chain上MYTH攻击事件攻击者地址、示例交易及受害者金库",
     "source": "Odaily星球日报 (中文快讯)",
     "sent_at": "2026-12-20T18:44:09.351972+00:00",
+    "tokens": [
+      "BNB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "211e8fc57678e75e",
+    "title": "MYTH Vault Loses 777,349 USDT in BNB Chain Attack",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-20T19:03:58.958431+00:00",
     "tokens": [
       "BNB"
     ],
