@@ -1,15 +1,5 @@
 [
   {
-    "id": "94e408251d2b551e",
-    "title": "第二阶段提前至2027年第一季度,Stellar传统账户将支持添加后量子签名者",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-11T01:44:40.747715+00:00",
-    "tokens": [
-      "XLM"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "19b59c14e1c40c9d",
     "title": "TRON nears 5M daily active addresses – Yet TRX struggles, why?",
     "source": "AMBCrypto (技术与链上)",
@@ -5204,6 +5194,17 @@
     "tokens": [
       "SOL",
       "USDC",
+      "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "410819e61cb20aa7",
+    "title": "已支持Zcash抗量子地址提款,Gemini推进抗量子托管升级",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-20T02:37:15.849080+00:00",
+    "tokens": [
+      "ZEC",
       "BTC"
     ],
     "lang": "zh-CN"
