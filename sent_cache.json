@@ -1,15 +1,5 @@
 [
   {
-    "id": "ff4ea4c765aae142",
-    "title": "支持现有钱包切换抗量子密钥,Bittensor主网升级无需转移TAO",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-11T16:24:03.758625+00:00",
-    "tokens": [
-      "TAO"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "a7229a8cd56b2af4",
     "title": "高盛或放弃推出比特币溢价收益ETF,已申请撤回相关注册文件",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5208,6 +5198,16 @@
     "tokens": [
       "ETH",
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "68dd562118bddeb0",
+    "title": "Solana核心开发者目标2027年2月实现后量子资产安全与共识安全",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-20T16:24:11.527411+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "en"
   }
