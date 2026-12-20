@@ -3855,6 +3855,20 @@ USDC 12-17；当天 **11 次保底放行**、state 里一条 12-20 都没有。
 **上线后看**：state 出现 12-20 后戳；`token_limit_floor_denied` 开始 >0；总发布/天中位 ≥50；
 空轮率不恶化；若保底被压太狠需考虑 slack 校准。
 
+## 2026-12-20 本轮（四十四）：R976（词表第 15 次补漏：年末入金/USDC 瓜分/Year-End Exclusive/BALLER SQUAD/Binance Treats/圣诞）
+
+**取证**：12-18~12-19 已发帖 43 篇 `campaign_mention=False` 里 **21 篇正文真写着活动**，
+被旧词表漏掉 ⇒ 中文提及率被压到 13/36=36%（不是模型真漏）。例：
+「年末那档充值或买币瓜分 20,000 USDC 代币券的活动还在跑」「年終瓜分 2 萬 USDC 憑證那檔」
+「順手解個 Binance Treats 合約任務」「去 BALLER SQUAD 预测下走势,顺便拿点圣诞奖励」「順手拿幣安年終零費活動獎勵」。
+当期 guidance 原文即「Year-End Exclusive / Binance Treats 期货任务 / 12月21日 TradFi 永续」。
+
+**修复**（窄形态）：活动专名 `year-end exclusive` / `binance exclusive` / `baller squad` / `binance treats`；
+`年末|年底|年终|年終` 需 ≤20 字内与活动语境词同现；`usdc` 接 `瓜分|券池|券|奖池|代币券|抵用券|凭证`；
+`圣诞|聖誕|christmas` 需接奖励/活动类词。
+**效果**：全量 1150 篇已发帖里「判未提及」**313 → 286**（新命中 27，抽检全为真）；负例全仍 False。
+**测试**：新增 3 例 `tests/test_r976_vocab_year_end.py`，全量 **2703 passed**。
+
 ## 🔜 已并入 R963（原候题）：高影响绕过也需要节奏窗口
 
 R961 只关住了保底那扇门，绕过（热度 ≥30）仍是"无限通行证"（今日 8 次、占 16%，

@@ -223,7 +223,26 @@ CAMPAIGN_MENTION_RE = re.compile(
     r"|hypeusdc|trxusdc"
     r"|(?:new|official)[^.!?\n]{0,20}(?:hype|trx)[^.!?\n]{0,24}"
     r"(?:perps|perpetuals|futures|listings?|pairs|competition|campaign)"
-    r"|(?:hype|trx)\s+(?:futures|perps|perpetuals)\s+(?:campaign|competition|rules|launch)",
+    r"|(?:hype|trx)\s+(?:futures|perps|perpetuals)\s+(?:campaign|competition|rules|launch)"
+    # ★★ R976：**第 15 次补漏** —— 当期活动是「年末入金 / 买币瓜分 20,000 USDC」+
+    #   「Year-End Exclusive」+「BALLER SQUAD / Binance Treats / 圣诞奖励」。
+    #   取证（12-18~12-19 已发帖：43 篇 campaign_mention=False 里 **21 篇正文真写着活动**）：
+    #     「年末那档充值或买币瓜分 20,000 USDC 代币券的活动还在跑」
+    #     「年終瓜分 2 萬 USDC 憑證那檔」｜「年末入金領 USDC 券那檔還在跑」
+    #     「順手解個 Binance Treats 合約任務」｜「去 BALLER SQUAD 预测下走势,顺便拿点圣诞奖励」
+    #     「順手拿幣安年終零費活動獎勵」
+    #   ⇒ 中文提及率被词表压低（12-18 只有 13/36=36%），不是模型真漏。
+    #   ⚠️ 窄形态（延续 R830/R842/R849/R860/R874/R928 纪律）：
+    #     · `年末/年底/年终/年終` 必须与活动语境词同现（≤20 字内）——
+    #       单看「年底行情」「年底前」会误伤；
+    #     · `USDC` 后接「券/瓜分/奖池/抵用券」等才算（USDC 是行情高频词）；
+    #     · `圣诞/聖誕/christmas` 要接奖励/活动类词；
+    #     · `Year-End Exclusive / Binance Exclusive / BALLER SQUAD / Binance Treats` 是活动专名。
+    r"|year[- ]?end\s+exclusive|binance\s+exclusive|baller\s+squad|binance\s+treats"
+    r"|(?:年末|年底|年终|年終)[^。！？\n]{0,20}"
+    r"(?:活动|活動|充值|入金|买币|買幣|存款|瓜分|券|獎池|奖池|獎勵|奖励|清单|清單|usdc)"
+    r"|usdc[^。！？\n]{0,10}(?:瓜分|券池|券|獎池|奖池|代幣券|代币券|抵用券|憑證)"
+    r"|(?:圣诞|聖誕|christmas)[^。！？\n]{0,8}(?:奖励|獎勵|活动|活動|预测|預測|抽獎|抽奖)",
     re.IGNORECASE)
 
 # 标签形态：注入的 #TradingTournament / #Write2Earn 含 contest/tournament 字样，
