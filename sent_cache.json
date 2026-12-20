@@ -1,15 +1,5 @@
 [
   {
-    "id": "40959d5ef860481e",
-    "title": "Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears",
-    "source": "Decrypt (Web3/AI/Meme)",
-    "sent_at": "2026-12-11T19:24:03.196684+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "211a7f48aa3f4b06",
     "title": "Lighter完成证明系统升级,BN254替换为BLS12-381并更换紧急提款验证器",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5206,6 +5196,16 @@
     "sent_at": "2026-12-20T19:03:58.958431+00:00",
     "tokens": [
       "BNB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "08ee765cbc84749a",
+    "title": "Zcash草案拟为屏蔽池设紧急冻结机制,激活时间未定",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-20T19:24:12.162462+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "en"
   }
