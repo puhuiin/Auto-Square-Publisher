@@ -1,16 +1,5 @@
 [
   {
-    "id": "ab1ad202fa41333e",
-    "title": "以太坊核心开发者移除FOCIL等四项EIP,加速后量子共识升级",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-11T13:43:57.777776+00:00",
-    "tokens": [
-      "ETH",
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "1c2eecf385cde866",
     "title": "KuCoin Lists PREDICT Token After Binance’s 42-Day Delay",
     "source": "Bitcoinist (比特币向)",
@@ -5208,6 +5197,16 @@
     "sent_at": "2026-12-20T13:24:14.849669+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "398db192ba22abe4",
+    "title": "Top 20 Crypto Stocks Plunge 45% as Bitcoin Falls in 2026",
+    "source": "Bitcoin.com (比特币主线与机构)",
+    "sent_at": "2026-12-20T13:44:41.475240+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-CN"
   }
