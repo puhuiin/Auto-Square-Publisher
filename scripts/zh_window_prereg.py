@@ -329,6 +329,21 @@ def evaluate(joined, pub_rows):
     rollback = ((total_med is not None and total_med < ZW_ROLLBACK_TOTAL_BELOW)
                 or (win_posts_med is not None and win_posts_med < ZW_ROLLBACK_WINDOW_BELOW)
                 or (ratio is not None and ratio < ZW_ROLLBACK_RATIO_BELOW))
+    # ★★ R972：**「机制 8~9」是临界带，不是机制失效**（预注册自己就这么写的）。
+    #   顶部署名注记（R912 仿真实测）：窗口容量 12 篇/天，但**供给决定的预期 ≈ 9~10 篇/天**
+    #   （各轮有候选率 54~90% ⇒ ≈4.5 轮）⇒ 门槛「窗内 ≥10」**贴着供给上限**。
+    #   原 verdict 逻辑把「机制 9 < 10」机械地判成 ✗ → 走到 `未通过（关闸，不改其他时段）`
+    #   —— 与预注册原文「若机制项落在 8~9，先看每有效轮篇数 + 空转归因，**不要**据此
+    #   认定闸门没生效」矛盾。有效日攒到 6 时这会输出一个**错误的「关闸」**指令。
+    #   ⇒ 增设「临界」判定：其余判据全过、仅机制落在 [回滚线 8, 门槛 10) ⇒ 不下「通过/未通过」，
+    #     而是「临界」让判读者先看供给归因（每有效轮篇数）。
+    _mech_key = "机制·窗内zh帖/天≥%.0f" % ZW_MIN_WINDOW_POSTS
+    _other_ok = all(v for k, v in checks.items() if k != _mech_key)
+    borderline = (valid >= ZW_MIN_VALID_DAYS and bool(base_days)
+                  and not checks[_mech_key]
+                  and win_posts_med is not None
+                  and win_posts_med >= ZW_ROLLBACK_WINDOW_BELOW
+                  and _other_ok)
     if not treat_all:
         verdict = "未开闸 / 无处置样本"
     elif rollback:
@@ -345,6 +360,9 @@ def evaluate(joined, pub_rows):
         verdict = ("数据不足（基线臂 %s~%s 的数据已被 metrics 5000 行轮转裁掉 ⇒ "
                    "en 小时分布 TVD 无法评估；不得据此关闸或改窗口）"
                    % (ZW_BASELINE_FROM, ZW_BASELINE_TO))
+    elif borderline:
+        verdict = ("临界（机制 %.1f < %.0f 但贴供给上限 9~10；效应/量级/护栏全过）"
+                   " —— 先看每有效轮篇数，别据此关闸" % (win_posts_med, ZW_MIN_WINDOW_POSTS))
     else:
         verdict = "未通过（关闸，不改其他时段）"
 
@@ -355,7 +373,7 @@ def evaluate(joined, pub_rows):
         "win_posts_med": win_posts_med, "total_med": total_med,
         "win_med_pool": win_med_pool, "out_med_pool": out_med_pool,
         "ratio": ratio, "en_tvd": en_tvd, "checks": checks,
-        "rollback": rollback, "verdict": verdict,
+        "rollback": rollback, "verdict": verdict, "borderline": borderline,
         "confounds": confound_breakdown(joined),
         "density": density_breakdown(joined, pub_rows),
         "capacity": slot_capacity(pub_rows, ZW_WINDOW_UTC),
@@ -461,6 +479,9 @@ def render(res):
     L.append("  ⇒ 判定：**%s**" % res["verdict"])
     if res["verdict"].startswith("数据不足"):
         L.append("     （有效日不足 ≠ 没效果；别据此关闸、也别改窗口）")
+    if res.get("borderline") or res["verdict"].startswith("临界"):
+        L.append("     （机制门槛 ≥10 贴着**供给上限 9~10**：先看每有效轮篇数 + 空转归因，"
+                 "别把供给不足读成闸门失效）")
     return "\n".join(L)
 
 
