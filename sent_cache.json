@@ -1,15 +1,5 @@
 [
   {
-    "id": "f728799544e59c2d",
-    "title": "Upbit and Bithumb suspend CFX deposits and withdrawals over Conflux block issues",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-13T01:46:38.483913+00:00",
-    "tokens": [
-      "CFX"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "9726ee3c80c3a2cc",
     "title": "Hylo:被盗资金已从Solana转移至以太坊,攻击者将1428枚ETH兑换为208万枚USDS",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5238,5 +5228,17 @@
       "KITE"
     ],
     "lang": "en"
+  },
+  {
+    "id": "e57750148ec30650",
+    "title": "Anchorage Digital测试抗量子比特币主网交易,计划2027年部署后量子签名",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-21T22:03:56.669163+00:00",
+    "tokens": [
+      "BTC",
+      "SOL",
+      "ETH"
+    ],
+    "lang": "zh-CN"
   }
 ]
