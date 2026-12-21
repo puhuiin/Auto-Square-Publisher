@@ -1,15 +1,5 @@
 [
   {
-    "id": "b1930a9f47354587",
-    "title": "Investors Poured $769 Million Into Fidelity's Bitcoin ETF. Then the Fed Hiked",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-12-12T19:03:53.160931+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "92a963efde702f32",
     "title": "Who Owns What in Cardano? Hoskinson Promises Ownership Disclosure",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5226,6 +5216,17 @@
     "tokens": [
       "XRP",
       "RLUSD"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "b7b22575665f2ae5",
+    "title": "比特币2026年将创三年来最差年度表现,多家机构发布2027年价格预测",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-21T17:04:05.984463+00:00",
+    "tokens": [
+      "BTC",
+      "KITE"
     ],
     "lang": "en"
   }
