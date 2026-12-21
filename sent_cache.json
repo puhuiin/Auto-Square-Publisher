@@ -1,15 +1,5 @@
 [
   {
-    "id": "96181b97bc7101c7",
-    "title": "Phoenix Overtakes Jupiter in Solana Perps Open Interest",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-12T15:44:00.231245+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "08271622ea9be4bc",
     "title": "Stellar (XLM) Beats XRP Ledger in Tokenized Funds Growth by Over 8X",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5220,6 +5210,16 @@
     "tokens": [
       "STRK",
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "c1103b29c4353a8a",
+    "title": "Are Shiba Inu (SHIB) Millionaires Selling?",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-21T13:44:09.534572+00:00",
+    "tokens": [
+      "SHIB"
     ],
     "lang": "zh-CN"
   }
