@@ -1,15 +1,5 @@
 [
   {
-    "id": "abdf9bc537bcd1a9",
-    "title": "Upbit因Conflux eSpace出块延迟暂停CFX充提,交易不受影响",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-13T00:23:57.010290+00:00",
-    "tokens": [
-      "CFX"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "cd1cf02ad281d9f7",
     "title": "Hyperliquid’s entry into crypto ETFs reveals who decides which tokens investors own",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5231,6 +5221,17 @@
     "sent_at": "2026-12-21T20:24:24.090825+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "e27b4a0645b8e44d",
+    "title": "Coinbase Vendor Breach Exposes ID Numbers and Links to Customer Selfies",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-21T20:44:17.178022+00:00",
+    "tokens": [
+      "ID",
+      "KITE"
     ],
     "lang": "en"
   }
