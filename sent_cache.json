@@ -1,15 +1,5 @@
 [
   {
-    "id": "c8f040a397594a11",
-    "title": "Hylo Offers 10% Bounty to Recover Funds From Exploit",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-12T06:44:11.231701+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "5b4b7e3595b53fe1",
     "title": "Bitcoin ETFs Bleed, Ethereum, Solana, XRP Ride $40 Billion RWA Boom: Main Crypto News This Morning",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5214,6 +5204,16 @@
     "tokens": [
       "OP",
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "afc5a7e7e61e5514",
+    "title": "ENA 一周涨 37%,但回购仍未开启",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-21T04:44:09.963608+00:00",
+    "tokens": [
+      "ENA"
     ],
     "lang": "zh-CN"
   }
