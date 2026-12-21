@@ -1,15 +1,5 @@
 [
   {
-    "id": "92a963efde702f32",
-    "title": "Who Owns What in Cardano? Hoskinson Promises Ownership Disclosure",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-12T19:24:07.941824+00:00",
-    "tokens": [
-      "ADA"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "7f7ca55f2204c8bf",
     "title": "Solana’s Hylo Protocol Hit by $5.19M Flash-Loan Exploit",
     "source": "Bitcoin.com (比特币主线与机构)",
@@ -5225,6 +5215,18 @@
     "source": "Odaily星球日报 (中文快讯)",
     "sent_at": "2026-12-21T17:04:05.984463+00:00",
     "tokens": [
+      "BTC",
+      "KITE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "b412a64d36928831",
+    "title": "SynFutures Exploit Sends About 610,000 USDC to One Wallet",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-21T17:24:11.255106+00:00",
+    "tokens": [
+      "USDC",
       "BTC",
       "KITE"
     ],
