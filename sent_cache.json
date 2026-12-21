@@ -1,25 +1,5 @@
 [
   {
-    "id": "482e1934bfefd9cf",
-    "title": "The Fed can make Bitcoin trades cheaper to finance without cutting interest rates",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-12T04:03:59.843007+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
-    "id": "e923cdc0d9082cf4",
-    "title": "Hylo向攻击者提供10%白帽赏金,48小时内归还90%被盗资金将不再采取进一步行动",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-12T04:23:49.506048+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "3aa90cfa577afcf3",
     "title": "+10 Billion Shiba Inu (SHIB) in Last 24 Hours: What Pushes Holders to Sell Again?",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5211,5 +5191,27 @@
       "BTC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "16b52012448d5d0a",
+    "title": "Web3 等着 AI 带来新用户,AI 却先动摇了它的安全根基",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-21T01:36:30.547954+00:00",
+    "tokens": [
+      "BNB",
+      "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "7dac0ce407bba190",
+    "title": "Is it cheaper to swap XRP for RLUSD on Base or the XRP Ledger?",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-21T01:40:33.451018+00:00",
+    "tokens": [
+      "XRP",
+      "RLUSD"
+    ],
+    "lang": "zh-CN"
   }
 ]
