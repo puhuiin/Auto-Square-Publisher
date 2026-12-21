@@ -1,15 +1,5 @@
 [
   {
-    "id": "ab2510997262d818",
-    "title": "XRP’s 78% Fall From Record High Has Traders Betting on More Pain",
-    "source": "Bitcoin.com (比特币主线与机构)",
-    "sent_at": "2026-12-12T23:44:01.070252+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "abdf9bc537bcd1a9",
     "title": "Upbit因Conflux eSpace出块延迟暂停CFX充提,交易不受影响",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5231,6 +5221,16 @@
     "sent_at": "2026-12-21T20:04:08.139487+00:00",
     "tokens": [
       "ADA"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "faea96898d0b8e03",
+    "title": "Top 10 Best-Performing Crypto Assets of 2026",
+    "source": "Decrypt (Web3/AI/Meme)",
+    "sent_at": "2026-12-21T20:24:24.090825+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
