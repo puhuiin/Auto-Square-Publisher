@@ -1,15 +1,5 @@
 [
   {
-    "id": "2dbcdefc2ff706cc",
-    "title": "Cardano uses up 91.5% of treasury budget 6 months early – What’s next?",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-12-11T23:23:59.771792+00:00",
-    "tokens": [
-      "ADA"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "fff9d3c5b0b4e192",
     "title": "SBI Holdings faces $110.8M loss on XRP treasury investment as XRP risks falling to $0.65",
     "source": "CoinJournal (山寨异动)",
@@ -5208,5 +5198,17 @@
       "SUI"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "f77bba0e3b13498b",
+    "title": "获利约490万美元,黑客通过doge跨链桥铸造并出售虚假DOGE",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-21T00:23:59.758375+00:00",
+    "tokens": [
+      "DOGE",
+      "ETH",
+      "BNB"
+    ],
+    "lang": "zh-CN"
   }
 ]
