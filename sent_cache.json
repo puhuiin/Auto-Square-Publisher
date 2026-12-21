@@ -1,15 +1,5 @@
 [
   {
-    "id": "9ce818d227e380ca",
-    "title": "Ripple's Ally SBI Is Down 56.8% on $195 Million Investment in Major XRP Treasury",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-12T10:03:53.001678+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "a6573bc335831988",
     "title": "Ripple Sets 2027 Date for Big NYC Event: What's Coming?",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5219,6 +5209,16 @@
       "ETH",
       "DOGE",
       "USDC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "e06772b2716ca036",
+    "title": "QCP:约100亿美元BTC期权将于周五到期,年末低流动性或放大市场波动",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-21T10:04:07.144302+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-TW"
   }
