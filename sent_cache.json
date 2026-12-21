@@ -1,15 +1,5 @@
 [
   {
-    "id": "faa526676adb8d48",
-    "title": "Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’",
-    "source": "The Block (机构与政策)",
-    "sent_at": "2026-12-12T21:24:29.390034+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "55edb0bcc0e5f2a6",
     "title": "损失约2415万美元,Arbitrum上AFX Trade遭桥接授权滥用",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5232,6 +5222,16 @@
       "ETH",
       "ARB",
       "KITE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "4a3c8b9823675f94",
+    "title": "Solana 拟于 2027 年第一季度推出抗量子备用密钥",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-21T19:04:27.099759+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "en"
   }
