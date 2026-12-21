@@ -1,16 +1,5 @@
 [
   {
-    "id": "2a96755a30a037f5",
-    "title": "4 Reasons Why XRP Is Down Today",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-12T09:24:25.606112+00:00",
-    "tokens": [
-      "XRP",
-      "USDC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "9ce818d227e380ca",
     "title": "Ripple's Ally SBI Is Down 56.8% on $195 Million Investment in Major XRP Treasury",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5217,6 +5206,18 @@
       "MUBARAK",
       "BNB",
       "BTC",
+      "USDC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "9ff9ba2d05adb55f",
+    "title": "Doge.gay Bridge Exploit Yields 1,353 ETH in One Sale",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-21T08:47:46.339349+00:00",
+    "tokens": [
+      "ETH",
+      "DOGE",
       "USDC"
     ],
     "lang": "zh-TW"
