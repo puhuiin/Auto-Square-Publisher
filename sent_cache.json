@@ -1,15 +1,5 @@
 [
   {
-    "id": "a6573bc335831988",
-    "title": "Ripple Sets 2027 Date for Big NYC Event: What's Coming?",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-12T10:44:08.850201+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "6b65271a8b2a7e40",
     "title": "距离完全抗量子仅剩一步,Bittensor将于12月17日切换出块密钥",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5217,6 +5207,16 @@
     "title": "QCP:约100亿美元BTC期权将于周五到期,年末低流动性或放大市场波动",
     "source": "Odaily星球日报 (中文快讯)",
     "sent_at": "2026-12-21T10:04:07.144302+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "0527ee187cbbe3c9",
+    "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
+    "source": "Cointelegraph (全球综合快讯)",
+    "sent_at": "2026-12-21T10:24:27.936552+00:00",
     "tokens": [
       "BTC"
     ],
