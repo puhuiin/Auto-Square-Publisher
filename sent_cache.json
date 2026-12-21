@@ -1,15 +1,5 @@
 [
   {
-    "id": "b1613c1e6be719d2",
-    "title": "Shiba Inu (SHIB) Burn Rate Surges 544% as Price Bounces Back",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-12T14:04:27.033585+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "96997066e90a281a",
     "title": "How a Bitcoin income ETF lost 23% in November even after paying investors",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5218,6 +5208,17 @@
     "sent_at": "2026-12-21T11:04:07.328861+00:00",
     "tokens": [
       "BTC",
+      "KITE"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "cd1c829e79bda188",
+    "title": "Zcash (ZEC) Receives Death Cross",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-21T11:26:36.488495+00:00",
+    "tokens": [
+      "ZEC",
       "KITE"
     ],
     "lang": "zh-CN"
