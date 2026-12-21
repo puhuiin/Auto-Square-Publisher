@@ -1,15 +1,5 @@
 [
   {
-    "id": "752a52b642d15e6e",
-    "title": "Zcash (ZEC) to $2000? Prediction Markets See Just 2% Chance Before Year-End",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-12T15:24:05.715165+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "96181b97bc7101c7",
     "title": "Phoenix Overtakes Jupiter in Solana Perps Open Interest",
     "source": "The Defiant (DeFi 深度)",
@@ -5219,6 +5209,17 @@
     "sent_at": "2026-12-21T12:45:23.261987+00:00",
     "tokens": [
       "ARB"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "752fd83cfb29433a",
+    "title": "Strategy上周斥资约6830万美元增持1500枚比特币",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-21T13:24:04.239729+00:00",
+    "tokens": [
+      "STRK",
+      "BTC"
     ],
     "lang": "zh-CN"
   }
