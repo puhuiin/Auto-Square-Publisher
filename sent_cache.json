@@ -1,18 +1,5 @@
 [
   {
-    "id": "5b4b7e3595b53fe1",
-    "title": "Bitcoin ETFs Bleed, Ethereum, Solana, XRP Ride $40 Billion RWA Boom: Main Crypto News This Morning",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-12T07:04:21.135207+00:00",
-    "tokens": [
-      "XRP",
-      "ETH",
-      "SOL",
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "b07113335191d033",
     "title": "Cardano联创回应生态利益冲突质疑:IOG将全面披露项目持股及关联关系",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5214,6 +5201,17 @@
     "sent_at": "2026-12-21T04:44:09.963608+00:00",
     "tokens": [
       "ENA"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "e4e9e76b14786402",
+    "title": "Blockaid:Solana 生態 Saros 遭攻擊,三個流動性池損失約 6.84 萬美元 USDC",
+    "source": "深潮TechFlow (中文/繁体)",
+    "sent_at": "2026-12-21T06:24:25.753807+00:00",
+    "tokens": [
+      "USDC",
+      "SOL"
     ],
     "lang": "zh-CN"
   }
