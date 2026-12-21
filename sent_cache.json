@@ -1,15 +1,5 @@
 [
   {
-    "id": "0b43a028e86ff4d8",
-    "title": "212 Billion SHIB in 24 Hours: Shiba Inu Netflow Slumps 446%",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-12T20:24:15.062451+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "e3759bde5fb3940c",
     "title": "Solana and BNB Chain hold about 67% of tokenized stock market cap, Token Terminal data shows",
     "source": "Crypto Briefing (深度与研报)",
@@ -5229,6 +5219,17 @@
     "sent_at": "2026-12-21T17:44:31.769111+00:00",
     "tokens": [
       "ONDO",
+      "KITE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "97df15c310823919",
+    "title": "Casa Says Data Breach Exposed Emails, Not Wallet Keys",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-21T18:04:30.408451+00:00",
+    "tokens": [
+      "BTC",
       "KITE"
     ],
     "lang": "en"
