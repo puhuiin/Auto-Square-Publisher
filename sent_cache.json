@@ -1,17 +1,5 @@
 [
   {
-    "id": "3f5b4a0fef9720c6",
-    "title": "Why Is Arthur Hayes Buying Altcoins Days After a Fed Rate Hike?",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-12-12T23:23:52.443437+00:00",
-    "tokens": [
-      "UNI",
-      "HYPE",
-      "ENA"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "ab2510997262d818",
     "title": "XRP’s 78% Fall From Record High Has Traders Betting on More Pain",
     "source": "Bitcoin.com (比特币主线与机构)",
@@ -5233,6 +5221,16 @@
     "tokens": [
       "BNB",
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "f2c6f9c4b033cf62",
+    "title": "Pi Network (PI) vs. Cardano (ADA): 3 AIs Speculate Which Is More Likely to Post a Santa Rally",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-21T20:04:08.139487+00:00",
+    "tokens": [
+      "ADA"
     ],
     "lang": "en"
   }
