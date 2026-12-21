@@ -1,15 +1,5 @@
 [
   {
-    "id": "32d71ecd7c3fd724",
-    "title": "Cboe and Ondo Explore US Venue for Tokenized Stocks",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-12T07:44:08.730679+00:00",
-    "tokens": [
-      "ONDO"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "4c53f9e4f5ae392d",
     "title": "Ethereum Whale Wakes up After 10 Years to Move Massive Holdings: Details Inside",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5212,6 +5202,16 @@
     "sent_at": "2026-12-21T06:44:03.172458+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "d7bd8f34e673ba8f",
+    "title": "BKG即将上线 INIT、SKYAI 永续合约",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-21T07:04:02.156408+00:00",
+    "tokens": [
+      "INIT"
     ],
     "lang": "zh-TW"
   }
