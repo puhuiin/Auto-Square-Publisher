@@ -1,15 +1,5 @@
 [
   {
-    "id": "215576da0ad69cc5",
-    "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
-    "source": "The Block (机构与政策)",
-    "sent_at": "2026-12-12T16:24:06.981697+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "6a255b096872ec41",
     "title": "Attacker nets about $5.19 million from Solana protocol Hylo in 12-second flash loan exploit",
     "source": "Crypto Briefing (深度与研报)",
@@ -5220,6 +5210,18 @@
     "tokens": [
       "USDC",
       "SOL",
+      "ETH",
+      "KITE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "c5a033571608f122",
+    "title": "规模仅占传统基金市场的 0.02%,DeFi 金库为何是被低估的链上生意?",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-21T14:24:20.711723+00:00",
+    "tokens": [
+      "USDC",
       "ETH",
       "KITE"
     ],
