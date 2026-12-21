@@ -18,12 +18,6 @@
   "strategy_guidance": "重点追踪今日（12月21日）及23日密集上线的TradFi系列永续合约，结合第18季现货交易赛（$KITE）与Monad（$MON）理财活动，通过发布技术分析或活动参与攻略引导读者互动。利用“年终专属”与“新年礼包”的限时紧迫感，优先发布冲刺提醒类内容，以提升Write to Earn互动奖励权重。",
   "last_updated": "2026-12-21T12:23:44.712846Z",
   "_feed_health": {
-    "ZyCrypto (新币与空投)": {
-      "fails": 1,
-      "chain_at": "2026-12-20T19:43:34.087767+00:00",
-      "last_fail": "2026-12-21T07:03:36.855298+00:00",
-      "reset_at": "2026-12-21T12:43:37.199042+00:00"
-    },
     "金色财经快讯 (聚合·RSSHub)": {
       "fails": 1,
       "chain_at": "2026-12-21T06:23:54.742007+00:00",
@@ -35,13 +29,7 @@
     "date": "2026-10-18",
     "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
-  "_llm_breaker": {
-    "Preset-google": {
-      "fails": 1,
-      "cooldown_until": "2026-12-21T12:55:12.384340+00:00",
-      "last_fail": "2026-12-21T12:45:12.384367+00:00"
-    }
-  },
+  "_llm_breaker": {},
   "_article_sent_date": "2026-12-21",
   "_publish_park": {},
   "_intel_refresh_fail": {},
