@@ -1,15 +1,5 @@
 [
   {
-    "id": "b6a55dd01e0dbd1a",
-    "title": "Ledger Taproot漏洞事件中超6300枚Ordinals铭文获救,挽回资产价值至少25 BTC",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-13T01:43:54.884850+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "f728799544e59c2d",
     "title": "Upbit and Bithumb suspend CFX deposits and withdrawals over Conflux block issues",
     "source": "Crypto Briefing (深度与研报)",
@@ -5234,6 +5224,17 @@
     "sent_at": "2026-12-21T21:24:18.150204+00:00",
     "tokens": [
       "ONDO",
+      "KITE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "fb70e8bd2c5ebcee",
+    "title": "Chainlink Price Fails to Hold $8 Twice. Is $9 Still in Reach?",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-21T21:44:05.752975+00:00",
+    "tokens": [
+      "LINK",
       "KITE"
     ],
     "lang": "en"
