@@ -1,17 +1,5 @@
 [
   {
-    "id": "e3759bde5fb3940c",
-    "title": "Solana and BNB Chain hold about 67% of tokenized stock market cap, Token Terminal data shows",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-12T20:43:59.389637+00:00",
-    "tokens": [
-      "BNB",
-      "SOL",
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "b13d31c8254ac2d3",
     "title": "协议费拟上调150%,Uniswap就部分v4池启动链上治理投票",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5230,6 +5218,17 @@
     "sent_at": "2026-12-21T18:04:30.408451+00:00",
     "tokens": [
       "BTC",
+      "KITE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "6907a345937ab030",
+    "title": "ONDO Price Crashes 18% in 24 Hours on $271 Million in Trades",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-21T18:24:46.058633+00:00",
+    "tokens": [
+      "ONDO",
       "KITE"
     ],
     "lang": "en"
