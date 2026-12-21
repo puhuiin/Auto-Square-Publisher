@@ -1,16 +1,5 @@
 [
   {
-    "id": "6a255b096872ec41",
-    "title": "Attacker nets about $5.19 million from Solana protocol Hylo in 12-second flash loan exploit",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-12T16:44:07.194596+00:00",
-    "tokens": [
-      "SOL",
-      "BNB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "62036ba30005c07b",
     "title": "Why one day lasts 72 hours for the new 3x Bitcoin ETF",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5224,6 +5213,16 @@
       "USDC",
       "ETH",
       "KITE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "ff09a5007b36aa0d",
+    "title": "某巨鲸高位买入2.5万枚ZEC,50天后持仓价值缩水至1608万美元",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-21T14:44:11.728840+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "en"
   }
