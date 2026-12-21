@@ -1,16 +1,5 @@
 [
   {
-    "id": "08271622ea9be4bc",
-    "title": "Stellar (XLM) Beats XRP Ledger in Tokenized Funds Growth by Over 8X",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-12T16:03:59.030175+00:00",
-    "tokens": [
-      "XLM",
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "215576da0ad69cc5",
     "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
     "source": "The Block (机构与政策)",
@@ -5222,5 +5211,18 @@
       "SHIB"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "c8c961bc14094447",
+    "title": "2027年1月推出,MoonPay稳定币Visa借记卡首批支持USDC、USDT和PYUSD",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-21T14:04:29.287057+00:00",
+    "tokens": [
+      "USDC",
+      "SOL",
+      "ETH",
+      "KITE"
+    ],
+    "lang": "en"
   }
 ]
