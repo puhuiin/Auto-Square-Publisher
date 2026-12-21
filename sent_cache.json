@@ -1,15 +1,5 @@
 [
   {
-    "id": "3ad966ee88d18b88",
-    "title": "Cosmos Labs联合生态团队启动后量子迁移准备工作",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-12T13:24:07.474238+00:00",
-    "tokens": [
-      "TIA"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "b1613c1e6be719d2",
     "title": "Shiba Inu (SHIB) Burn Rate Surges 544% as Price Bounces Back",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5220,5 +5210,16 @@
       "ETH"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "862eddd154923b13",
+    "title": "Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught",
+    "source": "Bitcoin Magazine (比特币核心)",
+    "sent_at": "2026-12-21T11:04:07.328861+00:00",
+    "tokens": [
+      "BTC",
+      "KITE"
+    ],
+    "lang": "zh-CN"
   }
 ]
