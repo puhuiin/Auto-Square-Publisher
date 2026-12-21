@@ -1,25 +1,5 @@
 [
   {
-    "id": "277d4b0eab97d798",
-    "title": "BNB Chain says 81% of tokenized rates issuance happened outside US hours",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-12T00:26:03.032332+00:00",
-    "tokens": [
-      "BNB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "02c26fd9d4e3a5ab",
-    "title": "彭博:比特币量子安全之争升温,社区面临放任风险、限期迁移或冻结资产三种选择",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-12T01:30:11.509577+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "44f009e5ff5a249a",
     "title": "Arthur Hayes向FalconX转入100万枚USDC,随后收到价值101万美元的HYPE、ENA与UNI",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5215,5 +5195,26 @@
       "KITE"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "36410fbb3337ad3f",
+    "title": "Polymarket Gives XRP Price Just 14% Odds of Hitting $2 Before 2028",
+    "source": "Bitcoin.com (比特币主线与机构)",
+    "sent_at": "2026-12-21T01:04:40.806193+00:00",
+    "tokens": [
+      "XRP",
+      "RLUSD"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "fa7abc51488433dc",
+    "title": "Zelle’s Solana Demo Previewed Cross-Border Payments",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-21T01:08:33.366114+00:00",
+    "tokens": [
+      "SOL"
+    ],
+    "lang": "zh-CN"
   }
 ]
