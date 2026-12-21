@@ -1,15 +1,5 @@
 [
   {
-    "id": "987b75f01cf16015",
-    "title": "Coinbase, PayPal, and Ripple Among 83 Crypto Organizations Pledging Post-Quantum Roadmaps",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-12-12T23:04:19.490031+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "3f5b4a0fef9720c6",
     "title": "Why Is Arthur Hayes Buying Altcoins Days After a Fed Rate Hike?",
     "source": "BeInCrypto (山寨与行情)",
@@ -5232,6 +5222,17 @@
     "tokens": [
       "ENA",
       "KITE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "ab25ea8da29d709d",
+    "title": "BNB Price Struggles to Break $457. Can It Reach $500 Before the End of 2026?",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-21T19:44:22.646713+00:00",
+    "tokens": [
+      "BNB",
+      "BTC"
     ],
     "lang": "en"
   }
