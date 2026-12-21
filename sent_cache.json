@@ -1,15 +1,5 @@
 [
   {
-    "id": "dce58d233211df57",
-    "title": "Chainalysis:超300亿美元比特币一周内转出量子易受攻击地址,暴露供应占比降至33%",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-12T18:03:57.504314+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "0ca063e6c735e8e6",
     "title": "Bitcoin Outlook Divides Analysts: Bitfinex Warns of $36K Bottom While CoinShares Sees $90K Rally",
     "source": "ZyCrypto (新币与空投)",
@@ -5224,6 +5214,17 @@
     "tokens": [
       "LTC",
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "8d0fbc3165bcf4ea",
+    "title": "Solana:代币化股票 NVDAx 持有者达 25 万",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-21T16:04:21.417270+00:00",
+    "tokens": [
+      "SOL",
+      "KITE"
     ],
     "lang": "en"
   }
