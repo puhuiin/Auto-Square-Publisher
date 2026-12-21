@@ -1,15 +1,5 @@
 [
   {
-    "id": "85e57f9fa72d4dc7",
-    "title": "XRP Open Interest Crashes to Its Two-Year Low",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-12T14:44:29.795872+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "dbae122544ef82e6",
     "title": "Claude协助发现Zcash隐私池四年漏洞,可无限伪造ZEC",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5223,5 +5213,15 @@
       "USDC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "2db954e0132ec354",
+    "title": "从库币砍光年终奖到两万开发者离场:这一轮币圈失业的人,最后都去了哪?",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-21T12:06:57.584855+00:00",
+    "tokens": [
+      "ETH"
+    ],
+    "lang": "zh-TW"
   }
 ]
