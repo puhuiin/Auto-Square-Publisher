@@ -1,15 +1,5 @@
 [
   {
-    "id": "3106b02834bc9f81",
-    "title": "Rates Exchange Opens Aave Borrow-Rate Swaps on Base",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-12T18:44:12.826475+00:00",
-    "tokens": [
-      "AAVE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "b1930a9f47354587",
     "title": "Investors Poured $769 Million Into Fidelity's Bitcoin ETF. Then the Fed Hiked",
     "source": "BeInCrypto (山寨与行情)",
@@ -5225,6 +5215,17 @@
     "sent_at": "2026-12-21T16:24:05.654338+00:00",
     "tokens": [
       "ADA"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "06a540263ca6794c",
+    "title": "Does Ripple’s $3 Billion Stablecoin Really Drive XRP Demand?",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-21T16:44:22.242528+00:00",
+    "tokens": [
+      "XRP",
+      "RLUSD"
     ],
     "lang": "en"
   }
