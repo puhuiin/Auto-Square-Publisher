@@ -1,26 +1,5 @@
 [
   {
-    "id": "fff9d3c5b0b4e192",
-    "title": "SBI Holdings faces $110.8M loss on XRP treasury investment as XRP risks falling to $0.65",
-    "source": "CoinJournal (山寨异动)",
-    "sent_at": "2026-12-12T00:03:56.853398+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "24d132eb1dd55f25",
-    "title": "Near Protocol (NEAR), Hyperliquid (HYPE) and Solana (SOL) Price Analysis for December 12: Are Bears Dominating Again?",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-12T00:23:58.076170+00:00",
-    "tokens": [
-      "HYPE",
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "277d4b0eab97d798",
     "title": "BNB Chain says 81% of tokenized rates issuance happened outside US hours",
     "source": "Crypto Briefing (深度与研报)",
@@ -5210,5 +5189,31 @@
       "BNB"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "2255a738452e88d8",
+    "title": "Blockaid:Doge 跨鏈橋遭攻擊,黑客已套現約 208 萬美元",
+    "source": "深潮TechFlow (中文/繁体)",
+    "sent_at": "2026-12-21T00:44:18.512265+00:00",
+    "tokens": [
+      "BNB",
+      "DOGE",
+      "ETH",
+      "KITE"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "bd9873fe0c3359d1",
+    "title": "本周 MON、SOSO、XPL 等代币将迎来大额代币解锁",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-21T00:47:47.971329+00:00",
+    "tokens": [
+      "MON",
+      "XPL",
+      "ID",
+      "KITE"
+    ],
+    "lang": "zh-TW"
   }
 ]
