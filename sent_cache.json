@@ -1,15 +1,5 @@
 [
   {
-    "id": "9c9a2c6e606ba542",
-    "title": "Vitalik呼吁减少数据收集及解密密钥持有方,将数据收集降至最低限度",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-12T08:24:04.121242+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "307f69e01150363d",
     "title": "Retail Is Buying the Bitcoin Crash, but the FTX Bottom Saw Three Times the Rush",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5212,6 +5202,19 @@
     "sent_at": "2026-12-21T07:26:36.678844+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "18452fa5cd85cc54",
+    "title": "对话 GMGN Haze:全球 MEME 交易终端头部玩家,过去三年的思考与坚持",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-21T07:57:23.233698+00:00",
+    "tokens": [
+      "MEME",
+      "TRUMP",
+      "SOL",
+      "USDC"
     ],
     "lang": "zh-CN"
   }
