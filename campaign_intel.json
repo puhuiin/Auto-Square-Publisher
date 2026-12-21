@@ -19,6 +19,12 @@
   "strategy_guidance": "优先追更仍在进行且无过期日期的活动：Spot Trading Tournament Season 18（$KITE 券）、Binance Treats Futures（100,000 USDC）、MON/RLUSD 理财与新上线 TradFi 合约/bStocks 交易对；快讯帖用“活动规则拆解+参与路径+风险提示”模板，把 $KITE/$MON/$RLUSD/$BNB 奖励机制嵌入现货、合约、理财教程，引导读者在 Binance Square 评论区互动拿 Write2Earn 评论与互动奖励，并明确提示交易风险、不暗示参与活动会有交易收益。当前最需优先追的是 Year-End Exclusive（年末临近），建议用“活动冲刺/抄作业”角度拆解入金/买币任务与 $USDC 奖励页面，同时复盘 Season 17/18 规则差异，提醒读者以官方条款为准。",
   "last_updated": "2026-12-21T00:04:26.069507Z",
   "_feed_health": {
+    "金色财经快讯 (聚合·RSSHub)": {
+      "fails": 1,
+      "chain_at": "2026-12-21T06:23:54.742007+00:00",
+      "last_fail": "2026-12-21T06:23:54.742007+00:00",
+      "reset_at": "2026-12-21T08:47:16.557750+00:00"
+    },
     "ZyCrypto (新币与空投)": {
       "fails": 1,
       "chain_at": "2026-12-20T19:43:34.087767+00:00",
@@ -30,17 +36,11 @@
       "chain_at": "2026-12-21T01:46:36.859035+00:00",
       "last_fail": "2026-12-21T03:26:35.808836+00:00",
       "parked_until": "2026-12-21T09:26:35.808836+00:00"
-    },
-    "金色财经快讯 (聚合·RSSHub)": {
-      "fails": 1,
-      "chain_at": "2026-12-21T06:23:54.742007+00:00",
-      "last_fail": "2026-12-21T06:23:54.742007+00:00",
-      "reset_at": "2026-12-21T08:47:16.557750+00:00"
     }
   },
   "_fallback_image": {
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
-    "date": "2026-10-18"
+    "date": "2026-10-18",
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-12-21",
