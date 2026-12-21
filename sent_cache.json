@@ -1,15 +1,5 @@
 [
   {
-    "id": "0ca063e6c735e8e6",
-    "title": "Bitcoin Outlook Divides Analysts: Bitfinex Warns of $36K Bottom While CoinShares Sees $90K Rally",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-12-12T18:24:13.537734+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "3106b02834bc9f81",
     "title": "Rates Exchange Opens Aave Borrow-Rate Swaps on Base",
     "source": "The Defiant (DeFi 深度)",
@@ -5225,6 +5215,16 @@
     "tokens": [
       "SOL",
       "KITE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "7f739a9ee9788076",
+    "title": "Anthropic’s Claude AI Predicts a Monster Cardano Rally to $4.20: Could ADA Do It?",
+    "source": "CryptoNews (全球快讯)",
+    "sent_at": "2026-12-21T16:24:05.654338+00:00",
+    "tokens": [
+      "ADA"
     ],
     "lang": "en"
   }

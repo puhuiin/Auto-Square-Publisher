@@ -22,20 +22,14 @@
       "fails": 1,
       "chain_at": "2026-12-21T06:23:54.742007+00:00",
       "last_fail": "2026-12-21T13:43:56.320943+00:00",
-      "reset_at": "2026-12-21T16:04:00.233588+00:00"
+      "reset_at": "2026-12-21T16:23:42.405569+00:00"
     }
   },
   "_fallback_image": {
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
-    "date": "2026-10-18"
+    "date": "2026-10-18",
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
-  "_llm_breaker": {
-    "Preset-google": {
-      "cooldown_until": "2026-12-21T16:24:04.109913+00:00",
-      "fails": 2,
-      "last_fail": "2026-12-21T16:04:04.109930+00:00"
-    }
-  },
+  "_llm_breaker": {},
   "_article_sent_date": "2026-12-21",
   "_publish_park": {},
   "_intel_refresh_fail": {},
