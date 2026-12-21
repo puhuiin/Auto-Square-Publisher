@@ -1,15 +1,5 @@
 [
   {
-    "id": "a496520f919a8e8c",
-    "title": "Bithumb因CFX网络出块中断暂停CFX充提",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-13T00:43:56.785548+00:00",
-    "tokens": [
-      "CFX"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "b6a55dd01e0dbd1a",
     "title": "Ledger Taproot漏洞事件中超6300枚Ordinals铭文获救,挽回资产价值至少25 BTC",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5233,6 +5223,17 @@
     "tokens": [
       "BBB",
       "SOL",
+      "KITE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "ffe6b943602e2314",
+    "title": "ONDO Token Plunges 15% After Delaware Court Backs Late Founder’s Mother as CEO",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-21T21:24:18.150204+00:00",
+    "tokens": [
+      "ONDO",
       "KITE"
     ],
     "lang": "en"
