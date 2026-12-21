@@ -1,17 +1,5 @@
 [
   {
-    "id": "970f3b3c7e44ff72",
-    "title": "星球午讯",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-12T05:44:04.994851+00:00",
-    "tokens": [
-      "BTC",
-      "HYPE",
-      "ENA"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "67bb3f3251348784",
     "title": "XRP Is Down 58% in 2026: Can a Santa Rally Actually Save It?",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5213,6 +5201,17 @@
       "ONDO",
       "SKY",
       "PENDLE"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "4d3c0c5cbf114275",
+    "title": "Gate 拓展链上稳定币收益场景:链上赚币推出 Aave V4 Vault,首批开放 USDT、USDC、USDG",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-21T03:27:00.729640+00:00",
+    "tokens": [
+      "USDC",
+      "AAVE"
     ],
     "lang": "zh-CN"
   }
