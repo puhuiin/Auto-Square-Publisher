@@ -1,15 +1,5 @@
 [
   {
-    "id": "7f7ca55f2204c8bf",
-    "title": "Solana’s Hylo Protocol Hit by $5.19M Flash-Loan Exploit",
-    "source": "Bitcoin.com (比特币主线与机构)",
-    "sent_at": "2026-12-12T20:03:30.169931+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "0b43a028e86ff4d8",
     "title": "212 Billion SHIB in 24 Hours: Shiba Inu Netflow Slumps 446%",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5228,6 +5218,17 @@
     "tokens": [
       "USDC",
       "BTC",
+      "KITE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "d35a2f5b67ae4218",
+    "title": "ONDO crypto crashes 14%, hits an all-time low – Why recovery remains uncertain",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-21T17:44:31.769111+00:00",
+    "tokens": [
+      "ONDO",
       "KITE"
     ],
     "lang": "en"
