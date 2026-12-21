@@ -1,15 +1,5 @@
 [
   {
-    "id": "62036ba30005c07b",
-    "title": "Why one day lasts 72 hours for the new 3x Bitcoin ETF",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-12T17:03:51.347500+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "3e8ec60a71619622",
     "title": "Hylo遭519万美元闪电贷攻击,hyUSD脱锚低至0.31美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5223,6 +5213,18 @@
     "sent_at": "2026-12-21T14:44:11.728840+00:00",
     "tokens": [
       "ZEC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "4ca6e1d0cf4c9fe1",
+    "title": "Arbitrum发布首份机构采用报告:机构投资者正转向关注加密网络收入及长期基本面",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-21T15:04:49.569503+00:00",
+    "tokens": [
+      "ARB",
+      "BTC",
+      "ETH"
     ],
     "lang": "en"
   }
