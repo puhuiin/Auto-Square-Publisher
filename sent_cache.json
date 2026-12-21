@@ -1,17 +1,5 @@
 [
   {
-    "id": "9726ee3c80c3a2cc",
-    "title": "Hylo:被盗资金已从Solana转移至以太坊,攻击者将1428枚ETH兑换为208万枚USDS",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-13T02:04:27.790300+00:00",
-    "tokens": [
-      "ETH",
-      "USDS",
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "ed6ec749a1b05a63",
     "title": "Bitcoin Whales Stay Active Below $50,000, but Are They Buying?",
     "source": "NewsBTC (比特币与山寨)",
@@ -5240,5 +5228,16 @@
       "ETH"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "2c1a8577ea3c7818",
+    "title": "Aave在以太坊V3和V4上支持借入USAT",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-21T22:24:01.466901+00:00",
+    "tokens": [
+      "AAVE",
+      "ETH"
+    ],
+    "lang": "zh-TW"
   }
 ]
