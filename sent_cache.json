@@ -1,15 +1,5 @@
 [
   {
-    "id": "a15bc5f4a3e8fff5",
-    "title": "Bitcoin Price Crash: What an 89% Drop in Trading Volume Really Means",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-12-14T00:49:12.240349+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "bf0928682e88b14e",
     "title": "某巨鲸在Hyperliquid持有460万美元仓位,累计盈利548万美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5254,6 +5244,16 @@
     "sent_at": "2026-12-22T19:44:06.809277+00:00",
     "tokens": [
       "SHIB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "5dae420545f48417",
+    "title": "XRP Price Prediction: Is $0.72 Next After Two Failed Runs at $0.80?",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-22T20:04:35.935236+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
