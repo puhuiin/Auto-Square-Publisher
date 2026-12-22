@@ -1,15 +1,5 @@
 [
   {
-    "id": "a55fd4f0c5a3b0cd",
-    "title": "XRP Gets Mention in SanDisk’s New Hardware Wallet Patent",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-13T19:03:53.727733+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "9d5a83b9d2fae450",
     "title": "Bitcoin Options Expiry: $12.4 Billion on Christmas. Can BTC Hit $64K?",
     "source": "Bitcoinist (比特币向)",
@@ -5264,6 +5254,16 @@
     "tokens": [
       "ZK",
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "8f2d2665c0d2e7d3",
+    "title": "Solana基金会设定2027年增长目标,RWA与稳定币规模分别达500亿美元和250亿美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-22T15:05:11.136830+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "en"
   }
