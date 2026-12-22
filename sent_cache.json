@@ -1,16 +1,5 @@
 [
   {
-    "id": "d2ec4cfb409285cf",
-    "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
-    "source": "Cointelegraph (全球综合快讯)",
-    "sent_at": "2026-12-13T23:24:28.816545+00:00",
-    "tokens": [
-      "BTC",
-      "ETH"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "0529f71f73a3242d",
     "title": "分析:比特币面临量子计算安全挑战,华尔街代币化股票也难以置身事外",
     "source": "金色财经快讯 (聚合·RSSHub)",
@@ -5259,6 +5248,17 @@
     "sent_at": "2026-12-22T17:44:14.851192+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "5e0bf7d219fc9b66",
+    "title": "ApeChain Launches App for Switch to Chainlink CCIP",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-22T18:04:24.894581+00:00",
+    "tokens": [
+      "USDC",
+      "LINK"
     ],
     "lang": "en"
   }
