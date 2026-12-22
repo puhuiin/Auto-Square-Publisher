@@ -1,15 +1,5 @@
 [
   {
-    "id": "3521f990be2f080a",
-    "title": "Bitcoin Faces a $12B Christmas Options Expiry as Traders Turn Defensive",
-    "source": "Bitcoin.com (比特币主线与机构)",
-    "sent_at": "2026-12-13T15:44:22.094790+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "1d99cb851aec4501",
     "title": "How a Bitcoin ETF can record an inflow without a new market purchase",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5255,6 +5245,18 @@
     "tokens": [
       "BTC",
       "KITE"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "2e77a8a4cdcb1a5b",
+    "title": "BitMine secures 5% of ETH supply – Why its Ethereum bet isn’t over",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-22T11:04:10.703038+00:00",
+    "tokens": [
+      "ETH",
+      "BTC",
+      "USDC"
     ],
     "lang": "zh-TW"
   }
