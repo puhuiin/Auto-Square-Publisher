@@ -1,15 +1,5 @@
 [
   {
-    "id": "0a36e6582dc454f7",
-    "title": "Why Goldman Sachs Quietly Pulled the Plug on Its Bitcoin ETF Just Before Launch",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-12-13T18:44:06.086021+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "a55fd4f0c5a3b0cd",
     "title": "XRP Gets Mention in SanDisk’s New Hardware Wallet Patent",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5262,6 +5252,17 @@
     "sent_at": "2026-12-22T14:24:41.521797+00:00",
     "tokens": [
       "SOL",
+      "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "0ca9da053f9c8375",
+    "title": "ZKsync启动紧急安全升级v0.34.2:以Airbender Prime替换依赖BN254的证明验证机制",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-22T14:44:03.001849+00:00",
+    "tokens": [
+      "ZK",
       "ETH"
     ],
     "lang": "en"
