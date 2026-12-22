@@ -1,25 +1,5 @@
 [
   {
-    "id": "c437fb40b5a1ba95",
-    "title": "XRP Privacy Amendment Nears Finish Line With Eight Votes Remaining",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-13T06:03:49.492087+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
-    "id": "c30c320636631a34",
-    "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
-    "source": "Cointelegraph (全球综合快讯)",
-    "sent_at": "2026-12-13T07:16:30.062484+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "43dbf800375a7655",
     "title": "Bitcoin Selling Pressure Eases? Short Term Holder Inflows Drop 77%",
     "source": "NewsBTC (比特币与山寨)",
@@ -5244,5 +5224,26 @@
       "ETH"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "d4b4bbc969c90b8c",
+    "title": "Two crypto bridge attacks cost nearly $10 million in two days",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-22T01:24:16.252567+00:00",
+    "tokens": [
+      "DOGE",
+      "KITE"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "9709702e0773f595",
+    "title": "某巨鲸解质押13.4832万枚HYPE,向币安、OKX和Bybit存入7.4832万枚HYPE",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-22T01:27:59.418845+00:00",
+    "tokens": [
+      "HYPE"
+    ],
+    "lang": "zh-CN"
   }
 ]
