@@ -1,17 +1,5 @@
 [
   {
-    "id": "df55914b4653e4d4",
-    "title": "加密板块涨跌互现,DeFi板块涨近2%,Layer2 及NFT 板块小幅下跌",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-14T02:03:51.450429+00:00",
-    "tokens": [
-      "ENA",
-      "UNI",
-      "HYPE"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "12229adf59f1f45f",
     "title": "Did AI really crack Bitcoin? The truth behind BTC’s 26% December slide",
     "source": "AMBCrypto (技术与链上)",
@@ -5251,6 +5239,16 @@
     "title": "Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade",
     "source": "Bitcoin Magazine (比特币核心)",
     "sent_at": "2026-12-22T21:24:07.762077+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "1a7e1599dc768e3d",
+    "title": "Polymarket:比特币2028年底前激活抗量子数字签名共识升级概率84%",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-22T21:44:07.080052+00:00",
     "tokens": [
       "BTC"
     ],
