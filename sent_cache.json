@@ -1,15 +1,5 @@
 [
   {
-    "id": "a1007556950fc3e5",
-    "title": "Conflux主网出现异常出块,尚未发现大规模异常代币发行或恶意攻击",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-13T05:40:40.623377+00:00",
-    "tokens": [
-      "CFX"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "c437fb40b5a1ba95",
     "title": "XRP Privacy Amendment Nears Finish Line With Eight Votes Remaining",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5242,6 +5232,16 @@
       "BTC",
       "ETH",
       "KITE"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "afdce8ce9da1750c",
+    "title": "在Genesis清算中获赔ETH最多巨鲸/机构再卖9950枚ETH,价值1471万美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-22T01:04:07.988804+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "zh-TW"
   }
