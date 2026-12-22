@@ -1,15 +1,5 @@
 [
   {
-    "id": "f5d10969a8b48163",
-    "title": "Anthropic’s Claude AI Predicts a Monster PEPE Surge to $0.000035: Could This Happen?",
-    "source": "CryptoNews (全球快讯)",
-    "sent_at": "2026-12-13T10:44:34.744907+00:00",
-    "tokens": [
-      "PEPE"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "5d69d3451c661a7d",
     "title": "Accretion承认误判Hylo攻击漏洞:7月审计曾发现问题,但下调至信息提示级别",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5247,6 +5237,17 @@
     "sent_at": "2026-12-22T05:04:21.256098+00:00",
     "tokens": [
       "ME"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "130666c8f69f9d9a",
+    "title": "Zcash Price Slips Below $600 After Wiping Out a 4 Day Rally",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-22T06:44:44.688756+00:00",
+    "tokens": [
+      "ZEC",
+      "KITE"
     ],
     "lang": "zh-CN"
   }
