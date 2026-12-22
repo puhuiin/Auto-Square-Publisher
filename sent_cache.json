@@ -1,15 +1,5 @@
 [
   {
-    "id": "54fe9c92a37bc767",
-    "title": "Binance Founder CZ Sets Christmas Deadline for BNB Chain Quantum Testnet",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-13T10:04:16.857707+00:00",
-    "tokens": [
-      "BNB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "9ef77d04201880e6",
     "title": "Shiba Inu (SHIB) Crosses 1 Billion Tokens Mark in Last 24 Hours",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5244,6 +5234,19 @@
     "tokens": [
       "STRK",
       "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "ea7d7f3f4a57aab2",
+    "title": "韩国散户加密美股投资大转向:Bitmine买盘缩水82.5%,Strategy登顶买入榜",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-22T04:44:00.445272+00:00",
+    "tokens": [
+      "USDC",
+      "ETH",
+      "BTC",
+      "KITE"
     ],
     "lang": "zh-CN"
   }
