@@ -1,15 +1,5 @@
 [
   {
-    "id": "b463ffe39e04b7e4",
-    "title": "V 神:AI 若真擊垮以太坊,身家縮水九成也不會賣",
-    "source": "BlockTempo (动区动趋中文/台湾繁体)",
-    "sent_at": "2026-12-13T18:03:57.116720+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "00d222481830714f",
     "title": "'I Am Not Selling': Vitalik Buterin Puts 90% of His Fortune on the Line Against AI Crypto Risks",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5264,5 +5254,15 @@
       "SHIB"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "bc1af34da3f7f63d",
+    "title": "BitMine 联合 Anchorage Digital、Coinbase 等成立后量子机构联盟,推动以太坊后量子迁移",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-22T14:04:44.946877+00:00",
+    "tokens": [
+      "ETH"
+    ],
+    "lang": "en"
   }
 ]
