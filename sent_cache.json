@@ -1,15 +1,5 @@
 [
   {
-    "id": "75995e02cd36e833",
-    "title": "ARK Invest sells another $6.9 million in Nvidia shares as stock slides",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-13T19:43:11.574081+00:00",
-    "tokens": [
-      "ARK"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "fa2f9b61425884c2",
     "title": "瑞士EFG银行联合SBI与Fireblocks完成Solana首笔代币化交易",
     "source": "金色财经快讯 (聚合·RSSHub)",
@@ -5264,6 +5254,16 @@
     "sent_at": "2026-12-22T15:24:35.006042+00:00",
     "tokens": [
       "GRAM"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "7287a88b042a7c29",
+    "title": "Bitcoin ETF Holders Need a 67% Rally to Erase a 40% Loss",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-22T15:44:36.528758+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
