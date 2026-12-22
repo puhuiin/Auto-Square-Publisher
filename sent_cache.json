@@ -1,15 +1,5 @@
 [
   {
-    "id": "cb35df3bd28fe2c7",
-    "title": "$1 XRP Comeback Is Troublesome With This Trading Volume",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-13T14:19:54.490501+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "37c4b419aed8c8ca",
     "title": "XRP Ledger Post-Quantum Upgrade: Three Areas Ripple Is Working to Protect",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5253,6 +5243,16 @@
       "ZEC",
       "BTC",
       "KITE"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "04c643e14c5e6ae4",
+    "title": "持仓总量升至264.39万枚,DeFi Development Corp增持4950枚SOL",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-22T09:04:18.720041+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "zh-TW"
   }
