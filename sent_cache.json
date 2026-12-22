@@ -1,15 +1,5 @@
 [
   {
-    "id": "7caf49b7e8ef9895",
-    "title": "Conflux确认主网出块异常,将发布紧急hardfork修复",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-13T04:44:14.655564+00:00",
-    "tokens": [
-      "CFX"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "1f6a842c6f96af57",
     "title": "CZ:BNB Chain后量子钱包Demo已就绪,测试网即将上线",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5241,5 +5231,16 @@
       "HYPE"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "d760aa85c181cded",
+    "title": "Solana Has Lost $60 Three Times. Can SOL Hold It by Year End?",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-22T00:27:22.065333+00:00",
+    "tokens": [
+      "SOL",
+      "BTC"
+    ],
+    "lang": "zh-CN"
   }
 ]
