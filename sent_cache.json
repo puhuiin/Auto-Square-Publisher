@@ -1,15 +1,5 @@
 [
   {
-    "id": "5d69d3451c661a7d",
-    "title": "Accretion承认误判Hylo攻击漏洞:7月审计曾发现问题,但下调至信息提示级别",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-13T11:03:59.078940+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "67a9d7ca23896057",
     "title": "Shiba Inu Developer Addresses Shibarium Website Outage: Is Network Safe?",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5250,5 +5240,15 @@
       "KITE"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "8da5fcc152665320",
+    "title": "DexFi两个管理签名账户遭入侵,已确认856.97枚ETH被转至10个地址",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-22T07:04:27.242478+00:00",
+    "tokens": [
+      "ETH"
+    ],
+    "lang": "zh-TW"
   }
 ]
