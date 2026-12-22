@@ -1,15 +1,5 @@
 [
   {
-    "id": "1d99cb851aec4501",
-    "title": "How a Bitcoin ETF can record an inflow without a new market purchase",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-13T16:04:11.365753+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "c398b6a4445e4c29",
     "title": "Developer reportedly inscribes open-source AI language model on Bitcoin to resist censorship",
     "source": "Crypto Briefing (深度与研报)",
@@ -5259,5 +5249,15 @@
       "USDC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "23974cf5bd0de1f3",
+    "title": "Michael Saylor:即使比特币明日跌至8美元,Strategy也不会被清算",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-22T11:24:05.368892+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
   }
 ]
