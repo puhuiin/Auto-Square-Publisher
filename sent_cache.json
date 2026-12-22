@@ -1,15 +1,5 @@
 [
   {
-    "id": "d9e0459a378eb2a0",
-    "title": "32 年来第三次,美联储加息与物价下跌同周出现,市场究竟在担忧什么?",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-14T01:44:43.044912+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "df55914b4653e4d4",
     "title": "加密板块涨跌互现,DeFi板块涨近2%,Layer2 及NFT 板块小幅下跌",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5253,6 +5243,16 @@
     "sent_at": "2026-12-22T21:04:14.845774+00:00",
     "tokens": [
       "ZEC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "56134000cdb9c62e",
+    "title": "Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade",
+    "source": "Bitcoin Magazine (比特币核心)",
+    "sent_at": "2026-12-22T21:24:07.762077+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
