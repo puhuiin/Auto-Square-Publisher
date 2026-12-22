@@ -18,6 +18,12 @@
   "strategy_guidance": "最紧迫的是 BALLER SQUAD S1 圣诞季（临近 12/25），用“赛程预测+组队抄作业+冲刺复盘”角度优先追贴，评论区只引导参与互动拿奖励，不暗示交易回报。日常快讯优先结合 Spot Trading Tournament Season 18（$KITE）、Binance Treats Futures（$USDC）和明日 TradFi 永续合约上线做“活动+盘面/产品”二创，带上 #TradingTournament #Futures，放大 Write to Earn 曝光与交易返佣内容转化。次级节奏可覆盖 Year-End Exclusive 的年底倒计时、Monad（$MON）产品、RLUSD 持仓、Word of the Day（$BNB）与 Academy BTC 测验，用活动冲刺/复盘/抄作业模板持续追热度。",
   "last_updated": "2026-12-22T00:26:58.824008Z",
   "_feed_health": {
+    "ZyCrypto (新币与空投)": {
+      "fails": 1,
+      "chain_at": "2026-12-22T01:23:41.146776+00:00",
+      "last_fail": "2026-12-22T01:23:41.146776+00:00",
+      "reset_at": "2026-12-22T04:03:39.948807+00:00"
+    },
     "CoinJournal (山寨异动)": {
       "fails": 3,
       "chain_at": "2026-12-22T01:44:06.192336+00:00",
@@ -35,23 +41,17 @@
       "chain_at": "2026-12-21T06:23:54.742007+00:00",
       "last_fail": "2026-12-22T04:03:56.678130+00:00",
       "reset_at": "2026-12-22T03:43:42.514587+00:00"
-    },
-    "ZyCrypto (新币与空投)": {
-      "fails": 1,
-      "chain_at": "2026-12-22T01:23:41.146776+00:00",
-      "last_fail": "2026-12-22T01:23:41.146776+00:00",
-      "reset_at": "2026-12-22T04:03:39.948807+00:00"
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
   "_llm_breaker": {
     "Preset-google": {
-      "cooldown_until": "2026-12-22T04:24:01.444320+00:00",
       "fails": 2,
-      "last_fail": "2026-12-22T04:04:01.444338+00:00"
+      "last_fail": "2026-12-22T04:04:01.444338+00:00",
+      "cooldown_until": "2026-12-22T04:24:01.444320+00:00"
     }
   },
   "_article_sent_date": "2026-12-22",
