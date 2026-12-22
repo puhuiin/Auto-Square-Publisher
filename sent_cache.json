@@ -1,25 +1,5 @@
 [
   {
-    "id": "43dbf800375a7655",
-    "title": "Bitcoin Selling Pressure Eases? Short Term Holder Inflows Drop 77%",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-12-13T07:44:19.658307+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
-    "id": "074962ef51012db4",
-    "title": "分析:比特币暴跌引发韩国抄底热潮,泡菜溢价一度升至4.81%",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-13T08:04:19.185463+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "5ff6ba1df91ec0ec",
     "title": "分析:比特幣暴跌引發韓國抄底熱潮,泡菜溢價一度升至4.81%",
     "source": "深潮TechFlow (中文/繁体)",
@@ -5245,5 +5225,25 @@
       "HYPE"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "5916a354aceaf9ba",
+    "title": "某巨鲸解除质押价值884万美元的HYPE,向交易所转入487万美元",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-22T01:44:49.691015+00:00",
+    "tokens": [
+      "HYPE"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "e50bcb6b9b2f382f",
+    "title": "美国 Ondo Finance 代理董事长拟启动新 CEO 遴选,公司称战略方向不变",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-22T01:47:55.830542+00:00",
+    "tokens": [
+      "ONDO"
+    ],
+    "lang": "zh-TW"
   }
 ]
