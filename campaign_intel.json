@@ -18,6 +18,17 @@
   "strategy_guidance": "最紧迫的是 BALLER SQUAD S1 圣诞季（临近 12/25），用“赛程预测+组队抄作业+冲刺复盘”角度优先追贴，评论区只引导参与互动拿奖励，不暗示交易回报。日常快讯优先结合 Spot Trading Tournament Season 18（$KITE）、Binance Treats Futures（$USDC）和明日 TradFi 永续合约上线做“活动+盘面/产品”二创，带上 #TradingTournament #Futures，放大 Write to Earn 曝光与交易返佣内容转化。次级节奏可覆盖 Year-End Exclusive 的年底倒计时、Monad（$MON）产品、RLUSD 持仓、Word of the Day（$BNB）与 Academy BTC 测验，用活动冲刺/复盘/抄作业模板持续追热度。",
   "last_updated": "2026-12-22T00:26:58.824008Z",
   "_feed_health": {
+    "CoinJournal (山寨异动)": {
+      "fails": 2,
+      "chain_at": "2026-12-22T01:44:06.192336+00:00",
+      "last_fail": "2026-12-22T02:04:08.463842+00:00"
+    },
+    "金色财经快讯 (聚合·RSSHub)": {
+      "fails": 1,
+      "chain_at": "2026-12-21T06:23:54.742007+00:00",
+      "last_fail": "2026-12-22T01:23:58.353697+00:00",
+      "reset_at": "2026-12-22T02:03:38.967305+00:00"
+    },
     "ZyCrypto (新币与空投)": {
       "fails": 1,
       "chain_at": "2026-12-22T01:23:41.146776+00:00",
@@ -29,22 +40,11 @@
       "chain_at": "2026-12-22T01:23:57.441145+00:00",
       "last_fail": "2026-12-22T01:23:57.441145+00:00",
       "reset_at": "2026-12-22T02:03:37.598184+00:00"
-    },
-    "金色财经快讯 (聚合·RSSHub)": {
-      "fails": 1,
-      "chain_at": "2026-12-21T06:23:54.742007+00:00",
-      "last_fail": "2026-12-22T01:23:58.353697+00:00",
-      "reset_at": "2026-12-22T02:03:38.967305+00:00"
-    },
-    "CoinJournal (山寨异动)": {
-      "fails": 2,
-      "chain_at": "2026-12-22T01:44:06.192336+00:00",
-      "last_fail": "2026-12-22T02:04:08.463842+00:00"
     }
   },
   "_fallback_image": {
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
-    "date": "2026-10-18"
+    "date": "2026-10-18",
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-12-22",
