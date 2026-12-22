@@ -1,16 +1,5 @@
 [
   {
-    "id": "a86977a09910f401",
-    "title": "XRP, Monero (XMR) and Dogecoin (DOGE) Price Analysis for December 14: Bounce Comes Unexpectedly",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-14T00:23:59.385208+00:00",
-    "tokens": [
-      "XRP",
-      "DOGE"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "f4dd195e6b84df74",
     "title": "本周 PIEVERSE、CRO、ZRO 等代币将迎来大额代币解锁,14 笔超 100 万美元合计约 2.69 亿美元",
     "source": "深潮TechFlow (中文/简体)",
@@ -5255,6 +5244,16 @@
     "title": "数十亿美元数字资产转移至一次性钱包,Coinbase宣布进入Code Red",
     "source": "Odaily星球日报 (中文快讯)",
     "sent_at": "2026-12-22T19:04:33.197830+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "2e70c01ad2243b0e",
+    "title": "Schiff Urges Saylor to Admit Bitcoin Failure to Avoid Bankruptcy",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-22T19:24:01.624399+00:00",
     "tokens": [
       "BTC"
     ],
