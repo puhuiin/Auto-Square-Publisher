@@ -1,15 +1,5 @@
 [
   {
-    "id": "0529f71f73a3242d",
-    "title": "分析:比特币面临量子计算安全挑战,华尔街代币化股票也难以置身事外",
-    "source": "金色财经快讯 (聚合·RSSHub)",
-    "sent_at": "2026-12-13T23:44:05.198851+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "c88f3e793ec03ac0",
     "title": "Base合约管理员权限落入攻击者,Unlock Labs将于2027年1月15日关停托管服务",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5259,6 +5249,16 @@
     "tokens": [
       "USDC",
       "LINK"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "3bd4b0d885bcf570",
+    "title": "EMURGO and Yoroi Retire as Cardano Voting Delegates",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-22T18:24:22.314297+00:00",
+    "tokens": [
+      "ADA"
     ],
     "lang": "en"
   }
