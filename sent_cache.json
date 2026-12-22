@@ -1,15 +1,5 @@
 [
   {
-    "id": "2f751ef29d3865c5",
-    "title": "分析師:ETH暴跌引發投資者拋售,幣安月均流入量升至2.7萬枚",
-    "source": "深潮TechFlow (中文/繁体)",
-    "sent_at": "2026-12-13T09:24:15.149447+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "54fe9c92a37bc767",
     "title": "Binance Founder CZ Sets Christmas Deadline for BNB Chain Quantum Testnet",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5243,6 +5233,17 @@
     "tokens": [
       "BTC",
       "KITE"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "787c7c4332983996",
+    "title": "XT 会客厅|成也格局,败也格局:树姐的加密生涯与交易复盘",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-22T04:04:41.693938+00:00",
+    "tokens": [
+      "STRK",
+      "ETH"
     ],
     "lang": "zh-CN"
   }
