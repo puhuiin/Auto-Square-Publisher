@@ -1,15 +1,5 @@
 [
   {
-    "id": "63013b0db7db6922",
-    "title": "Aave借款成本可锁定,Rates Exchange在Base上线利率互换",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-13T17:43:58.048147+00:00",
-    "tokens": [
-      "AAVE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "b463ffe39e04b7e4",
     "title": "V 神:AI 若真擊垮以太坊,身家縮水九成也不會賣",
     "source": "BlockTempo (动区动趋中文/台湾繁体)",
@@ -5260,6 +5250,18 @@
     "sent_at": "2026-12-22T13:04:34.751721+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "810edca81bd461fc",
+    "title": "Can PEPE Erase Shiba Inu’s $230M Lead Among the Top 3 Meme Coins?",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-22T13:44:15.905844+00:00",
+    "tokens": [
+      "PEPE",
+      "DOGE",
+      "SHIB"
     ],
     "lang": "zh-CN"
   }
