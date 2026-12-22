@@ -1,15 +1,5 @@
 [
   {
-    "id": "1f6a842c6f96af57",
-    "title": "CZ:BNB Chain后量子钱包Demo已就绪,测试网即将上线",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-13T05:04:10.842783+00:00",
-    "tokens": [
-      "BNB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "a1007556950fc3e5",
     "title": "Conflux主网出现异常出块,尚未发现大规模异常代币发行或恶意攻击",
     "source": "深潮TechFlow (中文/简体)",
@@ -5242,5 +5232,17 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "c99ac1d8a51a49ef",
+    "title": "加密早報:Anthropic 正式推出 Claude Opus 5.6 ,Strategy 上週增持 1500 枚 BTC",
+    "source": "深潮TechFlow (中文/繁体)",
+    "sent_at": "2026-12-22T00:47:17.410823+00:00",
+    "tokens": [
+      "BTC",
+      "ETH",
+      "KITE"
+    ],
+    "lang": "zh-TW"
   }
 ]
