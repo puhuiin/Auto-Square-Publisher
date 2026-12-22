@@ -1,15 +1,5 @@
 [
   {
-    "id": "9ef77d04201880e6",
-    "title": "Shiba Inu (SHIB) Crosses 1 Billion Tokens Mark in Last 24 Hours",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-13T10:23:53.903748+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "f5d10969a8b48163",
     "title": "Anthropic’s Claude AI Predicts a Monster PEPE Surge to $0.000035: Could This Happen?",
     "source": "CryptoNews (全球快讯)",
@@ -5247,6 +5237,16 @@
       "ETH",
       "BTC",
       "KITE"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "157ab41bfd4a9e69",
+    "title": "Gate CMO Kyle Chiu 于 Entrepreneur ME 发表专栏,探讨品牌长期价值与安全信任建设",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-22T05:04:21.256098+00:00",
+    "tokens": [
+      "ME"
     ],
     "lang": "zh-CN"
   }
