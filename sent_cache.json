@@ -1,15 +1,5 @@
 [
   {
-    "id": "a3453ff7a8b2e139",
-    "title": "继Upbit和Bithumb后,Coinone也暂停CFX充提",
-    "source": "金色财经快讯 (聚合·RSSHub)",
-    "sent_at": "2026-12-13T04:24:44.977496+00:00",
-    "tokens": [
-      "CFX"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "7caf49b7e8ef9895",
     "title": "Conflux确认主网出块异常,将发布紧急hardfork修复",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5239,5 +5229,17 @@
       "ETH"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "630439328e054a08",
+    "title": "Bitcoin (BTC), Shiba Inu (SHIB) and Hyperliquid (HYPE) Price Analysis for December 22: Volatility Surge Is Around the Corner",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-22T00:24:01.626738+00:00",
+    "tokens": [
+      "BTC",
+      "SHIB",
+      "HYPE"
+    ],
+    "lang": "zh-TW"
   }
 ]
