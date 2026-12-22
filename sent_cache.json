@@ -1,15 +1,5 @@
 [
   {
-    "id": "9d5a83b9d2fae450",
-    "title": "Bitcoin Options Expiry: $12.4 Billion on Christmas. Can BTC Hit $64K?",
-    "source": "Bitcoinist (比特币向)",
-    "sent_at": "2026-12-13T19:24:07.919410+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "75995e02cd36e833",
     "title": "ARK Invest sells another $6.9 million in Nvidia shares as stock slides",
     "source": "Crypto Briefing (深度与研报)",
@@ -5264,6 +5254,16 @@
     "sent_at": "2026-12-22T15:05:11.136830+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "801e0d4f885ba486",
+    "title": "TON Strategy 宣布高管过渡,CFO 兼 COO Sarah Olsen 与总法律顾问 Mary Marbach 将于 2027 年 1 月 31 日离任",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-22T15:24:35.006042+00:00",
+    "tokens": [
+      "GRAM"
     ],
     "lang": "en"
   }
