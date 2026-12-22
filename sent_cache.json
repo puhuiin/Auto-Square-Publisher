@@ -1,17 +1,5 @@
 [
   {
-    "id": "bf0928682e88b14e",
-    "title": "某巨鲸在Hyperliquid持有460万美元仓位,累计盈利548万美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-14T01:04:00.008774+00:00",
-    "tokens": [
-      "BTC",
-      "TRUMP",
-      "STRK"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "9b3024b1f05e290a",
     "title": "幣圈折戟,特朗普家族企業轉向「核聚變」",
     "source": "深潮TechFlow (中文/繁体)",
@@ -5254,6 +5242,17 @@
     "sent_at": "2026-12-22T20:04:35.935236+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "4c4bef115e035909",
+    "title": "Perplexity AI Predicts a Wild ETH Price Reversal to $2,800: Could This Happen?",
+    "source": "CryptoNews (全球快讯)",
+    "sent_at": "2026-12-22T20:24:09.668151+00:00",
+    "tokens": [
+      "ETH",
+      "BTC"
     ],
     "lang": "en"
   }
