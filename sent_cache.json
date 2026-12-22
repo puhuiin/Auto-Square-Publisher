@@ -1,17 +1,5 @@
 [
   {
-    "id": "84fc66e69356f916",
-    "title": "Crypto Bloodbath Far From Over? Pundit Projects Bitcoin Could Crash to $27K, XRP to $0.16 in Worst-Case Scenario",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-12-13T20:44:07.310349+00:00",
-    "tokens": [
-      "XRP",
-      "BTC",
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "c776f7a8945443a6",
     "title": "损失2.82亿美元,Trezor用户向假客服透露助记词后被盗1459枚BTC与205万枚LTC",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5265,6 +5253,16 @@
     "tokens": [
       "SOL",
       "USDC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "788e46c8346a4e3c",
+    "title": "TON Strategy CFO兼COO与总法律顾问将于1月31日离任",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-22T16:24:34.221233+00:00",
+    "tokens": [
+      "GRAM"
     ],
     "lang": "en"
   }
