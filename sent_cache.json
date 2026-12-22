@@ -1,16 +1,5 @@
 [
   {
-    "id": "c88f3e793ec03ac0",
-    "title": "Base合约管理员权限落入攻击者,Unlock Labs将于2027年1月15日关停托管服务",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-14T00:03:59.354133+00:00",
-    "tokens": [
-      "ETH",
-      "USDC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "014fe10b7885aa85",
     "title": "Cathie Wood Keeps Selling Nvidia as Stock Gives Back Its 31% Huang Rally",
     "source": "BeInCrypto (山寨与行情)",
@@ -5259,6 +5248,16 @@
     "sent_at": "2026-12-22T18:24:22.314297+00:00",
     "tokens": [
       "ADA"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "5a25747af2bb1ad7",
+    "title": "Santa Rally for Ethereum (ETH) Hinges on a Critical Development: Analyst",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-22T18:44:07.521601+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "en"
   }
