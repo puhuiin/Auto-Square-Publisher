@@ -1,16 +1,5 @@
 [
   {
-    "id": "014fe10b7885aa85",
-    "title": "Cathie Wood Keeps Selling Nvidia as Stock Gives Back Its 31% Huang Rally",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-12-14T00:06:39.119025+00:00",
-    "tokens": [
-      "ARK",
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "a86977a09910f401",
     "title": "XRP, Monero (XMR) and Dogecoin (DOGE) Price Analysis for December 14: Bounce Comes Unexpectedly",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5258,6 +5247,16 @@
     "sent_at": "2026-12-22T18:44:07.521601+00:00",
     "tokens": [
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "4fd38578f2f5be94",
+    "title": "数十亿美元数字资产转移至一次性钱包,Coinbase宣布进入Code Red",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-22T19:04:33.197830+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
