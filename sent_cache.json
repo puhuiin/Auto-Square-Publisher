@@ -1,17 +1,5 @@
 [
   {
-    "id": "2158c6b55ddb9040",
-    "title": "Arthur Hayes’ $2.6 Million Crypto Move: Why HYPE, ENA and UNI?",
-    "source": "Bitcoinist (比特币向)",
-    "sent_at": "2026-12-13T09:04:45.222324+00:00",
-    "tokens": [
-      "HYPE",
-      "ENA",
-      "UNI"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "2f751ef29d3865c5",
     "title": "分析師:ETH暴跌引發投資者拋售,幣安月均流入量升至2.7萬枚",
     "source": "深潮TechFlow (中文/繁体)",
@@ -5244,6 +5232,17 @@
       "BTC",
       "CKB",
       "STRK"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "f26e062bc6e52b0b",
+    "title": "评级下调至中性,Cantor Fitzgerald指出按46000美元计MARA的BTC持仓价值约9.4亿美元,并称其债务风险上升",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-22T03:44:06.565765+00:00",
+    "tokens": [
+      "BTC",
+      "KITE"
     ],
     "lang": "zh-CN"
   }
