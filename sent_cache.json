@@ -1,16 +1,5 @@
 [
   {
-    "id": "2579fbaddd4bfb90",
-    "title": "BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40%",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-12-13T13:44:00.251279+00:00",
-    "tokens": [
-      "BTC",
-      "PREDICT"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "e6b6b0ae9b5a198f",
     "title": "Shiba Inu (SHIB) Is 96% Below Record as Spot Buyers Return for First Time This Week",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5250,6 +5239,18 @@
     "sent_at": "2026-12-22T07:44:06.951555+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "3811a038ddd2eaea",
+    "title": "币安杠杆将于今日 17 时下架 INIT",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-22T08:04:22.504280+00:00",
+    "tokens": [
+      "INIT",
+      "USDC",
+      "KITE"
     ],
     "lang": "zh-CN"
   }
