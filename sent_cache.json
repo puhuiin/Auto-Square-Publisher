@@ -1,17 +1,5 @@
 [
   {
-    "id": "4e85c4abd014a6bd",
-    "title": "Bitwise拟在Borsa Italiana上线10只加密ETP,面向意大利散户",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-14T11:24:28.802001+00:00",
-    "tokens": [
-      "XRP",
-      "BTC",
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "85573589b73b40da",
     "title": "星球晚讯",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5257,6 +5245,16 @@
       "USDC",
       "ETH",
       "AAVE"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "f8c2db30d000bceb",
+    "title": "Solana targets Asia with key deals – Can SOL turn RWA growth into gains?",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-23T05:23:59.966304+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "zh-CN"
   }
