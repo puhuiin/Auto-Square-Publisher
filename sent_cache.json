@@ -1,17 +1,5 @@
 [
   {
-    "id": "b4a1c322d2cc013c",
-    "title": "过去 24 小时全网爆仓 1.69 亿美元,主爆多单",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-14T15:44:28.010084+00:00",
-    "tokens": [
-      "BTC",
-      "ETH",
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "f52c492f5b328e5c",
     "title": "Zoomex Launches BTC Airdrop Campaign With 2 BTC in Prize Pools",
     "source": "BeInCrypto (山寨与行情)",
@@ -5256,6 +5244,16 @@
     "sent_at": "2026-12-23T09:24:04.696732+00:00",
     "tokens": [
       "ZEC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "74cad9738c5dd74a",
+    "title": "Dogecoin Issues Security Warning Following DOGE.GAY Bridge Hack",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-23T10:44:01.102475+00:00",
+    "tokens": [
+      "DOGE"
     ],
     "lang": "zh-TW"
   }
