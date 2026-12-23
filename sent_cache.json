@@ -1,15 +1,5 @@
 [
   {
-    "id": "e62f16712959b427",
-    "title": "Shiba Inu Dev Warns: Hold Off on Etherscan Wallet Connections Amid Security Scare",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-15T00:10:37.406975+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "a58cf72a7030a1d7",
     "title": "Dymension Hub遭漏洞攻击,约37.9万美元跨链资产被盗",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5256,6 +5246,16 @@
     "sent_at": "2026-12-23T18:44:27.486017+00:00",
     "tokens": [
       "SHIB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "e71add25913da79c",
+    "title": "TRON Loses 1.9 Billion USDT and Still Collects $4.3 Million in Fees",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-23T19:04:09.886811+00:00",
+    "tokens": [
+      "TRX"
     ],
     "lang": "en"
   }
