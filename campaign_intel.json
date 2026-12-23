@@ -23,12 +23,6 @@
       "last_fail": "2026-12-23T08:03:57.292802+00:00",
       "reset_at": "2026-12-23T13:24:15.013887+00:00"
     },
-    "CoinJournal (山寨异动)": {
-      "fails": 3,
-      "chain_at": "2026-12-23T07:03:45.261583+00:00",
-      "last_fail": "2026-12-23T07:43:34.010732+00:00",
-      "parked_until": "2026-12-23T13:43:34.010732+00:00"
-    },
     "ZyCrypto (新币与空投)": {
       "fails": 1,
       "chain_at": "2026-12-22T12:03:59.581284+00:00",
@@ -37,8 +31,8 @@
     }
   },
   "_fallback_image": {
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
-    "date": "2026-10-18"
+    "date": "2026-10-18",
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-12-23",
