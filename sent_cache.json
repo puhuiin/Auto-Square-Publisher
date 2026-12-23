@@ -1,16 +1,5 @@
 [
   {
-    "id": "a58cf72a7030a1d7",
-    "title": "Dymension Hub遭漏洞攻击,约37.9万美元跨链资产被盗",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-15T00:24:19.001239+00:00",
-    "tokens": [
-      "USDC",
-      "DYM"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "2d4b76ce4d9e1ea1",
     "title": "XRP Price Faces Its Biggest Volatility Test in 3 Months After a 66.4% Surge",
     "source": "Bitcoinist (比特币向)",
@@ -5256,6 +5245,16 @@
     "sent_at": "2026-12-23T19:04:09.886811+00:00",
     "tokens": [
       "TRX"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "6e2b7fce7b2253dc",
+    "title": "XRP’s Quantum Security Gets a Major Boost as Ripple Accelerates Plans",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-23T19:24:00.967394+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
