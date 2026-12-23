@@ -1,17 +1,5 @@
 [
   {
-    "id": "e00cafa4348066fb",
-    "title": "Four Pillars:消除量子安全隐忧,或成 2027 年加密市场复苏的最大催化剂",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-15T01:44:13.722935+00:00",
-    "tokens": [
-      "XAUT",
-      "BTC",
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "14b8d087c0f79793",
     "title": "Arthur Hayes:美联储重启「印钞」,流动性利好或持续至 2027 年 3 月底",
     "source": "深潮TechFlow (中文/简体)",
@@ -5256,6 +5244,18 @@
     "sent_at": "2026-12-23T21:24:10.160216+00:00",
     "tokens": [
       "ZEC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "1b1fa533bd8d4eb2",
+    "title": "21shares宣布关闭并清算六只美国上市ETF",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-23T21:44:24.607821+00:00",
+    "tokens": [
+      "HYPE",
+      "BTC",
+      "DOGE"
     ],
     "lang": "en"
   }
