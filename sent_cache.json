@@ -1,15 +1,5 @@
 [
   {
-    "id": "5792b27fcce4cce0",
-    "title": "Shiba Inu (SHIB) Back to Life as Netflows Surge 85%",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-14T14:04:11.241204+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "47a53aa0c5cc754d",
     "title": "HIP-4新增部署方Portals,已质押50万枚HYPE",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5256,6 +5246,17 @@
     "tokens": [
       "BTC",
       "ETH",
+      "SOL"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "be490ae5dbb96b30",
+    "title": "Uniswap 创始人年度复盘:全年交易量突破 6900 亿美元,现货交易规模仅次于币安",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-23T07:44:26.950962+00:00",
+    "tokens": [
+      "UNI",
       "SOL"
     ],
     "lang": "zh-TW"
