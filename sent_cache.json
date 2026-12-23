@@ -1,15 +1,5 @@
 [
   {
-    "id": "7541bcbd5a433008",
-    "title": "今日热门Meme:Solana上SKYNET市值突破138万美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-15T00:44:00.662258+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "a3dadfde0e5685d8",
     "title": "Ethena rallies 10.8% in 4 days – Is this the beginning of ENA’s bullish recovery?",
     "source": "AMBCrypto (技术与链上)",
@@ -5255,6 +5245,17 @@
     "sent_at": "2026-12-23T19:44:31.874085+00:00",
     "tokens": [
       "ADA"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "af6c095c3eea2ffd",
+    "title": "XRP has $52 million in Christmas options and just $206,000 for New Year’s Day",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-23T20:04:18.399149+00:00",
+    "tokens": [
+      "XRP",
+      "USDC"
     ],
     "lang": "en"
   }
