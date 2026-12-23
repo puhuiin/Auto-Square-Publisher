@@ -17,11 +17,11 @@
   "strategy_guidance": "优先追年终与圣诞新年窗口：以“Year-End Exclusive: Deposit Fiat or Buy Crypto”和“Binance Lifestyle Christmas & New Year Campaign”做活动冲刺与复盘贴，标题无明确倒计时但当前节奏最紧，先于常规快讯发布；结合 Spot Trading Tournament Season 18 做赛况抄作业与规则拆解，引导读者参与评论/互动拿奖励。日常快讯可绑定新上线 TradFi 永续合约与 bStocks 交易对解读，用产品教程、风险提示和活动规则问答承接自然交易行为，提升 #Write2Earn 与 #BinanceSquare 曝光。发帖侧保持风险提示与规则口径，强调参与评论/互动拿奖励，不承诺交易结果。",
   "last_updated": "2026-12-23T01:04:49.578671Z",
   "_feed_health": {
-    "CryptoPotato (山寨币/Meme热点)": {
+    "ZyCrypto (新币与空投)": {
       "fails": 1,
-      "chain_at": "2026-12-23T00:24:01.099265+00:00",
-      "last_fail": "2026-12-23T00:24:01.099265+00:00",
-      "reset_at": "2026-12-23T03:23:47.634366+00:00"
+      "chain_at": "2026-12-22T12:03:59.581284+00:00",
+      "last_fail": "2026-12-23T01:04:50.134602+00:00",
+      "reset_at": "2026-12-23T03:23:47.850693+00:00"
     },
     "金色财经快讯 (聚合·RSSHub)": {
       "fails": 1,
@@ -29,22 +29,22 @@
       "last_fail": "2026-12-23T03:24:04.958929+00:00",
       "reset_at": "2026-12-23T02:23:37.250055+00:00"
     },
-    "ZyCrypto (新币与空投)": {
+    "CryptoPotato (山寨币/Meme热点)": {
       "fails": 1,
-      "chain_at": "2026-12-22T12:03:59.581284+00:00",
-      "last_fail": "2026-12-23T01:04:50.134602+00:00",
-      "reset_at": "2026-12-23T03:23:47.850693+00:00"
+      "chain_at": "2026-12-23T00:24:01.099265+00:00",
+      "last_fail": "2026-12-23T00:24:01.099265+00:00",
+      "reset_at": "2026-12-23T03:23:47.634366+00:00"
     }
   },
   "_fallback_image": {
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
-    "date": "2026-10-18"
+    "date": "2026-10-18",
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
   "_llm_breaker": {
     "Preset-google": {
-      "last_fail": "2026-12-23T02:23:42.443192+00:00",
+      "cooldown_until": "2026-12-23T03:43:42.443174+00:00",
       "fails": 4,
-      "cooldown_until": "2026-12-23T03:43:42.443174+00:00"
+      "last_fail": "2026-12-23T02:23:42.443192+00:00"
     }
   },
   "_article_sent_date": "2026-12-23",
