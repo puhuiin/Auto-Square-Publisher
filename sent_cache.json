@@ -1,15 +1,5 @@
 [
   {
-    "id": "23daa39dff0be427",
-    "title": "Velocity关停,Drift 2.95亿美元黑客事件受害者仅能按已核实损失1.04%获赔",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-14T18:24:06.552630+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "f4869094e156071f",
     "title": "美联储理事Christopher Waller:所谓无需信任的世界已不复存在",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5257,5 +5247,15 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "c7905c5ed1af8b4f",
+    "title": "SHIB Burners Go Quiet: 0 Shiba Inu Tokens Burned in 24 Hours",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-23T14:04:30.107179+00:00",
+    "tokens": [
+      "SHIB"
+    ],
+    "lang": "en"
   }
 ]
