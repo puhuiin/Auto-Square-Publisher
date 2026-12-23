@@ -1,15 +1,5 @@
 [
   {
-    "id": "a3dadfde0e5685d8",
-    "title": "Ethena rallies 10.8% in 4 days – Is this the beginning of ENA’s bullish recovery?",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-12-15T00:47:19.472455+00:00",
-    "tokens": [
-      "ENA"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "6652025118674a7d",
     "title": "加密早报:韩国央行重启购金,DeepSeek 发布 V4.1-Flash-1214 模型",
     "source": "深潮TechFlow (中文/简体)",
@@ -5256,6 +5246,16 @@
     "tokens": [
       "XRP",
       "USDC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "890eb3d90e356ba3",
+    "title": "Shiba Inu Completes First Gasless x402 Payment on Shibarium Network",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-12-23T20:24:42.212947+00:00",
+    "tokens": [
+      "SHIB"
     ],
     "lang": "en"
   }
