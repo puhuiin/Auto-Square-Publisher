@@ -1,15 +1,5 @@
 [
   {
-    "id": "cf63c6ae1e8b5a44",
-    "title": "BNB Chain Sets Its Sights on Private Crypto Payments With New 2027 Blockchain",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-12-15T01:06:55.256949+00:00",
-    "tokens": [
-      "BNB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "cf0b4551e1eecd6e",
     "title": "Dr. Komal Sri-Kumar: Fed “Pretending” Inflation is Fixed, Sees Large Correction for AI Stocks",
     "source": "Bitcoin Magazine (比特币核心)",
@@ -5256,6 +5246,16 @@
     "sent_at": "2026-12-23T20:43:59.003668+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "104e38e97bf0d6fa",
+    "title": "Zcash Foundation Urges Some ZEC Holders to Move Funds Immediately",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-23T21:04:06.100013+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "en"
   }
