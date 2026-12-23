@@ -1,15 +1,5 @@
 [
   {
-    "id": "707207cc5d2e0e90",
-    "title": "Can Cardano (ADA) Plunge to $0.10 by Christmas? 3 AIs Weigh In",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-12-14T20:04:19.630247+00:00",
-    "tokens": [
-      "ADA"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "4e14f3435abe7492",
     "title": "连续第14周增持,DeFi Development Corp持仓达263.9万枚SOL",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5253,6 +5243,16 @@
     "title": "21Shares从Coinbase Prime提取5.7939万枚HYPE,用于Hyperliquid Staking ETF",
     "source": "Odaily星球日报 (中文快讯)",
     "sent_at": "2026-12-23T15:24:16.098209+00:00",
+    "tokens": [
+      "HYPE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "03712a2419a78b02",
+    "title": "21Shares 从 Coinbase Prime 提取约 57939 枚 HYPE",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-23T15:44:45.399022+00:00",
     "tokens": [
       "HYPE"
     ],
