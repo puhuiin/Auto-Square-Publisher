@@ -1,15 +1,5 @@
 [
   {
-    "id": "2273af7dea77c741",
-    "title": "人工代码审计这门生意,被 AI 砸了饭碗",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-14T05:43:48.987762+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "6575ca84dada3366",
     "title": "悬赏 100 枚比特币:能逼破解者交卷,能让量子威胁结案吗?",
     "source": "深潮TechFlow (中文/简体)",
@@ -5254,5 +5244,15 @@
       "XRP"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "02d3a8455dc13f4f",
+    "title": "Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand",
+    "source": "Bitcoin Magazine (比特币核心)",
+    "sent_at": "2026-12-23T00:24:27.503251+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
   }
 ]
