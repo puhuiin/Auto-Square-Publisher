@@ -1,15 +1,5 @@
 [
   {
-    "id": "3124c9a90276ccb4",
-    "title": "Quantum Tokens Beat the Fed Hike. Now Their Gains Are Slipping Away",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-12-14T10:24:29.791548+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "10d7496668a7b00e",
     "title": "David Chaum发布Q-Proof:无需分叉为比特币地址绑定后量子密钥",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5256,6 +5246,17 @@
       "ETH",
       "BTC",
       "USDC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "124a9af8d5ca927f",
+    "title": "火币HTX首席分析师Cloud:量子叙事反转推动比特币反弹,年底前难改宽幅震荡格局",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-23T04:04:43.229466+00:00",
+    "tokens": [
+      "ZEC",
+      "BTC"
     ],
     "lang": "zh-CN"
   }
