@@ -1,15 +1,5 @@
 [
   {
-    "id": "47a53aa0c5cc754d",
-    "title": "HIP-4新增部署方Portals,已质押50万枚HYPE",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-14T14:24:37.202839+00:00",
-    "tokens": [
-      "HYPE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "4a232e1a5dd24d35",
     "title": "巨鲸亏损744万美元清仓13051枚ETH,其ETH空单未实现盈利约2436万美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5260,5 +5250,16 @@
       "SOL"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "b5359c5cdc2f6501",
+    "title": "Bitcoin and Zcash Attract Attention of AI Powerhouse Anthropic",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-23T08:04:30.436670+00:00",
+    "tokens": [
+      "BTC",
+      "ZEC"
+    ],
+    "lang": "zh-CN"
   }
 ]
