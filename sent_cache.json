@@ -1,16 +1,5 @@
 [
   {
-    "id": "1d3f867b1e295b43",
-    "title": "Kraken’s New Bitcoin Loans Can Unlock $8,400 in USDC per $10,000 in BTC",
-    "source": "Bitcoinist (比特币向)",
-    "sent_at": "2026-12-14T17:06:28.125912+00:00",
-    "tokens": [
-      "USDC",
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "8d65f4b8d5e79eb7",
     "title": "Fed Officials Call for More Rate Hikes as Kashkari Says Crypto Has ‘No Actual Use Case’",
     "source": "Bitcoin Magazine (比特币核心)",
@@ -5256,6 +5245,16 @@
       "ZEC",
       "ETH",
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "7689726743e5350f",
+    "title": "Mystery Whale Amasses $150M in Zcash as ZEC Price Skyrockets Over 40%",
+    "source": "Bitcoin.com (比特币主线与机构)",
+    "sent_at": "2026-12-23T12:04:43.292138+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "zh-CN"
   }
