@@ -1,15 +1,5 @@
 [
   {
-    "id": "870e8ece18106c5e",
-    "title": "金色晨讯 | 12月15日隔夜重要动态一览",
-    "source": "金色财经快讯 (聚合·RSSHub)",
-    "sent_at": "2026-12-14T23:44:27.016940+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "9913a6ff57982bb0",
     "title": "The memecoin market cap fell 78% from September 2025 – Dogecoin leads the decline",
     "source": "AMBCrypto (技术与链上)",
@@ -5256,6 +5246,16 @@
     "sent_at": "2026-12-23T18:04:02.500338+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "73a40e9d27fa7a3c",
+    "title": "False Alarm for XRP? Binance Wallet Dominance Hits 48% as Whale Deposits Sink to Six-Year Low",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-23T18:24:10.125579+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
