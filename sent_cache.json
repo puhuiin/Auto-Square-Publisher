@@ -1,15 +1,5 @@
 [
   {
-    "id": "10d7496668a7b00e",
-    "title": "David Chaum发布Q-Proof:无需分叉为比特币地址绑定后量子密钥",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-14T10:44:27.626147+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "1e46112a38e72013",
     "title": "Bitwise 拟在意大利交易所面向散户推出 10 只加密 ETP",
     "source": "深潮TechFlow (中文/简体)",
@@ -5257,6 +5247,16 @@
     "tokens": [
       "ZEC",
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "f69036849d0bc9ff",
+    "title": "金色午报 | 12月23日午间重要动态一览",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-23T04:24:29.003577+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "zh-CN"
   }
