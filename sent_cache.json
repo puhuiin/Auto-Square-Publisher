@@ -1,15 +1,5 @@
 [
   {
-    "id": "76f28dccd02df988",
-    "title": "Google’s Gemini AI Predicts a Monster Sui (SUI) Reversal: Could $2.45 Happen?",
-    "source": "CryptoNews (全球快讯)",
-    "sent_at": "2026-12-14T21:44:23.933943+00:00",
-    "tokens": [
-      "SUI"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "84b43738263c4bf9",
     "title": "WSOP 选手首次可通过 Solana 网络提取稳定币奖金",
     "source": "深潮TechFlow (中文/简体)",
@@ -5255,6 +5245,18 @@
     "sent_at": "2026-12-23T17:04:33.807615+00:00",
     "tokens": [
       "ZEC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "d8af1c5ebe3925e5",
+    "title": "Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t Invalidate Digital Assets",
+    "source": "Bitcoin Magazine (比特币核心)",
+    "sent_at": "2026-12-23T17:24:32.874900+00:00",
+    "tokens": [
+      "BTC",
+      "ETH",
+      "SOL"
     ],
     "lang": "en"
   }
