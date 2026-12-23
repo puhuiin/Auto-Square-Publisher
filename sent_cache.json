@@ -1,16 +1,5 @@
 [
   {
-    "id": "84b43738263c4bf9",
-    "title": "WSOP 选手首次可通过 Solana 网络提取稳定币奖金",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-14T22:04:13.293255+00:00",
-    "tokens": [
-      "USDC",
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "fae54e9446b046eb",
     "title": "Bitcoin Price Rises 2.5% to End 9-Week Losing Streak",
     "source": "Bitcoin.com (比特币主线与机构)",
@@ -5256,6 +5245,16 @@
     "tokens": [
       "BTC",
       "ETH",
+      "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "f59b271897bc75f4",
+    "title": "Ten wallets held 97.2% of Solana’s tokenized Treasuries as the market nearly tripled",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-23T17:44:02.906419+00:00",
+    "tokens": [
       "SOL"
     ],
     "lang": "en"
