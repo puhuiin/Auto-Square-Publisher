@@ -1,15 +1,5 @@
 [
   {
-    "id": "36bac2577c6d9de8",
-    "title": "Scaramucci Warns Bitcoin Could Plunge Into the $30,000s As Institutional Participation Faces Further Downside",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-12-14T21:24:16.155801+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "76f28dccd02df988",
     "title": "Google’s Gemini AI Predicts a Monster Sui (SUI) Reversal: Could $2.45 Happen?",
     "source": "CryptoNews (全球快讯)",
@@ -5255,6 +5245,16 @@
     "sent_at": "2026-12-23T16:44:19.077269+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "fc5522657f5a280c",
+    "title": "Can Zcash’s price hold on after Claude-authored research fuels 20% daily hike?",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-23T17:04:33.807615+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "en"
   }
