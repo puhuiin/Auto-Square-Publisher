@@ -1,15 +1,5 @@
 [
   {
-    "id": "21905da1628e7b77",
-    "title": "Bitcoin miners escaped much of Texas’s grid review, but their AI ambitions are still at risk",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-14T16:24:01.507685+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "561bf82f6e146b4d",
     "title": "Cathie Wood:比特币核心开发者未获银行业同等前沿AI模型访问权限",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5255,6 +5245,16 @@
     "tokens": [
       "ZEC",
       "BTC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "1ceda47b365ba261",
+    "title": "Shiba Inu’s Shibarium Clears First Gasless SHIB Payment for AI Agents via x402",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-23T11:24:03.367387+00:00",
+    "tokens": [
+      "SHIB"
     ],
     "lang": "zh-TW"
   }
