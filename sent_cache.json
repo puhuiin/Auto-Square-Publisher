@@ -1,15 +1,5 @@
 [
   {
-    "id": "2a1463e1a24dee2e",
-    "title": "A $185M Bitcoin Whale Just Woke Up After 6 Years, but Hasn’t Sold Yet",
-    "source": "Bitcoin.com (比特币主线与机构)",
-    "sent_at": "2026-12-14T09:24:45.190670+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "5c9d9def5873a60d",
     "title": "Bitcoin and Gold Took the Same Fed Hit, but Only Gold Is Up for December",
     "source": "BeInCrypto (山寨与行情)",
@@ -5254,5 +5244,17 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "c1ea4931a3e0e3e6",
+    "title": "Bitwise CIO:若宏观改善,牛市重启速度可能会比大多数人预期的更快",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-23T02:24:12.218482+00:00",
+    "tokens": [
+      "SOL",
+      "ETH",
+      "BTC"
+    ],
+    "lang": "zh-TW"
   }
 ]
