@@ -1,26 +1,5 @@
 [
   {
-    "id": "548fc4c5a12399ba",
-    "title": "Bitcoin Price Finally Breaks 9-Week Losing Streak: Is the Worst Over?",
-    "source": "Bitcoinist (比特币向)",
-    "sent_at": "2026-12-14T05:03:55.025585+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
-    "id": "e222c529e191db31",
-    "title": "Crypto.com Exchange to Delist WBTC at 10 p.m. ET Dec. 17",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-14T05:24:17.221750+00:00",
-    "tokens": [
-      "WBTC",
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "2273af7dea77c741",
     "title": "人工代码审计这门生意,被 AI 砸了饭碗",
     "source": "深潮TechFlow (中文/简体)",
@@ -5253,5 +5232,27 @@
       "ADA"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "df6769d45680c6f8",
+    "title": "Anthropic’s Claude Ignites Bitcoin and Zcash Rally With Quantum Research",
+    "source": "Bitcoin.com (比特币主线与机构)",
+    "sent_at": "2026-12-23T00:04:32.402310+00:00",
+    "tokens": [
+      "BTC",
+      "ZEC",
+      "ONDO"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "8cb903b88f9451d9",
+    "title": "Flare’s 148 million XRP vault reveals why backing and liquidity are different",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-23T00:07:57.810425+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-CN"
   }
 ]
