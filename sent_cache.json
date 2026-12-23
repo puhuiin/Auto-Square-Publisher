@@ -1,15 +1,5 @@
 [
   {
-    "id": "e2495d87288ce72c",
-    "title": "Bitcoin Shorts Look Crowded as Bearish ETF Jumps 7.56%, Strategist Says",
-    "source": "Bitcoin.com (比特币主线与机构)",
-    "sent_at": "2026-12-15T02:44:05.620601+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "0423727782e61382",
     "title": "Starknet’s rally has no catalyst and a 127M token unlock ahead: Will STRK plummet?",
     "source": "AMBCrypto (技术与链上)",
@@ -5255,5 +5245,15 @@
       "SUI"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "a8c1ec70b1dbef1b",
+    "title": "Solana:链上应用收入在 2026 年 11 个月中有 10 个月领先其他链",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-23T23:04:17.055989+00:00",
+    "tokens": [
+      "SOL"
+    ],
+    "lang": "zh-TW"
   }
 ]
