@@ -1,16 +1,5 @@
 [
   {
-    "id": "4a232e1a5dd24d35",
-    "title": "巨鲸亏损744万美元清仓13051枚ETH,其ETH空单未实现盈利约2436万美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-14T14:44:08.813891+00:00",
-    "tokens": [
-      "ETH",
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "a1b4d83e8ef9a605",
     "title": "NASA及美国能源部遭AI驱动网络攻击,两黑客或已入侵超300家机构",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5259,6 +5248,17 @@
     "tokens": [
       "BTC",
       "ZEC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "88a447a06a1f7ebc",
+    "title": "一句“最精密”,被炒成了超级利好",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-23T08:24:01.915821+00:00",
+    "tokens": [
+      "ZEC",
+      "BTC"
     ],
     "lang": "zh-CN"
   }
