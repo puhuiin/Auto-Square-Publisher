@@ -1,25 +1,5 @@
 [
   {
-    "id": "344a42389cffe90d",
-    "title": "贾跃亭,一个没有发币的币圈项目方",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-14T08:04:37.179920+00:00",
-    "tokens": [
-      "FF"
-    ],
-    "lang": "zh-TW"
-  },
-  {
-    "id": "49db52e21b99bcc0",
-    "title": "Crypto Fear and Greed Index Hits 6/100. Is Crypto a Good Investment?",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-12-14T08:24:00.720075+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "2a7516830a06dd8f",
     "title": "量子恐慌擋不住代幣化!紐約證交所找 Clear Street 做股票上鏈交割",
     "source": "BlockTempo (动区动趋中文/台湾繁体)",
@@ -5254,5 +5234,25 @@
       "XRP"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "7628fbf1fd95a97d",
+    "title": "加密早报:英伟达制定应急继任计划,Anthropic 公开密码学研究笔记仓库",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-23T01:05:28.565668+00:00",
+    "tokens": [
+      "ETH"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "4084b1e3050d721e",
+    "title": "某巨鲸追涨买入4162.91亿枚PEPE,价值167万美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-23T01:09:13.411693+00:00",
+    "tokens": [
+      "PEPE"
+    ],
+    "lang": "zh-TW"
   }
 ]
