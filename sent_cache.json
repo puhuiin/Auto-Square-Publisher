@@ -1,15 +1,5 @@
 [
   {
-    "id": "f52c492f5b328e5c",
-    "title": "Zoomex Launches BTC Airdrop Campaign With 2 BTC in Prize Pools",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-12-14T16:04:15.496525+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "21905da1628e7b77",
     "title": "Bitcoin miners escaped much of Texas’s grid review, but their AI ambitions are still at risk",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5254,6 +5244,17 @@
     "sent_at": "2026-12-23T10:44:01.102475+00:00",
     "tokens": [
       "DOGE"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "9ad5b89a12fe3429",
+    "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
+    "source": "Decrypt (Web3/AI/Meme)",
+    "sent_at": "2026-12-23T11:04:52.512367+00:00",
+    "tokens": [
+      "ZEC",
+      "BTC"
     ],
     "lang": "zh-TW"
   }
