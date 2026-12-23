@@ -1,16 +1,5 @@
 [
   {
-    "id": "85573589b73b40da",
-    "title": "星球晚讯",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-14T11:43:59.168349+00:00",
-    "tokens": [
-      "ASTER",
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "a9f0b0f4c00c6ecd",
     "title": "Dogecoin (DOGE) Whales Add 2.2 Billion Coins as Signal Behind 55% Bounce Returns",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5255,6 +5244,17 @@
     "sent_at": "2026-12-23T05:23:59.966304+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "aaf614999ace9b6d",
+    "title": "安全机构预警:排名前100的ERC-20代币中约八成管理密钥暴露于量子攻击及AI辅助攻击风险之下",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-23T07:04:35.070143+00:00",
+    "tokens": [
+      "USDC",
+      "ETH"
     ],
     "lang": "zh-CN"
   }
