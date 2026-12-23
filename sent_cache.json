@@ -1,15 +1,5 @@
 [
   {
-    "id": "33357419acbd5719",
-    "title": "Bitcoin’s current crash is worse than FTX – Here’s what BTC’s recovery needs",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-12-15T02:24:02.904060+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "e2495d87288ce72c",
     "title": "Bitcoin Shorts Look Crowded as Bearish ETF Jumps 7.56%, Strategist Says",
     "source": "Bitcoin.com (比特币主线与机构)",
@@ -5253,6 +5243,16 @@
     "sent_at": "2026-12-23T22:23:55.519621+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "a7468e965e0ecae0",
+    "title": "Sui Group Gets Nasdaq Warning Over $1 Minimum Bid",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-23T22:44:10.385583+00:00",
+    "tokens": [
+      "SUI"
     ],
     "lang": "zh-CN"
   }
