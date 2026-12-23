@@ -1,15 +1,5 @@
 [
   {
-    "id": "08cc4b543e3570aa",
-    "title": "Jack Mallers:反对冻结中本聪的比特币",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-14T19:43:57.828375+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "707207cc5d2e0e90",
     "title": "Can Cardano (ADA) Plunge to $0.10 by Christmas? 3 AIs Weigh In",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5255,6 +5245,16 @@
     "sent_at": "2026-12-23T15:04:44.371922+00:00",
     "tokens": [
       "PEPE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "4e133cdadde188a2",
+    "title": "21Shares从Coinbase Prime提取5.7939万枚HYPE,用于Hyperliquid Staking ETF",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-23T15:24:16.098209+00:00",
+    "tokens": [
+      "HYPE"
     ],
     "lang": "en"
   }
