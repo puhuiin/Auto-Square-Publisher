@@ -1,15 +1,5 @@
 [
   {
-    "id": "9913a6ff57982bb0",
-    "title": "The memecoin market cap fell 78% from September 2025 – Dogecoin leads the decline",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-12-15T00:05:49.733283+00:00",
-    "tokens": [
-      "DOGE"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "e62f16712959b427",
     "title": "Shiba Inu Dev Warns: Hold Off on Etherscan Wallet Connections Amid Security Scare",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5256,6 +5246,16 @@
     "sent_at": "2026-12-23T18:24:10.125579+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "96a4eb71b466926b",
+    "title": "Shiba Inu (SHIB) Finally Breaks 85 Trillion Milestone",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-23T18:44:27.486017+00:00",
+    "tokens": [
+      "SHIB"
     ],
     "lang": "en"
   }
