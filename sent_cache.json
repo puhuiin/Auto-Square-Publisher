@@ -1,15 +1,5 @@
 [
   {
-    "id": "6652025118674a7d",
-    "title": "加密早报:韩国央行重启购金,DeepSeek 发布 V4.1-Flash-1214 模型",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-15T01:03:59.580657+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "cf63c6ae1e8b5a44",
     "title": "BNB Chain Sets Its Sights on Private Crypto Payments With New 2027 Blockchain",
     "source": "NewsBTC (比特币与山寨)",
@@ -5256,6 +5246,16 @@
     "sent_at": "2026-12-23T20:24:42.212947+00:00",
     "tokens": [
       "SHIB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "377652dd2ed879a8",
+    "title": "Evernode Exploit Drains Over 2,000 Accounts as EVR Token Plunges",
+    "source": "Bitcoin.com (比特币主线与机构)",
+    "sent_at": "2026-12-23T20:43:59.003668+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
