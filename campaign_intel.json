@@ -21,12 +21,17 @@
       "fails": 1,
       "chain_at": "2026-12-22T12:03:59.581284+00:00",
       "last_fail": "2026-12-23T13:24:11.417401+00:00",
-      "reset_at": "2026-12-23T14:23:42.081308+00:00"
+      "reset_at": "2026-12-23T14:43:37.974603+00:00"
+    },
+    "金色财经快讯 (聚合·RSSHub)": {
+      "fails": 1,
+      "chain_at": "2026-12-23T14:43:54.799635+00:00",
+      "last_fail": "2026-12-23T14:43:54.799635+00:00"
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-12-23",
