@@ -1,15 +1,5 @@
 [
   {
-    "id": "8acd06a9181fe8bb",
-    "title": "Solana:目标于 2027 年 3 月底前实现主网后量子资产安全",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-14T18:03:59.107308+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "23daa39dff0be427",
     "title": "Velocity关停,Drift 2.95亿美元黑客事件受害者仅能按已核实损失1.04%获赔",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5257,5 +5247,15 @@
       "SOL"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "92637d2257e25973",
+    "title": "Four Pillars:复盘 12 家机构 2026 加密年度展望,哪些预测成真了?",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-23T13:24:46.048474+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
   }
 ]
