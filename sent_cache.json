@@ -1,15 +1,5 @@
 [
   {
-    "id": "2a7516830a06dd8f",
-    "title": "量子恐慌擋不住代幣化!紐約證交所找 Clear Street 做股票上鏈交割",
-    "source": "BlockTempo (动区动趋中文/台湾繁体)",
-    "sent_at": "2026-12-14T08:43:59.423058+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "abfe81abb3f6ba8c",
     "title": "Bitcoin faces a new Fed independence test as Trump renews pressure on Lisa Cook",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5252,6 +5242,16 @@
     "sent_at": "2026-12-23T01:09:13.411693+00:00",
     "tokens": [
       "PEPE"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "27d4a9244322cb33",
+    "title": "Artemis 2026 年度最佳投资人榜单前瞻:谁抓住了 AI、加密与美股市场的投资机会?",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-23T01:27:07.182450+00:00",
+    "tokens": [
+      "HYPE"
     ],
     "lang": "zh-TW"
   }
