@@ -1,15 +1,5 @@
 [
   {
-    "id": "bb2c568e443fb08f",
-    "title": "比特币开发者提出 Golditree 升级草案,用户可自愿换用更难破解的新签名",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-14T17:44:12.758020+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "8acd06a9181fe8bb",
     "title": "Solana:目标于 2027 年 3 月底前实现主网后量子资产安全",
     "source": "深潮TechFlow (中文/简体)",
@@ -5257,5 +5247,15 @@
       "ETH"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "f495e1d7e028dffa",
+    "title": "Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room",
+    "source": "Decrypt (Web3/AI/Meme)",
+    "sent_at": "2026-12-23T12:44:12.478116+00:00",
+    "tokens": [
+      "SOL"
+    ],
+    "lang": "zh-TW"
   }
 ]
