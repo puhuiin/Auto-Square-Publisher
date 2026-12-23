@@ -1,15 +1,5 @@
 [
   {
-    "id": "f4869094e156071f",
-    "title": "美联储理事Christopher Waller:所谓无需信任的世界已不复存在",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-14T18:44:05.817139+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "e52538d94a6fce2a",
     "title": "美国小企业信贷通过 HastraFi 和 Kamino 在 Solana 上线",
     "source": "深潮TechFlow (中文/简体)",
@@ -5255,6 +5245,16 @@
     "sent_at": "2026-12-23T14:04:30.107179+00:00",
     "tokens": [
       "SHIB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "6d7103c152af736b",
+    "title": "Dogecoin stays below $0.05 despite $13 million in spot inflows",
+    "source": "CoinJournal (山寨异动)",
+    "sent_at": "2026-12-23T14:24:34.094827+00:00",
+    "tokens": [
+      "DOGE"
     ],
     "lang": "en"
   }
