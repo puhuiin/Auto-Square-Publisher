@@ -1,15 +1,5 @@
 [
   {
-    "id": "abae24d3a6daea1f",
-    "title": "Ledger Traces Bitcoin Taproot Flaw to Random-Number Bug in Its Operating System",
-    "source": "Bitcoin Magazine (比特币核心)",
-    "sent_at": "2026-12-15T14:06:37.134829+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "e8e9efb1afa9466b",
     "title": "Chainlink Brings Live NYSE Stock and ETF Data Onchain",
     "source": "The Defiant (DeFi 深度)",
@@ -5245,5 +5235,15 @@
       "BTC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "655a2e229bb59a05",
+    "title": "XRP Takes Center Stage at The Wall Street Journal Amid Brutal Crypto Winter",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-24T08:24:56.582176+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-CN"
   }
 ]
