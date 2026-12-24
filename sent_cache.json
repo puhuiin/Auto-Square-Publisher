@@ -1,15 +1,5 @@
 [
   {
-    "id": "0b3a03dba71d43b2",
-    "title": "New York Fed’s Williams Sees More Tightening Next Year, 2% Inflation in 2029",
-    "source": "Bitcoin Magazine (比特币核心)",
-    "sent_at": "2026-12-15T22:23:57.379112+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "e711a1cb141ec84b",
     "title": "Shiba Inu (SHIB) Burn Rate Spikes 664% as Market Pressure Slows",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5255,6 +5245,18 @@
       "TRUMP",
       "JST",
       "HYPE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "771524c4fa503679",
+    "title": "XRP 和 SOL 主导 2026 年山寨币 ETF 资金流",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-24T17:44:05.811296+00:00",
+    "tokens": [
+      "XRP",
+      "SOL",
+      "ZEC"
     ],
     "lang": "en"
   }
