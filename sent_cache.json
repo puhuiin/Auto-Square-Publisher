@@ -1,15 +1,5 @@
 [
   {
-    "id": "7c2b6404ca50f26f",
-    "title": "Gemini拟发行最高5000万美元浮动利率可赎回票据,必要时或出售BTC等数字资产以满足赎回需求",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-16T00:44:08.508803+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "2761a60dfa238f27",
     "title": "Why Cardano’s 2026 upgrades haven’t stopped ADA crypto’s 10-week price slide",
     "source": "AMBCrypto (技术与链上)",
@@ -5255,6 +5245,16 @@
     "sent_at": "2026-12-24T19:24:09.311717+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "52ceb7698fd39272",
+    "title": "Solana’s $1,000 target in focus as analyst eyes $30-$50 accumulation",
+    "source": "ZyCrypto (新币与空投)",
+    "sent_at": "2026-12-24T19:44:04.380699+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "en"
   }
