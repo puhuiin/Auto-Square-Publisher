@@ -1,15 +1,5 @@
 [
   {
-    "id": "1bf36372f5ded97e",
-    "title": "Ledger发布漏洞复盘,Taproot持仓16天内净减少58,706枚比特币",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-15T16:06:58.313025+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "3d9bc4b64cd0b4de",
     "title": "Perplexity AI Predicts a Wild BNB vs Solana Showdown: Which Coin Wins by 2027?",
     "source": "CryptoNews (全球快讯)",
@@ -5243,6 +5233,18 @@
     "sent_at": "2026-12-24T11:24:23.849725+00:00",
     "tokens": [
       "GRAM"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "f144b73aac3ec417",
+    "title": "Compound机构USDC市场存款及抵押品供应总额突破8000万美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-24T11:44:22.181965+00:00",
+    "tokens": [
+      "USDC",
+      "ETH",
+      "BTC"
     ],
     "lang": "zh-TW"
   }
