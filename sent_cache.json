@@ -1,25 +1,5 @@
 [
   {
-    "id": "190ec74d283dcc42",
-    "title": "Omnipair Halts New Borrows After Suspected V1 Exploit",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-15T08:06:44.021536+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
-    "id": "b3a04e45e1ffb428",
-    "title": "分析师:BTC近两日下跌约7%,现货卖压已超过永续合约",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-15T08:43:59.827377+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "a70bc0c219972c0a",
     "title": "72 个隐私项目全景扫描:市值缩水 41%,但真正的建设者仍在入场",
     "source": "深潮TechFlow (中文/简体)",
@@ -5248,5 +5228,25 @@
       "HYPE"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "b9344a4cba5f0052",
+    "title": "彭博:750 億美元加密 ETF 市場湧現大量「殭屍基金」,超 500 億美元資金年內撤出",
+    "source": "深潮TechFlow (中文/繁体)",
+    "sent_at": "2026-12-24T01:23:48.737113+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "7df7453bd0806cfe",
+    "title": "Polygon季度销毁8593.35万枚POL,2026年累计销毁近1.87亿枚",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-24T01:27:10.980157+00:00",
+    "tokens": [
+      "POL"
+    ],
+    "lang": "zh-TW"
   }
 ]
