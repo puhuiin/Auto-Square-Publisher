@@ -1,15 +1,5 @@
 [
   {
-    "id": "e849ecbeff93a7bd",
-    "title": "SHIB.CASH Selects DAT for Crypto Payments by X Username",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-12-15T15:47:02.177649+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "1bf36372f5ded97e",
     "title": "Ledger发布漏洞复盘,Taproot持仓16天内净减少58,706枚比特币",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5243,6 +5233,16 @@
       "BNB",
       "ETH",
       "ARB"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "3055f9c9b82cf93c",
+    "title": "价值约1.82亿美元,TON生态储备地址向GRAM基金会转移2.4822亿枚GRAM",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-24T11:24:23.849725+00:00",
+    "tokens": [
+      "GRAM"
     ],
     "lang": "zh-TW"
   }
