@@ -1,15 +1,5 @@
 [
   {
-    "id": "bd84102f601d8a9c",
-    "title": "Gemini May Sell Bitcoin as Shares Plunge Below $1",
-    "source": "Bitcoin.com (比特币主线与机构)",
-    "sent_at": "2026-12-15T20:04:13.732210+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "23366165f8e6c7cd",
     "title": "Tulip King Favors Zcash Over Monero, Says Privacy Maximalism Has Shut Monero Out of Institutional Adoption",
     "source": "ZyCrypto (新币与空投)",
@@ -5251,6 +5241,18 @@
       "BNB",
       "ETH",
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "c2a64fac3967f4e7",
+    "title": "Onyx阻止另外6笔合计3.54亿枚XCN提款,已拦截99.85%被盗XCN",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-24T15:44:32.164714+00:00",
+    "tokens": [
+      "USDC",
+      "ETH",
+      "HBAR"
     ],
     "lang": "en"
   }
