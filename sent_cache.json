@@ -1,15 +1,5 @@
 [
   {
-    "id": "73c753e4d7ce98c7",
-    "title": "DeepSeek AI Predicts a Monster XRP Bull Run to $5.50: Could This Happen?",
-    "source": "CryptoNews (全球快讯)",
-    "sent_at": "2026-12-16T01:28:43.450902+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "8ae4e15bba59d7ce",
     "title": "别只靠嘴判中本聪的币:每人出 4.6%,买下来烧掉",
     "source": "深潮TechFlow (中文/简体)",
@@ -5253,6 +5243,16 @@
     "sent_at": "2026-12-24T21:04:03.035344+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "1a10029e75a9d9ee",
+    "title": "Why is crypto up today? Whales add 80K BTC, 7.9x equity growth, and more",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-24T21:24:06.272401+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
