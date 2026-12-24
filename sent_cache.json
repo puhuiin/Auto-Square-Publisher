@@ -1,15 +1,5 @@
 [
   {
-    "id": "38de117e6239d427",
-    "title": "Strategy承认过度发行STRC,比特币持仓浮亏260.6亿美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-15T19:24:16.073116+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "01f8cfc883a4ac53",
     "title": "Ethereum faces a potential $2 billion supply overhang as staking withdrawals surge nearly 40-fold",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5248,6 +5238,17 @@
     "tokens": [
       "TRX",
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "72246a83be965373",
+    "title": "Blockchain of the Year 2026: Hyperliquid, Zcash Among Rare Bright Spots Amid Crypto Decline",
+    "source": "Bitcoin.com (比特币主线与机构)",
+    "sent_at": "2026-12-24T15:04:15.359412+00:00",
+    "tokens": [
+      "ZEC",
+      "SOL"
     ],
     "lang": "en"
   }
