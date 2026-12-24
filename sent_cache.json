@@ -1,29 +1,5 @@
 [
   {
-    "id": "8ed6e5c44a869e33",
-    "title": "某巨鲸质押2022万枚ASTER,并以20倍杠杆做空ETH等5种代币,盈利1516万美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-15T05:24:32.227255+00:00",
-    "tokens": [
-      "ASTER",
-      "ETH",
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
-    "id": "65f0b3210548fd72",
-    "title": "韩国交易所 GOPAX 将于 12 月 21 日更换热钱包,涉及 BTC、ETH 等 6 种资产",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-15T05:44:13.711999+00:00",
-    "tokens": [
-      "BTC",
-      "ETH",
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "84ddb7330b28da30",
     "title": "12月21日起更换热钱包,GOPAX将逐步恢复加密货币充提服务",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5251,6 +5227,26 @@
     "sent_at": "2026-12-24T00:06:25.920620+00:00",
     "tokens": [
       "ASTER"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "24940148b8191ce4",
+    "title": "Zcash基金会建议停止部署新的FROST多签方案,敦促相关用户尽快转移ZEC",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-24T00:24:20.611883+00:00",
+    "tokens": [
+      "ZEC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "4495a2618bd9adae",
+    "title": "Coinbase to Suspend Trading in BLUR, DOLO and Three Others",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-24T00:26:01.000610+00:00",
+    "tokens": [
+      "DOLO"
     ],
     "lang": "zh-CN"
   }
