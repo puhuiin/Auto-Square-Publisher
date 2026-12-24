@@ -1,16 +1,5 @@
 [
   {
-    "id": "051942005a705632",
-    "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
-    "source": "Decrypt (Web3/AI/Meme)",
-    "sent_at": "2026-12-15T17:43:57.646756+00:00",
-    "tokens": [
-      "BTC",
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "09701aa9836d935d",
     "title": "比特幣 60.7% 供應陷虧損!K33:2015 年以來最慘熊市",
     "source": "BlockTempo (动区动趋中文/台湾繁体)",
@@ -5247,5 +5236,16 @@
       "STRK"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "e7db2ab0acb03c02",
+    "title": "Elon Musk’s Grok AI Predicts a Wild Solana Win Over Ethereum: Could SOL Beat ETH?",
+    "source": "CryptoNews (全球快讯)",
+    "sent_at": "2026-12-24T13:04:03.178449+00:00",
+    "tokens": [
+      "SOL",
+      "ETH"
+    ],
+    "lang": "zh-TW"
   }
 ]
