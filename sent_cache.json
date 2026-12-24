@@ -1,15 +1,5 @@
 [
   {
-    "id": "a65113fd3b4571f8",
-    "title": "Zcash基金会发布Zebra 8.0.0稳定版,NU8预计12月17日激活主网",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-15T21:44:01.844509+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "0b3a03dba71d43b2",
     "title": "New York Fed’s Williams Sees More Tightening Next Year, 2% Inflation in 2029",
     "source": "Bitcoin Magazine (比特币核心)",
@@ -5253,6 +5243,18 @@
       "XRP",
       "SOL",
       "ZEC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "7cb95cc42598e8e8",
+    "title": "“2026加密圣诞树”亮相:VVV年内涨幅1870.39%高居榜首,TRUMP跌幅达84.06%垫底",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-24T17:24:13.864321+00:00",
+    "tokens": [
+      "TRUMP",
+      "JST",
+      "HYPE"
     ],
     "lang": "en"
   }
