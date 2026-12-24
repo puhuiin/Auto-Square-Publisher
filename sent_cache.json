@@ -1,15 +1,5 @@
 [
   {
-    "id": "308c6a366e2ee36d",
-    "title": "Robert Kiyosaki Dumps All Bitcoin and Exits Crypto, Citing AI-Powered Hacking Fears",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-12-15T21:04:35.730201+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "681465865fbfe6c8",
     "title": "Aave风险服务商LlamaRisk提议多个市场暂停LINK等四种代币新增借贷",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5253,6 +5243,16 @@
     "sent_at": "2026-12-24T16:24:26.895166+00:00",
     "tokens": [
       "HYPE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "d24f5b63da6a9b17",
+    "title": "Bitcoin Whales on Gate.io? A $641 Million Surge Raises Questions",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-24T16:44:02.935895+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
