@@ -1,17 +1,5 @@
 [
   {
-    "id": "84ddb7330b28da30",
-    "title": "12月21日起更换热钱包,GOPAX将逐步恢复加密货币充提服务",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-15T06:04:14.698858+00:00",
-    "tokens": [
-      "BTC",
-      "ETH",
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "569efe13b3789ce0",
     "title": "Nscale与Ionic Digital“借壳上市”谈判未达成协议,融资仍存不确定性",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5249,5 +5237,15 @@
       "DOLO"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "17935ff30efc34b1",
+    "title": "截止日期提前两周,Axelar提醒用户将经其跨链桥转入Scroll的资产于2026年12月31日前迁出",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-24T00:44:01.573575+00:00",
+    "tokens": [
+      "ETH"
+    ],
+    "lang": "zh-TW"
   }
 ]
