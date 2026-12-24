@@ -17,6 +17,13 @@
   "strategy_guidance": "当前标题未出现明确的“截止/倒计时/限时”字样，优先围绕 Spot Trading Tournament Season 19、圣诞新年 Campaign 与 Year in Review 做主题聚合：用规则拆解、活动冲刺和复盘/抄作业模板把日常行情快讯挂到交易赛、TradFi 永续新合约、bStocks 新增交易对/抵押资产等热点上。若下游标题出现截止/倒计时/限时信号，先追最紧迫活动并采用“冲刺进度+关键节点+复盘模板”角度。正文结尾引导读者参与评论互动拿 Write2Earn 奖励，避免任何交易收益承诺，并提示以官方规则和风险提示为准。",
   "last_updated": "2026-12-24T01:28:21.920008Z",
   "_feed_health": {
+    "ZyCrypto (新币与空投)": {
+      "fails": 3,
+      "chain_at": "2026-12-22T12:03:59.581284+00:00",
+      "last_fail": "2026-12-24T04:43:55.498990+00:00",
+      "reset_at": "2026-12-24T03:43:36.997711+00:00",
+      "parked_until": "2026-12-24T10:43:55.498990+00:00"
+    },
     "CryptoPotato (山寨币/Meme热点)": {
       "fails": 1,
       "chain_at": "2026-12-24T02:43:37.147312+00:00",
@@ -28,26 +35,13 @@
       "chain_at": "2026-12-24T01:23:25.876273+00:00",
       "last_fail": "2026-12-24T02:44:07.440031+00:00",
       "parked_until": "2026-12-24T08:44:07.440031+00:00"
-    },
-    "ZyCrypto (新币与空投)": {
-      "fails": 3,
-      "chain_at": "2026-12-22T12:03:59.581284+00:00",
-      "last_fail": "2026-12-24T04:43:55.498990+00:00",
-      "reset_at": "2026-12-24T03:43:36.997711+00:00",
-      "parked_until": "2026-12-24T10:43:55.498990+00:00"
     }
   },
   "_fallback_image": {
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
-    "date": "2026-10-18"
+    "date": "2026-10-18",
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
-  "_llm_breaker": {
-    "Preset-google": {
-      "last_fail": "2026-12-24T02:44:38.624130+00:00",
-      "cooldown_until": "2026-12-24T06:44:38.624112+00:00",
-      "fails": 6
-    }
-  },
+  "_llm_breaker": {},
   "_article_sent_date": "2026-12-24",
   "_publish_park": {},
   "_intel_refresh_fail": {},
