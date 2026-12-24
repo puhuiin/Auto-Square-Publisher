@@ -1,16 +1,5 @@
 [
   {
-    "id": "c8ebc151b162488d",
-    "title": "Gemini回应NSA后量子加密警告:椭圆曲线密码学未被破解,将推出新找零地址",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-15T09:24:04.734995+00:00",
-    "tokens": [
-      "BTC",
-      "ZEC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "e89b9e4333c0fcce",
     "title": "Lavarage:大部分被盗资金已流入Tornado Cash,要求攻击者17日前归还90% 资金",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5244,6 +5233,16 @@
     "sent_at": "2026-12-24T01:29:28.810461+00:00",
     "tokens": [
       "ZRO"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "ba9598f82244e82e",
+    "title": "Ondo 聯手日本 5 千億美元資管巨頭,探索 ETF 代幣化",
+    "source": "BlockTempo (动区动趋中文/台湾繁体)",
+    "sent_at": "2026-12-24T02:44:51.668498+00:00",
+    "tokens": [
+      "ONDO"
     ],
     "lang": "zh-TW"
   }
