@@ -19,22 +19,22 @@
   "strategy_guidance": "优先追贴今日截止的 $APR 交易竞赛与新上线的 TradFi 永续合约快讯，利用首发热度引导用户参与评论互动。结合‘2026年度回顾’与圣诞礼盒活动，通过分享个人年度交易故事或理财心得，吸引读者参与互动并关注现货交易赛 S19，从而最大化 Write to Earn 曝光与潜在返佣。",
   "last_updated": "2026-12-24T13:44:54.947592Z",
   "_feed_health": {
-    "ZyCrypto (新币与空投)": {
-      "fails": 2,
-      "chain_at": "2026-12-24T11:23:55.513194+00:00",
-      "last_fail": "2026-12-24T15:03:53.907392+00:00",
-      "reset_at": "2026-12-24T14:43:40.618062+00:00"
-    },
     "CryptoPotato (山寨币/Meme热点)": {
       "fails": 1,
       "chain_at": "2026-12-24T12:23:58.929031+00:00",
       "last_fail": "2026-12-24T12:23:58.929031+00:00",
       "reset_at": "2026-12-24T15:03:54.042527+00:00"
+    },
+    "ZyCrypto (新币与空投)": {
+      "fails": 2,
+      "chain_at": "2026-12-24T11:23:55.513194+00:00",
+      "last_fail": "2026-12-24T15:03:53.907392+00:00",
+      "reset_at": "2026-12-24T14:43:40.618062+00:00"
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-12-24",
