@@ -1,15 +1,5 @@
 [
   {
-    "id": "de78bbf4e1ed9435",
-    "title": "Solana:上周代币化 Anthropic 股票 DEX 交易量 52% 在其链上",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-15T20:44:00.872196+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "308c6a366e2ee36d",
     "title": "Robert Kiyosaki Dumps All Bitcoin and Exits Crypto, Citing AI-Powered Hacking Fears",
     "source": "ZyCrypto (新币与空投)",
@@ -5253,6 +5243,16 @@
     "sent_at": "2026-12-24T16:04:22.160567+00:00",
     "tokens": [
       "SHIB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "17760059b93ad232",
+    "title": "Hyperliquid Strategies 发起解除质押约 90.37 万枚 HYPE",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-24T16:24:26.895166+00:00",
+    "tokens": [
+      "HYPE"
     ],
     "lang": "en"
   }
