@@ -1,15 +1,5 @@
 [
   {
-    "id": "01f8cfc883a4ac53",
-    "title": "Ethereum faces a potential $2 billion supply overhang as staking withdrawals surge nearly 40-fold",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-15T19:44:03.451997+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "bd84102f601d8a9c",
     "title": "Gemini May Sell Bitcoin as Shares Plunge Below $1",
     "source": "Bitcoin.com (比特币主线与机构)",
@@ -5248,6 +5238,18 @@
     "sent_at": "2026-12-24T15:04:15.359412+00:00",
     "tokens": [
       "ZEC",
+      "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "bf95b41f25dbd1d7",
+    "title": "Hyperliquid 12个月收入7.48亿美元,超过以太坊、Solana、BNB Chain合计",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-24T15:24:09.821307+00:00",
+    "tokens": [
+      "BNB",
+      "ETH",
       "SOL"
     ],
     "lang": "en"
