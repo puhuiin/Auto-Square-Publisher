@@ -1,15 +1,5 @@
 [
   {
-    "id": "c72ed443a8539f5c",
-    "title": "Ethlabs联创:以太坊验证者后量子迁移分三阶段,拟将最大有效余额提高4倍",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-15T10:26:45.316430+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "121e9fcfca1f0593",
     "title": "Why Is Litecoin Holding Up Better Than Bitcoin in December?",
     "source": "BeInCrypto (山寨与行情)",
@@ -5242,6 +5232,18 @@
     "sent_at": "2026-12-24T04:23:57.742218+00:00",
     "tokens": [
       "TRX"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "e588387f3ac3acb6",
+    "title": "Binance将BB、JOE、MANTRA等8个代币纳入监控标签",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-24T04:44:11.756290+00:00",
+    "tokens": [
+      "BB",
+      "JOE",
+      "MANTRA"
     ],
     "lang": "zh-CN"
   }
