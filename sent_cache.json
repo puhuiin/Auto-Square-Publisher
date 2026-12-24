@@ -1,15 +1,5 @@
 [
   {
-    "id": "381660132ff52f35",
-    "title": "AI & Quantum Fear Is Pushing Bitcoiners Onto Exchanges",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-12-15T19:04:13.817345+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "38de117e6239d427",
     "title": "Strategy承认过度发行STRC,比特币持仓浮亏260.6亿美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5247,6 +5237,17 @@
     "sent_at": "2026-12-24T14:24:09.235104+00:00",
     "tokens": [
       "INJ"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "43cee3e75ff93a1a",
+    "title": "火币 HTX 正式上线 TRON 美股代币,进一步连接波场生态与传统资本市场",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-24T14:44:24.589940+00:00",
+    "tokens": [
+      "TRX",
+      "BTC"
     ],
     "lang": "en"
   }
