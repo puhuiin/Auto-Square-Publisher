@@ -1,17 +1,5 @@
 [
   {
-    "id": "6343745b8e9a9320",
-    "title": "LlamaRisk提议关闭Aave部分市场LINK、WBNB、GNO和WAVAX借款功能",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-16T00:24:12.473640+00:00",
-    "tokens": [
-      "GNO",
-      "BNB",
-      "AAVE"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "b594c700e5b795e6",
     "title": "Zcash schedules opt-in quantum-resistant payments for its next upgrade",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5257,6 +5245,16 @@
     "sent_at": "2026-12-24T18:44:05.397469+00:00",
     "tokens": [
       "ZEC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "aa1031b0fc8a7863",
+    "title": "Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027",
+    "source": "Bitcoin Magazine (比特币核心)",
+    "sent_at": "2026-12-24T19:04:18.949049+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
