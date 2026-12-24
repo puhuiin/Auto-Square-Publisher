@@ -1,16 +1,5 @@
 [
   {
-    "id": "121e9fcfca1f0593",
-    "title": "Why Is Litecoin Holding Up Better Than Bitcoin in December?",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-12-15T10:46:53.196869+00:00",
-    "tokens": [
-      "LTC",
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "44e2cdbbfb197e60",
     "title": "Gemini 将为比特币、Zcash 等引入新的找零地址机制,以降低量子攻击风险",
     "source": "金色财经快讯 (聚合·RSSHub)",
@@ -5244,6 +5233,16 @@
       "BB",
       "JOE",
       "MANTRA"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "1195bd01f4a79f99",
+    "title": "花旗向美 SEC 提交申请拟推出挂钩贝莱德比特币 ETF 的结构化债券",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-24T05:24:18.402109+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-CN"
   }
