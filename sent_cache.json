@@ -1,16 +1,5 @@
 [
   {
-    "id": "44e2cdbbfb197e60",
-    "title": "Gemini 将为比特币、Zcash 等引入新的找零地址机制,以降低量子攻击风险",
-    "source": "金色财经快讯 (聚合·RSSHub)",
-    "sent_at": "2026-12-15T11:23:59.942197+00:00",
-    "tokens": [
-      "BTC",
-      "ZEC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "5a3870ad7bc99b9f",
     "title": "Lavarage Says Stolen Funds Went Through Tornado Cash",
     "source": "The Defiant (DeFi 深度)",
@@ -5241,6 +5230,16 @@
     "title": "花旗向美 SEC 提交申请拟推出挂钩贝莱德比特币 ETF 的结构化债券",
     "source": "深潮TechFlow (中文/简体)",
     "sent_at": "2026-12-24T05:24:18.402109+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "e11255ec3aadfe81",
+    "title": "星球午讯",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-24T05:44:07.987190+00:00",
     "tokens": [
       "BTC"
     ],
