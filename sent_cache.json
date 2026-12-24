@@ -1,17 +1,5 @@
 [
   {
-    "id": "bf6fbc306e50de00",
-    "title": "US100永续合约上线GMX,最高20倍杠杆,覆盖纳斯达克100成分股",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-15T15:27:33.337475+00:00",
-    "tokens": [
-      "GMX",
-      "USDC",
-      "ARB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "e849ecbeff93a7bd",
     "title": "SHIB.CASH Selects DAT for Crypto Payments by X Username",
     "source": "ZyCrypto (新币与空投)",
@@ -5243,6 +5231,18 @@
     "sent_at": "2026-12-24T09:44:04.856185+00:00",
     "tokens": [
       "PEPE"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "4d57205b912f7a0f",
+    "title": "Blockaid:Butter Network 遭攻击,约 179 个授权钱包被盗约 280 万美元,攻击仍在持续",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-24T11:05:00.063517+00:00",
+    "tokens": [
+      "BNB",
+      "ETH",
+      "ARB"
     ],
     "lang": "zh-TW"
   }
