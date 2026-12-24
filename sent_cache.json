@@ -1,15 +1,5 @@
 [
   {
-    "id": "5d8227f7b5fd0b1c",
-    "title": "Glassnode:比特幣槓桿尚未出清,短期或創新低,但看好未來六個月",
-    "source": "深潮TechFlow (中文/繁体)",
-    "sent_at": "2026-12-16T01:24:22.886374+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "73c753e4d7ce98c7",
     "title": "DeepSeek AI Predicts a Monster XRP Bull Run to $5.50: Could This Happen?",
     "source": "CryptoNews (全球快讯)",
@@ -5253,6 +5243,16 @@
     "sent_at": "2026-12-24T20:44:08.038033+00:00",
     "tokens": [
       "XLM"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "ee0b7f3c20539fce",
+    "title": "XRP Whales Scoop Up Coins Worth $76M as Price Shows Signs of Smashing an 8-Year Resistance",
+    "source": "ZyCrypto (新币与空投)",
+    "sent_at": "2026-12-24T21:04:03.035344+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
