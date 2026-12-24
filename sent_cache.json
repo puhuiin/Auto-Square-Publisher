@@ -1,25 +1,5 @@
 [
   {
-    "id": "569efe13b3789ce0",
-    "title": "Nscale与Ionic Digital“借壳上市”谈判未达成协议,融资仍存不确定性",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-15T06:27:40.327623+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
-    "id": "0923e1638bb878c6",
-    "title": "某巨鲸1小时前再遭清算5205.55枚ETH,年内累计被清算超6.2万枚ETH",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-15T07:43:55.631695+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "190ec74d283dcc42",
     "title": "Omnipair Halts New Borrows After Suspected V1 Exploit",
     "source": "The Defiant (DeFi 深度)",
@@ -5247,5 +5227,26 @@
       "ETH"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "7004fe4599b4310b",
+    "title": "比特币与以太坊 ETF 流出创纪录,资金正从加密市场撤向现金",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-24T01:04:04.024536+00:00",
+    "tokens": [
+      "BTC",
+      "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "4c3f700ae82bbb16",
+    "title": "Hyperliquid Fees Jump 51%. How Much Goes Back Into HYPE?",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-24T01:06:09.985984+00:00",
+    "tokens": [
+      "HYPE"
+    ],
+    "lang": "zh-CN"
   }
 ]
