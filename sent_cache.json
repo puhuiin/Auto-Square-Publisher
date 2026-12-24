@@ -1,15 +1,5 @@
 [
   {
-    "id": "27de83bd87982014",
-    "title": "Bitrue AI Has Something Special for Traders as BTC Eyes Double Bottom",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-12-15T14:46:45.045267+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "43670b88e1ed2f99",
     "title": "Bitcoin fell below $44,000 while Nasdaq’s options on BlackRock’s Bitcoin ETF were closed",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5245,5 +5235,15 @@
       "ONDO"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "0ad98cb1c7bf4d4b",
+    "title": "Hylo聘请ZeroShadow追踪攻击者,并向FBI网络犯罪投诉中心提交投诉",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-24T09:24:31.545775+00:00",
+    "tokens": [
+      "SOL"
+    ],
+    "lang": "zh-TW"
   }
 ]
