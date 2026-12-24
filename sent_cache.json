@@ -1,17 +1,5 @@
 [
   {
-    "id": "e89b9e4333c0fcce",
-    "title": "Lavarage:大部分被盗资金已流入Tornado Cash,要求攻击者17日前归还90% 资金",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-15T09:44:14.824464+00:00",
-    "tokens": [
-      "SOL",
-      "USDC",
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "65e1e9a1a2da112a",
     "title": "Velocity 关停:Solana 跑得再快,也救不了通用链上的永续合约",
     "source": "深潮TechFlow (中文/简体)",
@@ -5245,5 +5233,16 @@
       "ONDO"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "6068775f4e844719",
+    "title": "从 130 亿到 590 亿美元月支付额,稳定币过去三年发生了什么?",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-24T03:43:54.705683+00:00",
+    "tokens": [
+      "TRX",
+      "ETH"
+    ],
+    "lang": "zh-CN"
   }
 ]
