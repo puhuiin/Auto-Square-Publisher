@@ -1,15 +1,5 @@
 [
   {
-    "id": "e8e9efb1afa9466b",
-    "title": "Chainlink Brings Live NYSE Stock and ETF Data Onchain",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-15T14:26:50.662915+00:00",
-    "tokens": [
-      "LINK"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "27de83bd87982014",
     "title": "Bitrue AI Has Something Special for Traders as BTC Eyes Double Bottom",
     "source": "BeInCrypto (山寨与行情)",
@@ -5243,6 +5233,16 @@
     "sent_at": "2026-12-24T08:24:56.582176+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "5f4eb70dee601a38",
+    "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
+    "source": "The Block (机构与政策)",
+    "sent_at": "2026-12-24T08:44:20.731469+00:00",
+    "tokens": [
+      "ONDO"
     ],
     "lang": "zh-CN"
   }
