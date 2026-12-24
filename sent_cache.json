@@ -1,15 +1,5 @@
 [
   {
-    "id": "0fdb3b52846bbab1",
-    "title": "Nearly 20 million XRP left Franklin Templeton’s ETF holdings and their destination remains unclear",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-16T00:06:57.535938+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "6343745b8e9a9320",
     "title": "LlamaRisk提议关闭Aave部分市场LINK、WBNB、GNO和WAVAX借款功能",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5257,6 +5247,16 @@
     "sent_at": "2026-12-24T18:24:11.009558+00:00",
     "tokens": [
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "d6c856e62228a170",
+    "title": "Zcash Jumped 28% in a Day. How Much ZEC Is Really Private?",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-24T18:44:05.397469+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "en"
   }
