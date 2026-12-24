@@ -1,17 +1,5 @@
 [
   {
-    "id": "ca947bbb33fa9ac1",
-    "title": "AllianceDAO联创:预计ZEC将经历漫长筑底,市场冷淡期或持续一年",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-16T02:04:13.788040+00:00",
-    "tokens": [
-      "ZEC",
-      "BTC",
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "5c9e2d7d77c696d1",
     "title": "加密市场多数下跌,BTC跌破4.5万美元,仅GameFi、DeFi等板块相对坚挺",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5255,5 +5243,17 @@
       "NIGHT"
     ],
     "lang": "en"
+  },
+  {
+    "id": "80b3e40364abeab5",
+    "title": "Hyperliquid Revenue Beat Ethereum, Solana and BNB Chain Combined by $9M",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-24T22:24:10.198860+00:00",
+    "tokens": [
+      "BNB",
+      "ETH",
+      "SOL"
+    ],
+    "lang": "zh-CN"
   }
 ]
