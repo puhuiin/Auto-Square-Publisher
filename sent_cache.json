@@ -1,27 +1,5 @@
 [
   {
-    "id": "0423727782e61382",
-    "title": "Starknet’s rally has no catalyst and a 127M token unlock ahead: Will STRK plummet?",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-12-15T04:24:35.650733+00:00",
-    "tokens": [
-      "STRK"
-    ],
-    "lang": "zh-TW"
-  },
-  {
-    "id": "99d9424535d0fb4b",
-    "title": "Omnipair向攻击者提出白帽和解方案:返还90%资金可保留10%赏金",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-15T05:04:27.977800+00:00",
-    "tokens": [
-      "SOL",
-      "ETH",
-      "ZEC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "8ed6e5c44a869e33",
     "title": "某巨鲸质押2022万枚ASTER,并以20倍杠杆做空ETH等5种代币,盈利1516万美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5255,5 +5233,25 @@
       "SOL"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "8a072f14ae7de936",
+    "title": "Zcash Opens Polls on Proposed Sapling Freeze for Jan. 12",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-24T00:04:42.858894+00:00",
+    "tokens": [
+      "ZEC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "8d0196dc57532714",
+    "title": "Aster提出 $ASTER代币经济模型升级提案,拟强化结构性通缩",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-24T00:06:25.920620+00:00",
+    "tokens": [
+      "ASTER"
+    ],
+    "lang": "zh-CN"
   }
 ]
