@@ -1,15 +1,5 @@
 [
   {
-    "id": "23366165f8e6c7cd",
-    "title": "Tulip King Favors Zcash Over Monero, Says Privacy Maximalism Has Shut Monero Out of Institutional Adoption",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-12-15T20:24:06.844404+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "de78bbf4e1ed9435",
     "title": "Solana:上周代币化 Anthropic 股票 DEX 交易量 52% 在其链上",
     "source": "深潮TechFlow (中文/简体)",
@@ -5253,6 +5243,16 @@
       "USDC",
       "ETH",
       "HBAR"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "0f1dc3b98ff3c3aa",
+    "title": "'Shibarium’s Fine': SHIB Developer Reveals Why Some Wallet Transfers Are Stuck",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-24T16:04:22.160567+00:00",
+    "tokens": [
+      "SHIB"
     ],
     "lang": "en"
   }
