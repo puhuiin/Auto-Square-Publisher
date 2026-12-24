@@ -1,15 +1,5 @@
 [
   {
-    "id": "d66d4c6640e14f24",
-    "title": "Solana risks falling below $50 amid rising Fed rate hike expectations",
-    "source": "CoinJournal (山寨异动)",
-    "sent_at": "2026-12-15T12:26:48.082996+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "abae24d3a6daea1f",
     "title": "Ledger Traces Bitcoin Taproot Flaw to Random-Number Bug in Its Operating System",
     "source": "Bitcoin Magazine (比特币核心)",
@@ -5241,6 +5231,16 @@
     "title": "比特币2026年五个跌幅最大的交易日,12月占三席,2月5日下跌13.98%居首",
     "source": "Odaily星球日报 (中文快讯)",
     "sent_at": "2026-12-24T07:42:47.965821+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "87080d1cbceea32d",
+    "title": "Bitcoin’s 5 Worst Trading Days of 2026: Quantum Panic, Fed Fears and Market Meltdowns",
+    "source": "Bitcoin.com (比特币主线与机构)",
+    "sent_at": "2026-12-24T08:04:33.225654+00:00",
     "tokens": [
       "BTC"
     ],
