@@ -1,15 +1,5 @@
 [
   {
-    "id": "b594c700e5b795e6",
-    "title": "Zcash schedules opt-in quantum-resistant payments for its next upgrade",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-16T00:27:14.397782+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "7c2b6404ca50f26f",
     "title": "Gemini拟发行最高5000万美元浮动利率可赎回票据,必要时或出售BTC等数字资产以满足赎回需求",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5255,6 +5245,16 @@
     "sent_at": "2026-12-24T19:04:18.949049+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "f15b7512c943c6ea",
+    "title": "XRP ETF split could cash out investors with fewer than 10 shares",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-24T19:24:09.311717+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
