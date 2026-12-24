@@ -1,15 +1,5 @@
 [
   {
-    "id": "8ae4e15bba59d7ce",
-    "title": "别只靠嘴判中本聪的币:每人出 4.6%,买下来烧掉",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-16T01:43:56.474193+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "ca947bbb33fa9ac1",
     "title": "AllianceDAO联创:预计ZEC将经历漫长筑底,市场冷淡期或持续一年",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5253,6 +5243,16 @@
     "sent_at": "2026-12-24T21:24:06.272401+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "31f48c69939d685b",
+    "title": "NIGHT Price Soared 27% in 4 Days. It Took Just 3 to Erase Half the Gains",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-24T21:44:01.518154+00:00",
+    "tokens": [
+      "NIGHT"
     ],
     "lang": "en"
   }
