@@ -1,16 +1,5 @@
 [
   {
-    "id": "b1f5c01d2f9db370",
-    "title": "Chainlink上线纽交所实时市场数据,覆盖超30万亿美元美股与ETF",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-15T17:03:59.424194+00:00",
-    "tokens": [
-      "LINK",
-      "AAVE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "c5421340aec7845a",
     "title": "Solana hacking spree sees over $6M stolen during past ten days",
     "source": "Protos (隐私与合规)",
@@ -5244,6 +5233,18 @@
     "sent_at": "2026-12-24T12:04:07.521134+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "e8237139073be7e8",
+    "title": "监测:Arthur Hayes 相关山寨币持仓账面浮盈约 160.9 万美元",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-24T12:24:21.628606+00:00",
+    "tokens": [
+      "ZEC",
+      "ENA",
+      "HYPE"
     ],
     "lang": "zh-CN"
   }
