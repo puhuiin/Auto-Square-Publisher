@@ -1,16 +1,5 @@
 [
   {
-    "id": "5a3870ad7bc99b9f",
-    "title": "Lavarage Says Stolen Funds Went Through Tornado Cash",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-15T11:44:07.003616+00:00",
-    "tokens": [
-      "SOL",
-      "USDC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "54d9a85aae9b27a6",
     "title": "Zcash plunges 12% as ETF outflows persist ahead of Bonsai post-quantum upgrade",
     "source": "CoinJournal (山寨异动)",
@@ -5241,6 +5230,18 @@
     "source": "Odaily星球日报 (中文快讯)",
     "sent_at": "2026-12-24T05:44:07.987190+00:00",
     "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "9b139b0711711a7c",
+    "title": "CYBER交易警示解除,Upbit将恢复CYBER充值服务并于2027年1月25日下架INIT",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-24T07:24:09.406050+00:00",
+    "tokens": [
+      "CYBER",
+      "INIT",
       "BTC"
     ],
     "lang": "zh-CN"
