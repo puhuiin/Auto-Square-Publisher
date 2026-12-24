@@ -1,15 +1,5 @@
 [
   {
-    "id": "b5e0186e587195f9",
-    "title": "清华大学研究人员由 AI 撰写的论文声称发现针对比特币密码学及椭圆曲线的新型攻击方法",
-    "source": "金色财经快讯 (聚合·RSSHub)",
-    "sent_at": "2026-12-16T00:04:10.716369+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "0fdb3b52846bbab1",
     "title": "Nearly 20 million XRP left Franklin Templeton’s ETF holdings and their destination remains unclear",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5257,6 +5247,16 @@
     "sent_at": "2026-12-24T18:04:17.487221+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "9467532063dffeb9",
+    "title": "Onyx Halts Bridge After Exploit Involving Over 6B XCN",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-24T18:24:11.009558+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "en"
   }
