@@ -1,15 +1,5 @@
 [
   {
-    "id": "43670b88e1ed2f99",
-    "title": "Bitcoin fell below $44,000 while Nasdaq’s options on BlackRock’s Bitcoin ETF were closed",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-15T15:06:35.364194+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "bf6fbc306e50de00",
     "title": "US100永续合约上线GMX,最高20倍杠杆,覆盖纳斯达克100成分股",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5243,6 +5233,16 @@
     "sent_at": "2026-12-24T09:24:31.545775+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "ca853f2ab136b860",
+    "title": "Pepe Price Loses $0.000004. Could a Short Squeeze Win It Back?",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-24T09:44:04.856185+00:00",
+    "tokens": [
+      "PEPE"
     ],
     "lang": "zh-TW"
   }
