@@ -1,15 +1,5 @@
 [
   {
-    "id": "c5421340aec7845a",
-    "title": "Solana hacking spree sees over $6M stolen during past ten days",
-    "source": "Protos (隐私与合规)",
-    "sent_at": "2026-12-15T17:24:16.335492+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "051942005a705632",
     "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
     "source": "Decrypt (Web3/AI/Meme)",
@@ -5245,6 +5235,16 @@
       "ZEC",
       "ENA",
       "HYPE"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "46b18ab876a7ebc8",
+    "title": "StarkWare CEO预测2027年Starknet将转向纯哈希密码学",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-24T12:44:19.724348+00:00",
+    "tokens": [
+      "STRK"
     ],
     "lang": "zh-CN"
   }
