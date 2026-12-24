@@ -1,15 +1,5 @@
 [
   {
-    "id": "09701aa9836d935d",
-    "title": "比特幣 60.7% 供應陷虧損!K33:2015 年以來最慘熊市",
-    "source": "BlockTempo (动区动趋中文/台湾繁体)",
-    "sent_at": "2026-12-15T18:04:15.202584+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "fc838ec91560355d",
     "title": "Coinbase Wallet 上线 Solana 限价订单功能",
     "source": "深潮TechFlow (中文/简体)",
@@ -5247,5 +5237,17 @@
       "ETH"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "cd683806f7dbad07",
+    "title": "下月连关八只产品,华尔街的加密 ETF 为什么卖不动了?",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-24T13:45:20.021594+00:00",
+    "tokens": [
+      "HYPE",
+      "DOGE",
+      "BTC"
+    ],
+    "lang": "zh-CN"
   }
 ]
