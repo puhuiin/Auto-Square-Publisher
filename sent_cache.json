@@ -1,15 +1,5 @@
 [
   {
-    "id": "e3db1fcb45867a3c",
-    "title": "幣安下架 PNUT 永續合約背後:專案遷往 Robinhood Chain,逾期認領扣 10%",
-    "source": "BlockTempo (动区动趋中文/台湾繁体)",
-    "sent_at": "2026-12-15T18:44:26.659224+00:00",
-    "tokens": [
-      "PNUT"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "381660132ff52f35",
     "title": "AI & Quantum Fear Is Pushing Bitcoiners Onto Exchanges",
     "source": "ZyCrypto (新币与空投)",
@@ -5247,6 +5237,16 @@
     "sent_at": "2026-12-24T14:04:24.030469+00:00",
     "tokens": [
       "TRX"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "83f051b24b9cc052",
+    "title": "Injective提交IIP-729提案,拟上线首个公开后量子测试网Frontier",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-24T14:24:09.235104+00:00",
+    "tokens": [
+      "INJ"
     ],
     "lang": "en"
   }
