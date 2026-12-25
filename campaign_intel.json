@@ -18,18 +18,6 @@
   "strategy_guidance": "发帖机器人应优先围绕仍在进行的 Spot Trading Tournament Season 19、2026 Binance Year in Review、Lifestyle Christmas & New Year Campaign 与 Word of the Day 做快讯二创，把日常行情/产品更新挂到对应标签和活动入口，引导读者参与评论与互动拿奖励。涉及新上线 bStocks、TradFi 永续合约以及 Monad、RLUSD 相关产品活动的内容，用“玩法拆解+活动进度/复盘”角度切入，避免引用已过期的日期型竞赛标题。每篇帖子建议只带 1 个主活动标签和 2 个通用标签，结尾用提问式互动承接 Write2Earn 讨论。",
   "last_updated": "2026-12-25T02:04:14.837087Z",
   "_feed_health": {
-    "CryptoPotato (山寨币/Meme热点)": {
-      "fails": 1,
-      "chain_at": "2026-12-25T00:23:56.233873+00:00",
-      "last_fail": "2026-12-25T00:23:56.233873+00:00",
-      "reset_at": "2026-12-25T06:03:38.397628+00:00"
-    },
-    "ZyCrypto (新币与空投)": {
-      "fails": 1,
-      "chain_at": "2026-12-25T00:23:56.334793+00:00",
-      "last_fail": "2026-12-25T00:23:56.334793+00:00",
-      "reset_at": "2026-12-25T06:03:38.585690+00:00"
-    },
     "金色财经快讯 (聚合·RSSHub)": {
       "fails": 1,
       "chain_at": "2026-12-25T06:03:55.941485+00:00",
@@ -40,13 +28,7 @@
     "date": "2026-10-18",
     "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
-  "_llm_breaker": {
-    "Preset-google": {
-      "last_fail": "2026-12-25T06:03:58.763850+00:00",
-      "fails": 2,
-      "cooldown_until": "2026-12-25T06:23:58.763834+00:00"
-    }
-  },
+  "_llm_breaker": {},
   "_article_sent_date": "2026-12-25",
   "_publish_park": {},
   "_intel_refresh_fail": {},
