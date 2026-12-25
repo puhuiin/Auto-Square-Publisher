@@ -1,15 +1,5 @@
 [
   {
-    "id": "1ef56adf091b56f0",
-    "title": "越南加密资产市场新规12月18日生效:平台须提前7天公告上币及下架信息",
-    "source": "金色财经快讯 (聚合·RSSHub)",
-    "sent_at": "2026-12-16T14:44:08.214285+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "1f3cd6d00e667c41",
     "title": "Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base",
     "source": "Bitcoin Magazine (比特币核心)",
@@ -5257,5 +5247,17 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "a6eb515f54c9c098",
+    "title": "某巨鲸两日增持5种山寨币,ETH、UNI、LINK等持仓达130万美元",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-25T09:44:23.637051+00:00",
+    "tokens": [
+      "ETH",
+      "UNI",
+      "LDO"
+    ],
+    "lang": "zh-TW"
   }
 ]
