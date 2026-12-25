@@ -1,15 +1,5 @@
 [
   {
-    "id": "fc039de462fe8d15",
-    "title": "AI-Built Paper Claims New Method for Bitcoin’s Elliptic Curve Keys, Author Sees No Practical Threat",
-    "source": "Bitcoin Magazine (比特币核心)",
-    "sent_at": "2026-12-16T17:43:59.130948+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "5c24987d6f90415d",
     "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
     "source": "Decrypt (Web3/AI/Meme)",
@@ -5259,5 +5249,16 @@
       "USDC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "cc90933745424389",
+    "title": "Butter Network事件相关MEV机器人运营者称已救回超60万美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-25T13:24:08.657894+00:00",
+    "tokens": [
+      "ENS",
+      "ETH"
+    ],
+    "lang": "zh-TW"
   }
 ]
