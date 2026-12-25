@@ -1,15 +1,5 @@
 [
   {
-    "id": "0a8640240e0193ae",
-    "title": "Chainlink just put NYSE data on-chain: LINK is still 70% below its ATH",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-12-16T19:24:01.530770+00:00",
-    "tokens": [
-      "LINK"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "c268cf58e766f582",
     "title": "Strategy关联钱包转移26967枚BTC,或为降低公钥暴露的托管迁移",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5257,6 +5247,18 @@
     "sent_at": "2026-12-25T15:04:21.869719+00:00",
     "tokens": [
       "DOGE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "3b50225e971d357c",
+    "title": "加密财库模式年度回顾:部分退出囤币战略,头部企业转向资产收益",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-25T15:24:00.172517+00:00",
+    "tokens": [
+      "BTC",
+      "ETH",
+      "SOL"
     ],
     "lang": "en"
   }
