@@ -1,16 +1,5 @@
 [
   {
-    "id": "4d0524668c28bb15",
-    "title": "PoolTogether Users Urged to Revoke Old Pod Approvals",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-17T00:04:06.743004+00:00",
-    "tokens": [
-      "USDC",
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "e8fff066b0bc9863",
     "title": "Zebra 8.0.0: What Zcash Users Need to Know Before NU8",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5261,6 +5250,16 @@
     "tokens": [
       "XRP",
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "2248cf1d1821080e",
+    "title": "去中心化 VPN 网络 Sentinel 社区通过迁移至 Solana 的提案",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-25T18:24:32.036687+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "en"
   }
