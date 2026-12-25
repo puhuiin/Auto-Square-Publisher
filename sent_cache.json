@@ -1,15 +1,5 @@
 [
   {
-    "id": "792d1e4360ffe850",
-    "title": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical",
-    "source": "The Block (机构与政策)",
-    "sent_at": "2026-12-16T14:04:43.128465+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "a4df59a679a29dc1",
     "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
     "source": "Cointelegraph (全球综合快讯)",
@@ -5254,5 +5244,16 @@
       "BTC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "e21551cd07ac3636",
+    "title": "巨鲸从Coinbase提取274万美元USDC并兑换1732枚ETH",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-25T08:44:37.667446+00:00",
+    "tokens": [
+      "USDC",
+      "ETH"
+    ],
+    "lang": "zh-CN"
   }
 ]
