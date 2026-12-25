@@ -1,15 +1,5 @@
 [
   {
-    "id": "1f3cd6d00e667c41",
-    "title": "Coinbase Launches 11 Tokens Tracking BlackRock’s IBIT and Other iShares ETFs on Base",
-    "source": "Bitcoin Magazine (比特币核心)",
-    "sent_at": "2026-12-16T15:04:01.535055+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "569ab52f0d008ca1",
     "title": "现货比特币 ETF 连续四日出现资金流出",
     "source": "深潮TechFlow (中文/简体)",
@@ -5257,6 +5247,16 @@
       "ETH",
       "UNI",
       "LDO"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "219897283529bc0e",
+    "title": "Cardano提议修订网络宪法,为Dijkstra升级新增15项参数设定投票权限",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-25T10:04:13.033401+00:00",
+    "tokens": [
+      "ADA"
     ],
     "lang": "zh-TW"
   }
