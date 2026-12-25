@@ -22,24 +22,24 @@
       "fails": 1,
       "chain_at": "2026-12-25T00:23:56.233873+00:00",
       "last_fail": "2026-12-25T00:23:56.233873+00:00",
-      "reset_at": "2026-12-25T03:03:37.124740+00:00"
+      "reset_at": "2026-12-25T04:03:40.079024+00:00"
     },
     "ZyCrypto (新币与空投)": {
       "fails": 1,
       "chain_at": "2026-12-25T00:23:56.334793+00:00",
       "last_fail": "2026-12-25T00:23:56.334793+00:00",
-      "reset_at": "2026-12-25T03:03:37.380810+00:00"
+      "reset_at": "2026-12-25T04:03:40.408136+00:00"
     }
   },
   "_fallback_image": {
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
-    "date": "2026-10-18"
+    "date": "2026-10-18",
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
   "_llm_breaker": {
     "Preset-google": {
       "fails": 5,
-      "cooldown_until": "2026-12-25T04:05:14.091501+00:00",
-      "last_fail": "2026-12-25T01:25:14.091523+00:00"
+      "last_fail": "2026-12-25T01:25:14.091523+00:00",
+      "cooldown_until": "2026-12-25T04:05:14.091501+00:00"
     }
   },
   "_article_sent_date": "2026-12-25",
