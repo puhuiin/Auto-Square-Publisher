@@ -1,16 +1,5 @@
 [
   {
-    "id": "3ff9e3e9dfca2c45",
-    "title": "Why Binance Hackers Couldn’t Steal Cardano’s ADA: Charles Hoskinson Weighs In After $6.3 Billion Exploit",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-12-16T21:23:59.303007+00:00",
-    "tokens": [
-      "ADA",
-      "NIGHT"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "f7ddd8fab269c75f",
     "title": "Bitcoin and Nvidia Post Historic Readings, With One Precedent Investors Remember",
     "source": "BeInCrypto (山寨与行情)",
@@ -5261,6 +5250,16 @@
     "sent_at": "2026-12-25T17:04:07.839792+00:00",
     "tokens": [
       "SHIB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "a4516cd0ddfdaaab",
+    "title": "Lido:Launchnodes 基础设施遭入侵后,其运营的全部以太坊验证者将有序退出",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-25T17:25:43.104508+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "en"
   }
