@@ -1,15 +1,5 @@
 [
   {
-    "id": "fb4ca863f3fd88e9",
-    "title": "Tom Lee:代币化仍在继续",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-16T15:44:09.138615+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "134b14464b06b32c",
     "title": "Bitrue Offers Up to 15% APY on XRP for New Users, Plus an AI Spot Bot for Sideways Markets",
     "source": "BeInCrypto (山寨与行情)",
@@ -5257,6 +5247,16 @@
     "sent_at": "2026-12-25T11:24:41.846831+00:00",
     "tokens": [
       "DOGE"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "5840c992f34c220a",
+    "title": "Is $1,000 Next for Zcash? ZEC Is Up 35% Since Anthropic’s Research Notes",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-25T11:44:26.432349+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "zh-TW"
   }
