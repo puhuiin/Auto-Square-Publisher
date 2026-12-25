@@ -1,15 +1,5 @@
 [
   {
-    "id": "a7896e8d53884397",
-    "title": "Lyn Alden on Bitcoin & AI Hacking’s Threat to Markets",
-    "source": "Bitcoin Magazine (比特币核心)",
-    "sent_at": "2026-12-16T06:44:05.231687+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "2fde58d94740c890",
     "title": "Greeks.live:比特币已处于底部区间,预计最晚于春节前见底",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5251,5 +5241,15 @@
       "ID"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "2b6eb2eeac8e445d",
+    "title": "Chainlink Jumps 10.8% in a Week. Why Are Futures Traders Pulling Back?",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-25T00:55:25.430920+00:00",
+    "tokens": [
+      "LINK"
+    ],
+    "lang": "zh-CN"
   }
 ]
