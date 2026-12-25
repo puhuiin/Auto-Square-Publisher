@@ -1,25 +1,5 @@
 [
   {
-    "id": "584bcce93701c521",
-    "title": "XRP Whale Withdrawals Crash 76% on Binance, Hitting a Six Year Low",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-12-16T09:04:23.837438+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
-    "id": "c4ca9e926f7cad11",
-    "title": "684 万枚比特币公钥已暴露,衍生品市场或率先发出攻击预警",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-16T09:24:57.529459+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "177b06af3e8a6266",
     "title": "圣诞奖金空投 12 月 18 日开启,TRON DeFi Summer S4 再添节日福利",
     "source": "深潮TechFlow (中文/简体)",
@@ -5250,6 +5230,30 @@
     "tokens": [
       "TRUMP",
       "TRX"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "dbe73b2c13b77533",
+    "title": "DeFi 实用指南:Yearn 稳定币年化超 13%、Stake DAO 约 10%,附 Aave 防清算教程",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-25T01:43:55.553931+00:00",
+    "tokens": [
+      "ASTER",
+      "AAVE",
+      "ENA"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "d0ff9528e07f3b4d",
+    "title": "年度評選:VVV 暴漲 1900%,Hyperliquid 創收 7.2 億美元,誰是熊市贏家?",
+    "source": "深潮TechFlow (中文/繁体)",
+    "sent_at": "2026-12-25T01:45:50.565309+00:00",
+    "tokens": [
+      "BTC",
+      "ETH",
+      "ZEC"
     ],
     "lang": "zh-TW"
   }
