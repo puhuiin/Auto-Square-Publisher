@@ -1,15 +1,5 @@
 [
   {
-    "id": "740cfc6414f02463",
-    "title": "美股潮向(12 月 17 日):芯片股強勢反彈,費半大漲近 6%,美光與蘋果簽下 85 億美元大單",
-    "source": "深潮TechFlow (中文/繁体)",
-    "sent_at": "2026-12-17T01:04:11.267678+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "6fb02084026ced70",
     "title": "XRP Whale Deposits Nearly Vanish on Upbit: 6.46 Billion XRP Still on the Exchange",
     "source": "NewsBTC (比特币与山寨)",
@@ -5260,6 +5250,16 @@
     "sent_at": "2026-12-25T20:04:14.285836+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "e833962c245a3373",
+    "title": "Arthur Hayes Warns a 1929-Style Crash Could Send Bitcoin to $10,000, but Expects Stimulus to Follow",
+    "source": "ZyCrypto (新币与空投)",
+    "sent_at": "2026-12-25T20:24:21.382712+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
