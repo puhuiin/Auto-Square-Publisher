@@ -1,18 +1,5 @@
 [
   {
-    "id": "ff26f51464dc5f1c",
-    "title": "加密市场震荡上行,DeFi板块涨超4%,Layer2及CeFi板块小幅下跌",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-17T02:24:23.061930+00:00",
-    "tokens": [
-      "FF",
-      "HYPE",
-      "SENT",
-      "STRK"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "da6ba3700750c879",
     "title": "New AI Research Challenges Bitcoin Encryption, but Experts See No Threat",
     "source": "BeInCrypto (山寨与行情)",
@@ -5258,6 +5245,16 @@
     "sent_at": "2026-12-25T22:43:57.513292+00:00",
     "tokens": [
       "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "b8b1c3e8b2963433",
+    "title": "XRP’s brutal year ends with a proposal to destroy $25 billion of Ripple’s holdings",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-25T23:04:05.574664+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "zh-CN"
   }
