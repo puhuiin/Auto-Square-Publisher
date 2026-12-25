@@ -1,15 +1,5 @@
 [
   {
-    "id": "be0551dd60e4b72b",
-    "title": "Dogecoin holds near $0.044 as futures OI surges by 610 million DOGE",
-    "source": "CoinJournal (山寨异动)",
-    "sent_at": "2026-12-17T00:47:10.212110+00:00",
-    "tokens": [
-      "DOGE"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "740cfc6414f02463",
     "title": "美股潮向(12 月 17 日):芯片股強勢反彈,費半大漲近 6%,美光與蘋果簽下 85 億美元大單",
     "source": "深潮TechFlow (中文/繁体)",
@@ -5260,6 +5250,16 @@
     "sent_at": "2026-12-25T19:44:34.866478+00:00",
     "tokens": [
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "895eb96b07e90aab",
+    "title": "XRP Hits Near-Perfect Balance on the World's Biggest Crypto Exchange as 2026 Ends",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-25T20:04:14.285836+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
