@@ -1,25 +1,5 @@
 [
   {
-    "id": "7165d99bf18ba396",
-    "title": "Why Bitcoin’s 2027 outlook darkens as Trump Media moves 600 BTC",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-12-16T06:03:56.011478+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "03f78d6a5b41d84c",
-    "title": "Bloomberg Says Some Longtime Bitcoin Believers Have Had Enough",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-12-16T06:24:20.773299+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "a7896e8d53884397",
     "title": "Lyn Alden on Bitcoin & AI Hacking’s Threat to Markets",
     "source": "Bitcoin Magazine (比特币核心)",
@@ -5251,5 +5231,25 @@
       "XRP"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "9963db83222c21e8",
+    "title": "新增后量子签名验证支持,BNB Chain计划2027年1月在BSC主网启动Hooke硬分叉",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-25T00:44:42.320492+00:00",
+    "tokens": [
+      "BNB"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "69a949744e471f31",
+    "title": "WalletConnect 披露内部系统遭未经授权访问,部分用户及合作方信息泄露",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-25T00:48:10.990292+00:00",
+    "tokens": [
+      "ID"
+    ],
+    "lang": "zh-TW"
   }
 ]
