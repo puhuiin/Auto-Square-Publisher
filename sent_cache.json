@@ -1,15 +1,5 @@
 [
   {
-    "id": "a9770d562730c6fa",
-    "title": "Bitcoin Group Sees No Practical Threat in AI Paper",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-16T20:24:03.873006+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "f3817317874201e5",
     "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
     "source": "Decrypt (Web3/AI/Meme)",
@@ -5261,6 +5251,16 @@
       "BTC",
       "ETH",
       "ZEC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "ecef4aee4b5b76f4",
+    "title": "Hyperliquid’s ecosystem is building through a rough market – HYPE is up 24% from its low",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-25T16:24:02.009049+00:00",
+    "tokens": [
+      "HYPE"
     ],
     "lang": "en"
   }
