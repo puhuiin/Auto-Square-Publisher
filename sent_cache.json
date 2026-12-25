@@ -1,15 +1,5 @@
 [
   {
-    "id": "256d4f5ce95e26aa",
-    "title": "Bitcoin got lower inflation and falling Treasury yields but buyers are still missing",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-16T10:44:06.457834+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "74cabce31f630c23",
     "title": "Peter Schiff Predicts Bitcoin Price Crash to $25,000 Before 2027",
     "source": "Bitcoinist (比特币向)",
@@ -5253,6 +5243,16 @@
     "sent_at": "2026-12-25T04:44:06.306766+00:00",
     "tokens": [
       "HYPE"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "9b5d3747773ce914",
+    "title": "年度回顾:灰度、21Shares等机构比特币预测均落空,12家整体命中率仅47%",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-25T05:04:04.689191+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-CN"
   }
