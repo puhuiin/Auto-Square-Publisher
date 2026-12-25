@@ -1,17 +1,5 @@
 [
   {
-    "id": "ac119cd91d2ee258",
-    "title": "Drift:追回工作仍在进行,约 336 万枚 USDC 等被盗资产已冻结或受阻",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-16T12:43:56.481721+00:00",
-    "tokens": [
-      "USDC",
-      "WBTC",
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "792d1e4360ffe850",
     "title": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical",
     "source": "The Block (机构与政策)",
@@ -5252,6 +5240,16 @@
     "title": "我在 Bitget Wallet 当数字游民,也在越南刷 Tinder",
     "source": "深潮TechFlow (中文/简体)",
     "sent_at": "2026-12-25T08:04:51.399073+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "c686d7aee7bbab7e",
+    "title": "Bitcoin Reclaims $50,000 in Long-Awaited Santa Rally: Is $56,000 Next?",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-12-25T08:25:29.985509+00:00",
     "tokens": [
       "BTC"
     ],
