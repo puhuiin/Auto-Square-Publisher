@@ -1,15 +1,5 @@
 [
   {
-    "id": "3ae0c05a2f7a87d3",
-    "title": "Why Bitcoin is The Cybersecurity Highground",
-    "source": "Bitcoin Magazine (比特币核心)",
-    "sent_at": "2026-12-16T19:04:34.816396+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "0a8640240e0193ae",
     "title": "Chainlink just put NYSE data on-chain: LINK is still 70% below its ATH",
     "source": "AMBCrypto (技术与链上)",
@@ -5257,6 +5247,16 @@
     "sent_at": "2026-12-25T14:44:10.250912+00:00",
     "tokens": [
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "dc5f2240d7768775",
+    "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
+    "source": "Decrypt (Web3/AI/Meme)",
+    "sent_at": "2026-12-25T15:04:21.869719+00:00",
+    "tokens": [
+      "DOGE"
     ],
     "lang": "en"
   }
