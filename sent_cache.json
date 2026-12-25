@@ -1,15 +1,5 @@
 [
   {
-    "id": "569ab52f0d008ca1",
-    "title": "现货比特币 ETF 连续四日出现资金流出",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-16T15:24:54.986887+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "fb4ca863f3fd88e9",
     "title": "Tom Lee:代币化仍在继续",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5257,6 +5247,16 @@
     "sent_at": "2026-12-25T10:04:13.033401+00:00",
     "tokens": [
       "ADA"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "55a874577878920e",
+    "title": "Anthropic’s Claude AI Predicts a Monster DOGE Rally to $0.95: Could X Money Spark It?",
+    "source": "CryptoNews (全球快讯)",
+    "sent_at": "2026-12-25T11:24:41.846831+00:00",
+    "tokens": [
+      "DOGE"
     ],
     "lang": "zh-TW"
   }
