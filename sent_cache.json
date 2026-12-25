@@ -1,15 +1,5 @@
 [
   {
-    "id": "61d700792398e792",
-    "title": "Ledger Atom to support more than 1,800 Solana Mobile Seeker apps",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-17T00:28:38.456410+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "7ea35029f8adaada",
     "title": "Strive CEO:比特币正“按计划推进网络升级”,预计明年年中价格将走高",
     "source": "金色财经快讯 (聚合·RSSHub)",
@@ -5258,6 +5248,18 @@
     "sent_at": "2026-12-25T19:04:19.298272+00:00",
     "tokens": [
       "ZEC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "cd6019226f552504",
+    "title": "加密货币财库公司2026年经历洗牌,部分企业转向质押及链上收益业务",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-25T19:24:52.157521+00:00",
+    "tokens": [
+      "BTC",
+      "ETH",
+      "SOL"
     ],
     "lang": "en"
   }
