@@ -1,15 +1,5 @@
 [
   {
-    "id": "6fb02084026ced70",
-    "title": "XRP Whale Deposits Nearly Vanish on Upbit: 6.46 Billion XRP Still on the Exchange",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-12-17T01:08:31.760871+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "e7ba9925c061be07",
     "title": "PoolTogether旧版Pod合约遭攻击,1345个钱包1460笔有效授权被利用,损失约16.5万美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5260,6 +5250,16 @@
     "sent_at": "2026-12-25T20:24:21.382712+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "43557aaa066e0e29",
+    "title": "Ripple’s New Christmas Patent Throws Spotlight on XRP in Holiday Surprise",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-25T20:44:14.593157+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
