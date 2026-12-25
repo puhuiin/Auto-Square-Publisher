@@ -35,13 +35,7 @@
     "date": "2026-10-18",
     "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
-  "_llm_breaker": {
-    "Preset-google": {
-      "fails": 5,
-      "last_fail": "2026-12-25T01:25:14.091523+00:00",
-      "cooldown_until": "2026-12-25T04:05:14.091501+00:00"
-    }
-  },
+  "_llm_breaker": {},
   "_article_sent_date": "2026-12-25",
   "_publish_park": {},
   "_intel_refresh_fail": {},
