@@ -24,21 +24,21 @@
       "last_fail": "2026-12-25T07:37:45.844570+00:00",
       "reset_at": "2026-12-25T09:03:34.820864+00:00"
     },
+    "CryptoPotato (山寨币/Meme热点)": {
+      "fails": 1,
+      "chain_at": "2026-12-25T09:03:34.529698+00:00",
+      "last_fail": "2026-12-25T09:03:34.529698+00:00"
+    },
     "金色财经快讯 (聚合·RSSHub)": {
       "fails": 1,
       "chain_at": "2026-12-25T06:03:55.941485+00:00",
       "last_fail": "2026-12-25T06:03:55.941485+00:00",
       "reset_at": "2026-12-25T09:03:35.970416+00:00"
-    },
-    "CryptoPotato (山寨币/Meme热点)": {
-      "fails": 1,
-      "chain_at": "2026-12-25T09:03:34.529698+00:00",
-      "last_fail": "2026-12-25T09:03:34.529698+00:00"
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-12-25",
