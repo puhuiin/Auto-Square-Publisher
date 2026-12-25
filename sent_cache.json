@@ -1,15 +1,5 @@
 [
   {
-    "id": "0deae3ec7ebaad8f",
-    "title": "Strive CEO Predicts Bitcoin Bottom in Early 2027 as Quantum Upgrades and Liquidity Spark Recovery Hopes",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-12-16T21:04:00.064811+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "3ff9e3e9dfca2c45",
     "title": "Why Binance Hackers Couldn’t Steal Cardano’s ADA: Charles Hoskinson Weighs In After $6.3 Billion Exploit",
     "source": "ZyCrypto (新币与空投)",
@@ -5261,6 +5251,16 @@
     "sent_at": "2026-12-25T16:44:08.791830+00:00",
     "tokens": [
       "ADA"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "cfbf2956fad3595e",
+    "title": "Shiba Inu Sees 384% Burn Rate Surge on Christmas Day",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-25T17:04:07.839792+00:00",
+    "tokens": [
+      "SHIB"
     ],
     "lang": "en"
   }
