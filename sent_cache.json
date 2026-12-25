@@ -1,15 +1,5 @@
 [
   {
-    "id": "4413216418b76416",
-    "title": "Elon Musk’s Grok AI Predicts a Monster $410 Solana (SOL) Rally: Could This Happen?",
-    "source": "CryptoNews (全球快讯)",
-    "sent_at": "2026-12-16T22:44:22.861193+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "4d0524668c28bb15",
     "title": "PoolTogether Users Urged to Revoke Old Pod Approvals",
     "source": "The Defiant (DeFi 深度)",
@@ -5260,6 +5250,17 @@
     "sent_at": "2026-12-25T17:43:55.850817+00:00",
     "tokens": [
       "HYPE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "fe38b0dde5db148a",
+    "title": "Bitcoin’s Christmas Comeback, Coinbase Security Breach, XRP’s Quantum Push: Weekly Recap",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-25T18:04:20.448194+00:00",
+    "tokens": [
+      "XRP",
+      "BTC"
     ],
     "lang": "en"
   }
