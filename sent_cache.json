@@ -1,15 +1,5 @@
 [
   {
-    "id": "e8fff066b0bc9863",
-    "title": "Zebra 8.0.0: What Zcash Users Need to Know Before NU8",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-12-17T00:07:08.816311+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "f0f2a9764424036b",
     "title": "加密早报:Strategy 钱包转移 26967 枚 BTC,OpenAI 高管讨论最早于春季进行 IPO",
     "source": "深潮TechFlow (中文/简体)",
@@ -5260,6 +5250,16 @@
     "sent_at": "2026-12-25T18:24:32.036687+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "60569e69f64037e4",
+    "title": "Not a normal Christmas for Bitcoin – $12B Options expiry, 56% dominance, and a falling USD",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-25T18:44:10.436248+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
