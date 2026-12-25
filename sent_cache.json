@@ -1,17 +1,5 @@
 [
   {
-    "id": "56e31199da605ea2",
-    "title": "借贷AMM lo0p遭预言机操纵攻击,攻击者获利约2.65万美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-16T10:23:58.324566+00:00",
-    "tokens": [
-      "ETH",
-      "UNI",
-      "AAVE"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "256d4f5ce95e26aa",
     "title": "Bitcoin got lower inflation and falling Treasury yields but buyers are still missing",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5255,6 +5243,16 @@
       "HYPE",
       "ENA",
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "2ffd232ccd4fac3d",
+    "title": "未实现盈利4362万美元,Smartestmoney.hl持有138万枚HYPE的5倍多单已超415天",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-25T04:44:06.306766+00:00",
+    "tokens": [
+      "HYPE"
     ],
     "lang": "zh-CN"
   }
