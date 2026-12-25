@@ -1,17 +1,5 @@
 [
   {
-    "id": "f0f2a9764424036b",
-    "title": "加密早报:Strategy 钱包转移 26967 枚 BTC,OpenAI 高管讨论最早于春季进行 IPO",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-17T00:24:22.010008+00:00",
-    "tokens": [
-      "BTC",
-      "USDC",
-      "HYPE"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "61d700792398e792",
     "title": "Ledger Atom to support more than 1,800 Solana Mobile Seeker apps",
     "source": "Crypto Briefing (深度与研报)",
@@ -5260,6 +5248,16 @@
     "sent_at": "2026-12-25T18:44:10.436248+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "3f1189f2e385f403",
+    "title": "6 Crucial Zcash (ZEC) Updates That Happen in Last 7 Days",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-25T19:04:19.298272+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "en"
   }
