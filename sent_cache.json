@@ -1,16 +1,5 @@
 [
   {
-    "id": "0cf75c745532e133",
-    "title": "HYPE突破65 USDT,24H涨幅5.62%",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-17T01:48:03.715599+00:00",
-    "tokens": [
-      "HYPE",
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "328818755bf8a925",
     "title": "Tether Treasury在波场上销毁20亿枚USDT",
     "source": "金色财经快讯 (聚合·RSSHub)",
@@ -5261,5 +5250,15 @@
       "HYPE"
     ],
     "lang": "en"
+  },
+  {
+    "id": "4c5907aaa7e8b203",
+    "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+    "source": "Cointelegraph (全球综合快讯)",
+    "sent_at": "2026-12-25T22:04:04.189791+00:00",
+    "tokens": [
+      "ETH"
+    ],
+    "lang": "zh-CN"
   }
 ]
