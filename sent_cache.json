@@ -1,15 +1,5 @@
 [
   {
-    "id": "a4df59a679a29dc1",
-    "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
-    "source": "Cointelegraph (全球综合快讯)",
-    "sent_at": "2026-12-16T14:24:15.713527+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "1ef56adf091b56f0",
     "title": "越南加密资产市场新规12月18日生效:平台须提前7天公告上币及下架信息",
     "source": "金色财经快讯 (聚合·RSSHub)",
@@ -5253,6 +5243,18 @@
     "tokens": [
       "USDC",
       "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "7230ca71f7c30a5e",
+    "title": "同样持有 MUBARAK,申购 XT 安享宝有什么不同?",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-25T09:03:59.317934+00:00",
+    "tokens": [
+      "MUBARAK",
+      "BNB",
+      "BTC"
     ],
     "lang": "zh-CN"
   }
