@@ -1,16 +1,5 @@
 [
   {
-    "id": "c5229e669bb81c46",
-    "title": "Curve Finance将Chainlink接入Block Oracle,首项治理提案已上线",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-16T18:45:34.525123+00:00",
-    "tokens": [
-      "LINK",
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "3ae0c05a2f7a87d3",
     "title": "Why Bitcoin is The Cybersecurity Highground",
     "source": "Bitcoin Magazine (比特币核心)",
@@ -5258,6 +5247,16 @@
     "sent_at": "2026-12-25T14:24:18.411702+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "aa7ceb100116b32e",
+    "title": "Blockaid:Sifi Diamond合约遭利用,攻击者已盗取约23.5万美元",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-25T14:44:10.250912+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "en"
   }
