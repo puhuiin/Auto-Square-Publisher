@@ -1,15 +1,5 @@
 [
   {
-    "id": "74cabce31f630c23",
-    "title": "Peter Schiff Predicts Bitcoin Price Crash to $25,000 Before 2027",
-    "source": "Bitcoinist (比特币向)",
-    "sent_at": "2026-12-16T11:04:10.756072+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "882a8aaae84776de",
     "title": "Avalanche Treasury 将回购额度提高至 2000 万美元,Galaxy 贷款增至 1500 万美元",
     "source": "深潮TechFlow (中文/简体)",
@@ -5253,6 +5243,17 @@
     "sent_at": "2026-12-25T05:04:04.689191+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "d00fa5d29b7b7cf2",
+    "title": "2027 最值得期待的十大 DeFi 项目",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-25T05:44:07.454816+00:00",
+    "tokens": [
+      "AAVE",
+      "UNI"
     ],
     "lang": "zh-CN"
   }

@@ -22,20 +22,26 @@
       "fails": 1,
       "chain_at": "2026-12-25T00:23:56.334793+00:00",
       "last_fail": "2026-12-25T00:23:56.334793+00:00",
-      "reset_at": "2026-12-25T05:03:38.766967+00:00"
+      "reset_at": "2026-12-25T05:43:33.922502+00:00"
     },
     "CryptoPotato (山寨币/Meme热点)": {
       "fails": 1,
       "chain_at": "2026-12-25T00:23:56.233873+00:00",
       "last_fail": "2026-12-25T00:23:56.233873+00:00",
-      "reset_at": "2026-12-25T05:03:38.754811+00:00"
+      "reset_at": "2026-12-25T05:43:33.731699+00:00"
     }
   },
   "_fallback_image": {
     "date": "2026-10-18",
     "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
-  "_llm_breaker": {},
+  "_llm_breaker": {
+    "Preset-google": {
+      "fails": 1,
+      "cooldown_until": "2026-12-25T05:53:56.564127+00:00",
+      "last_fail": "2026-12-25T05:43:56.564140+00:00"
+    }
+  },
   "_article_sent_date": "2026-12-25",
   "_publish_park": {},
   "_intel_refresh_fail": {},
