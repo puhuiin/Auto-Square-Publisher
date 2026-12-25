@@ -1,15 +1,5 @@
 [
   {
-    "id": "e5b0ab46fc7ebdb4",
-    "title": "累计成交额突破100亿美元,Raydium代币化股票交易已覆盖超170只股票",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-16T17:24:41.382579+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "fc039de462fe8d15",
     "title": "AI-Built Paper Claims New Method for Bitcoin’s Elliptic Curve Keys, Author Sees No Practical Threat",
     "source": "Bitcoin Magazine (比特币核心)",
@@ -5256,6 +5246,17 @@
     "sent_at": "2026-12-25T12:44:08.148355+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "117f127b473d333a",
+    "title": "Coinbase 黑客正将大量稳定币兑换为 ETH,后续可能陆续转入 Tornado Cash 进行混币",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-25T13:04:05.479441+00:00",
+    "tokens": [
+      "ETH",
+      "USDC"
     ],
     "lang": "zh-CN"
   }
