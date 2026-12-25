@@ -38,8 +38,8 @@
   "_llm_breaker": {
     "Preset-google": {
       "cooldown_until": "2026-12-25T04:05:14.091501+00:00",
-      "last_fail": "2026-12-25T01:25:14.091523+00:00",
-      "fails": 5
+      "fails": 5,
+      "last_fail": "2026-12-25T01:25:14.091523+00:00"
     }
   },
   "_article_sent_date": "2026-12-25",
