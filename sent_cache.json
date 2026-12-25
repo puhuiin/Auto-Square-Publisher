@@ -1,15 +1,5 @@
 [
   {
-    "id": "57e0cc8bad052d0c",
-    "title": "Once-Viral Meme Coin Crashes 50% in a Day: Is Binance to Blame?",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-12-16T12:04:08.224540+00:00",
-    "tokens": [
-      "PNUT"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "d66fd408c4b023c2",
     "title": "IOTA 计划 2027 年推出链上贸易融资平台,布局商品代币化与稳定币结算",
     "source": "深潮TechFlow (中文/简体)",
@@ -5254,6 +5244,16 @@
     "sent_at": "2026-12-25T06:04:07.243773+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "796ce02dec1560ca",
+    "title": "Solana联创:尝试用回溯搜索优化AI数学证明,发现Sonnet直接解题更快且成本更低",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-25T07:38:07.829019+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "zh-CN"
   }
