@@ -1,15 +1,5 @@
 [
   {
-    "id": "7ea35029f8adaada",
-    "title": "Strive CEO:比特币正“按计划推进网络升级”,预计明年年中价格将走高",
-    "source": "金色财经快讯 (聚合·RSSHub)",
-    "sent_at": "2026-12-17T00:44:01.763542+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "be0551dd60e4b72b",
     "title": "Dogecoin holds near $0.044 as futures OI surges by 610 million DOGE",
     "source": "CoinJournal (山寨异动)",
@@ -5260,6 +5250,16 @@
       "BTC",
       "ETH",
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "68ef1770401dfdd5",
+    "title": "Ethereum Price Prediction: Will Another $1.6K Rejection Send ETH Crashing to $1.3K?",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-25T19:44:34.866478+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "en"
   }
