@@ -1,15 +1,5 @@
 [
   {
-    "id": "f3817317874201e5",
-    "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-    "source": "Decrypt (Web3/AI/Meme)",
-    "sent_at": "2026-12-16T20:44:32.695680+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "0deae3ec7ebaad8f",
     "title": "Strive CEO Predicts Bitcoin Bottom in Early 2027 as Quantum Upgrades and Liquidity Spark Recovery Hopes",
     "source": "ZyCrypto (新币与空投)",
@@ -5261,6 +5251,16 @@
     "sent_at": "2026-12-25T16:24:02.009049+00:00",
     "tokens": [
       "HYPE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "061613bdda2f3236",
+    "title": "Cardano Community Gets Key Node Upgrade at Christmas: What’s New?",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-25T16:44:08.791830+00:00",
+    "tokens": [
+      "ADA"
     ],
     "lang": "en"
   }
