@@ -3,33 +3,32 @@
     "#Write2Earn",
     "#BinanceSquare",
     "#TradingTournament",
-    "#YearInReview",
-    "#TradFi"
+    "#Futures",
+    "#YearInReview"
   ],
   "incentivized_tokens": [
-    "$APR",
-    "$MON",
-    "$RLUSD",
     "$BNB",
     "$USDC",
-    "$MU",
+    "$USDT",
+    "$MON",
+    "$RLUSD",
     "$KITE",
-    "$NVDA"
+    "$MU"
   ],
-  "strategy_guidance": "优先追贴今日截止的 $APR 交易竞赛与新上线的 TradFi 永续合约快讯，利用首发热度引导用户参与评论互动。结合‘2026年度回顾’与圣诞礼盒活动，通过分享个人年度交易故事或理财心得，吸引读者参与互动并关注现货交易赛 S19，从而最大化 Write to Earn 曝光与潜在返佣。",
-  "last_updated": "2026-12-24T13:44:54.947592Z",
+  "strategy_guidance": "发帖机器人应优先围绕仍在进行的 Spot Trading Tournament Season 19、2026 Binance Year in Review、Lifestyle Christmas & New Year Campaign 与 Word of the Day 做快讯二创，把日常行情/产品更新挂到对应标签和活动入口，引导读者参与评论与互动拿奖励。涉及新上线 bStocks、TradFi 永续合约以及 Monad、RLUSD 相关产品活动的内容，用“玩法拆解+活动进度/复盘”角度切入，避免引用已过期的日期型竞赛标题。每篇帖子建议只带 1 个主活动标签和 2 个通用标签，结尾用提问式互动承接 Write2Earn 讨论。",
+  "last_updated": "2026-12-25T02:04:14.837087Z",
   "_feed_health": {
-    "CryptoPotato (山寨币/Meme热点)": {
-      "fails": 1,
-      "chain_at": "2026-12-25T00:23:56.233873+00:00",
-      "last_fail": "2026-12-25T00:23:56.233873+00:00",
-      "reset_at": "2026-12-25T01:43:39.143636+00:00"
-    },
     "ZyCrypto (新币与空投)": {
       "fails": 1,
       "chain_at": "2026-12-25T00:23:56.334793+00:00",
       "last_fail": "2026-12-25T00:23:56.334793+00:00",
       "reset_at": "2026-12-25T01:43:39.360689+00:00"
+    },
+    "CryptoPotato (山寨币/Meme热点)": {
+      "fails": 1,
+      "chain_at": "2026-12-25T00:23:56.233873+00:00",
+      "last_fail": "2026-12-25T00:23:56.233873+00:00",
+      "reset_at": "2026-12-25T01:43:39.143636+00:00"
     }
   },
   "_fallback_image": {
@@ -38,8 +37,8 @@
   },
   "_llm_breaker": {
     "Preset-google": {
-      "last_fail": "2026-12-25T01:25:14.091523+00:00",
       "cooldown_until": "2026-12-25T04:05:14.091501+00:00",
+      "last_fail": "2026-12-25T01:25:14.091523+00:00",
       "fails": 5
     }
   },
