@@ -1,25 +1,5 @@
 [
   {
-    "id": "2fde58d94740c890",
-    "title": "Greeks.live:比特币已处于底部区间,预计最晚于春节前见底",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-16T08:04:52.257965+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
-    "id": "3538313c14df6a54",
-    "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
-    "source": "Cointelegraph (全球综合快讯)",
-    "sent_at": "2026-12-16T08:23:59.394741+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "584bcce93701c521",
     "title": "XRP Whale Withdrawals Crash 76% on Binance, Hitting a Six Year Low",
     "source": "NewsBTC (比特币与山寨)",
@@ -5251,5 +5231,26 @@
       "LINK"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "34aff59767e632ff",
+    "title": "美股潮向(12 月 25 日):平安夜美股全线收涨连红两周,Anthropic 创收盘新高,Strategy 涨逾 7%、芯片股承压",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-25T01:25:42.156492+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "1f768f84ca7a96e0",
+    "title": "TRUMP expands to TRON – Can buyers turn the 2% rebound into a recovery?",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-25T01:30:26.407509+00:00",
+    "tokens": [
+      "TRUMP",
+      "TRX"
+    ],
+    "lang": "zh-TW"
   }
 ]
