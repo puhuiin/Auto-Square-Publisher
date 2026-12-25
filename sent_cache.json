@@ -1,16 +1,5 @@
 [
   {
-    "id": "177b06af3e8a6266",
-    "title": "圣诞奖金空投 12 月 18 日开启,TRON DeFi Summer S4 再添节日福利",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-16T09:44:14.420535+00:00",
-    "tokens": [
-      "TRX",
-      "JST"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "e18b8d5d7e66f377",
     "title": "dYdX 发起链上投票,拟关闭 27 个代币交易市场",
     "source": "深潮TechFlow (中文/简体)",
@@ -5254,6 +5243,17 @@
       "BTC",
       "ETH",
       "ZEC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "6905b714cbc0e34e",
+    "title": "Bitget UEX 日报|BTC 一度逼近 5 万美元,中美贸易休战延长半年,特朗普称将签署芯片限制法案(2026 年 12 月 25 日)",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-25T03:04:05.248571+00:00",
+    "tokens": [
+      "BTC",
+      "ETH"
     ],
     "lang": "zh-TW"
   }
