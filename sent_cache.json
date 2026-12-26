@@ -1,15 +1,5 @@
 [
   {
-    "id": "29cbb4c828800d16",
-    "title": "SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws",
-    "source": "Bitcoin Magazine (比特币核心)",
-    "sent_at": "2026-12-17T15:24:01.672004+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "dfd3075a240a02a9",
     "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
     "source": "Decrypt (Web3/AI/Meme)",
@@ -5259,5 +5249,15 @@
       "BTC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "ea225b0b1febabab",
+    "title": "Coinbase Burns 666 SHIB: Strange Number Catches Community Attention",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-26T12:46:42.522452+00:00",
+    "tokens": [
+      "SHIB"
+    ],
+    "lang": "zh-CN"
   }
 ]
