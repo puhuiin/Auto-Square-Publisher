@@ -1,15 +1,5 @@
 [
   {
-    "id": "515aae534ccd54d6",
-    "title": "Omnipair发布V1漏洞攻击报告:波及27个流动性池及16笔借款,承诺全额赔偿受影响用户",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-17T16:04:13.406064+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "e316282d24cbe544",
     "title": "Shiba Inu Developers Move to Quantum-Proof Wallets as Falling Wedge Hints at a Potential Bullish Reversal",
     "source": "ZyCrypto (新币与空投)",
@@ -5257,6 +5247,16 @@
     "sent_at": "2026-12-26T13:25:06.167227+00:00",
     "tokens": [
       "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "98f6a14dc45fc91f",
+    "title": "分析师:比特币长期持有者活动强度创历史极值,或与钱包安全迁移有关",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-26T13:49:33.573471+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-CN"
   }
