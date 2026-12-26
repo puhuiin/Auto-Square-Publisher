@@ -23,30 +23,24 @@
       "last_fail": "2026-12-26T06:23:56.034352+00:00",
       "reset_at": "2026-12-26T07:43:41.898567+00:00"
     },
-    "CoinJournal (山寨异动)": {
-      "fails": 3,
-      "chain_at": "2026-12-26T05:04:28.701780+00:00",
-      "last_fail": "2026-12-26T05:44:22.846109+00:00",
-      "parked_until": "2026-12-26T11:44:22.846109+00:00"
-    },
     "ZyCrypto (新币与空投)": {
       "fails": 2,
       "chain_at": "2026-12-25T07:37:45.844570+00:00",
       "last_fail": "2026-12-26T06:03:57.410355+00:00",
       "reset_at": "2026-12-26T07:43:39.371162+00:00"
+    },
+    "CoinJournal (山寨异动)": {
+      "fails": 3,
+      "chain_at": "2026-12-26T05:04:28.701780+00:00",
+      "last_fail": "2026-12-26T05:44:22.846109+00:00",
+      "parked_until": "2026-12-26T11:44:22.846109+00:00"
     }
   },
   "_fallback_image": {
     "date": "2026-10-18",
     "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
-  "_llm_breaker": {
-    "Preset-google": {
-      "fails": 1,
-      "cooldown_until": "2026-12-26T07:53:45.841049+00:00",
-      "last_fail": "2026-12-26T07:43:45.841065+00:00"
-    }
-  },
+  "_llm_breaker": {},
   "_article_sent_date": "2026-12-26",
   "_publish_park": {},
   "_intel_refresh_fail": {},
