@@ -1,15 +1,5 @@
 [
   {
-    "id": "8c60a8a3b49adb66",
-    "title": "Avalanche测试网上线后量子安全方案Quill,多签钱包无需迁移资产即可升级抗量子保护",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-17T14:06:29.189195+00:00",
-    "tokens": [
-      "AVAX"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "699f9ea48cf3cb62",
     "title": "比特幣 ETF 首度全年淨流出!2027 復甦要靠 AI 退燒",
     "source": "BlockTempo (动区动趋中文/台湾繁体)",
@@ -5256,6 +5246,18 @@
     "tokens": [
       "USDC",
       "ETH"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "66039cf5975665fc",
+    "title": "星球晚讯",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-26T11:44:12.198487+00:00",
+    "tokens": [
+      "HYPE",
+      "BTC",
+      "SOL"
     ],
     "lang": "zh-TW"
   }
