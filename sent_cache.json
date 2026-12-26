@@ -1,15 +1,5 @@
 [
   {
-    "id": "8715dd0f48f0db18",
-    "title": "Solana联创:抗量子区块最终性有望于2027年一季度推出",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-17T12:04:43.499876+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "d66e3082f99a64b5",
     "title": "Quantum Fears Rattled Bitcoin in December. Experts Weigh What 2027 Holds",
     "source": "BeInCrypto (山寨与行情)",
@@ -5259,5 +5249,15 @@
       "0G"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "1996a7630b646063",
+    "title": "日本enish终止Solana财库业务,取消4亿日元投资计划",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-26T09:24:09.308588+00:00",
+    "tokens": [
+      "SOL"
+    ],
+    "lang": "zh-CN"
   }
 ]
