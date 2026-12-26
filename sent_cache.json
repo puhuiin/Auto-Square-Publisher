@@ -1,17 +1,5 @@
 [
   {
-    "id": "ed347ef2d549ff49",
-    "title": "Mercado Bitcoin遭黑客攻击45天后恢复188种加密货币提现,损失估值最高4900万美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-17T20:24:00.972018+00:00",
-    "tokens": [
-      "BTC",
-      "ETH",
-      "TRX"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "25b863a3d29f876f",
     "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
     "source": "Decrypt (Web3/AI/Meme)",
@@ -5259,6 +5247,16 @@
     "sent_at": "2026-12-26T18:04:44.724292+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "a404ac580751cb59",
+    "title": "比特币ETF机构持仓占比达26.5%",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-26T18:24:33.182109+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
