@@ -1,15 +1,5 @@
 [
   {
-    "id": "3737b60866bed6f0",
-    "title": "3 Reasons Behind Today's Crypto Rally As Bitcoin Jumps 8%",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-12-17T21:44:05.789507+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "2baede92e8d43772",
     "title": "USDC Treasury mints 250 million USDC on Solana",
     "source": "Crypto Briefing (深度与研报)",
@@ -5258,6 +5248,16 @@
     "sent_at": "2026-12-26T20:24:18.831666+00:00",
     "tokens": [
       "FLUX"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "02be0e44e98b4717",
+    "title": "CME比特币期货12月31日须提前完成周末保证金预缴",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-26T20:44:16.023603+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
