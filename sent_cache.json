@@ -1,16 +1,5 @@
 [
   {
-    "id": "e316282d24cbe544",
-    "title": "Shiba Inu Developers Move to Quantum-Proof Wallets as Falling Wedge Hints at a Potential Bullish Reversal",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-12-17T16:24:15.893879+00:00",
-    "tokens": [
-      "SHIB",
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "4dd553d3afc64af6",
     "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
     "source": "Decrypt (Web3/AI/Meme)",
@@ -5259,5 +5248,15 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "5324c4adf00e545a",
+    "title": "Dogecoin’s Golden Cross Appears Under $0.05, Santa Rally or Bull Trap?",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-26T14:24:18.096446+00:00",
+    "tokens": [
+      "DOGE"
+    ],
+    "lang": "en"
   }
 ]
