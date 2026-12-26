@@ -1,15 +1,5 @@
 [
   {
-    "id": "7b2e33df434f459a",
-    "title": "Kabila公布安全事件进展:完成HBAR退款,仍有26枚被盗NFT无法追回",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-17T09:06:45.499714+00:00",
-    "tokens": [
-      "HBAR"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "50e607d3fad6637b",
     "title": "Pepe extends recovery as futures inflows hit $40 million",
     "source": "CoinJournal (山寨异动)",
@@ -5259,5 +5249,15 @@
       "BTC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "71ff09ae41e14fe3",
+    "title": "金色午报 | 12月26日午间重要动态一览",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-26T05:05:05.663046+00:00",
+    "tokens": [
+      "ETH"
+    ],
+    "lang": "zh-CN"
   }
 ]
