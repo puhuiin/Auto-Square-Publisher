@@ -1,15 +1,5 @@
 [
   {
-    "id": "f279e93cb9dcdaf0",
-    "title": "Bitcoin Could Hit $300K or Fall to Zero, Scaramucci Says Network Security Will Decide",
-    "source": "Bitcoin.com (比特币主线与机构)",
-    "sent_at": "2026-12-17T10:23:57.756960+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "8baec1692b33835b",
     "title": "价值743亿美元,比特币短期持有者近30日亏损状态下向交易所转入约140万枚BTC",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5258,5 +5248,17 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "e7a80dc3dd06eedf",
+    "title": "Salus CMO:Coinbase攻击事件相关约60.4万枚USDC已在Bybit冻结,攻击者或提前两个多月开始筹备",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-26T06:24:20.027387+00:00",
+    "tokens": [
+      "USDC",
+      "ETH",
+      "ARB"
+    ],
+    "lang": "zh-TW"
   }
 ]
