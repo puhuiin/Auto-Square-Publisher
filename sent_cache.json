@@ -1,15 +1,5 @@
 [
   {
-    "id": "ef846edd2d8eebdb",
-    "title": "Zcash NU8 Upgrade Goes Live: Private Payments Still Face Quantum Risk",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-12-17T06:24:46.785786+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "c1aba89e231ce114",
     "title": "Principia Research:从 Psyche 到 Hermes Agent,Nous Research 的去 Web3 化",
     "source": "深潮TechFlow (中文/简体)",
@@ -5258,6 +5248,16 @@
     "sent_at": "2026-12-26T00:43:22.810862+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "36b8a8291a6db4c4",
+    "title": "Lighthouse发布v9.0.0强制升级版本,主网、Hoodi及Sepolia节点运营者须于2027年1月7日前升级",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-26T00:46:54.415935+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "zh-CN"
   }
