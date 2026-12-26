@@ -1,15 +1,5 @@
 [
   {
-    "id": "202f2ba330989b94",
-    "title": "Solana’s inflation overhaul could cut staking issuance rewards by 22% over three years",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-18T00:44:00.045969+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "cf8cced9f2871c74",
     "title": "Mark Zuckerberg’s Meta AI Predicts a Monster XRP Bull Run: Could It Happen?",
     "source": "CryptoNews (全球快讯)",
@@ -5256,5 +5246,15 @@
       "SHIB"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "296a76498627f70f",
+    "title": "McGlone Warns Bitcoin Will Sink Below 10x Gold in 2027",
+    "source": "Bitcoin.com (比特币主线与机构)",
+    "sent_at": "2026-12-26T22:44:57.984134+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
   }
 ]
