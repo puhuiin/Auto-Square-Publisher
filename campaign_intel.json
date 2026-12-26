@@ -21,24 +21,35 @@
       "fails": 1,
       "chain_at": "2026-12-26T17:23:57.801800+00:00",
       "last_fail": "2026-12-26T20:03:43.386470+00:00",
-      "reset_at": "2026-12-26T19:43:38.504671+00:00"
+      "reset_at": "2026-12-26T20:23:42.307099+00:00"
+    },
+    "CryptoPotato (山寨币/Meme热点)": {
+      "fails": 1,
+      "chain_at": "2026-12-26T20:23:41.813358+00:00",
+      "last_fail": "2026-12-26T20:23:41.813358+00:00"
     },
     "金色财经快讯 (聚合·RSSHub)": {
       "fails": 2,
       "chain_at": "2026-12-26T17:03:50.820849+00:00",
       "last_fail": "2026-12-26T20:04:00.838929+00:00",
-      "reset_at": "2026-12-26T19:43:41.027690+00:00"
+      "reset_at": "2026-12-26T20:23:44.728615+00:00"
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
-  "_llm_breaker": {},
+  "_llm_breaker": {
+    "Preset-google": {
+      "fails": 1,
+      "cooldown_until": "2026-12-26T20:33:49.663694+00:00",
+      "last_fail": "2026-12-26T20:23:49.663707+00:00"
+    }
+  },
   "_article_sent_date": "2026-12-26",
   "_publish_park": {},
   "_intel_refresh_fail": {},
-  "_img_rot": 2189,
+  "_img_rot": 2190,
   "_alert_state": {},
   "_risk_blocked": {
     "59c9313a0d31229b": "2026-10-15T02:05:13.455146+00:00",
