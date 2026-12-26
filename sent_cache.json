@@ -1,17 +1,5 @@
 [
   {
-    "id": "a6be358f3c2732e5",
-    "title": "俄罗斯国家杜马通过法案,拟豁免部分稳定币交易22%增值税",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-17T19:04:47.772235+00:00",
-    "tokens": [
-      "USDC",
-      "BTC",
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "e60d69b0151785b6",
     "title": "Bitcoin Fell 32%. Tokenized Assets Grew 65%",
     "source": "The Block (机构与政策)",
@@ -5260,6 +5248,16 @@
     "tokens": [
       "USDC",
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "3b84ca9f0fc3fb18",
+    "title": "Ripple Price Analysis: XRP Breaks Free From 3-Week Cage – What’s Next?",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-26T17:04:27.760613+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
