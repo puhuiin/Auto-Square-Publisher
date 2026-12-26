@@ -1,16 +1,5 @@
 [
   {
-    "id": "94c84806021a07bf",
-    "title": "美国司法部:某投资者遭虚假加密平台诈骗,涉案USDC被Circle列入黑名单",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-17T14:46:42.026665+00:00",
-    "tokens": [
-      "USDC",
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "29cbb4c828800d16",
     "title": "SEC Staff Says Permissionless Onchain Lending Pools for Bitcoin Fall Outside Securities Laws",
     "source": "Bitcoin Magazine (比特币核心)",
@@ -5257,6 +5246,16 @@
     "sent_at": "2026-12-26T12:04:10.038819+00:00",
     "tokens": [
       "XRP",
+      "BTC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "159e93841cd4051f",
+    "title": "Bitcoin ETF inflows return with record short interest hanging over BlackRock’s IBIT",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-26T12:24:22.844003+00:00",
+    "tokens": [
       "BTC"
     ],
     "lang": "zh-TW"
