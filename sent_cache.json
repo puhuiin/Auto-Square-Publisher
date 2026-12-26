@@ -1,25 +1,5 @@
 [
   {
-    "id": "08fae04bcdb4f207",
-    "title": "40 萬枚比特幣老幣異動真相:巨鯨沒砸盤,賣壓全來自 ETF 和上市公司",
-    "source": "BlockTempo (动区动趋中文/台湾繁体)",
-    "sent_at": "2026-12-17T05:44:18.140255+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
-    "id": "28716b1da11e96c0",
-    "title": "Hyperliquid (HYPE): 21Shares’ $50.8M Position Is 56% Staked",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-12-17T06:04:09.207056+00:00",
-    "tokens": [
-      "HYPE"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "ef846edd2d8eebdb",
     "title": "Zcash NU8 Upgrade Goes Live: Private Payments Still Face Quantum Risk",
     "source": "NewsBTC (比特币与山寨)",
@@ -5258,6 +5238,26 @@
       "ETH",
       "BTC",
       "ZEC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "8cb931b0aa48ab1b",
+    "title": "Aave Revenue Hits $20.34 Million, Beating the Previous 3 Months Combined",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-26T00:40:43.130786+00:00",
+    "tokens": [
+      "AAVE"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "cf41c20f7e0de089",
+    "title": "XRP 帳本加速抗量子升級,2027 Q1 交付投票",
+    "source": "BlockTempo (动区动趋中文/台湾繁体)",
+    "sent_at": "2026-12-26T00:43:22.810862+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "zh-CN"
   }
