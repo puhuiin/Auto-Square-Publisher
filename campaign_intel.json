@@ -3,21 +3,19 @@
     "#Write2Earn",
     "#BinanceSquare",
     "#TradingTournament",
-    "#YearInReview",
-    "#TradFi"
+    "#Futures",
+    "#BinanceAlpha"
   ],
   "incentivized_tokens": [
     "$APR",
     "$MON",
     "$RLUSD",
-    "$KITE",
-    "$BNB",
+    "$USDT",
     "$USDC",
-    "$NVDA",
-    "$MU"
+    "$BNB"
   ],
-  "strategy_guidance": "重点围绕“2026年度回顾”与圣诞元旦双节活动进行内容创作，引导读者分享个人年度故事并参与礼盒收集以赢取互动奖励。同步针对新上线的TradFi永续合约与bStocks（如NVDA、美团）发布技术分析，结合多场现货交易赛热度，通过专业解析吸引读者参与评论互动，最大化Write to Earn曝光。",
-  "last_updated": "2026-12-25T14:23:49.865326Z",
+  "strategy_guidance": "优先追贴跨年窗口最紧迫的 Binance Lifestyle Christmas & New Year Campaign 与 Year-End Exclusive，按“活动冲刺/抄作业清单”节奏日更：先拆解可执行步骤，再引导读者在评论区互动参与拿奖励，并自然串联 Season 19 Spot Trading Tournament 与 $APR Alpha 竞赛。次条用 Futures TradFi 合约上线、bStocks 新增交易对和 USDT/USDC 1:1 转换做快讯背景解读，结合 $MON、$RLUSD 理财活动与 $BNB Word of the Day 设计“今日可做任务”清单。所有帖子只讲活动参与与互动奖励，不暗示参加活动会带来交易收益；对已过公告日期的内容只作背景，不再当新截止活动追。",
+  "last_updated": "2026-12-26T02:44:12.541736Z",
   "_feed_health": {
     "金色财经快讯 (聚合·RSSHub)": {
       "fails": 1,
