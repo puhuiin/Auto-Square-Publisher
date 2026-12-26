@@ -1,16 +1,5 @@
 [
   {
-    "id": "af74c152231e994f",
-    "title": "HYPE/SOL走强创历史新高,近30日涨幅达22%",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-17T11:04:13.924146+00:00",
-    "tokens": [
-      "HYPE",
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "da22ba79e67da9dc",
     "title": "Initia’s token jumps more than 25% in a day despite a third hack in eight weeks",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5261,5 +5250,15 @@
       "SHIB"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "59fb1ec8c850a03d",
+    "title": "分析师:部分矿工因盈利压力及量子威胁担忧已关停设备,或有利于网络去中心化",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-26T08:24:25.384281+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
   }
 ]
