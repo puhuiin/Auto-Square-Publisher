@@ -1,16 +1,5 @@
 [
   {
-    "id": "25b863a3d29f876f",
-    "title": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
-    "source": "Decrypt (Web3/AI/Meme)",
-    "sent_at": "2026-12-17T20:44:35.031682+00:00",
-    "tokens": [
-      "BTC",
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "135a367c9b95b21c",
     "title": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
     "source": "The Block (机构与政策)",
@@ -5257,6 +5246,17 @@
     "sent_at": "2026-12-26T18:24:33.182109+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "2cbaafce53d9a3b6",
+    "title": "Crypto’s biggest buyback tokens all beat Bitcoin in 2026 but most still lost money",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-26T18:44:54.062478+00:00",
+    "tokens": [
+      "BTC",
+      "HYPE"
     ],
     "lang": "en"
   }
