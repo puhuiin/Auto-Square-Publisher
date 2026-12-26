@@ -1,16 +1,5 @@
 [
   {
-    "id": "4dd553d3afc64af6",
-    "title": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
-    "source": "Decrypt (Web3/AI/Meme)",
-    "sent_at": "2026-12-17T16:44:01.672177+00:00",
-    "tokens": [
-      "ETH",
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "22c0fb6211d5548d",
     "title": "Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI",
     "source": "The Block (机构与政策)",
@@ -5256,6 +5245,18 @@
     "sent_at": "2026-12-26T14:24:18.096446+00:00",
     "tokens": [
       "DOGE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "620ecf73ea44db9b",
+    "title": "金色晚报 | 12月26日晚间重要动态一览",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-26T14:44:02.964488+00:00",
+    "tokens": [
+      "BTC",
+      "HYPE",
+      "SOL"
     ],
     "lang": "en"
   }
