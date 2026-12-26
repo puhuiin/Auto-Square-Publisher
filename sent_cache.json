@@ -1,15 +1,5 @@
 [
   {
-    "id": "3e9918fd40a73113",
-    "title": "Senators press OCC’s Gould on World Liberty bank charter after USD1 depeg",
-    "source": "CryptoNews (全球快讯)",
-    "sent_at": "2026-12-18T00:28:04.369496+00:00",
-    "tokens": [
-      "USD1"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "202f2ba330989b94",
     "title": "Solana’s inflation overhaul could cut staking issuance rewards by 22% over three years",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5256,5 +5246,15 @@
       "BNB"
     ],
     "lang": "en"
+  },
+  {
+    "id": "722052c499f6aba2",
+    "title": "Only 2 Billion SHIB in 24 Hours: Shiba Inu Demand Slows as Christmas Rally Fades",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-26T22:04:00.651018+00:00",
+    "tokens": [
+      "SHIB"
+    ],
+    "lang": "zh-TW"
   }
 ]
