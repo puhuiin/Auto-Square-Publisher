@@ -1,16 +1,5 @@
 [
   {
-    "id": "da22ba79e67da9dc",
-    "title": "Initia’s token jumps more than 25% in a day despite a third hack in eight weeks",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-17T11:24:12.727573+00:00",
-    "tokens": [
-      "USDC",
-      "INIT"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "8715dd0f48f0db18",
     "title": "Solana联创:抗量子区块最终性有望于2027年一季度推出",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5258,6 +5247,16 @@
     "sent_at": "2026-12-26T08:24:25.384281+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "da6e8d3f817f802b",
+    "title": "0G 更新代币释放计划,团队与私募解锁推迟至 2027 年 10 月",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-26T08:45:40.008343+00:00",
+    "tokens": [
+      "0G"
     ],
     "lang": "zh-TW"
   }
