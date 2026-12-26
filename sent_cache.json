@@ -1,15 +1,5 @@
 [
   {
-    "id": "3814ae6916f54d3a",
-    "title": "Morfi正式上线Solana",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-17T18:44:06.437267+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "a6be358f3c2732e5",
     "title": "俄罗斯国家杜马通过法案,拟豁免部分稳定币交易22%增值税",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5259,6 +5249,17 @@
     "tokens": [
       "BTC",
       "BNB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "dec731be6c61c788",
+    "title": "Circle’s USDC went from controlling 70% of Solana’s stablecoin market to less than half",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-26T16:44:01.113275+00:00",
+    "tokens": [
+      "USDC",
+      "SOL"
     ],
     "lang": "en"
   }
