@@ -1,15 +1,5 @@
 [
   {
-    "id": "4b6bf384226e2a38",
-    "title": "ZODL申请Zcash第三季度核心开发追溯性资助,涉及492个拉取请求",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-17T03:24:07.534766+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "33d0ad742122b117",
     "title": "比特币跌倒,黄金吃饱?",
     "source": "深潮TechFlow (中文/简体)",
@@ -5257,5 +5247,16 @@
       "XLM"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "e54e7f97bed88895",
+    "title": "Looputo Keeper私钥遭窃,301.786枚WETH被盗,损失约43.8万美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-26T00:04:35.750181+00:00",
+    "tokens": [
+      "ETH",
+      "AAVE"
+    ],
+    "lang": "zh-CN"
   }
 ]
