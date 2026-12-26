@@ -1,15 +1,5 @@
 [
   {
-    "id": "dfd3075a240a02a9",
-    "title": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
-    "source": "Decrypt (Web3/AI/Meme)",
-    "sent_at": "2026-12-17T15:44:04.762010+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "515aae534ccd54d6",
     "title": "Omnipair发布V1漏洞攻击报告:波及27个流动性池及16笔借款,承诺全额赔偿受影响用户",
     "source": "深潮TechFlow (中文/简体)",
@@ -5257,6 +5247,16 @@
     "sent_at": "2026-12-26T12:46:42.522452+00:00",
     "tokens": [
       "SHIB"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "ae0be86e97f35610",
+    "title": "贝莱德质押型以太坊ETF ETHB年内净流入6.19亿美元,现货ETF ETHA净流出17.7亿美元",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-26T13:25:06.167227+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "zh-CN"
   }
