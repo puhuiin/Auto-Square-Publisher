@@ -1,16 +1,5 @@
 [
   {
-    "id": "12349659a33217eb",
-    "title": "Scroll Narrows Vote on Pivot to Private AI Network",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-17T09:46:55.042964+00:00",
-    "tokens": [
-      "SCR",
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "f279e93cb9dcdaf0",
     "title": "Bitcoin Could Hit $300K or Fall to Zero, Scaramucci Says Network Security Will Decide",
     "source": "Bitcoin.com (比特币主线与机构)",
@@ -5255,6 +5244,16 @@
     "title": "巨鲸两天前向 Binance 转入 1200 枚 BTC",
     "source": "深潮TechFlow (中文/简体)",
     "sent_at": "2026-12-26T05:46:52.916999+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "cf8e9b57c85b264f",
+    "title": "某巨鲸将1200枚BTC存入币安,亏损超1800万美元",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-26T06:04:17.487396+00:00",
     "tokens": [
       "BTC"
     ],
