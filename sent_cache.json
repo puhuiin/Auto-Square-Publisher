@@ -1,16 +1,5 @@
 [
   {
-    "id": "d28340031e3ef256",
-    "title": "Third Hack in 54 Days: Initia Loses About 3.5M USDC but INIT Jumps 25%",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-12-17T08:07:31.334094+00:00",
-    "tokens": [
-      "USDC",
-      "INIT"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "18742afd968a79bb",
     "title": "分析师:比特币反弹导致空头清算创一周新高,未平仓合约减少1.4万枚BTC",
     "source": "金色财经快讯 (聚合·RSSHub)",
@@ -5260,5 +5249,15 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "7ab3c15dcbcc470d",
+    "title": "1.57 Billion Shiba Inu (SHIB) in 24 Hours: Crucial Metric Adds 20%",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-26T03:26:27.771271+00:00",
+    "tokens": [
+      "SHIB"
+    ],
+    "lang": "zh-TW"
   }
 ]

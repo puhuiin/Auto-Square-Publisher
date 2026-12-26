@@ -21,24 +21,35 @@
       "fails": 1,
       "chain_at": "2026-12-25T07:37:45.844570+00:00",
       "last_fail": "2026-12-26T00:03:54.496842+00:00",
-      "reset_at": "2026-12-26T01:43:32.333925+00:00"
+      "reset_at": "2026-12-26T03:23:33.669608+00:00"
     },
     "金色财经快讯 (聚合·RSSHub)": {
       "fails": 1,
       "chain_at": "2026-12-26T00:04:12.356526+00:00",
       "last_fail": "2026-12-26T00:04:12.356526+00:00",
-      "reset_at": "2026-12-26T01:43:33.050002+00:00"
+      "reset_at": "2026-12-26T03:23:37.941211+00:00"
     }
   },
   "_fallback_image": {
     "date": "2026-10-18",
     "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
-  "_llm_breaker": {},
+  "_llm_breaker": {
+    "Preset-google": {
+      "fails": 1,
+      "cooldown_until": "2026-12-26T03:33:40.704262+00:00",
+      "last_fail": "2026-12-26T03:23:40.704275+00:00"
+    },
+    "Preset-opencsg-agentic": {
+      "fails": 1,
+      "cooldown_until": "2026-12-26T03:33:56.498194+00:00",
+      "last_fail": "2026-12-26T03:23:56.498207+00:00"
+    }
+  },
   "_article_sent_date": "2026-12-26",
   "_publish_park": {},
   "_intel_refresh_fail": {},
-  "_img_rot": 2162,
+  "_img_rot": 2163,
   "_alert_state": {},
   "_risk_blocked": {
     "59c9313a0d31229b": "2026-10-15T02:05:13.455146+00:00",
