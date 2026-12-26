@@ -1,15 +1,5 @@
 [
   {
-    "id": "c1aba89e231ce114",
-    "title": "Principia Research:从 Psyche 到 Hermes Agent,Nous Research 的去 Web3 化",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-17T06:44:00.905542+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "2539c52dd658ea80",
     "title": "Agent 或能让 NFT 复苏",
     "source": "深潮TechFlow (中文/简体)",
@@ -5260,5 +5250,15 @@
       "ETH"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "da02d1d18018bea1",
+    "title": "Hyperliquid did $764B in Q4 perp volume – It now has an OpenAI contract",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-26T01:04:14.705375+00:00",
+    "tokens": [
+      "HYPE"
+    ],
+    "lang": "zh-TW"
   }
 ]
