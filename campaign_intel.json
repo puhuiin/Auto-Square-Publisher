@@ -17,29 +17,29 @@
   "strategy_guidance": "优先追贴跨年窗口最紧迫的 Binance Lifestyle Christmas & New Year Campaign 与 Year-End Exclusive，按“活动冲刺/抄作业清单”节奏日更：先拆解可执行步骤，再引导读者在评论区互动参与拿奖励，并自然串联 Season 19 Spot Trading Tournament 与 $APR Alpha 竞赛。次条用 Futures TradFi 合约上线、bStocks 新增交易对和 USDT/USDC 1:1 转换做快讯背景解读，结合 $MON、$RLUSD 理财活动与 $BNB Word of the Day 设计“今日可做任务”清单。所有帖子只讲活动参与与互动奖励，不暗示参加活动会带来交易收益；对已过公告日期的内容只作背景，不再当新截止活动追。",
   "last_updated": "2026-12-26T02:44:12.541736Z",
   "_feed_health": {
-    "金色财经快讯 (聚合·RSSHub)": {
-      "fails": 1,
-      "chain_at": "2026-12-26T06:23:56.034352+00:00",
-      "last_fail": "2026-12-26T10:03:53.374768+00:00",
-      "reset_at": "2026-12-26T13:23:58.068009+00:00"
-    },
-    "CoinJournal (山寨异动)": {
-      "fails": 3,
-      "chain_at": "2026-12-26T12:03:38.448336+00:00",
-      "last_fail": "2026-12-26T12:44:45.084348+00:00",
-      "parked_until": "2026-12-26T18:44:45.084348+00:00"
-    },
     "ZyCrypto (新币与空投)": {
       "fails": 3,
       "chain_at": "2026-12-25T07:37:45.844570+00:00",
       "last_fail": "2026-12-26T09:43:54.766557+00:00",
       "reset_at": "2026-12-26T09:03:39.413747+00:00",
       "parked_until": "2026-12-26T15:43:54.766557+00:00"
+    },
+    "金色财经快讯 (聚合·RSSHub)": {
+      "fails": 1,
+      "chain_at": "2026-12-26T06:23:56.034352+00:00",
+      "last_fail": "2026-12-26T10:03:53.374768+00:00",
+      "reset_at": "2026-12-26T13:43:49.963387+00:00"
+    },
+    "CoinJournal (山寨异动)": {
+      "fails": 3,
+      "chain_at": "2026-12-26T12:03:38.448336+00:00",
+      "last_fail": "2026-12-26T12:44:45.084348+00:00",
+      "parked_until": "2026-12-26T18:44:45.084348+00:00"
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-12-26",
@@ -48,8 +48,8 @@
   "_img_rot": 2178,
   "_alert_state": {},
   "_risk_blocked": {
-    "2bc19773f7e670f5": "2026-12-25T09:44:08.524638+00:00",
-    "59c9313a0d31229b": "2026-10-15T02:05:13.455146+00:00"
+    "59c9313a0d31229b": "2026-10-15T02:05:13.455146+00:00",
+    "2bc19773f7e670f5": "2026-12-25T09:44:08.524638+00:00"
   },
   "notes": "已剔除标题日期早于 2026-11-25 的竞赛与理财活动（RIVER 11-24、PIEVERSE 11-20、Binance Earn USDC/USDT 灵活产品 11-22、KII 11-18）；11-25 的 bStocks 新增抵押资产与新交易对、11-20 的 TradFi 永续合约为公告日，仅作背景使用。",
   "_floor_hits": {
