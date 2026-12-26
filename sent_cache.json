@@ -1,16 +1,5 @@
 [
   {
-    "id": "95253f519ba933f6",
-    "title": "Ondo Perps 采用 Chainlink 数据为 16 个美股永续市场定价",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-17T18:24:07.121415+00:00",
-    "tokens": [
-      "ONDO",
-      "LINK"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "3814ae6916f54d3a",
     "title": "Morfi正式上线Solana",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5259,6 +5248,17 @@
       "CRV",
       "ETH",
       "FRAX"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "69cef7237843d31a",
+    "title": "德媒:币安创始人CZ超越中本聪",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-26T16:24:41.076557+00:00",
+    "tokens": [
+      "BTC",
+      "BNB"
     ],
     "lang": "en"
   }
