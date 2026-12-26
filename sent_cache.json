@@ -1,15 +1,5 @@
 [
   {
-    "id": "0cb072cd75fea559",
-    "title": "Eigen Labs Seeks End to Scheduled EIGEN Issuance in AI Shift",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-17T17:26:36.671183+00:00",
-    "tokens": [
-      "EIGEN"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "c47d14d78765bad5",
     "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
     "source": "Cointelegraph (全球综合快讯)",
@@ -5257,6 +5247,16 @@
     "sent_at": "2026-12-26T15:04:40.485938+00:00",
     "tokens": [
       "ARK"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "3e2385fded8f8ca6",
+    "title": "Another December in the Red for DOGE: Dogecoin’s Christmas Rally Fails to Save This December",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-26T15:44:13.927713+00:00",
+    "tokens": [
+      "DOGE"
     ],
     "lang": "en"
   }
