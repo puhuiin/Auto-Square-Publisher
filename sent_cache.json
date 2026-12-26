@@ -1,15 +1,5 @@
 [
   {
-    "id": "d66e3082f99a64b5",
-    "title": "Quantum Fears Rattled Bitcoin in December. Experts Weigh What 2027 Holds",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-12-17T12:24:34.800495+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "d25fdcb636314f56",
     "title": "分析:比特币波动率指数突破90%后均录得上涨,历史涨幅达16%至41%",
     "source": "金色财经快讯 (聚合·RSSHub)",
@@ -5257,6 +5247,16 @@
     "sent_at": "2026-12-26T09:24:09.308588+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "7ea46cc2b79053ea",
+    "title": "Arthur Hayes Predicts Bitcoin Rally Before a 2008-Style Crash",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-12-26T09:44:34.077967+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-CN"
   }
