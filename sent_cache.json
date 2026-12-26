@@ -1,17 +1,5 @@
 [
   {
-    "id": "7d03f552c8b2cc35",
-    "title": "特朗普加密帝国再遭重创:旗下稳定币USD1缩水30亿美元",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-17T13:04:18.626098+00:00",
-    "tokens": [
-      "USD1",
-      "USDC",
-      "WLFI"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "8c60a8a3b49adb66",
     "title": "Avalanche测试网上线后量子安全方案Quill,多签钱包无需迁移资产即可升级抗量子保护",
     "source": "深潮TechFlow (中文/简体)",
@@ -5257,6 +5245,17 @@
     "sent_at": "2026-12-26T10:04:21.238283+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "25a0b88aa209b09a",
+    "title": "Coinbase漏洞事件追踪:资金暂流向38个钱包且未发起新交易,黑客转移模式高度相似",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-26T10:44:02.904730+00:00",
+    "tokens": [
+      "USDC",
+      "ETH"
     ],
     "lang": "zh-TW"
   }
