@@ -1,16 +1,5 @@
 [
   {
-    "id": "135a367c9b95b21c",
-    "title": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
-    "source": "The Block (机构与政策)",
-    "sent_at": "2026-12-17T21:04:01.029771+00:00",
-    "tokens": [
-      "ONDO",
-      "LINK"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "aaf9fda8064383a4",
     "title": "Joe Consorti: Fed Risks Massive Policy Error – Bitcoin to be the “Fastest Horse” in 2027",
     "source": "Bitcoin Magazine (比特币核心)",
@@ -5257,6 +5246,18 @@
     "tokens": [
       "BTC",
       "HYPE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "2a0c409fbe20f1cb",
+    "title": "WLD居韩国加密关注度首位",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-26T19:24:20.018093+00:00",
+    "tokens": [
+      "WLD",
+      "XRP",
+      "ONDO"
     ],
     "lang": "en"
   }
