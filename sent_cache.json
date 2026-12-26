@@ -1,16 +1,5 @@
 [
   {
-    "id": "699f9ea48cf3cb62",
-    "title": "比特幣 ETF 首度全年淨流出!2027 復甦要靠 AI 退燒",
-    "source": "BlockTempo (动区动趋中文/台湾繁体)",
-    "sent_at": "2026-12-17T14:26:57.471558+00:00",
-    "tokens": [
-      "BTC",
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "94c84806021a07bf",
     "title": "美国司法部:某投资者遭虚假加密平台诈骗,涉案USDC被Circle列入黑名单",
     "source": "深潮TechFlow (中文/简体)",
@@ -5258,6 +5247,17 @@
       "HYPE",
       "BTC",
       "SOL"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "95e44c4a78226d74",
+    "title": "XRP ETFs Rebound in Weekly Flows Following Explosive Santa Rally",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-26T12:04:10.038819+00:00",
+    "tokens": [
+      "XRP",
+      "BTC"
     ],
     "lang": "zh-TW"
   }
