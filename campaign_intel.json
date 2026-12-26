@@ -23,26 +23,20 @@
       "fails": 1,
       "chain_at": "2026-12-25T07:37:45.844570+00:00",
       "last_fail": "2026-12-26T00:03:54.496842+00:00",
-      "reset_at": "2026-12-26T01:23:44.216453+00:00"
+      "reset_at": "2026-12-26T01:43:32.333925+00:00"
     },
     "金色财经快讯 (聚合·RSSHub)": {
       "fails": 1,
       "chain_at": "2026-12-26T00:04:12.356526+00:00",
       "last_fail": "2026-12-26T00:04:12.356526+00:00",
-      "reset_at": "2026-12-26T01:23:46.175641+00:00"
+      "reset_at": "2026-12-26T01:43:33.050002+00:00"
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
-  "_llm_breaker": {
-    "Preset-google": {
-      "cooldown_until": "2026-12-26T01:26:35.126408+00:00",
-      "fails": 3,
-      "last_fail": "2026-12-26T00:46:35.126424+00:00"
-    }
-  },
+  "_llm_breaker": {},
   "_article_sent_date": "2026-12-26",
   "_publish_park": {},
   "_intel_refresh_fail": {},
