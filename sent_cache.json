@@ -1,16 +1,5 @@
 [
   {
-    "id": "2baede92e8d43772",
-    "title": "USDC Treasury mints 250 million USDC on Solana",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-17T23:03:57.672227+00:00",
-    "tokens": [
-      "USDC",
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "1a710928bdbdcdeb",
     "title": "加密早报:Vitalik称以太坊正推进后量子安全升级,特朗普加密帝国再遭重创",
     "source": "深潮TechFlow (中文/简体)",
@@ -5257,6 +5246,18 @@
     "source": "金色财经快讯 (聚合·RSSHub)",
     "sent_at": "2026-12-26T20:44:16.023603+00:00",
     "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "d9f552fe9282f866",
+    "title": "数据:2026年十大回购项目共花11.7亿美元",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-26T21:04:33.099930+00:00",
+    "tokens": [
+      "HYPE",
+      "PUMP",
       "BTC"
     ],
     "lang": "en"
