@@ -1,17 +1,5 @@
 [
   {
-    "id": "5d36a278ab13f438",
-    "title": "Drift Protocol旧版V1程序遭攻击,约54万枚USDC退款资金被盗",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-18T00:24:03.229291+00:00",
-    "tokens": [
-      "USDC",
-      "LUNA",
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "3e9918fd40a73113",
     "title": "Senators press OCC’s Gould on World Liberty bank charter after USD1 depeg",
     "source": "CryptoNews (全球快讯)",
@@ -5256,6 +5244,16 @@
     "sent_at": "2026-12-26T21:24:13.344753+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "e1bb286a69dd4edb",
+    "title": "BNB Chain unveils four-phase roadmap to make BSC quantum-resistant",
+    "source": "ZyCrypto (新币与空投)",
+    "sent_at": "2026-12-26T21:44:47.500548+00:00",
+    "tokens": [
+      "BNB"
     ],
     "lang": "en"
   }
