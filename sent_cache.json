@@ -1,15 +1,5 @@
 [
   {
-    "id": "50e607d3fad6637b",
-    "title": "Pepe extends recovery as futures inflows hit $40 million",
-    "source": "CoinJournal (山寨异动)",
-    "sent_at": "2026-12-17T09:26:27.748611+00:00",
-    "tokens": [
-      "PEPE"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "12349659a33217eb",
     "title": "Scroll Narrows Vote on Pivot to Private AI Network",
     "source": "The Defiant (DeFi 深度)",
@@ -5257,6 +5247,16 @@
     "sent_at": "2026-12-26T05:05:05.663046+00:00",
     "tokens": [
       "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "ee4fd1e38c69bc3e",
+    "title": "巨鲸两天前向 Binance 转入 1200 枚 BTC",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-26T05:46:52.916999+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-CN"
   }
