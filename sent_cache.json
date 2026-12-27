@@ -1,15 +1,5 @@
 [
   {
-    "id": "a199b642e913338a",
-    "title": "HTX DeepThink:比特币反弹更多源于风险偏好回升,年末行情仍待机构资金回流",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-18T03:44:14.009547+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "b07f5e6d115feb03",
     "title": "流动性池可获交易手续费及借款费用80%,Scallop Perps交易者盈利或亏损影响SPLP价值",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5259,6 +5249,17 @@
     "sent_at": "2026-12-27T03:44:09.310909+00:00",
     "tokens": [
       "HYPE"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "dbbc229cd8c27d34",
+    "title": "CZ Explains How Bitcoin Can Survive the Quantum and AI Threat",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-27T05:04:23.366207+00:00",
+    "tokens": [
+      "BNB",
+      "BTC"
     ],
     "lang": "zh-TW"
   }
