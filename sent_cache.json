@@ -1,15 +1,5 @@
 [
   {
-    "id": "8f61f3ce93426720",
-    "title": "Hyperliquid stays below $65 despite $7.54M in weekly ETF inflows",
-    "source": "CoinJournal (山寨异动)",
-    "sent_at": "2026-12-18T17:46:10.546461+00:00",
-    "tokens": [
-      "HYPE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "58856c092692ed1e",
     "title": "TRON and Axiym Launch TRON Payment Alliance to Scale Institutional Stablecoin Settlement",
     "source": "Bitcoin.com (比特币主线与机构)",
@@ -5251,6 +5241,17 @@
     "tokens": [
       "BTC",
       "ZEC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "d579df7b911dead5",
+    "title": "Ansem:看好多头敞口 ANT、SPCX、HYPE 和 PUMP",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-27T18:24:29.669433+00:00",
+    "tokens": [
+      "HYPE",
+      "PUMP"
     ],
     "lang": "en"
   }
