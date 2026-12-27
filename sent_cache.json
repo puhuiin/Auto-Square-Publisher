@@ -1,15 +1,5 @@
 [
   {
-    "id": "11f64119087aa0fe",
-    "title": "Forward Industries第三季度SOL持仓增至847.6万枚,已偿还Galaxy 1.775亿美元保证金贷款",
-    "source": "金色财经快讯 (聚合·RSSHub)",
-    "sent_at": "2026-12-18T11:24:35.021404+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "6c96edd6a32586e4",
     "title": "观点:比特币近期下跌主要受流动性驱动,逐步增持理由仍然充分",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5256,6 +5246,16 @@
     "tokens": [
       "BTC",
       "ETH"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "e6b609640be2e9ce",
+    "title": "Bitcoin Mining in 2026: A Year of Survival, Innovation and Transformation",
+    "source": "Bitcoin.com (比特币主线与机构)",
+    "sent_at": "2026-12-27T12:24:08.739748+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-TW"
   }
