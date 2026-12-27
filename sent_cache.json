@@ -1,16 +1,5 @@
 [
   {
-    "id": "9a36d161673c9bde",
-    "title": "Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-18T14:24:05.220514+00:00",
-    "tokens": [
-      "BTC",
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "b8897d3c26986b44",
     "title": "USD.AI Moves to Replace LayerZero With Chainlink CCIP",
     "source": "The Defiant (DeFi 深度)",
@@ -5252,6 +5241,16 @@
     "title": "Shiba Inu’s Shibarium Year-End Update Adds Gaming Changes for SHIB Community",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
     "sent_at": "2026-12-27T14:44:29.663460+00:00",
+    "tokens": [
+      "SHIB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "b54e7e9d5e04db6d",
+    "title": "Shiba Inu (SHIB) Averages 31% Gain in First Quarter, but There's a Catch for 2027",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-27T15:04:17.521131+00:00",
     "tokens": [
       "SHIB"
     ],
