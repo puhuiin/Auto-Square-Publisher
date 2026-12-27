@@ -1,16 +1,5 @@
 [
   {
-    "id": "88c6d5054dbec86d",
-    "title": "Gate亮相Allium 2027年展望报告,聚焦传统金融与链上金融融合趋势",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-18T09:43:58.215874+00:00",
-    "tokens": [
-      "ARK",
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "b1df491eabdde002",
     "title": "BNB Standard董事会批准YZi Labs最多增持约1%股份",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5259,5 +5248,15 @@
       "SOL"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "735d5421f3dca3e7",
+    "title": "分析师Darkfost公开质疑Jupiter团队:DAO停滞与JUP低迷不应由社区背锅",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-27T10:23:57.046716+00:00",
+    "tokens": [
+      "JUP"
+    ],
+    "lang": "zh-TW"
   }
 ]

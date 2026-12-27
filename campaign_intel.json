@@ -18,10 +18,10 @@
   "last_updated": "2026-12-27T03:24:12.543122Z",
   "_feed_health": {
     "CoinJournal (山寨异动)": {
-      "fails": 2,
+      "fails": 3,
       "chain_at": "2026-12-27T09:43:40.011964+00:00",
-      "last_fail": "2026-12-27T10:03:36.580806+00:00",
-      "parked_until": "2026-12-27T09:24:43.383003+00:00"
+      "last_fail": "2026-12-27T10:23:38.142784+00:00",
+      "parked_until": "2026-12-27T16:23:38.142784+00:00"
     },
     "金色财经快讯 (聚合·RSSHub)": {
       "fails": 3,
@@ -45,7 +45,7 @@
   "_article_sent_date": "2026-12-27",
   "_publish_park": {},
   "_intel_refresh_fail": {},
-  "_img_rot": 2211,
+  "_img_rot": 2212,
   "_alert_state": {},
   "_risk_blocked": {
     "2bc19773f7e670f5": "2026-12-25T09:44:08.524638+00:00",
