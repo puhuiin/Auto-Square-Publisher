@@ -1,16 +1,5 @@
 [
   {
-    "id": "8cc05b23713ee699",
-    "title": "金色晨讯 | 12月19日隔夜重要动态一览",
-    "source": "金色财经快讯 (聚合·RSSHub)",
-    "sent_at": "2026-12-19T00:09:01.079957+00:00",
-    "tokens": [
-      "SOL",
-      "GALA"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "ce3f3351e2f3ec5d",
     "title": "Gala Games Bridge钱包遭攻击,1878.8亿枚GALA被盗,攻击者已向TornadoCash存入2975枚ETH",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5252,6 +5241,17 @@
     "sent_at": "2026-12-27T20:44:08.125382+00:00",
     "tokens": [
       "TRX"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "b5a7eaf604a8b020",
+    "title": "USDC Falls Below Half of Solana’s Stablecoin Market",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-27T21:04:24.651686+00:00",
+    "tokens": [
+      "USDC",
+      "SOL"
     ],
     "lang": "en"
   }
