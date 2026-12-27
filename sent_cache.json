@@ -1,16 +1,5 @@
 [
   {
-    "id": "f49926c560fb01a2",
-    "title": "交易员altoshi向Hyperliquid存入245万枚USDC,并以20倍杠杆做多价值1923万美元ETH",
-    "source": "金色财经快讯 (聚合·RSSHub)",
-    "sent_at": "2026-12-19T04:03:57.281212+00:00",
-    "tokens": [
-      "USDC",
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "082e84b426a5c4cc",
     "title": "星球午讯",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5256,5 +5245,15 @@
       "BTC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "d48a5cf92d76740c",
+    "title": "XRPL枢纽每秒处理3.2万条对等消息",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-27T23:04:13.307549+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-CN"
   }
 ]
