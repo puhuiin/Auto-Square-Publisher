@@ -1,15 +1,5 @@
 [
   {
-    "id": "744a9eb592542413",
-    "title": "Sky foundation moved tokens 3 hours before governance restriction",
-    "source": "Protos (隐私与合规)",
-    "sent_at": "2026-12-18T20:29:18.721816+00:00",
-    "tokens": [
-      "SKY"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "23918aef124570fa",
     "title": "Forward Industries’ Solana Treasury Loses $518 Million in Just 72 Days",
     "source": "NewsBTC (比特币与山寨)",
@@ -5254,6 +5244,16 @@
       "ZEC",
       "BTC",
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "334aba18f2fded6b",
+    "title": "HYPE Price Gains 4.6% While Hyperliquid Burns 51% Fewer Coins a Day",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-27T19:44:02.842478+00:00",
+    "tokens": [
+      "HYPE"
     ],
     "lang": "en"
   }
