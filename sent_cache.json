@@ -1,15 +1,5 @@
 [
   {
-    "id": "d91dfdc699e3edc0",
-    "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
-    "source": "Decrypt (Web3/AI/Meme)",
-    "sent_at": "2026-12-18T19:45:27.240034+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "744a9eb592542413",
     "title": "Sky foundation moved tokens 3 hours before governance restriction",
     "source": "Protos (隐私与合规)",
@@ -5251,6 +5241,18 @@
     "source": "Odaily星球日报 (中文快讯)",
     "sent_at": "2026-12-27T19:05:49.928963+00:00",
     "tokens": [
+      "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "93c6c0b050b50f0a",
+    "title": "灰度 Zcash ETF 上周表现领跑加密基金",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-27T19:24:04.839600+00:00",
+    "tokens": [
+      "ZEC",
+      "BTC",
       "ETH"
     ],
     "lang": "en"
