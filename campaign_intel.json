@@ -23,7 +23,7 @@
       "fails": 1,
       "chain_at": "2026-12-27T17:23:51.948807+00:00",
       "last_fail": "2026-12-27T20:43:45.026454+00:00",
-      "reset_at": "2026-12-27T21:43:35.909705+00:00"
+      "reset_at": "2026-12-27T22:03:37.578877+00:00"
     },
     "CoinJournal (山寨异动)": {
       "fails": 3,
@@ -35,20 +35,26 @@
       "fails": 1,
       "chain_at": "2026-12-27T18:23:52.126908+00:00",
       "last_fail": "2026-12-27T18:23:52.126908+00:00",
-      "reset_at": "2026-12-27T21:43:35.927401+00:00"
+      "reset_at": "2026-12-27T22:03:38.402812+00:00"
     },
     "金色财经快讯 (聚合·RSSHub)": {
       "fails": 2,
       "chain_at": "2026-12-27T14:43:53.565861+00:00",
       "last_fail": "2026-12-27T21:23:50.590205+00:00",
-      "reset_at": "2026-12-27T21:43:37.109738+00:00"
+      "reset_at": "2026-12-27T22:03:38.562671+00:00"
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
-  "_llm_breaker": {},
+  "_llm_breaker": {
+    "Preset-google": {
+      "fails": 1,
+      "cooldown_until": "2026-12-27T22:13:48.006770+00:00",
+      "last_fail": "2026-12-27T22:03:48.006785+00:00"
+    }
+  },
   "_article_sent_date": "2026-12-27",
   "_publish_park": {},
   "_intel_refresh_fail": {},

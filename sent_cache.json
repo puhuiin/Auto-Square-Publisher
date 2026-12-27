@@ -1,15 +1,5 @@
 [
   {
-    "id": "1d2abe5856ed7474",
-    "title": "BTC突破47000美元",
-    "source": "金色财经快讯 (聚合·RSSHub)",
-    "sent_at": "2026-12-19T03:24:03.988108+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "47c03ee87f008b37",
     "title": "Marty Bent: The Real Endgame Behind the AI and Quantum Panic",
     "source": "Bitcoin Magazine (比特币核心)",
@@ -5255,5 +5245,16 @@
       "RLUSD"
     ],
     "lang": "en"
+  },
+  {
+    "id": "09c37c6012931375",
+    "title": "Mark Zuckerberg’s Meta AI Predicts Chainlink Will Crush XRP: Could This Happen?",
+    "source": "CryptoNews (全球快讯)",
+    "sent_at": "2026-12-27T22:04:10.900386+00:00",
+    "tokens": [
+      "XRP",
+      "LINK"
+    ],
+    "lang": "zh-CN"
   }
 ]
