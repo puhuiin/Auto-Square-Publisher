@@ -1,16 +1,5 @@
 [
   {
-    "id": "e475ca0750630ba2",
-    "title": "美国 HYPE 现货 ETF 单日总净流入 229.81 万美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-19T03:03:58.048358+00:00",
-    "tokens": [
-      "HYPE",
-      "KITE"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "1d2abe5856ed7474",
     "title": "BTC突破47000美元",
     "source": "金色财经快讯 (聚合·RSSHub)",
@@ -5253,6 +5242,17 @@
       "STRK",
       "BTC",
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "e4af913de4470a1c",
+    "title": "XRP Ledger Sees More RLUSD Payments. Where Did $193 Million in Volume Go?",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-27T21:43:58.631431+00:00",
+    "tokens": [
+      "XRP",
+      "RLUSD"
     ],
     "lang": "en"
   }
