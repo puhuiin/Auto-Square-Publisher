@@ -1,15 +1,5 @@
 [
   {
-    "id": "58856c092692ed1e",
-    "title": "TRON and Axiym Launch TRON Payment Alliance to Scale Institutional Stablecoin Settlement",
-    "source": "Bitcoin.com (比特币主线与机构)",
-    "sent_at": "2026-12-18T18:06:36.284460+00:00",
-    "tokens": [
-      "TRX"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "36dd91d07a213387",
     "title": "Ripple CTO David Schwartz Backs Open-Source Pioneer’s Attack on AI Coding Bans",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5252,6 +5242,16 @@
     "tokens": [
       "HYPE",
       "PUMP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "4be0a3ad39153fc0",
+    "title": "销毁25亿美元XRP提案遭质疑",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-27T18:44:02.084455+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
