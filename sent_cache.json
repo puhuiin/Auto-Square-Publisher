@@ -1,15 +1,5 @@
 [
   {
-    "id": "ec5f29bf4db8297e",
-    "title": "Google’s Gemini AI Predicts a Monster Cardano Reversal: Could ADA Hit $0.85?",
-    "source": "CryptoNews (全球快讯)",
-    "sent_at": "2026-12-18T16:24:41.050777+00:00",
-    "tokens": [
-      "ADA"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "280d11186b0a404e",
     "title": "Bitcoin Stuck in a Range? Bitrue AI Has Something Special for Traders",
     "source": "BeInCrypto (山寨与行情)",
@@ -5253,6 +5243,16 @@
     "sent_at": "2026-12-27T16:45:29.565538+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "a478accb4eef8999",
+    "title": "社区投票通过Frontier提案,Injective将发布其首个公开后量子测试网",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-27T17:04:00.732235+00:00",
+    "tokens": [
+      "INJ"
     ],
     "lang": "en"
   }
