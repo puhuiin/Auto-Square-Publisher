@@ -1,15 +1,5 @@
 [
   {
-    "id": "43e46781b8201e24",
-    "title": "Bitcoin Price Could Be Stuck Near $40,000 Well Into 2027",
-    "source": "Bitcoinist (比特币向)",
-    "sent_at": "2026-12-18T13:04:02.018050+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "482edeb0374cdcc5",
     "title": "每位入选验证者固定获得1000万枚STRK,Starknet基金会调整委托计划",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5256,5 +5246,15 @@
       "XRP"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "c7809005710ba39d",
+    "title": "BNB Price Is Back at $472. The Last Rejection Sent It Tumbling to $445",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-27T14:04:10.159124+00:00",
+    "tokens": [
+      "BNB"
+    ],
+    "lang": "en"
   }
 ]
