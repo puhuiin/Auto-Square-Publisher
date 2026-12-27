@@ -1,15 +1,5 @@
 [
   {
-    "id": "36dd91d07a213387",
-    "title": "Ripple CTO David Schwartz Backs Open-Source Pioneer’s Attack on AI Coding Bans",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-12-18T19:24:30.731627+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "d91dfdc699e3edc0",
     "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
     "source": "Decrypt (Web3/AI/Meme)",
@@ -5252,6 +5242,16 @@
     "sent_at": "2026-12-27T18:44:02.084455+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "ba7b6338d240eb1d",
+    "title": "约1360万美元被盗,Paribu称源于第三方安全产品SQL注入漏洞",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-27T19:05:49.928963+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "en"
   }
