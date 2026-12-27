@@ -1,16 +1,5 @@
 [
   {
-    "id": "ff215ff0e7673d18",
-    "title": "Why Is Initia (INIT) Price Up This Week? Look at the Futures Market",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-12-18T17:24:04.097585+00:00",
-    "tokens": [
-      "INIT",
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "8f61f3ce93426720",
     "title": "Hyperliquid stays below $65 despite $7.54M in weekly ETF inflows",
     "source": "CoinJournal (山寨异动)",
@@ -5250,6 +5239,17 @@
     "source": "Bitcoinist (比特币向)",
     "sent_at": "2026-12-27T17:43:58.190879+00:00",
     "tokens": [
+      "ZEC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "6f66f010c9defaf5",
+    "title": "Bitcoin’s Rally Fades as US Inflation Hits 3.4%, Robinhood Sets 2027 Quantum Defense Target, And More – Weekly Recap",
+    "source": "Bitcoin.com (比特币主线与机构)",
+    "sent_at": "2026-12-27T18:03:51.074347+00:00",
+    "tokens": [
+      "BTC",
       "ZEC"
     ],
     "lang": "en"
