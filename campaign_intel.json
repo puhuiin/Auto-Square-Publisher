@@ -19,39 +19,40 @@
   "strategy_guidance": "发帖机器人应把日常快讯优先挂接到 Spot Trading Tournament Season 19、TradFi 永续合约上线、USDT-to-USDC 1:1 转换及 MON/RLUSD 持仓活动等尚未截止的当期主题，用快讯+活动解读+评论互动引导拿奖励的方式提升曝光和 Write to Earn 交易返佣，避免暗示参加活动会带来交易收益。最紧迫的是 Year-End Exclusive 年末入金/买币活动，按年末倒计时节奏优先追贴，采用活动冲刺、复盘或抄作业角度切入，并配合 #TradingTournament #Futures #YearInReview 标签连续跟进。对无明确截止日的季节赛和持仓活动做节奏化跟帖，避免提及已过期活动。",
   "last_updated": "2026-12-27T15:43:14.432259Z",
   "_feed_health": {
-    "CoinJournal (山寨异动)": {
-      "fails": 3,
-      "chain_at": "2026-12-27T16:43:39.613469+00:00",
-      "last_fail": "2026-12-27T17:23:52.884068+00:00",
-      "parked_until": "2026-12-27T23:23:52.884068+00:00"
-    },
-    "ZyCrypto (新币与空投)": {
-      "fails": 1,
-      "chain_at": "2026-12-27T17:23:51.948807+00:00",
-      "last_fail": "2026-12-27T17:23:51.948807+00:00"
-    },
     "CryptoPotato (山寨币/Meme热点)": {
       "fails": 1,
       "chain_at": "2026-12-27T13:43:36.000269+00:00",
       "last_fail": "2026-12-27T13:43:36.000269+00:00",
-      "reset_at": "2026-12-27T17:23:51.999451+00:00"
+      "reset_at": "2026-12-27T17:43:36.754428+00:00"
     },
     "金色财经快讯 (聚合·RSSHub)": {
       "fails": 2,
       "chain_at": "2026-12-27T14:43:53.565861+00:00",
       "last_fail": "2026-12-27T17:24:10.051625+00:00",
-      "reset_at": "2026-12-27T17:03:38.200525+00:00"
+      "reset_at": "2026-12-27T17:43:37.804568+00:00"
+    },
+    "ZyCrypto (新币与空投)": {
+      "fails": 1,
+      "chain_at": "2026-12-27T17:23:51.948807+00:00",
+      "last_fail": "2026-12-27T17:23:51.948807+00:00",
+      "reset_at": "2026-12-27T17:43:37.022309+00:00"
+    },
+    "CoinJournal (山寨异动)": {
+      "fails": 3,
+      "chain_at": "2026-12-27T16:43:39.613469+00:00",
+      "last_fail": "2026-12-27T17:23:52.884068+00:00",
+      "parked_until": "2026-12-27T23:23:52.884068+00:00"
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
   "_llm_breaker": {
     "Preset-google": {
-      "fails": 1,
-      "cooldown_until": "2026-12-27T17:35:42.464207+00:00",
-      "last_fail": "2026-12-27T17:25:42.464229+00:00"
+      "cooldown_until": "2026-12-27T18:03:42.831204+00:00",
+      "last_fail": "2026-12-27T17:43:42.831221+00:00",
+      "fails": 2
     }
   },
   "_article_sent_date": "2026-12-27",

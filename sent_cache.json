@@ -1,17 +1,5 @@
 [
   {
-    "id": "9a496987df463c60",
-    "title": "Pantera Capital:AI加速密码学研究或推动区块链加快向后量子安全体系迁移",
-    "source": "金色财经快讯 (聚合·RSSHub)",
-    "sent_at": "2026-12-18T17:04:06.401599+00:00",
-    "tokens": [
-      "BTC",
-      "ETH",
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "ff215ff0e7673d18",
     "title": "Why Is Initia (INIT) Price Up This Week? Look at the Futures Market",
     "source": "BeInCrypto (山寨与行情)",
@@ -5253,6 +5241,16 @@
     "sent_at": "2026-12-27T17:26:00.409631+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "6f92cabee296319b",
+    "title": "Zcash Holders Face a $5.87 Million Decision. Four Projects Want Half",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-27T17:43:58.190879+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "en"
   }
