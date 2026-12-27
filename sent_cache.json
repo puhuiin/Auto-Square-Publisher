@@ -1,17 +1,5 @@
 [
   {
-    "id": "18983de9684b6aad",
-    "title": "Aave拟最多动用5300万美元国库资金清理Kelp漏洞坏账",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-18T12:23:56.693213+00:00",
-    "tokens": [
-      "ETH",
-      "AAVE",
-      "LINK"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "c0ce9595af2d59ee",
     "title": "数据:Solana链上代币化股票持有者年内增长23倍,突破235万",
     "source": "金色财经快讯 (聚合·RSSHub)",
@@ -5258,5 +5246,15 @@
       "DOGE"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "64cabca352c523c3",
+    "title": "Ethereum's Buterin Urges Slowdown of Top AI Labs, Warns of Superintelligence Monopoly",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-27T13:04:11.225524+00:00",
+    "tokens": [
+      "ETH"
+    ],
+    "lang": "zh-CN"
   }
 ]
