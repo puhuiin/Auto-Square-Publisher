@@ -1,15 +1,5 @@
 [
   {
-    "id": "b1df491eabdde002",
-    "title": "BNB Standard董事会批准YZi Labs最多增持约1%股份",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-18T10:04:12.580323+00:00",
-    "tokens": [
-      "BNB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "d0d0fc49b6a08f19",
     "title": "Scroll拟将SCR迁移至以太坊主网,总供应量维持不变",
     "source": "金色财经快讯 (聚合·RSSHub)",
@@ -5256,6 +5246,16 @@
     "sent_at": "2026-12-27T10:23:57.046716+00:00",
     "tokens": [
       "JUP"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "dcab9363e15f2bc2",
+    "title": "Largest Shiba Inu (SHIB) Whales Cash Out",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-27T10:44:22.315917+00:00",
+    "tokens": [
+      "SHIB"
     ],
     "lang": "zh-TW"
   }
