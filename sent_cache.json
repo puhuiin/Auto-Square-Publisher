@@ -1,15 +1,5 @@
 [
   {
-    "id": "47c03ee87f008b37",
-    "title": "Marty Bent: The Real Endgame Behind the AI and Quantum Panic",
-    "source": "Bitcoin Magazine (比特币核心)",
-    "sent_at": "2026-12-19T03:43:59.597831+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "f49926c560fb01a2",
     "title": "交易员altoshi向Hyperliquid存入245万枚USDC,并以20倍杠杆做多价值1923万美元ETH",
     "source": "金色财经快讯 (聚合·RSSHub)",
@@ -5256,5 +5246,15 @@
       "LINK"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "b38c4cb1e2789946",
+    "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+    "source": "The Block (机构与政策)",
+    "sent_at": "2026-12-27T22:23:54.550081+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
   }
 ]
