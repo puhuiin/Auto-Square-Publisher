@@ -1,15 +1,5 @@
 [
   {
-    "id": "482edeb0374cdcc5",
-    "title": "每位入选验证者固定获得1000万枚STRK,Starknet基金会调整委托计划",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-18T13:24:11.319264+00:00",
-    "tokens": [
-      "STRK"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "f96b56009e1f9a8b",
     "title": "2029年起荷兰将对未实现比特币收益征税,最高税率38.5%",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5254,6 +5244,16 @@
     "sent_at": "2026-12-27T14:04:10.159124+00:00",
     "tokens": [
       "BNB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "2ac967a70e9fc690",
+    "title": "Cardano’s proposed 7% staking margin could cut one pool’s fees and raise another’s",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-27T14:24:22.628297+00:00",
+    "tokens": [
+      "ADA"
     ],
     "lang": "en"
   }
