@@ -1,15 +1,5 @@
 [
   {
-    "id": "de69b27bb1c5f693",
-    "title": "Balchunas Likens Bitcoin ETF Slump to QQQ in 2002 as Fed Rattles Stocks",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-12-18T07:23:57.233302+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "04df13508170ae63",
     "title": "Hylo:xBTC和xHYPE市场已恢复运行,铸造与赎回功能重新开放",
     "source": "深潮TechFlow (中文/简体)",
@@ -5260,5 +5250,15 @@
       "BTC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "eaaafdefe66f9268",
+    "title": "Ethereum Staking Exit Queue Falls 17%. Validators Still Face a 22 Day Wait",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-27T08:24:10.522988+00:00",
+    "tokens": [
+      "ETH"
+    ],
+    "lang": "zh-CN"
   }
 ]
