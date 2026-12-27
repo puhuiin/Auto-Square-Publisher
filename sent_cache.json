@@ -1,16 +1,5 @@
 [
   {
-    "id": "b8897d3c26986b44",
-    "title": "USD.AI Moves to Replace LayerZero With Chainlink CCIP",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-18T14:44:02.022689+00:00",
-    "tokens": [
-      "LINK",
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "68065b180ce05a5d",
     "title": "Citi’s $72,600 Bitcoin Price Target Has One Catch: Zero Net ETF Inflows",
     "source": "NewsBTC (比特币与山寨)",
@@ -5253,6 +5242,17 @@
     "sent_at": "2026-12-27T15:04:17.521131+00:00",
     "tokens": [
       "SHIB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "50a3559b881ab0ba",
+    "title": "Jupiter DAO通过2027年延续ASR奖励减半提案",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-27T15:24:06.340592+00:00",
+    "tokens": [
+      "ASR",
+      "JUP"
     ],
     "lang": "en"
   }
