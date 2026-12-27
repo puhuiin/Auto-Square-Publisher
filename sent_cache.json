@@ -1,25 +1,5 @@
 [
   {
-    "id": "4965b5108f2b5c60",
-    "title": "憨巴龙王:4.3万美元的BTC虽便宜但缺乏上涨动力,当前更倾向于买入美股AI板块",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-18T01:24:13.770950+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "14b10c77c4522514",
-    "title": "某巨鲸增持价值1,496万美元HYPE",
-    "source": "金色财经快讯 (聚合·RSSHub)",
-    "sent_at": "2026-12-18T01:46:22.373749+00:00",
-    "tokens": [
-      "HYPE"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "68700e1ba5260222",
     "title": "创历史新高,Aave DAO 12月收入达1756万美元,清算相关收入占79.7%",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5255,6 +5235,26 @@
     "sent_at": "2026-12-27T01:03:51.410866+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "29341aecf2f2d6e8",
+    "title": "Dragonfly合伙人复盘2026年加密行业预测:准确率达75%,但误判BTC价格及黑客攻击损失",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-27T01:23:53.515064+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "b01d72eba918dfc2",
+    "title": "Zcash Sees 999% Spot Netflow Plunge as Seller Mystery Deepens",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-27T01:26:28.157106+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "zh-CN"
   }
