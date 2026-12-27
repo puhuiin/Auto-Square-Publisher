@@ -1,15 +1,5 @@
 [
   {
-    "id": "47aef311ae3b199b",
-    "title": "Texas regulators approve grid fee rules that could raise costs for Bitcoin miners and AI data centers",
-    "source": "Crypto Briefing (深度与研报)",
-    "sent_at": "2026-12-18T21:31:11.378397+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "44e907ec10a3170d",
     "title": "Aave’s 6,000 ETH windfall from December’s crash could help erase debt from an April exploit",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5254,6 +5244,16 @@
     "sent_at": "2026-12-27T20:04:02.679312+00:00",
     "tokens": [
       "DOGE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "05eb2f369ef35f6d",
+    "title": "韩国Toss遭供应链攻击,员工及合作方信息泄露",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-27T20:24:03.550918+00:00",
+    "tokens": [
+      "ID"
     ],
     "lang": "en"
   }
