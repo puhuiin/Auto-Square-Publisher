@@ -1,15 +1,5 @@
 [
   {
-    "id": "a840f7950ac513a2",
-    "title": "TRUMP团队:已将部分解锁代币转入受监管机构托管,以满足衍生品上市审查要求",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-18T00:53:17.752546+00:00",
-    "tokens": [
-      "TRUMP"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "89fe058712b8db76",
     "title": "Why GRAM’s 6.9% gain might be a liquidity sweep, not a price recovery",
     "source": "AMBCrypto (技术与链上)",
@@ -5256,6 +5246,16 @@
       "XRP",
       "RLUSD",
       "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "fe11195a52ea7ba5",
+    "title": "数据:过去11年比特币\"圣诞行情\"收益率中位数仅为0.2%,剔除两次异常上涨后平均录得亏损",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-27T00:24:09.258011+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-CN"
   }
