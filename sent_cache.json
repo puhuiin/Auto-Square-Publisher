@@ -1,25 +1,5 @@
 [
   {
-    "id": "a757122b3474b5fa",
-    "title": "House of Doge 放弃纳斯达克退市上诉,另遭 580 万美元贷款追偿",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-18T02:24:48.792612+00:00",
-    "tokens": [
-      "DOGE"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "e1dff6a5389fdaf3",
-    "title": "Brazil's Largest Crypto Exchange Resumes Withdrawals After $49 Million Hack",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-12-18T02:44:20.563198+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "57df3f2b20c9767b",
     "title": "去中心化 AI 網路 Bittensor 啟動銷毀機制:日燒千枚 TAO,供給上限逐漸縮水",
     "source": "BlockTempo (动区动趋中文/台湾繁体)",
@@ -5255,6 +5235,28 @@
     "tokens": [
       "BTC",
       "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "42ba0d1db054ebeb",
+    "title": "慢雾余弦:多链批量盗币事件关联黑客地址曾涉及2500万美元盗币案",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-27T01:59:55.723281+00:00",
+    "tokens": [
+      "ETH",
+      "SOL",
+      "ARB"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "05d2514b5556280f",
+    "title": "a16z Frontier申请赎回的510,227枚HYPE已到账,暂未转移或卖出",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-27T02:02:40.696846+00:00",
+    "tokens": [
+      "HYPE"
     ],
     "lang": "zh-CN"
   }
