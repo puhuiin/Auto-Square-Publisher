@@ -1,16 +1,5 @@
 [
   {
-    "id": "ce3f3351e2f3ec5d",
-    "title": "Gala Games Bridge钱包遭攻击,1878.8亿枚GALA被盗,攻击者已向TornadoCash存入2975枚ETH",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-19T02:34:54.795303+00:00",
-    "tokens": [
-      "ETH",
-      "GALA"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "e475ca0750630ba2",
     "title": "美国 HYPE 现货 ETF 单日总净流入 229.81 万美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5252,6 +5241,18 @@
     "tokens": [
       "USDC",
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "1b281cbc19bc3ce8",
+    "title": "截至12月27日,Starknet抗量子一层链提案获90.96%投票权支持,拟以STRK奖励比特币矿工",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-27T21:24:15.538618+00:00",
+    "tokens": [
+      "STRK",
+      "BTC",
+      "ETH"
     ],
     "lang": "en"
   }
