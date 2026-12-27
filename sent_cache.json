@@ -1,15 +1,5 @@
 [
   {
-    "id": "746187525d69d91a",
-    "title": "AI 能偷走比特幣?Adam Back 拆解抗量子升級:我還在買",
-    "source": "BlockTempo (动区动趋中文/台湾繁体)",
-    "sent_at": "2026-12-18T09:24:08.563093+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "88c6d5054dbec86d",
     "title": "Gate亮相Allium 2027年展望报告,聚焦传统金融与链上金融融合趋势",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5257,6 +5247,16 @@
     "tokens": [
       "BTC",
       "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "145e02608e674591",
+    "title": "Solana 創辦人看 2027:聯準會不轉向、人形機器人出貨預期大砍九成",
+    "source": "BlockTempo (动区动趋中文/台湾繁体)",
+    "sent_at": "2026-12-27T10:03:56.570838+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "zh-CN"
   }
