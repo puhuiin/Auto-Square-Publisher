@@ -1,15 +1,5 @@
 [
   {
-    "id": "23918aef124570fa",
-    "title": "Forward Industries’ Solana Treasury Loses $518 Million in Just 72 Days",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-12-18T21:08:33.257700+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "47aef311ae3b199b",
     "title": "Texas regulators approve grid fee rules that could raise costs for Bitcoin miners and AI data centers",
     "source": "Crypto Briefing (深度与研报)",
@@ -5254,6 +5244,16 @@
     "sent_at": "2026-12-27T19:44:02.842478+00:00",
     "tokens": [
       "HYPE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "752728c56683e37b",
+    "title": "How 3.4 Seconds Could Cut Annual Dogecoin Supply Growth by 280 Million DOGE",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-27T20:04:02.679312+00:00",
+    "tokens": [
+      "DOGE"
     ],
     "lang": "en"
   }
