@@ -1,15 +1,5 @@
 [
   {
-    "id": "f168609c40f46cfc",
-    "title": "白帽团队阻止黑客窃取2048枚ETH,受害者寻求Lido DAO补偿",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-20T03:24:41.322330+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "e4245b13880abb8f",
     "title": "Zcash Draft Sets Out Emergency Freeze for Shielded Pools",
     "source": "The Defiant (DeFi 深度)",
@@ -5257,5 +5247,17 @@
       "RLUSD"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "9b7e9e95e0d6d186",
+    "title": "21Shares与ProShares将关闭8只美国加密ETF",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-28T22:44:33.095912+00:00",
+    "tokens": [
+      "DOGE",
+      "BTC",
+      "ETH"
+    ],
+    "lang": "zh-TW"
   }
 ]
