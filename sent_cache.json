@@ -1,15 +1,5 @@
 [
   {
-    "id": "62ec3ff4493a22bd",
-    "title": "Coinbase claims no SSNs were accessed in Au10tix breach",
-    "source": "Protos (隐私与合规)",
-    "sent_at": "2026-12-19T11:04:00.280711+00:00",
-    "tokens": [
-      "ID"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "dc069637709d8185",
     "title": "分析师:机构持续抛售加剧比特币跌势,3万至3.5万美元或成周期底部",
     "source": "深潮TechFlow (中文/简体)",
@@ -5258,5 +5248,16 @@
       "BTC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "f98cf829529ac4d4",
+    "title": "Bitget UEX 日报|特朗普改口不签署芯片法案但允许其生效,BTC 冲高回落,美股今晚复市(2026 年 12 月 28 日)",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-28T02:43:55.531268+00:00",
+    "tokens": [
+      "BTC",
+      "ETH"
+    ],
+    "lang": "zh-CN"
   }
 ]
