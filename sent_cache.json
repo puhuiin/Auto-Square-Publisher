@@ -1,15 +1,5 @@
 [
   {
-    "id": "79ca5b48bc3d86af",
-    "title": "不设最低法定人数,LayerZero拟就费用开关举行链上投票",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-19T21:23:58.879310+00:00",
-    "tokens": [
-      "ZRO"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "6133f821ccfd974e",
     "title": "LayerZero拟就Zero费用开关投票,不设法定人数",
     "source": "金色财经快讯 (聚合·RSSHub)",
@@ -5257,6 +5247,16 @@
     "sent_at": "2026-12-28T17:24:00.117018+00:00",
     "tokens": [
       "LTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "2a6ed44f4bfbf2fe",
+    "title": "XRP’s Wild 2026: Early Rally, US Commodity Status, Then a Slide Below $1",
+    "source": "Bitcoin.com (比特币主线与机构)",
+    "sent_at": "2026-12-28T17:44:38.722105+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
