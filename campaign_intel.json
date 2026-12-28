@@ -19,40 +19,34 @@
   "strategy_guidance": "发帖机器人应把日常快讯优先挂接到 Spot Trading Tournament Season 19、TradFi 永续合约上线、USDT-to-USDC 1:1 转换及 MON/RLUSD 持仓活动等尚未截止的当期主题，用快讯+活动解读+评论互动引导拿奖励的方式提升曝光和 Write to Earn 交易返佣，避免暗示参加活动会带来交易收益。最紧迫的是 Year-End Exclusive 年末入金/买币活动，按年末倒计时节奏优先追贴，采用活动冲刺、复盘或抄作业角度切入，并配合 #TradingTournament #Futures #YearInReview 标签连续跟进。对无明确截止日的季节赛和持仓活动做节奏化跟帖，避免提及已过期活动。",
   "last_updated": "2026-12-27T15:43:14.432259Z",
   "_feed_health": {
-    "ZyCrypto (新币与空投)": {
-      "fails": 1,
-      "chain_at": "2026-12-27T17:23:51.948807+00:00",
-      "last_fail": "2026-12-27T20:43:45.026454+00:00",
-      "reset_at": "2026-12-28T00:08:05.292301+00:00"
-    },
     "金色财经快讯 (聚合·RSSHub)": {
       "fails": 2,
       "chain_at": "2026-12-27T14:43:53.565861+00:00",
       "last_fail": "2026-12-27T21:23:50.590205+00:00",
-      "reset_at": "2026-12-28T00:08:08.493632+00:00"
+      "reset_at": "2026-12-28T00:26:12.277930+00:00"
     },
-    "CryptoNews (全球快讯)": {
+    "ZyCrypto (新币与空投)": {
       "fails": 1,
-      "chain_at": "2026-12-27T18:23:52.126908+00:00",
-      "last_fail": "2026-12-27T18:23:52.126908+00:00",
-      "reset_at": "2026-12-28T00:08:04.969953+00:00"
+      "chain_at": "2026-12-27T17:23:51.948807+00:00",
+      "last_fail": "2026-12-27T20:43:45.026454+00:00",
+      "reset_at": "2026-12-28T00:26:07.886361+00:00"
     }
   },
   "_fallback_image": {
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
-    "date": "2026-10-18"
+    "date": "2026-10-18",
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
   "_llm_breaker": {
     "Preset-google": {
+      "last_fail": "2026-12-28T00:04:09.999178+00:00",
       "fails": 4,
-      "cooldown_until": "2026-12-28T01:24:09.999163+00:00",
-      "last_fail": "2026-12-28T00:04:09.999178+00:00"
+      "cooldown_until": "2026-12-28T01:24:09.999163+00:00"
     }
   },
   "_article_sent_date": "2026-12-28",
   "_publish_park": {},
   "_intel_refresh_fail": {},
-  "_img_rot": 2230,
+  "_img_rot": 2231,
   "_alert_state": {},
   "_risk_blocked": {
     "59c9313a0d31229b": "2026-10-15T02:05:13.455146+00:00",
