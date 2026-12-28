@@ -1,17 +1,5 @@
 [
   {
-    "id": "fe08b29f2b1fa872",
-    "title": "Gala与Fusionist跨链桥攻击或由同一攻击者实施,10个地址资金提取关联金额占疑似存款90.26%",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-19T13:24:01.637772+00:00",
-    "tokens": [
-      "ACE",
-      "ETH",
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "7e46411e9af4c786",
     "title": "链上侦探Specter:Gala Bridge攻击事件或与Fusionist此前安全事件有关",
     "source": "金色财经快讯 (聚合·RSSHub)",
@@ -5257,5 +5245,15 @@
       "BTC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "1b14c31451bf3f4e",
+    "title": "Can the XRP Community Burn Ripple's Escrow Without Ripple? The Rules, Explained",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-12-28T07:04:02.159292+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-CN"
   }
 ]
