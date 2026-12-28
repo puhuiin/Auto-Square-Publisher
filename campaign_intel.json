@@ -39,9 +39,9 @@
   },
   "_llm_breaker": {
     "Preset-google": {
+      "last_fail": "2026-12-28T22:23:58.972718+00:00",
       "cooldown_until": "2026-12-28T23:43:58.972704+00:00",
-      "fails": 4,
-      "last_fail": "2026-12-28T22:23:58.972718+00:00"
+      "fails": 4
     }
   },
   "_article_sent_date": "2026-12-28",
