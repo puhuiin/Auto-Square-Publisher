@@ -1,17 +1,5 @@
 [
   {
-    "id": "7e46411e9af4c786",
-    "title": "链上侦探Specter:Gala Bridge攻击事件或与Fusionist此前安全事件有关",
-    "source": "金色财经快讯 (聚合·RSSHub)",
-    "sent_at": "2026-12-19T13:43:59.095630+00:00",
-    "tokens": [
-      "ACE",
-      "ETH",
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "345bc0bddcc17197",
     "title": "金色晚报 | 12月19日晚间重要动态一览",
     "source": "金色财经快讯 (聚合·RSSHub)",
@@ -5255,5 +5243,15 @@
       "XRP"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "374a15f10d1dfb39",
+    "title": "RevShare披露Solana金库程序任意跨程序调用漏洞,已完成紧急修复",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-28T07:44:27.050474+00:00",
+    "tokens": [
+      "SOL"
+    ],
+    "lang": "zh-TW"
   }
 ]
