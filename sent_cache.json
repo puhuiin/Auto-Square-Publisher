@@ -1,15 +1,5 @@
 [
   {
-    "id": "345bc0bddcc17197",
-    "title": "金色晚报 | 12月19日晚间重要动态一览",
-    "source": "金色财经快讯 (聚合·RSSHub)",
-    "sent_at": "2026-12-19T14:03:55.714075+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "d89840c71c19d9e4",
     "title": "Solana Labs联创提出AIAgent任务调度规则,要求复杂任务拆分并分阶段提交",
     "source": "深潮TechFlow (中文/简体)",
@@ -5253,5 +5243,15 @@
       "SOL"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "e9bca2aa80b8a7f9",
+    "title": "数据:Solana月度稳定币借贷规模达218.7亿美元创新高",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-28T08:43:58.759949+00:00",
+    "tokens": [
+      "SOL"
+    ],
+    "lang": "zh-CN"
   }
 ]
