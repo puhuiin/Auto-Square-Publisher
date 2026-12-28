@@ -1,15 +1,5 @@
 [
   {
-    "id": "e9e17d0bd49ae3f8",
-    "title": "Peter Schiff Sounds the Alarm on Bitcoin, Warning of a Devastating $25K Crash as BTC Endures Longest Bear Market Yet",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-12-19T16:04:24.720741+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "a778ac44c77fa0b3",
     "title": "Playing the Fed Pivot: Bitcoin Will BEAT Real Estate | Leon Wankum",
     "source": "Bitcoin Magazine (比特币核心)",
@@ -5254,6 +5244,16 @@
       "BTC",
       "ETH",
       "XRP"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "179e90f2858f3411",
+    "title": "21shares pulls the plug on leveraged Dogecoin, Sui and Hyperliquid ETFs",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-28T11:24:12.594192+00:00",
+    "tokens": [
+      "DOGE"
     ],
     "lang": "zh-TW"
   }
