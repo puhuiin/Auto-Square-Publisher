@@ -1,15 +1,5 @@
 [
   {
-    "id": "7d791a42d79979b5",
-    "title": "SOL 突破 60 美元,24 小时涨幅 9.09%",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-19T10:24:00.435584+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "62ec3ff4493a22bd",
     "title": "Coinbase claims no SSNs were accessed in Au10tix breach",
     "source": "Protos (隐私与合规)",
@@ -5256,5 +5246,17 @@
       "PUMP"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "15a6b06d7d0093eb",
+    "title": "加密市场普遍回调,Layer2板块领跌近3%",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-28T02:04:09.364592+00:00",
+    "tokens": [
+      "STRK",
+      "ARB",
+      "BTC"
+    ],
+    "lang": "zh-TW"
   }
 ]
