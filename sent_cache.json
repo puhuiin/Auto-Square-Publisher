@@ -1,15 +1,5 @@
 [
   {
-    "id": "7741e14b9b96c592",
-    "title": "Solana Eyes Explosive $100 Comeback as Co-Founder Sets Q1 2027 Target for Quantum-Resistant Network Upgrade",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-12-19T16:44:07.925975+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "5be371bb4fd7ee6f",
     "title": "非中本聪时代,某地址休眠约10.7年后转出1200枚BTC,价值约5500万美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5256,6 +5246,17 @@
       "ZEC",
       "HYPE",
       "PUMP"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "bfa0a5afd78cf7e1",
+    "title": "链上 ETF 平台 Alloco 宣布产品正式上线,启动 4 周 UGC 社区创作奖励活动",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-28T12:25:23.094663+00:00",
+    "tokens": [
+      "USDC",
+      "BNB"
     ],
     "lang": "zh-TW"
   }
