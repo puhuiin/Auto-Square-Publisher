@@ -1,15 +1,5 @@
 [
   {
-    "id": "6133f821ccfd974e",
-    "title": "LayerZero拟就Zero费用开关投票,不设法定人数",
-    "source": "金色财经快讯 (聚合·RSSHub)",
-    "sent_at": "2026-12-19T21:44:15.681004+00:00",
-    "tokens": [
-      "ZRO"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "7eb9870df402d4fa",
     "title": "Elon Musk’s Grok AI Predicts a Monster Cardano ADA Rally to $4.75: Could This Happen?",
     "source": "CryptoNews (全球快讯)",
@@ -5257,6 +5247,16 @@
     "sent_at": "2026-12-28T17:44:38.722105+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "87197369e267a027",
+    "title": "How a Bitcoin ETF dividend could delay part of your tax deduction without you placing an order",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-28T18:04:12.464729+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
