@@ -1,16 +1,5 @@
 [
   {
-    "id": "462a973a9e27e1df",
-    "title": "传奇交易员pension-usdt.eth做空BTC和XYZ100,曾创下连续23笔交易获利的纪录",
-    "source": "金色财经快讯 (聚合·RSSHub)",
-    "sent_at": "2026-12-20T04:03:51.464037+00:00",
-    "tokens": [
-      "BTC",
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "57445ef805a1f598",
     "title": "金色午报 | 12月20日午间重要动态一览",
     "source": "金色财经快讯 (聚合·RSSHub)",
@@ -5257,6 +5246,16 @@
     "sent_at": "2026-12-28T23:24:01.610594+00:00",
     "tokens": [
       "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "61ddab6e5b869677",
+    "title": "Bitwise accounted for 99% of the XRP five ETFs added over Christmas week",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-28T23:44:02.045787+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "zh-CN"
   }
