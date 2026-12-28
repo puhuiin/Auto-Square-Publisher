@@ -1,15 +1,5 @@
 [
   {
-    "id": "9a0513a64f4b5031",
-    "title": "Wall Street combined AI and crypto, but is this why crypto is in a freefall?",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-12-20T00:03:59.636300+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "b59ba1eab1bdbd85",
     "title": "Birdeye:代币化黄金折算持有量年内增长约 52%",
     "source": "深潮TechFlow (中文/简体)",
@@ -5257,6 +5247,16 @@
     "sent_at": "2026-12-28T18:24:38.505308+00:00",
     "tokens": [
       "LINK"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "c3986cd941f6fbbb",
+    "title": "PUMP – Where Did the $3 Million Go? Inside Pump.fun’s Buyback Mystery",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-28T18:44:25.302382+00:00",
+    "tokens": [
+      "PUMP"
     ],
     "lang": "en"
   }
