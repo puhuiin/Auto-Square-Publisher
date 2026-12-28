@@ -1,16 +1,5 @@
 [
   {
-    "id": "08fa8f8333481b79",
-    "title": "Trump-linked USD1 holders had no claim on a potential $108 million in annual reserve income",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-19T18:24:12.504212+00:00",
-    "tokens": [
-      "USD1",
-      "KITE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "8be0e4c432c0456d",
     "title": "出资1亿美元,TeraWulf拟为肯塔基州住宅用户提供冬季电费抵扣,协议待批准",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5256,6 +5245,16 @@
     "title": "Shiba Inu (SHIB) Bulls Walk Into 4 Sell Walls as Almost 85 Trillion Tokens Sit on Exchanges",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
     "sent_at": "2026-12-28T14:24:18.259030+00:00",
+    "tokens": [
+      "SHIB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "1eb51a694dbac450",
+    "title": "Shiba Inu (SHIB) Bulls Take the Lead With 312 Billion Tokens",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-28T14:45:33.482860+00:00",
     "tokens": [
       "SHIB"
     ],
