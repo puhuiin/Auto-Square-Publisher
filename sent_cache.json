@@ -1,17 +1,5 @@
 [
   {
-    "id": "81fa9761fc537c3c",
-    "title": "星球晚讯",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-19T12:03:59.116836+00:00",
-    "tokens": [
-      "HYPE",
-      "BTC",
-      "LINK"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "fe946a8a61cccde5",
     "title": "攻击者经THORChain将Lavarage被盗资金跨链至以太坊,又将183枚ETH转入Tornado Cash",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5259,5 +5247,16 @@
       "BTC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "ce64c63c96661bee",
+    "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+    "source": "Cointelegraph (全球综合快讯)",
+    "sent_at": "2026-12-28T05:44:14.238112+00:00",
+    "tokens": [
+      "BTC",
+      "ETH"
+    ],
+    "lang": "zh-CN"
   }
 ]
