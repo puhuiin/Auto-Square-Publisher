@@ -1,16 +1,5 @@
 [
   {
-    "id": "f5317eacc513246e",
-    "title": "Spiko代币化基金获批用于USDe,或限制Ethena提款",
-    "source": "金色财经快讯 (聚合·RSSHub)",
-    "sent_at": "2026-12-19T20:24:24.553508+00:00",
-    "tokens": [
-      "ENA",
-      "USDE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "f2bd1b8681094767",
     "title": "How Solana lost market share even as its tokenized stock trading grew 28-fold",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5257,6 +5246,17 @@
     "sent_at": "2026-12-28T16:24:15.462734+00:00",
     "tokens": [
       "PEPE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "8e4100a921762a5a",
+    "title": "Solana apps earned more than Ethereum apps in Christmas week even as users paid $8 million less",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-28T16:44:44.001668+00:00",
+    "tokens": [
+      "SOL",
+      "ETH"
     ],
     "lang": "en"
   }
