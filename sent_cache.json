@@ -1,15 +1,5 @@
 [
   {
-    "id": "a15aa401c39a3639",
-    "title": "Why Evernorth needed 20 million more XRP just to stand still",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-20T01:06:25.022493+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "85a3c6f0c0de73ae",
     "title": "分析:比特币或在35,000至40,000美元区间出现“抢跑”买盘",
     "source": "深潮TechFlow (中文/简体)",
@@ -5256,6 +5246,17 @@
     "sent_at": "2026-12-28T20:44:09.038778+00:00",
     "tokens": [
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "48a57f4184a8d564",
+    "title": "Sui推出新方案,无需购买SUI即可用DeFi消费",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-28T21:04:10.096577+00:00",
+    "tokens": [
+      "SUI",
+      "USDC"
     ],
     "lang": "en"
   }
