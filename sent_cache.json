@@ -1,17 +1,5 @@
 [
   {
-    "id": "5be371bb4fd7ee6f",
-    "title": "非中本聪时代,某地址休眠约10.7年后转出1200枚BTC,价值约5500万美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-19T17:04:18.226231+00:00",
-    "tokens": [
-      "BTC",
-      "OP",
-      "KITE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "e15e7cc504273758",
     "title": "ETH Price Analysis: Ethereum Breaks Out, but a Heavy Supply Wall Is Waiting Overhead",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5257,6 +5245,17 @@
     "tokens": [
       "USDC",
       "BNB"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "1231293bfae33294",
+    "title": "Solana’s 2027 test: RWA growth, a VPN migration, and a $4B USDC drain",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-28T13:04:26.387684+00:00",
+    "tokens": [
+      "USDC",
+      "SOL"
     ],
     "lang": "zh-TW"
   }
