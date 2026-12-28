@@ -1,15 +1,5 @@
 [
   {
-    "id": "b96a09d29a3cc9d7",
-    "title": "Velo Halts Bridge With Partner After Unauthorized Transfers",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-20T00:47:08.558313+00:00",
-    "tokens": [
-      "XLM"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "285a03ef3b31dae2",
     "title": "某巨鲸从币安提取约1923枚ETH,价值297万美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5256,6 +5246,16 @@
     "sent_at": "2026-12-28T20:04:23.429799+00:00",
     "tokens": [
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "f7c58035baad519e",
+    "title": "Satoshi’s Bitcoin Could Be at Risk, but Coinbase Exec Opposes a Freeze",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-28T20:24:16.431582+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
