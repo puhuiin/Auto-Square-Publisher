@@ -1,15 +1,5 @@
 [
   {
-    "id": "8be0e4c432c0456d",
-    "title": "出资1亿美元,TeraWulf拟为肯塔基州住宅用户提供冬季电费抵扣,协议待批准",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-19T18:44:01.745033+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "c351b5b3178c8535",
     "title": "McGlone Doubles Down on $10K Bitcoin Crash Call for 2027",
     "source": "Bitcoin.com (比特币主线与机构)",
@@ -5255,6 +5245,16 @@
     "title": "Shiba Inu (SHIB) Bulls Take the Lead With 312 Billion Tokens",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
     "sent_at": "2026-12-28T14:45:33.482860+00:00",
+    "tokens": [
+      "SHIB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "d501db691b83c745",
+    "title": "$43 SHIB Burned as Shiba Inu Deflationary Push Sees Year-End Winddown",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-28T15:04:20.505630+00:00",
     "tokens": [
       "SHIB"
     ],
