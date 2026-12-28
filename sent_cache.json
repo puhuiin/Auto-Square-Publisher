@@ -1,15 +1,5 @@
 [
   {
-    "id": "c44dfbc50295d199",
-    "title": "Solana Opens Public Testnet for Post-Quantum Signing",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-20T00:44:19.760911+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "b96a09d29a3cc9d7",
     "title": "Velo Halts Bridge With Partner After Unauthorized Transfers",
     "source": "The Defiant (DeFi 深度)",
@@ -5256,6 +5246,16 @@
     "sent_at": "2026-12-28T19:44:43.809415+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "c61244c2a9471837",
+    "title": "Ethereum Price Came Within 27 Cents of Erasing a $104 Rally",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-28T20:04:23.429799+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "en"
   }
