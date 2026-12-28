@@ -1,15 +1,5 @@
 [
   {
-    "id": "fb03cf14497cd26e",
-    "title": "Flare is retiring two XRP payment routes at year-end. Which addresses change?",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-19T21:04:35.924774+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "79ca5b48bc3d86af",
     "title": "不设最低法定人数,LayerZero拟就费用开关举行链上投票",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5257,6 +5247,16 @@
     "sent_at": "2026-12-28T17:04:00.932770+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "75a5230e31423adb",
+    "title": "莱特币财库公司 Lite Strategy 收到纳斯达克最低股价合规警告",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-28T17:24:00.117018+00:00",
+    "tokens": [
+      "LTC"
     ],
     "lang": "en"
   }
