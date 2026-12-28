@@ -18,18 +18,18 @@
   "strategy_guidance": "优先围绕未截止的 Spot Trading Tournament Season 19、Binance Year in Review 与 Lifestyle Christmas & New Year Campaign 做组合选题，用快讯切入活动玩法、教程和复盘，并在正文引导读者参与评论与互动以提高 Write2Earn 奖励获取效率。合约与 bStocks/TradFi 永续可作为背景素材，关联 #Futures 与 #TradingTournament 提升广场曝光，避免把活动参与与交易结果直接挂钩。当前标题无明确‘最后X天/即将结束’倒计时信号，先追未截止活动；若官方随后出现倒计时，优先用活动冲刺/复盘/抄作业角度快速成帖并跟进评论区。",
   "last_updated": "2026-12-28T03:44:24.459983Z",
   "_feed_health": {
-    "ZyCrypto (新币与空投)": {
-      "fails": 1,
-      "chain_at": "2026-12-28T03:44:24.699766+00:00",
-      "last_fail": "2026-12-28T10:43:50.002129+00:00",
-      "reset_at": "2026-12-28T12:24:58.103539+00:00"
-    },
     "金色财经快讯 (聚合·RSSHub)": {
       "fails": 3,
       "chain_at": "2026-12-27T14:43:53.565861+00:00",
       "last_fail": "2026-12-28T12:06:42.288950+00:00",
       "reset_at": "2026-12-28T11:03:49.456369+00:00",
       "parked_until": "2026-12-28T18:06:42.288950+00:00"
+    },
+    "ZyCrypto (新币与空投)": {
+      "fails": 1,
+      "chain_at": "2026-12-28T03:44:24.699766+00:00",
+      "last_fail": "2026-12-28T10:43:50.002129+00:00",
+      "reset_at": "2026-12-28T12:24:58.103539+00:00"
     }
   },
   "_fallback_image": {
