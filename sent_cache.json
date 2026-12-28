@@ -1,15 +1,5 @@
 [
   {
-    "id": "7eb9870df402d4fa",
-    "title": "Elon Musk’s Grok AI Predicts a Monster Cardano ADA Rally to $4.75: Could This Happen?",
-    "source": "CryptoNews (全球快讯)",
-    "sent_at": "2026-12-19T23:24:07.220068+00:00",
-    "tokens": [
-      "ADA"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "9a0513a64f4b5031",
     "title": "Wall Street combined AI and crypto, but is this why crypto is in a freefall?",
     "source": "AMBCrypto (技术与链上)",
@@ -5257,6 +5247,16 @@
     "sent_at": "2026-12-28T18:04:12.464729+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "e7f2225322c17ae9",
+    "title": "Chainlink储备新增58万枚LINK",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-28T18:24:38.505308+00:00",
+    "tokens": [
+      "LINK"
     ],
     "lang": "en"
   }
