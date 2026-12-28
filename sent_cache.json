@@ -1,15 +1,5 @@
 [
   {
-    "id": "dd6f671f3274ca6f",
-    "title": "Coinbase Hit By Another Data Breach",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-12-19T17:44:21.894351+00:00",
-    "tokens": [
-      "ID"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "580b4994979746cc",
     "title": "Gala Hacker Mints 3.5B Tokens and Sends $4.6M to Tornado Cash",
     "source": "Bitcoin.com (比特币主线与机构)",
@@ -5258,5 +5248,17 @@
       "ETH"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "349228fa71a74d85",
+    "title": "Lookonchain 周报:稳定币市值增加 2451 万美元,DEX 现货交易量下降",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-28T14:04:35.924423+00:00",
+    "tokens": [
+      "USDC",
+      "BTC",
+      "SOL"
+    ],
+    "lang": "en"
   }
 ]
