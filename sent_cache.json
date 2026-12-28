@@ -1,15 +1,5 @@
 [
   {
-    "id": "285a03ef3b31dae2",
-    "title": "某巨鲸从币安提取约1923枚ETH,价值297万美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-20T01:04:02.356306+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "a15aa401c39a3639",
     "title": "Why Evernorth needed 20 million more XRP just to stand still",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5256,6 +5246,16 @@
     "sent_at": "2026-12-28T20:24:16.431582+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "7a5cfdc5a871e125",
+    "title": "Ethereum Staking Takes Its Biggest Hit Since May. Did ETH Flood Binance?",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-28T20:44:09.038778+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "en"
   }
