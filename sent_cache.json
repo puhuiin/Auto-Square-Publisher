@@ -1,27 +1,5 @@
 [
   {
-    "id": "c373f2d8aa0d380d",
-    "title": "某地址一小时前从币安提出3000亿枚PEPE,价值124万美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-19T06:24:11.405441+00:00",
-    "tokens": [
-      "PEPE"
-    ],
-    "lang": "zh-TW"
-  },
-  {
-    "id": "6b52df7feda2ca01",
-    "title": "Panoptic V2遭遇安全事件,攻击者疑似将USDC兑换为ETH并转入Tornado Cash",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-19T06:44:05.940656+00:00",
-    "tokens": [
-      "USDC",
-      "ETH",
-      "KITE"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "80abda650838453e",
     "title": "Vitalik质疑基于DDH假设的全同态加密方案,呼吁探索抗量子及AI攻击的安全假设",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5254,5 +5232,27 @@
       "ONDO"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "27bec1cdc5a54cbd",
+    "title": "Top Weekly Crypto News: Ripple Joins BlackRock and Barclays in Ireland, China to Expand Bitcoin Mining Crackdown, XRP Ledger Foundation Announces Major Quantum Upgrade",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-28T00:04:44.747452+00:00",
+    "tokens": [
+      "XRP",
+      "BTC",
+      "SHIB"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "5f77655a855a01b4",
+    "title": "Zcash in 2026: A Privacy Crisis, ZEC Price Resurgence and Wall Street’s Embrace",
+    "source": "Bitcoin.com (比特币主线与机构)",
+    "sent_at": "2026-12-28T00:07:32.105460+00:00",
+    "tokens": [
+      "ZEC"
+    ],
+    "lang": "zh-TW"
   }
 ]
