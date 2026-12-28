@@ -1,16 +1,5 @@
 [
   {
-    "id": "98b047ce7c581159",
-    "title": "Lavarage发布安全事件复盘:攻击者利用伪造价格从SOL和USDC池借出资金",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-19T13:04:22.258975+00:00",
-    "tokens": [
-      "SOL",
-      "USDC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "fe08b29f2b1fa872",
     "title": "Gala与Fusionist跨链桥攻击或由同一攻击者实施,10个地址资金提取关联金额占疑似存款90.26%",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5258,5 +5247,15 @@
       "USDC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "49b3e7b527e8f241",
+    "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+    "source": "Cointelegraph (全球综合快讯)",
+    "sent_at": "2026-12-28T06:20:49.064178+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
   }
 ]
