@@ -1,15 +1,5 @@
 [
   {
-    "id": "580b4994979746cc",
-    "title": "Gala Hacker Mints 3.5B Tokens and Sends $4.6M to Tornado Cash",
-    "source": "Bitcoin.com (比特币主线与机构)",
-    "sent_at": "2026-12-19T18:03:53.783230+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "08fa8f8333481b79",
     "title": "Trump-linked USD1 holders had no claim on a potential $108 million in annual reserve income",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5258,6 +5248,16 @@
       "USDC",
       "BTC",
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "2d46a85d26116807",
+    "title": "Shiba Inu (SHIB) Bulls Walk Into 4 Sell Walls as Almost 85 Trillion Tokens Sit on Exchanges",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-28T14:24:18.259030+00:00",
+    "tokens": [
+      "SHIB"
     ],
     "lang": "en"
   }
