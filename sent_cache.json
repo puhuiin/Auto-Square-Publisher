@@ -1,18 +1,5 @@
 [
   {
-    "id": "d8f59e59ababc046",
-    "title": "Gala Games桥黑客增发35亿枚GALA并向Tornado Cash存入2974枚ETH,涉及约580万美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-19T11:44:13.507718+00:00",
-    "tokens": [
-      "ETH",
-      "BTC",
-      "XRP",
-      "GALA"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "81fa9761fc537c3c",
     "title": "星球晚讯",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5259,6 +5246,17 @@
       "ETH",
       "USDC",
       "AAVE"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "53548b6a3d489625",
+    "title": "拆解摩根士丹利 27 年投资展望:11 大投资主题,61 只股票的机会与风险",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-28T05:24:01.328755+00:00",
+    "tokens": [
+      "SEI",
+      "BTC"
     ],
     "lang": "zh-TW"
   }
