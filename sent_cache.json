@@ -1,15 +1,5 @@
 [
   {
-    "id": "a0a85a4e9a9cd027",
-    "title": "以太坊核心开发者将密钥退役提案排入Hegotá",
-    "source": "金色财经快讯 (聚合·RSSHub)",
-    "sent_at": "2026-12-20T00:24:00.226584+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "53defc14f354d941",
     "title": "XRP ETFs Record Their Worst Month. Will Price Drop Lower?",
     "source": "BeInCrypto (山寨与行情)",
@@ -5256,6 +5246,16 @@
     "sent_at": "2026-12-28T19:04:13.113385+00:00",
     "tokens": [
       "TRX"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "d96b471843f24d95",
+    "title": "加密概念股2026年跌50%,投资者转投AI",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-28T19:24:25.042964+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
