@@ -1,15 +1,5 @@
 [
   {
-    "id": "f2bd1b8681094767",
-    "title": "How Solana lost market share even as its tokenized stock trading grew 28-fold",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-19T20:44:31.463626+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "fb03cf14497cd26e",
     "title": "Flare is retiring two XRP payment routes at year-end. Which addresses change?",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5257,6 +5247,16 @@
     "tokens": [
       "SOL",
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "1630a44559b02ddb",
+    "title": "Coinbase (COIN) Confirms Christmas Day Exploit of Its Corporate Cash Through a Deposit Bug, as Trackers Count $86 Million in Withdrawals",
+    "source": "Bitcoin Magazine (比特币核心)",
+    "sent_at": "2026-12-28T17:04:00.932770+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
