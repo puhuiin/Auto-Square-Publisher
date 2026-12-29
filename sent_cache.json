@@ -1,15 +1,5 @@
 [
   {
-    "id": "bdf77f6a7db3e27c",
-    "title": "Blockaid公布DexFinance攻击者三个Base地址及受害者合约地址",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-20T21:43:53.674918+00:00",
-    "tokens": [
-      "ARB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "c563cfd24b3cc1c4",
     "title": "ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
     "source": "The Block (机构与政策)",
@@ -5276,6 +5266,16 @@
       "BTC",
       "ETH",
       "TRX"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "680e29818d84ca0e",
+    "title": "Zcash Unveils Hinoki to Shield 4.4M ZEC Pool From Quantum Attackers",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-29T18:24:03.708780+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "en"
   }
