@@ -1,15 +1,5 @@
 [
   {
-    "id": "08ee765cbc84749a",
-    "title": "Zcash草案拟为屏蔽池设紧急冻结机制,激活时间未定",
-    "source": "金色财经快讯 (聚合·RSSHub)",
-    "sent_at": "2026-12-20T19:24:12.162462+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "6df2b7598c28031e",
     "title": "Fake DOGE Floods Market",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5274,6 +5264,17 @@
     "sent_at": "2026-12-29T15:44:50.383653+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "701f087bb27c6b3b",
+    "title": "Solana 借贷协议 Save(原 Solend)宣布关闭,称 AI 让漏洞利用更快更便宜",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-29T16:04:17.636443+00:00",
+    "tokens": [
+      "SOL",
+      "USDC"
     ],
     "lang": "en"
   }
