@@ -1,15 +1,5 @@
 [
   {
-    "id": "211e8fc57678e75e",
-    "title": "MYTH Vault Loses 777,349 USDT in BNB Chain Attack",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-20T19:03:58.958431+00:00",
-    "tokens": [
-      "BNB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "08ee765cbc84749a",
     "title": "Zcash草案拟为屏蔽池设紧急冻结机制,激活时间未定",
     "source": "金色财经快讯 (聚合·RSSHub)",
@@ -5274,6 +5264,16 @@
     "sent_at": "2026-12-29T15:25:03.932867+00:00",
     "tokens": [
       "ZEC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "99135b58e6b183ed",
+    "title": "Solana Lender Save to Shut Down, Citing AI Security Risks",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-29T15:44:50.383653+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "en"
   }
