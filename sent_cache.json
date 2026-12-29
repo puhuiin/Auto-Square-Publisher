@@ -1,15 +1,5 @@
 [
   {
-    "id": "a91eaf05f64dd15e",
-    "title": "Are Memecoins Dead? The Case for a Comeback After an 88% Crash",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-12-20T14:04:13.006060+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "c359d1574342e0a5",
     "title": "Shiba Inu (SHIB) About to Reach 85 Trillion Milestone",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5264,5 +5254,16 @@
       "PUMP"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "0af48242d3a226bd",
+    "title": "VVV and PUMP Chart Double-Digit Gains, BTC Extends Post-Attack Recovery: Market Watch",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-29T09:24:58.958636+00:00",
+    "tokens": [
+      "PUMP",
+      "BTC"
+    ],
+    "lang": "zh-TW"
   }
 ]
