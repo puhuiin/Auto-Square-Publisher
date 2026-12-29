@@ -17,18 +17,6 @@
   "strategy_guidance": "优先追圣诞新年主题的 Lifestyle Christmas & New Year Campaign，其季节时效性最强，采用“活动冲刺+礼盒玩法拆解”角度；次优先 Spot Trading Tournament Season 19 的赛况复盘与 2026 Binance Year in Review 的互动话题。把 Word of the Day、Hold U/RLUSD、Monad 锁仓产品等日常快讯绑定官方活动入口，结尾引导读者参与评论/互动拿 Write to Earn 奖励，交易返佣按平台规则单独说明，不把活动参与与交易表现挂钩。新 bStocks 抵押与 TradFi 合约上线作为背景内容，用 #TradingTournament #Futures 提升曝光与合规返佣转化。",
   "last_updated": "2026-12-29T04:24:10.052241Z",
   "_feed_health": {
-    "CryptoPotato (山寨币/Meme热点)": {
-      "fails": 2,
-      "chain_at": "2026-12-29T06:23:43.961711+00:00",
-      "last_fail": "2026-12-29T06:43:36.630697+00:00",
-      "reset_at": "2026-12-29T08:03:42.096608+00:00"
-    },
-    "ZyCrypto (新币与空投)": {
-      "fails": 1,
-      "chain_at": "2026-12-29T01:03:24.632659+00:00",
-      "last_fail": "2026-12-29T06:23:43.555245+00:00",
-      "reset_at": "2026-12-29T08:03:42.206238+00:00"
-    },
     "CoinJournal (山寨异动)": {
       "fails": 2,
       "chain_at": "2026-12-29T07:23:35.561574+00:00",
@@ -40,6 +28,18 @@
       "last_fail": "2026-12-29T08:03:59.505193+00:00",
       "reset_at": "2026-12-29T06:43:49.464417+00:00",
       "parked_until": "2026-12-29T14:03:59.505193+00:00"
+    },
+    "ZyCrypto (新币与空投)": {
+      "fails": 1,
+      "chain_at": "2026-12-29T01:03:24.632659+00:00",
+      "last_fail": "2026-12-29T06:23:43.555245+00:00",
+      "reset_at": "2026-12-29T08:03:42.206238+00:00"
+    },
+    "CryptoPotato (山寨币/Meme热点)": {
+      "fails": 2,
+      "chain_at": "2026-12-29T06:23:43.961711+00:00",
+      "last_fail": "2026-12-29T06:43:36.630697+00:00",
+      "reset_at": "2026-12-29T08:03:42.096608+00:00"
     }
   },
   "_fallback_image": {
