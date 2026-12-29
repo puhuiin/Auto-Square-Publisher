@@ -1,15 +1,5 @@
 [
   {
-    "id": "9361b56ee6e5e7b1",
-    "title": "Shiba Inu (SHIB) $2 Billion Christmas Comeback Faces First Real Test",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-20T15:24:23.416601+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "c48a5319a23b2c8e",
     "title": "Bitcoin Derivatives Traders Face a $12 Billion Christmas Reckoning",
     "source": "Bitcoin.com (比特币主线与机构)",
@@ -5265,6 +5255,17 @@
     "sent_at": "2026-12-29T11:04:07.946545+00:00",
     "tokens": [
       "HYPE"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "a433ea5f644df053",
+    "title": "Gate发布2026年CFD年终报告,11月单周成交额突破2,000亿美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-29T11:24:02.235753+00:00",
+    "tokens": [
+      "BTC",
+      "ETH"
     ],
     "lang": "zh-TW"
   }
