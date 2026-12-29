@@ -1,15 +1,5 @@
 [
   {
-    "id": "7771fbc78a681b77",
-    "title": "'Very Cool!': Ripple's David Schwartz Backs Plan to Fix XRP Ledger Sister Chain Bugs",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-20T17:03:55.369829+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "0a173ec1a9169dad",
     "title": "套现约208万美元,Doge代币桥攻击者出售约1000亿枚铸造DOGE",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5269,5 +5259,17 @@
       "ETH"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "cf68b27de7511115",
+    "title": "7 Billion SHIB and $300,000 in XRP Drained in Suspected $4 Million Brasil Bitcoin Hack: Main Crypto News This Morning",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-29T13:44:11.951855+00:00",
+    "tokens": [
+      "SHIB",
+      "XRP",
+      "BTC"
+    ],
+    "lang": "zh-CN"
   }
 ]
