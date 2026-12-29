@@ -1,15 +1,5 @@
 [
   {
-    "id": "7ab4869a116ca702",
-    "title": "Shiba Inu Burn Rate Crash: Just $7 of SHIB Goes Up in Flames",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-20T15:03:57.728687+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "9361b56ee6e5e7b1",
     "title": "Shiba Inu (SHIB) $2 Billion Christmas Comeback Faces First Real Test",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5267,5 +5257,15 @@
       "SHIB"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "1fc0f2ab16cd3443",
+    "title": "4 weeks of HYPE ETF inflows and $59.16M in platform buying: Who’s driving Hyperliquid?",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-29T11:04:07.946545+00:00",
+    "tokens": [
+      "HYPE"
+    ],
+    "lang": "zh-TW"
   }
 ]
