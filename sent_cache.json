@@ -1,15 +1,5 @@
 [
   {
-    "id": "c48a5319a23b2c8e",
-    "title": "Bitcoin Derivatives Traders Face a $12 Billion Christmas Reckoning",
-    "source": "Bitcoin.com (比特币主线与机构)",
-    "sent_at": "2026-12-20T15:44:18.296946+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "aa9931a78ec85ff8",
     "title": "Bitcoin ETFs Turn Red Again, but Ethereum Funds Finally Break 11-Week Slump",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5266,6 +5256,16 @@
     "tokens": [
       "BTC",
       "ETH"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "ebd16f1e1e85fe8c",
+    "title": "Solana发布2026年网络健康报告:全年网络保持100%正常运行,稳定币转账额超6万亿美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-29T11:43:55.843186+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "zh-TW"
   }
