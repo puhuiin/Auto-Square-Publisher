@@ -1,16 +1,5 @@
 [
   {
-    "id": "aa9931a78ec85ff8",
-    "title": "Bitcoin ETFs Turn Red Again, but Ethereum Funds Finally Break 11-Week Slump",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-12-20T16:04:06.458551+00:00",
-    "tokens": [
-      "ETH",
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "68dd562118bddeb0",
     "title": "Solana核心开发者目标2027年2月实现后量子资产安全与共识安全",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5266,6 +5255,16 @@
     "sent_at": "2026-12-29T11:43:55.843186+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "f30e737eb5ff2ac8",
+    "title": "Ripple National Trust Bank Listed as Active by US Banking Regulator",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-29T12:24:19.163323+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "zh-TW"
   }
