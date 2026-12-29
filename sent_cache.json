@@ -1,15 +1,5 @@
 [
   {
-    "id": "4f766b14f7efa51b",
-    "title": "Trump Family’s Crypto Holdings Shed Nearly $4B in 2026 as WLFI Hits Record Low",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-12-20T21:04:27.655255+00:00",
-    "tokens": [
-      "WLFI"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "034a3b4d35a7217c",
     "title": "Blockaid:DexFi 用户金库遭攻击,涉及三条链",
     "source": "深潮TechFlow (中文/简体)",
@@ -5275,6 +5265,16 @@
     "sent_at": "2026-12-29T17:24:52.066716+00:00",
     "tokens": [
       "ZEC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "16490d72bb52fccb",
+    "title": "Ripple国民信托银行获OCC列为活跃,能否直接接入美联储支付服务仍未确认",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-29T17:44:35.566493+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
