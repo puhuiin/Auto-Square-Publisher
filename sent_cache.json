@@ -1,26 +1,5 @@
 [
   {
-    "id": "57445ef805a1f598",
-    "title": "金色午报 | 12月20日午间重要动态一览",
-    "source": "金色财经快讯 (聚合·RSSHub)",
-    "sent_at": "2026-12-20T04:23:56.438860+00:00",
-    "tokens": [
-      "HYPE",
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "346b4fb00e81a444",
-    "title": "Why RLUSD meets Dubai’s new DIFC rule and USDT’s September reserves would fall short",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-20T06:03:50.794278+00:00",
-    "tokens": [
-      "RLUSD"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "dd418c689eb9e167",
     "title": "巴西法院要求“比特币法老”妻子30天内交出加密货币钱包私钥及助记词,以换取解除羁押",
     "source": "深潮TechFlow (中文/简体)",
@@ -5256,6 +5235,27 @@
     "sent_at": "2026-12-28T23:44:02.045787+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "f28c1f578eec145d",
+    "title": "One day of Zcash ETF net inflows beat a whole Christmas week for Bitcoin ETFs",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-29T00:04:33.589690+00:00",
+    "tokens": [
+      "ZEC",
+      "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "89f11397b0a96e25",
+    "title": "Chainlink Adds 580,000 LINK to Its Reserve. Why Is $8 Still Out of Reach?",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-29T00:08:50.312989+00:00",
+    "tokens": [
+      "LINK"
     ],
     "lang": "zh-CN"
   }
