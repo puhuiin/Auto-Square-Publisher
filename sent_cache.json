@@ -1,15 +1,5 @@
 [
   {
-    "id": "528935a33132bb1b",
-    "title": "Court Backs Allman as Ondo CEO; De Bode Stays for Now",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-20T20:03:58.009298+00:00",
-    "tokens": [
-      "ONDO"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "2e80d506a1b39c8f",
     "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
     "source": "Cointelegraph (全球综合快讯)",
@@ -5275,6 +5265,16 @@
     "sent_at": "2026-12-29T16:24:13.913524+00:00",
     "tokens": [
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "c20202537b18353b",
+    "title": "Zcash (ZEC) Rallies 37% in One Week Amid Quantum Security Upgrade",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-29T16:42:49.180413+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "en"
   }
