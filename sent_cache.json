@@ -1,16 +1,5 @@
 [
   {
-    "id": "16b52012448d5d0a",
-    "title": "Web3 等着 AI 带来新用户,AI 却先动摇了它的安全根基",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-21T01:36:30.547954+00:00",
-    "tokens": [
-      "BNB",
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "7dac0ce407bba190",
     "title": "Is it cheaper to swap XRP for RLUSD on Base or the XRP Ledger?",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5269,5 +5258,15 @@
       "ZEC"
     ],
     "lang": "en"
+  },
+  {
+    "id": "98835acf28d2af08",
+    "title": "Zcash 持币者资助投票通过 11 项提案,95 万美元核心开发申请未获批",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-29T22:24:50.674001+00:00",
+    "tokens": [
+      "ZEC"
+    ],
+    "lang": "zh-CN"
   }
 ]
