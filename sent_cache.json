@@ -1,15 +1,5 @@
 [
   {
-    "id": "6592164bf71c1026",
-    "title": "'It's Literally Unwinnable': Cardano (ADA) Founder Responds to Critics Amid 60x Testnet Speedup",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-20T17:44:16.468951+00:00",
-    "tokens": [
-      "ADA"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "07e7da091971c130",
     "title": "Lummis与Scott提出美联储改革法案,拟要求12家地区联储银行行长经参议院确认",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5271,6 +5261,17 @@
       "EWZB",
       "EWZSB",
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "a2f206c83206823a",
+    "title": "Solana借贷协议Save遭漏洞利用攻击,提现与还款仍开放",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-29T14:24:35.916024+00:00",
+    "tokens": [
+      "SOL",
+      "USDC"
     ],
     "lang": "en"
   }
