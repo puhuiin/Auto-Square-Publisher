@@ -1,15 +1,5 @@
 [
   {
-    "id": "5f9772ec425da640",
-    "title": "Michael Saylor:中本聪约110万枚BTC构成比特币“安全预警系统”,近18年来无人破解",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-20T20:44:08.964999+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "4f766b14f7efa51b",
     "title": "Trump Family’s Crypto Holdings Shed Nearly $4B in 2026 as WLFI Hits Record Low",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5275,6 +5265,16 @@
     "sent_at": "2026-12-29T17:04:54.462257+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "c061cc2d9d566168",
+    "title": "Zcash 拟推出 Hinoki 升级增强隐私支付抗量子能力",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-29T17:24:52.066716+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "en"
   }
