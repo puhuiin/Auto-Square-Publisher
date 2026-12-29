@@ -1,15 +1,5 @@
 [
   {
-    "id": "c563cfd24b3cc1c4",
-    "title": "ONDO drops 14% as late founder’s mother wins Delaware ruling in fight for control of tokenization firm: WSJ",
-    "source": "The Block (机构与政策)",
-    "sent_at": "2026-12-20T22:04:03.396833+00:00",
-    "tokens": [
-      "ONDO"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "9759177222f2c851",
     "title": "法院裁定Kathleen Allman任命自己为CEO有效,Ondo创始人11亿美元遗产争议明年1月开庭",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5275,6 +5265,17 @@
     "source": "CryptoPotato (山寨币/Meme热点)",
     "sent_at": "2026-12-29T18:24:03.708780+00:00",
     "tokens": [
+      "ZEC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "004889b8f5a996bb",
+    "title": "Bitcoin Faces a Major Civil War, Altcoins Could Surge: Haseeb Qureshi Warns of a Chaotic 2027",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-29T18:44:10.651882+00:00",
+    "tokens": [
+      "BTC",
       "ZEC"
     ],
     "lang": "en"
