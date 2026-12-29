@@ -1,25 +1,5 @@
 [
   {
-    "id": "4ee379d8271c00ab",
-    "title": "彭博年终盘点加密股2026年表现:前20大公司股价中位数跌近45%",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-20T07:24:13.742986+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "b0e438b31ea56416",
-    "title": "Bitcoin is Flashing a Rare Signal That Preceded a 26% Christmas Rally",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-12-20T07:43:52.754878+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "fb0bcccf01589b8b",
     "title": "To Freeze or Not to Freeze? — Week in Review",
     "source": "Bitcoin.com (比特币主线与机构)",
@@ -5259,5 +5239,28 @@
       "AAVE"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "838e556099904a0e",
+    "title": "加密早报:古巴宣布与美国断绝外交关系,Kimi K3.2 Flash 模型 API 已上线",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-29T00:44:00.752673+00:00",
+    "tokens": [
+      "ETH",
+      "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "1e35046ede81a512",
+    "title": "Stellar (XLM), Dogecoin (DOGE) and Zcash (ZEC) Price Analysis for December 29: Unexpected Leader on the Market",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-29T00:45:54.856534+00:00",
+    "tokens": [
+      "XLM",
+      "DOGE",
+      "ZEC"
+    ],
+    "lang": "zh-CN"
   }
 ]
