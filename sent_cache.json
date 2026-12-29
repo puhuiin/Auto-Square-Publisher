@@ -1,17 +1,5 @@
 [
   {
-    "id": "f77bba0e3b13498b",
-    "title": "获利约490万美元,黑客通过doge跨链桥铸造并出售虚假DOGE",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-21T00:23:59.758375+00:00",
-    "tokens": [
-      "DOGE",
-      "ETH",
-      "BNB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "2255a738452e88d8",
     "title": "Blockaid:Doge 跨鏈橋遭攻擊,黑客已套現約 208 萬美元",
     "source": "深潮TechFlow (中文/繁体)",
@@ -5276,6 +5264,16 @@
     "sent_at": "2026-12-29T19:24:13.766807+00:00",
     "tokens": [
       "TRX"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "88e55d0277f1e614",
+    "title": "2026年XRP ETF净流入达5.89亿美元",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-29T19:44:11.840682+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
