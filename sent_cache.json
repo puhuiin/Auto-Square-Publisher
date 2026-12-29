@@ -1,16 +1,5 @@
 [
   {
-    "id": "36410fbb3337ad3f",
-    "title": "Polymarket Gives XRP Price Just 14% Odds of Hitting $2 Before 2028",
-    "source": "Bitcoin.com (比特币主线与机构)",
-    "sent_at": "2026-12-21T01:04:40.806193+00:00",
-    "tokens": [
-      "XRP",
-      "RLUSD"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "fa7abc51488433dc",
     "title": "Zelle’s Solana Demo Previewed Cross-Border Payments",
     "source": "The Defiant (DeFi 深度)",
@@ -5269,6 +5258,16 @@
     "tokens": [
       "BNB",
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "1eb31191d48b5c44",
+    "title": "以太坊将于1月7日主网升级,暂时暂停自动证明者罚没以应对AI伪造签名风险",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-29T20:44:08.355250+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "en"
   }
