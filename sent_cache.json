@@ -1,15 +1,5 @@
 [
   {
-    "id": "4f0a7ea3666d70d6",
-    "title": "彭博:比特币投资者账面亏损已超4000亿美元,规模为2022年熊市峰值两倍",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-20T10:24:32.361099+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "eb1466510977df0c",
     "title": "Metis公布Andromeda安全事件调查结果:确认资产遭非授权增发,跨链桥恢复时间未定",
     "source": "深潮TechFlow (中文/简体)",
@@ -5263,5 +5253,15 @@
       "ETH"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "d2cef1284aa3653a",
+    "title": "U.S. Dollar Index’s 8.24% rally faces a KEY test – What it means for Bitcoin",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-29T03:04:17.637771+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
   }
 ]
