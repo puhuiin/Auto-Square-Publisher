@@ -1,16 +1,5 @@
 [
   {
-    "id": "0ff16dc09a8c2560",
-    "title": "SBF 与 CZ 在 FTX 崩盘前夕 Signal 聊天记录曝光,前 FTX COO 证实属实",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-20T12:04:18.238308+00:00",
-    "tokens": [
-      "FTT",
-      "BNB"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "388c5e13bac69d5a",
     "title": "孙宇晨:已在加州州法院重新起诉WLFI,将主动撤回联邦法院诉讼",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5260,6 +5249,16 @@
     "tokens": [
       "USDC",
       "SOL"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "1ef26519b0fc0323",
+    "title": "Bithumb 将上线 DIA 的韩元交易对",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-29T06:24:13.885406+00:00",
+    "tokens": [
+      "DIA"
     ],
     "lang": "zh-CN"
   }
