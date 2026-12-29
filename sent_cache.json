@@ -1,15 +1,5 @@
 [
   {
-    "id": "6df2b7598c28031e",
-    "title": "Fake DOGE Floods Market",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-20T19:44:05.039836+00:00",
-    "tokens": [
-      "DOGE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "528935a33132bb1b",
     "title": "Court Backs Allman as Ondo CEO; De Bode Stays for Now",
     "source": "The Defiant (DeFi 深度)",
@@ -5275,6 +5265,16 @@
     "tokens": [
       "SOL",
       "USDC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "2b33e00b5fb98487",
+    "title": "数据:以太坊交易所余额占比降至13%,较2020年约三分之一大幅下降",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-29T16:24:13.913524+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "en"
   }
