@@ -1,16 +1,5 @@
 [
   {
-    "id": "034a3b4d35a7217c",
-    "title": "Blockaid:DexFi 用户金库遭攻击,涉及三条链",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-20T21:24:00.855860+00:00",
-    "tokens": [
-      "ARB",
-      "UNI"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "bdf77f6a7db3e27c",
     "title": "Blockaid公布DexFinance攻击者三个Base地址及受害者合约地址",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5275,6 +5264,18 @@
     "sent_at": "2026-12-29T17:44:35.566493+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "22e89beb24fe46fb",
+    "title": "Brasil Bitcoin疑遭攻击,估计流出670万美元并暂停平台访问",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-29T18:05:00.829705+00:00",
+    "tokens": [
+      "BTC",
+      "ETH",
+      "TRX"
     ],
     "lang": "en"
   }
