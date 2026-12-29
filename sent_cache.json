@@ -1,15 +1,5 @@
 [
   {
-    "id": "264ff01e6fa007f1",
-    "title": "USDT’s (brief) flip of Ethereum in the rankings — A sign of dollar strength or crypto weakness?",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-12-21T01:47:00.221917+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "05d8977111323bf6",
     "title": "加密市场全线回调,RWA板块领跌超10.50%",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5267,5 +5257,15 @@
       "POL"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "cb3e1293ec8d42eb",
+    "title": "Glassnode:IBIT 期权未平仓合约占比接近 50%",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-29T23:04:25.949084+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
   }
 ]
