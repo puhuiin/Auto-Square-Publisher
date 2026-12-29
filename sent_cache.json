@@ -1,15 +1,5 @@
 [
   {
-    "id": "aa7df73441abff20",
-    "title": "DeepSeek AI Predicts a Monster Bull Run for Cardano ADA to $1.85: Could This Happen?",
-    "source": "CryptoNews (全球快讯)",
-    "sent_at": "2026-12-20T11:44:10.582035+00:00",
-    "tokens": [
-      "ADA"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "0ff16dc09a8c2560",
     "title": "SBF 与 CZ 在 FTX 崩盘前夕 Signal 聊天记录曝光,前 FTX COO 证实属实",
     "source": "深潮TechFlow (中文/简体)",
@@ -5261,5 +5251,16 @@
       "SOL"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "524c6ecc7c6cedf4",
+    "title": "BitOK:Coinbase 攻击者曾跨平台测试近 19 个月",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-29T06:04:07.508483+00:00",
+    "tokens": [
+      "USDC",
+      "SOL"
+    ],
+    "lang": "zh-CN"
   }
 ]
