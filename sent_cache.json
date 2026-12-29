@@ -1,15 +1,5 @@
 [
   {
-    "id": "07e7da091971c130",
-    "title": "Lummis与Scott提出美联储改革法案,拟要求12家地区联储银行行长经参议院确认",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-20T18:04:05.847436+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "2d82c47d79284b49",
     "title": "报告:韩国加密投资者临近退休量子焦虑加剧",
     "source": "金色财经快讯 (聚合·RSSHub)",
@@ -5272,6 +5262,16 @@
     "tokens": [
       "SOL",
       "USDC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "8dbe2a3cfd633074",
+    "title": "USDT Dominance Breaks a Record With 3.94 Billion Fewer Tokens",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-29T14:44:29.759517+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
