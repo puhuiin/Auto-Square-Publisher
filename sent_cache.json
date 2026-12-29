@@ -1,15 +1,5 @@
 [
   {
-    "id": "dddca308f86f5e4b",
-    "title": "XRP to $1? December Prediction Odds Drop to 7%",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-20T16:43:59.918258+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "7771fbc78a681b77",
     "title": "'Very Cool!': Ripple's David Schwartz Backs Plan to Fix XRP Ledger Sister Chain Bugs",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5265,6 +5255,17 @@
     "sent_at": "2026-12-29T12:44:18.840464+00:00",
     "tokens": [
       "BTC",
+      "ETH"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "1178cf87cb4bdf9f",
+    "title": "Starknet 推出抗量子结算层 Starknet L1,计划将 L2 结算从以太坊迁移",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-29T13:24:36.080861+00:00",
+    "tokens": [
+      "STRK",
       "ETH"
     ],
     "lang": "zh-TW"
