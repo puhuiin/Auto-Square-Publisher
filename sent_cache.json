@@ -1,15 +1,5 @@
 [
   {
-    "id": "9176ceb1bc93aa72",
-    "title": "Coldcard盗币事件追踪:约73%被盗BTC尚未转移,59%集中于4个地址",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-20T14:44:36.468999+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "7ab4869a116ca702",
     "title": "Shiba Inu Burn Rate Crash: Just $7 of SHIB Goes Up in Flames",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5265,6 +5255,16 @@
       "BTC",
       "ETH",
       "AAVE"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "30096b1a7031bf50",
+    "title": "Shiba Inu (SHIB) Founder Ryoshi's Four Letters Locked Onto Shibarium Forever",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-29T10:44:23.805299+00:00",
+    "tokens": [
+      "SHIB"
     ],
     "lang": "zh-CN"
   }
