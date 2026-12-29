@@ -1,17 +1,5 @@
 [
   {
-    "id": "05d8977111323bf6",
-    "title": "加密市场全线回调,RWA板块领跌超10.50%",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-21T02:44:29.063030+00:00",
-    "tokens": [
-      "ONDO",
-      "SKY",
-      "PENDLE"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "4d3c0c5cbf114275",
     "title": "Gate 拓展链上稳定币收益场景:链上赚币推出 Aave V4 Vault,首批开放 USDT、USDC、USDG",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5267,5 +5255,16 @@
       "BTC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "304b06dcb126c9c3",
+    "title": "金色晨讯 | 12月30日隔夜重要动态一览",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-29T23:44:05.621630+00:00",
+    "tokens": [
+      "XRP",
+      "SOL"
+    ],
+    "lang": "zh-CN"
   }
 ]
