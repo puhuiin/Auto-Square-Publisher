@@ -1,15 +1,5 @@
 [
   {
-    "id": "398db192ba22abe4",
-    "title": "Top 20 Crypto Stocks Plunge 45% as Bitcoin Falls in 2026",
-    "source": "Bitcoin.com (比特币主线与机构)",
-    "sent_at": "2026-12-20T13:44:41.475240+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "a91eaf05f64dd15e",
     "title": "Are Memecoins Dead? The Case for a Comeback After an 88% Crash",
     "source": "NewsBTC (比特币与山寨)",
@@ -5264,5 +5254,15 @@
       "ADA"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "313624d1606f0d26",
+    "title": "Pump.fun holds above $0.0034 as X Layer integration boosts network activity",
+    "source": "CoinJournal (山寨异动)",
+    "sent_at": "2026-12-29T09:04:03.314271+00:00",
+    "tokens": [
+      "PUMP"
+    ],
+    "lang": "zh-CN"
   }
 ]
