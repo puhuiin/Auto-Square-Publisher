@@ -2,22 +2,20 @@
   "active_tags": [
     "#Write2Earn",
     "#BinanceSquare",
-    "#YearInReview2026",
     "#TradingTournament",
-    "#TradFi"
+    "#Futures",
+    "#YearInReview"
   ],
   "incentivized_tokens": [
     "$BNB",
-    "$APR",
     "$USDC",
+    "$USDT",
     "$MON",
     "$RLUSD",
-    "$KITE",
-    "$NVDA",
-    "$USDT"
+    "$KITE"
   ],
-  "strategy_guidance": "重点围绕“2026年度回顾”与“双旦礼遇”系列活动进行内容创作，通过分享个人年度故事或参与Word of the Day互动，引导读者在评论区交流以提升Write to Earn权重。同时针对新上线的TradFi永续合约与bStocks（如NVDA、美团）发布科普与行情解析，结合现货交易锦标赛热度，鼓励社区成员参与交易互动并赢取代币券奖励。",
-  "last_updated": "2026-12-28T16:03:50.811033Z",
+  "strategy_guidance": "优先追圣诞新年主题的 Lifestyle Christmas & New Year Campaign，其季节时效性最强，采用“活动冲刺+礼盒玩法拆解”角度；次优先 Spot Trading Tournament Season 19 的赛况复盘与 2026 Binance Year in Review 的互动话题。把 Word of the Day、Hold U/RLUSD、Monad 锁仓产品等日常快讯绑定官方活动入口，结尾引导读者参与评论/互动拿 Write to Earn 奖励，交易返佣按平台规则单独说明，不把活动参与与交易表现挂钩。新 bStocks 抵押与 TradFi 合约上线作为背景内容，用 #TradingTournament #Futures 提升曝光与合规返佣转化。",
+  "last_updated": "2026-12-29T04:24:10.052241Z",
   "_feed_health": {
     "金色财经快讯 (聚合·RSSHub)": {
       "fails": 2,
@@ -36,13 +34,7 @@
     "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
     "date": "2026-10-18"
   },
-  "_llm_breaker": {
-    "Preset-google": {
-      "fails": 1,
-      "cooldown_until": "2026-12-29T04:13:50.106502+00:00",
-      "last_fail": "2026-12-29T04:03:50.106514+00:00"
-    }
-  },
+  "_llm_breaker": {},
   "_article_sent_date": "2026-12-29",
   "_publish_park": {},
   "_intel_refresh_fail": {},
