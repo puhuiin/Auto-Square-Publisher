@@ -1,15 +1,5 @@
 [
   {
-    "id": "9759177222f2c851",
-    "title": "法院裁定Kathleen Allman任命自己为CEO有效,Ondo创始人11亿美元遗产争议明年1月开庭",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-20T23:43:50.273945+00:00",
-    "tokens": [
-      "ONDO"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "8eefb4f9b2a313c8",
     "title": "Sui生态Kai Finance借贷合约遭漏洞攻击,预计损失约44.8万美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5277,6 +5267,16 @@
     "tokens": [
       "BTC",
       "ZEC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "3ce9e09a1d129f6c",
+    "title": "Shiba Inu sees first x402 SHIB payment for AI agents on Shibarium",
+    "source": "ZyCrypto (新币与空投)",
+    "sent_at": "2026-12-29T19:04:22.521604+00:00",
+    "tokens": [
+      "SHIB"
     ],
     "lang": "en"
   }
