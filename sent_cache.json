@@ -1,15 +1,5 @@
 [
   {
-    "id": "a80a2fdc13e9ff77",
-    "title": "Blockaid公布BNB Chain上MYTH攻击事件攻击者地址、示例交易及受害者金库",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-20T18:44:09.351972+00:00",
-    "tokens": [
-      "BNB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "211e8fc57678e75e",
     "title": "MYTH Vault Loses 777,349 USDT in BNB Chain Attack",
     "source": "The Defiant (DeFi 深度)",
@@ -5274,6 +5264,16 @@
       "USDC",
       "TIA",
       "INIT"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "2201f4cbe6b7ebdf",
+    "title": "Zcash Plans Quantum-Resistant Proofs for Shielded ZEC",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-29T15:25:03.932867+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "en"
   }
