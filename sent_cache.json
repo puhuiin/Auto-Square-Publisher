@@ -1,15 +1,5 @@
 [
   {
-    "id": "388c5e13bac69d5a",
-    "title": "孙宇晨:已在加州州法院重新起诉WLFI,将主动撤回联邦法院诉讼",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-20T12:24:08.386437+00:00",
-    "tokens": [
-      "WLFI"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "5f0e55ae663b1b4a",
     "title": "BlackRock’s Bitcoin ETF drew $19 million. The other 11 had $6 million in net outflows",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5261,5 +5251,16 @@
       "DIA"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "25db60f00077c15b",
+    "title": "Spark 永久销毁 2.038 亿枚 SPK,未来回购代币七成将用于质押奖励",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-29T06:44:06.435510+00:00",
+    "tokens": [
+      "SPK",
+      "ETH"
+    ],
+    "lang": "zh-TW"
   }
 ]
