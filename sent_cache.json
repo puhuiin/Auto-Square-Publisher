@@ -1,16 +1,5 @@
 [
   {
-    "id": "7dac0ce407bba190",
-    "title": "Is it cheaper to swap XRP for RLUSD on Base or the XRP Ledger?",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-21T01:40:33.451018+00:00",
-    "tokens": [
-      "XRP",
-      "RLUSD"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "264ff01e6fa007f1",
     "title": "USDT’s (brief) flip of Ethereum in the rankings — A sign of dollar strength or crypto weakness?",
     "source": "AMBCrypto (技术与链上)",
@@ -5266,6 +5255,16 @@
     "sent_at": "2026-12-29T22:24:50.674001+00:00",
     "tokens": [
       "ZEC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "cb0b5ba35d66be62",
+    "title": "Polygon:2026 年链上交易达 24 亿笔,稳定币转账超 1 万亿美元",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-29T22:44:14.185411+00:00",
+    "tokens": [
+      "POL"
     ],
     "lang": "zh-CN"
   }
