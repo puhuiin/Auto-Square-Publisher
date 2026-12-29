@@ -1,25 +1,5 @@
 [
   {
-    "id": "fb0bcccf01589b8b",
-    "title": "To Freeze or Not to Freeze? — Week in Review",
-    "source": "Bitcoin.com (比特币主线与机构)",
-    "sent_at": "2026-12-20T08:01:19.892401+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
-    "id": "dd1563c1993b0d4a",
-    "title": "观点:AI或将驱动超90%的链上流量,DeFi行业增长转向存量竞争",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-20T08:45:30.452889+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "17aa6e3a26a1d9c6",
     "title": "Metis披露安全事件调查结果:确认发生非授权增发,跨链桥储备金缺口约1.2万枚METIS",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5260,6 +5240,26 @@
       "XLM",
       "DOGE",
       "ZEC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "83895a40047de761",
+    "title": "Glassnode 周报:比特币反弹至 5 万美元附近,链上活跃度却创近七年新低",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-29T01:03:45.608014+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "e7f540098055e5b1",
+    "title": "Sui Just Made It Easier to Spend Money Without Buying a Single SUI",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-29T01:07:54.050358+00:00",
+    "tokens": [
+      "SUI"
     ],
     "lang": "zh-CN"
   }
