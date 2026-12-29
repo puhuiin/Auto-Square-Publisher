@@ -1,18 +1,5 @@
 [
   {
-    "id": "bd9873fe0c3359d1",
-    "title": "本周 MON、SOSO、XPL 等代币将迎来大额代币解锁",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-21T00:47:47.971329+00:00",
-    "tokens": [
-      "MON",
-      "XPL",
-      "ID",
-      "KITE"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "36410fbb3337ad3f",
     "title": "Polymarket Gives XRP Price Just 14% Odds of Hitting $2 Before 2028",
     "source": "Bitcoin.com (比特币主线与机构)",
@@ -5271,6 +5258,17 @@
     "sent_at": "2026-12-29T20:04:22.215823+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "771aabcddf684b4b",
+    "title": "哈萨克斯坦首个战略挖矿项目90兆瓦上线,10%所挖资产将进入国家加密储备",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-29T20:24:24.384865+00:00",
+    "tokens": [
+      "BNB",
+      "BTC"
     ],
     "lang": "en"
   }
