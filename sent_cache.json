@@ -1,15 +1,5 @@
 [
   {
-    "id": "0527ee187cbbe3c9",
-    "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
-    "source": "Cointelegraph (全球综合快讯)",
-    "sent_at": "2026-12-21T10:24:27.936552+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "8ea3f2182cf66c27",
     "title": "TAC提出10%白帽赏金方案,要求攻击者2026年12月23日前归还被盗资金",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5260,5 +5250,15 @@
       "ETH"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "0dc1e041a8cdfe8e",
+    "title": "价值1402万美元,某巨鲸过去一周累计增持1.6114万枚ZEC并转入屏蔽池",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-30T02:28:48.645152+00:00",
+    "tokens": [
+      "ZEC"
+    ],
+    "lang": "zh-TW"
   }
 ]
