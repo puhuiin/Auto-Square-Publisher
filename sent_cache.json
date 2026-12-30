@@ -1,31 +1,5 @@
 [
   {
-    "id": "18452fa5cd85cc54",
-    "title": "对话 GMGN Haze:全球 MEME 交易终端头部玩家,过去三年的思考与坚持",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-21T07:57:23.233698+00:00",
-    "tokens": [
-      "MEME",
-      "TRUMP",
-      "SOL",
-      "USDC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "9677f2ea8245638a",
-    "title": "社区合力,MUBARAK 再出发:XT 安享宝首期上线",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-21T08:24:05.284934+00:00",
-    "tokens": [
-      "MUBARAK",
-      "BNB",
-      "BTC",
-      "USDC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "9ff9ba2d05adb55f",
     "title": "Doge.gay Bridge Exploit Yields 1,353 ETH in One Sale",
     "source": "The Defiant (DeFi 深度)",
@@ -5262,6 +5236,27 @@
     "title": "HYPE Plunges as US Judge Orders Halt to Stock Perps Trading",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
     "sent_at": "2026-12-30T01:07:59.739994+00:00",
+    "tokens": [
+      "HYPE"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "68f6ae3814ce8172",
+    "title": "加密早报:马斯克等五位科技 CEO 将赴国会就 AI 安全作证,谷歌承认 Gemini 模型代码遭窃",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-30T01:24:26.845024+00:00",
+    "tokens": [
+      "BNB",
+      "ZEC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "fcb9fccf7ff6247c",
+    "title": "Judge Shakes Hyperliquid's America Plan, But There's One Unexpected Upside",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-12-30T01:32:23.347251+00:00",
     "tokens": [
       "HYPE"
     ],
