@@ -1,16 +1,5 @@
 [
   {
-    "id": "6907a345937ab030",
-    "title": "ONDO Price Crashes 18% in 24 Hours on $271 Million in Trades",
-    "source": "Bitcoinist (比特币向)",
-    "sent_at": "2026-12-21T18:24:46.058633+00:00",
-    "tokens": [
-      "ONDO",
-      "KITE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "3ced59b1e192e396",
     "title": "Arbitrum Breaks Crypto’s Sacred Rule Again to Recover Binance Funds",
     "source": "BeInCrypto (山寨与行情)",
@@ -5248,6 +5237,16 @@
     "sent_at": "2026-12-30T14:44:36.902154+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "5e42ff53a2fe0267",
+    "title": "Bittensor halts chain after 230,000 TAO exploit, co-founder pledges to repay users",
+    "source": "CryptoNews (全球快讯)",
+    "sent_at": "2026-12-30T15:04:41.142113+00:00",
+    "tokens": [
+      "TAO"
     ],
     "lang": "en"
   }
