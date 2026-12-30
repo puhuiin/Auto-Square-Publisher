@@ -1,15 +1,5 @@
 [
   {
-    "id": "c1103b29c4353a8a",
-    "title": "Are Shiba Inu (SHIB) Millionaires Selling?",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-21T13:44:09.534572+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "c8c961bc14094447",
     "title": "2027年1月推出,MoonPay稳定币Visa借记卡首批支持USDC、USDT和PYUSD",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5261,5 +5251,15 @@
       "TAO"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "1e63d749d071e0d2",
+    "title": "ZEC短时突破960 USDT,24H涨幅15.95%",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-30T08:06:37.140132+00:00",
+    "tokens": [
+      "ZEC"
+    ],
+    "lang": "zh-TW"
   }
 ]
