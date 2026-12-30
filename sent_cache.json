@@ -1,25 +1,5 @@
 [
   {
-    "id": "d7bd8f34e673ba8f",
-    "title": "BKG即将上线 INIT、SKYAI 永续合约",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-21T07:04:02.156408+00:00",
-    "tokens": [
-      "INIT"
-    ],
-    "lang": "zh-TW"
-  },
-  {
-    "id": "6c79fc48d864bfdf",
-    "title": "Solana开发者发布SIMD-0782提案:全面禁用Ed25519签名交易并启用抗量子恢复机制",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-21T07:26:36.678844+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "18452fa5cd85cc54",
     "title": "对话 GMGN Haze:全球 MEME 交易终端头部玩家,过去三年的思考与坚持",
     "source": "深潮TechFlow (中文/简体)",
@@ -5266,5 +5246,25 @@
       "APT"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "ad96bde3d9224b7d",
+    "title": "Home of Ripple's 'North Star' XRP Hits $3.04 Billion in Tokenized RWAs After 1,667% Surge",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-30T01:04:41.709458+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "f3ba9ac7d8aac185",
+    "title": "HYPE Plunges as US Judge Orders Halt to Stock Perps Trading",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-30T01:07:59.739994+00:00",
+    "tokens": [
+      "HYPE"
+    ],
+    "lang": "zh-CN"
   }
 ]
