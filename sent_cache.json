@@ -1,15 +1,5 @@
 [
   {
-    "id": "5916a354aceaf9ba",
-    "title": "某巨鲸解除质押价值884万美元的HYPE,向交易所转入487万美元",
-    "source": "金色财经快讯 (聚合·RSSHub)",
-    "sent_at": "2026-12-22T01:44:49.691015+00:00",
-    "tokens": [
-      "HYPE"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "e50bcb6b9b2f382f",
     "title": "美国 Ondo Finance 代理董事长拟启动新 CEO 遴选,公司称战略方向不变",
     "source": "深潮TechFlow (中文/简体)",
@@ -5239,6 +5229,16 @@
       "DOGE",
       "ETH",
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "816df3ed1cbf357b",
+    "title": "Mazrael Says BONE Stakers Are Covered After Exploit",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-30T21:44:10.564841+00:00",
+    "tokens": [
+      "SHIB"
     ],
     "lang": "en"
   }
