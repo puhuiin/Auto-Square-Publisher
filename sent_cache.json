@@ -1,16 +1,5 @@
 [
   {
-    "id": "2c1a8577ea3c7818",
-    "title": "Aave在以太坊V3和V4上支持借入USAT",
-    "source": "金色财经快讯 (聚合·RSSHub)",
-    "sent_at": "2026-12-21T22:24:01.466901+00:00",
-    "tokens": [
-      "AAVE",
-      "ETH"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "64f89303d5244c0e",
     "title": "欧洲央行监管委员会成员称2026年银行网络事件翻倍至90起",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5242,6 +5231,16 @@
       "HYPE",
       "ZEC",
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "35c94d76128e1ec0",
+    "title": "Zcash Bounced 47% in a Week. A Climb to $1,150 in 2027 Needs More Buyers",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-30T19:04:15.093572+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "en"
   }
