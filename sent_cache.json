@@ -1,15 +1,5 @@
 [
   {
-    "id": "9709702e0773f595",
-    "title": "某巨鲸解质押13.4832万枚HYPE,向币安、OKX和Bybit存入7.4832万枚HYPE",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-22T01:27:59.418845+00:00",
-    "tokens": [
-      "HYPE"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "5916a354aceaf9ba",
     "title": "某巨鲸解除质押价值884万美元的HYPE,向交易所转入487万美元",
     "source": "金色财经快讯 (聚合·RSSHub)",
@@ -5237,6 +5227,18 @@
     "sent_at": "2026-12-30T21:03:59.144921+00:00",
     "tokens": [
       "ZEC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "f1ff1a99f37641c2",
+    "title": "21Shares drops Dogecoin, Ethereum staking, Solana staking ETFs — Demand problem?",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-30T21:24:11.425788+00:00",
+    "tokens": [
+      "DOGE",
+      "ETH",
+      "SOL"
     ],
     "lang": "en"
   }
