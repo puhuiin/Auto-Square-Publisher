@@ -1,16 +1,5 @@
 [
   {
-    "id": "ab25ea8da29d709d",
-    "title": "BNB Price Struggles to Break $457. Can It Reach $500 Before the End of 2026?",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-12-21T19:44:22.646713+00:00",
-    "tokens": [
-      "BNB",
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "f2c6f9c4b033cf62",
     "title": "Pi Network (PI) vs. Cardano (ADA): 3 AIs Speculate Which Is More Likely to Post a Santa Rally",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5245,6 +5234,16 @@
     "sent_at": "2026-12-30T16:04:39.439399+00:00",
     "tokens": [
       "HYPE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "00a9e701e181876a",
+    "title": "4 Major Sell Walls Block XRP Rally Above $0.76 Just 2 Days Before 2027",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-30T16:24:38.008049+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
