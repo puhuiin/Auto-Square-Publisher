@@ -1,16 +1,5 @@
 [
   {
-    "id": "b7b22575665f2ae5",
-    "title": "比特币2026年将创三年来最差年度表现,多家机构发布2027年价格预测",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-21T17:04:05.984463+00:00",
-    "tokens": [
-      "BTC",
-      "KITE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "b412a64d36928831",
     "title": "SynFutures Exploit Sends About 610,000 USDC to One Wallet",
     "source": "The Defiant (DeFi 深度)",
@@ -5252,6 +5241,16 @@
     "sent_at": "2026-12-30T12:46:54.116981+00:00",
     "tokens": [
       "TAO"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "75f51850a690ad42",
+    "title": "Helius CEO:Zcash 旧隐私池不存在随时被攻破并无限增发的风险",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-30T13:26:42.262507+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "zh-TW"
   }
