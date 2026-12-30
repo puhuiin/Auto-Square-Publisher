@@ -1,16 +1,5 @@
 [
   {
-    "id": "97df15c310823919",
-    "title": "Casa Says Data Breach Exposed Emails, Not Wallet Keys",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-21T18:04:30.408451+00:00",
-    "tokens": [
-      "BTC",
-      "KITE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "6907a345937ab030",
     "title": "ONDO Price Crashes 18% in 24 Hours on $271 Million in Trades",
     "source": "Bitcoinist (比特币向)",
@@ -5249,6 +5238,16 @@
     "sent_at": "2026-12-30T14:24:14.863312+00:00",
     "tokens": [
       "HYPE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "955b42973fafe31a",
+    "title": "21Shares shuts down Solana ETF after $100 million in net outflows",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-30T14:44:36.902154+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "en"
   }
