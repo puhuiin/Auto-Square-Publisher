@@ -17,28 +17,28 @@
   "strategy_guidance": "最紧迫的是 Trade Futures & Win This December，已进入月末冲刺节奏，发帖机器人应优先追贴，用活动冲刺、任务清单、复盘或抄作业角度切入，并结合 Options 零行权费、Spot Trading Tournament Season 19、Earn 与 Word of the Day 等快讯提升活动热度。日常内容要把官方活动规则、产品更新和评论互动任务自然串联，引导读者参与评论/互动拿奖励，突出当期活动热度与任务完成节奏，不要暗示参加活动会带来任何交易收益。",
   "last_updated": "2026-12-30T04:44:23.559611Z",
   "_feed_health": {
-    "CoinJournal (山寨异动)": {
-      "fails": 1,
-      "chain_at": "2026-12-30T07:26:14.387370+00:00",
-      "last_fail": "2026-12-30T07:26:14.387370+00:00",
-      "reset_at": "2026-12-30T09:43:38.983532+00:00"
-    },
     "金色财经快讯 (聚合·RSSHub)": {
       "fails": 2,
       "chain_at": "2026-12-29T15:44:05.727879+00:00",
       "last_fail": "2026-12-30T09:23:52.434410+00:00",
-      "reset_at": "2026-12-30T09:43:39.995059+00:00"
+      "reset_at": "2026-12-30T10:35:45.582317+00:00"
     },
     "CryptoPotato (山寨币/Meme热点)": {
       "fails": 1,
       "chain_at": "2026-12-30T07:26:13.183152+00:00",
       "last_fail": "2026-12-30T07:26:13.183152+00:00",
-      "reset_at": "2026-12-30T09:43:38.835634+00:00"
+      "reset_at": "2026-12-30T10:35:40.087347+00:00"
+    },
+    "CoinJournal (山寨异动)": {
+      "fails": 1,
+      "chain_at": "2026-12-30T07:26:14.387370+00:00",
+      "last_fail": "2026-12-30T07:26:14.387370+00:00",
+      "reset_at": "2026-12-30T10:35:40.447639+00:00"
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-12-30",

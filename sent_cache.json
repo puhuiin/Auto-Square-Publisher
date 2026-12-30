@@ -1,15 +1,5 @@
 [
   {
-    "id": "ff09a5007b36aa0d",
-    "title": "某巨鲸高位买入2.5万枚ZEC,50天后持仓价值缩水至1608万美元",
-    "source": "金色财经快讯 (聚合·RSSHub)",
-    "sent_at": "2026-12-21T14:44:11.728840+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "4ca6e1d0cf4c9fe1",
     "title": "Arbitrum发布首份机构采用报告:机构投资者正转向关注加密网络收入及长期基本面",
     "source": "金色财经快讯 (聚合·RSSHub)",
@@ -5256,5 +5246,15 @@
       "TAO"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "733308e901686e0c",
+    "title": "Bittensor stops producing blocks amid suspected crypto exploit",
+    "source": "Cointelegraph (全球综合快讯)",
+    "sent_at": "2026-12-30T10:36:03.484935+00:00",
+    "tokens": [
+      "TAO"
+    ],
+    "lang": "zh-CN"
   }
 ]
