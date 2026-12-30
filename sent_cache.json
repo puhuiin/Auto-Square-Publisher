@@ -1,15 +1,5 @@
 [
   {
-    "id": "3247b71247b6d1ff",
-    "title": "What’s Wrong With XRP? 9 Years of Progress, Key Partnerships, SEC Victory... and Zero Gains",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-12-21T15:24:01.727390+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "c475da3fb8938493",
     "title": "莱特币开发者提出抗量子升级计划,MWEB或在可信威胁出现时切换至仅退出模式",
     "source": "金色财经快讯 (聚合·RSSHub)",
@@ -5255,5 +5245,15 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "38590e559d52f88d",
+    "title": "為了防量子“換鎖”,Bittensor 先在半路丟了 3,700 萬美元",
+    "source": "深潮TechFlow (中文/繁体)",
+    "sent_at": "2026-12-30T11:24:26.290111+00:00",
+    "tokens": [
+      "TAO"
+    ],
+    "lang": "zh-TW"
   }
 ]
