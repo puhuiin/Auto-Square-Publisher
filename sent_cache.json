@@ -1,15 +1,5 @@
 [
   {
-    "id": "2d72f247cb2d286f",
-    "title": "Morfi完成250万美元融资,Solana Labs等参投",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-22T02:04:24.060042+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "b88f029201df83ee",
     "title": "IOSG|隐私币藏得住人,藏不住锁:量子、新数学,和谁在换锁",
     "source": "深潮TechFlow (中文/简体)",
@@ -5239,6 +5229,17 @@
     "sent_at": "2026-12-30T22:04:07.011922+00:00",
     "tokens": [
       "BB"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "0ac3c382e1defd35",
+    "title": "以太坊研究团队称AI辅助密码分析取得突破,出于安全考虑暂不公开细节",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-30T22:26:26.406786+00:00",
+    "tokens": [
+      "ETH",
+      "BTC"
     ],
     "lang": "zh-CN"
   }
