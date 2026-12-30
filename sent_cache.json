@@ -1,17 +1,5 @@
 [
   {
-    "id": "9ff9ba2d05adb55f",
-    "title": "Doge.gay Bridge Exploit Yields 1,353 ETH in One Sale",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-21T08:47:46.339349+00:00",
-    "tokens": [
-      "ETH",
-      "DOGE",
-      "USDC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "e06772b2716ca036",
     "title": "QCP:约100亿美元BTC期权将于周五到期,年末低流动性或放大市场波动",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5259,6 +5247,17 @@
     "sent_at": "2026-12-30T01:32:23.347251+00:00",
     "tokens": [
       "HYPE"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "0a6cee31cc2b8f28",
+    "title": "Syncracy Capital近几周大举建仓ZEC,Ryan Watkins称ZEC达到BTC的5%听起来合理",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-30T01:44:14.533123+00:00",
+    "tokens": [
+      "ZEC",
+      "BTC"
     ],
     "lang": "zh-CN"
   }
