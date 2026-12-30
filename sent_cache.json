@@ -1,15 +1,5 @@
 [
   {
-    "id": "afdce8ce9da1750c",
-    "title": "在Genesis清算中获赔ETH最多巨鲸/机构再卖9950枚ETH,价值1471万美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-22T01:04:07.988804+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "d4b4bbc969c90b8c",
     "title": "Two crypto bridge attacks cost nearly $10 million in two days",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5238,6 +5228,16 @@
     "sent_at": "2026-12-30T20:24:17.969428+00:00",
     "tokens": [
       "ZEC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "be019d52e60177a1",
+    "title": "Bitcoin Price Analysis: Panic Selling Has Dried Up, So Why Can’t BTC Break $50K?",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2026-12-30T20:44:07.425647+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
