@@ -1,16 +1,5 @@
 [
   {
-    "id": "06a540263ca6794c",
-    "title": "Does Ripple’s $3 Billion Stablecoin Really Drive XRP Demand?",
-    "source": "Bitcoinist (比特币向)",
-    "sent_at": "2026-12-21T16:44:22.242528+00:00",
-    "tokens": [
-      "XRP",
-      "RLUSD"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "b7b22575665f2ae5",
     "title": "比特币2026年将创三年来最差年度表现,多家机构发布2027年价格预测",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5251,6 +5240,16 @@
     "title": "Bittensor Hack Reports Send TAO and WTAO Crashing by Double Digits",
     "source": "CryptoPotato (山寨币/Meme热点)",
     "sent_at": "2026-12-30T12:26:44.130753+00:00",
+    "tokens": [
+      "TAO"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "1f636313d742fe59",
+    "title": "已追回9.1万枚TAO,Bittensor将解除链上保护",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-30T12:46:54.116981+00:00",
     "tokens": [
       "TAO"
     ],
