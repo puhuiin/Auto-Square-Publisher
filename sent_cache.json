@@ -1,17 +1,5 @@
 [
   {
-    "id": "b59e80473567b14a",
-    "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
-    "source": "Cointelegraph (全球综合快讯)",
-    "sent_at": "2026-12-21T21:04:19.613624+00:00",
-    "tokens": [
-      "BBB",
-      "SOL",
-      "KITE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "ffe6b943602e2314",
     "title": "ONDO Token Plunges 15% After Delaware Court Backs Late Founder’s Mother as CEO",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5244,6 +5232,16 @@
     "tokens": [
       "SHIB",
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "83ef4069ab17a375",
+    "title": "美股盘中:标普 500 与纳斯达克 100 由涨转跌,道指跌约 0.7%,Okta 涨约 7.5%",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-30T17:44:03.552847+00:00",
+    "tokens": [
+      "BB"
     ],
     "lang": "en"
   }
