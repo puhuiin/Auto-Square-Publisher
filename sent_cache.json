@@ -1,15 +1,5 @@
 [
   {
-    "id": "01682226271dfabb",
-    "title": "币安被盗事件中冻结的 7456 万枚 ARB 已转入币安",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-21T12:45:23.261987+00:00",
-    "tokens": [
-      "ARB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "752fd83cfb29433a",
     "title": "Strategy上周斥资约6830万美元增持1500枚比特币",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5262,5 +5252,15 @@
       "UNI"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "04b1be1b8c1f7b8d",
+    "title": "Altcoin ETFs in 2026: How Zcash and Hyperliquid Emerged as Wall Street Winners",
+    "source": "Bitcoin.com (比特币主线与机构)",
+    "sent_at": "2026-12-30T07:04:14.298294+00:00",
+    "tokens": [
+      "ZEC"
+    ],
+    "lang": "zh-TW"
   }
 ]
