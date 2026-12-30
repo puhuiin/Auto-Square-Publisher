@@ -1,16 +1,5 @@
 [
   {
-    "id": "fb70e8bd2c5ebcee",
-    "title": "Chainlink Price Fails to Hold $8 Twice. Is $9 Still in Reach?",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-12-21T21:44:05.752975+00:00",
-    "tokens": [
-      "LINK",
-      "KITE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "e57750148ec30650",
     "title": "Anchorage Digital测试抗量子比特币主网交易,计划2027年部署后量子签名",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5243,6 +5232,16 @@
       "TRX",
       "XLM",
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "ac0aedbe61c3caaf",
+    "title": "Mark Zuckerberg’s Meta AI Predicts a Wild Dogecoin Reversal: Could This Happen?",
+    "source": "CryptoNews (全球快讯)",
+    "sent_at": "2026-12-30T18:24:10.131285+00:00",
+    "tokens": [
+      "DOGE"
     ],
     "lang": "en"
   }
