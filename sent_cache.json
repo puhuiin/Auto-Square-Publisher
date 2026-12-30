@@ -1,26 +1,5 @@
 [
   {
-    "id": "e4e9e76b14786402",
-    "title": "Blockaid:Solana 生態 Saros 遭攻擊,三個流動性池損失約 6.84 萬美元 USDC",
-    "source": "深潮TechFlow (中文/繁体)",
-    "sent_at": "2026-12-21T06:24:25.753807+00:00",
-    "tokens": [
-      "USDC",
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "1a37062c262574f5",
-    "title": "Binance CEO Richard Teng:依然相信四年周期,币安已不只是一家加密交易所",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-21T06:44:03.172458+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "d7bd8f34e673ba8f",
     "title": "BKG即将上线 INIT、SKYAI 永续合约",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5267,5 +5246,25 @@
       "DOGE"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "6d09d5bc0b592771",
+    "title": "BlackRock’s Bitcoin ETF Options Rival Four Crypto Exchanges",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-30T00:44:42.976947+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "3a19440f1f6bc2ff",
+    "title": "Aptos计划2027年推出MonoMove引擎,特定智能合约执行速度最高提升55倍",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-30T00:47:34.082404+00:00",
+    "tokens": [
+      "APT"
+    ],
+    "lang": "zh-TW"
   }
 ]
