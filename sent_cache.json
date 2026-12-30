@@ -1,15 +1,5 @@
 [
   {
-    "id": "8ea3f2182cf66c27",
-    "title": "TAC提出10%白帽赏金方案,要求攻击者2026年12月23日前归还被盗资金",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-21T10:44:05.231629+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "862eddd154923b13",
     "title": "Ariel Deschapell: Bitcoin Stands Apart as Banks Face AI Hacking Onslaught",
     "source": "Bitcoin Magazine (比特币核心)",
@@ -5260,5 +5250,16 @@
       "ZEC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "f6a22206b3772bdb",
+    "title": "225818枚ETH价值3.48亿美元,某巨鲸累计将7089枚BTC兑换为ETH,并已质押其中201531枚",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-30T03:06:39.045415+00:00",
+    "tokens": [
+      "ETH",
+      "BTC"
+    ],
+    "lang": "zh-CN"
   }
 ]
