@@ -1,16 +1,5 @@
 [
   {
-    "id": "cd1c829e79bda188",
-    "title": "Zcash (ZEC) Receives Death Cross",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-21T11:26:36.488495+00:00",
-    "tokens": [
-      "ZEC",
-      "KITE"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "494886cd0c817881",
     "title": "Supra Labs原生自动化功能遭利用,约20.7亿枚SUPRA被盗",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5258,6 +5247,18 @@
     "sent_at": "2026-12-30T04:06:47.230280+00:00",
     "tokens": [
       "HYPE"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "7dd07f2fd6295425",
+    "title": "星球午讯",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-30T05:46:43.662494+00:00",
+    "tokens": [
+      "ETH",
+      "UNI",
+      "USDC"
     ],
     "lang": "zh-TW"
   }
