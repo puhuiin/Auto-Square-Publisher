@@ -1,15 +1,5 @@
 [
   {
-    "id": "4a3c8b9823675f94",
-    "title": "Solana 拟于 2027 年第一季度推出抗量子备用密钥",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-21T19:04:27.099759+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "baad80c8dd37947b",
     "title": "Top Crypto Gainers This Week: Venice Jumps 29% to Overtake Morpho",
     "source": "NewsBTC (比特币与山寨)",
@@ -5245,6 +5235,17 @@
     "sent_at": "2026-12-30T15:28:25.379166+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "332a0707a72f2fae",
+    "title": "Panoptic发布安全事件复盘:三个叠加漏洞致约43.8万美元被盗",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-30T15:44:12.799515+00:00",
+    "tokens": [
+      "ETH",
+      "UNI"
     ],
     "lang": "en"
   }
