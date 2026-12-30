@@ -1,16 +1,5 @@
 [
   {
-    "id": "f26e062bc6e52b0b",
-    "title": "评级下调至中性,Cantor Fitzgerald指出按46000美元计MARA的BTC持仓价值约9.4亿美元,并称其债务风险上升",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-22T03:44:06.565765+00:00",
-    "tokens": [
-      "BTC",
-      "KITE"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "787c7c4332983996",
     "title": "XT 会客厅|成也格局,败也格局:树姐的加密生涯与交易复盘",
     "source": "深潮TechFlow (中文/简体)",
@@ -5240,5 +5229,15 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "7b564c0c524440bf",
+    "title": "Bittensor halts block production after suspected security breach — How far will TAO fall?",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2026-12-30T23:07:12.063030+00:00",
+    "tokens": [
+      "TAO"
+    ],
+    "lang": "zh-TW"
   }
 ]
