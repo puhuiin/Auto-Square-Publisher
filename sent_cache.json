@@ -1,17 +1,5 @@
 [
   {
-    "id": "3ced59b1e192e396",
-    "title": "Arbitrum Breaks Crypto’s Sacred Rule Again to Recover Binance Funds",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-12-21T18:44:29.257191+00:00",
-    "tokens": [
-      "ETH",
-      "ARB",
-      "KITE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "4a3c8b9823675f94",
     "title": "Solana 拟于 2027 年第一季度推出抗量子备用密钥",
     "source": "深潮TechFlow (中文/简体)",
@@ -5247,6 +5235,16 @@
     "sent_at": "2026-12-30T15:04:41.142113+00:00",
     "tokens": [
       "TAO"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "e3101b2a15eb407b",
+    "title": "Google’s Gemini AI Predicts a Monster XRP Rally to $4.75: Could This Happen?",
+    "source": "CryptoNews (全球快讯)",
+    "sent_at": "2026-12-30T15:28:25.379166+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
