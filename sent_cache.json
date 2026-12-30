@@ -1,15 +1,5 @@
 [
   {
-    "id": "faea96898d0b8e03",
-    "title": "Top 10 Best-Performing Crypto Assets of 2026",
-    "source": "Decrypt (Web3/AI/Meme)",
-    "sent_at": "2026-12-21T20:24:24.090825+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "e27b4a0645b8e44d",
     "title": "Coinbase Vendor Breach Exposes ID Numbers and Links to Customer Selfies",
     "source": "Bitcoinist (比特币向)",
@@ -5244,6 +5234,16 @@
     "sent_at": "2026-12-30T16:44:18.607485+00:00",
     "tokens": [
       "TAO"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "0fd68b0cacf13efd",
+    "title": "New AI Breakthrough Could Threaten Google and Apple Passkeys",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2026-12-30T17:04:43.770409+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "en"
   }
