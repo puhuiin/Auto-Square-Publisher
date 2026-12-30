@@ -1,17 +1,5 @@
 [
   {
-    "id": "630439328e054a08",
-    "title": "Bitcoin (BTC), Shiba Inu (SHIB) and Hyperliquid (HYPE) Price Analysis for December 22: Volatility Surge Is Around the Corner",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-22T00:24:01.626738+00:00",
-    "tokens": [
-      "BTC",
-      "SHIB",
-      "HYPE"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "d760aa85c181cded",
     "title": "Solana Has Lost $60 Three Times. Can SOL Hold It by Year End?",
     "source": "Bitcoinist (比特币向)",
@@ -5243,6 +5231,16 @@
       "DOGE",
       "ETH",
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "65b50d0c02cca3b5",
+    "title": "PEPE’s Fight for $4.30 a Million Could Put $4.75 in Play in 2027",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-30T19:44:09.441681+00:00",
+    "tokens": [
+      "PEPE"
     ],
     "lang": "en"
   }
