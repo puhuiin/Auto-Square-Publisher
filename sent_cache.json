@@ -1,17 +1,5 @@
 [
   {
-    "id": "b88f029201df83ee",
-    "title": "IOSG|隐私币藏得住人,藏不住锁:量子、新数学,和谁在换锁",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-22T03:04:23.400928+00:00",
-    "tokens": [
-      "BTC",
-      "CKB",
-      "STRK"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "f26e062bc6e52b0b",
     "title": "评级下调至中性,Cantor Fitzgerald指出按46000美元计MARA的BTC持仓价值约9.4亿美元,并称其债务风险上升",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5239,6 +5227,16 @@
     "sent_at": "2026-12-30T22:26:26.406786+00:00",
     "tokens": [
       "ETH",
+      "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "b669518a4807171a",
+    "title": "A Bitcoin ETF promising full downside protection needs a 72.5% rebound before investors see gains",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2026-12-30T22:46:28.598585+00:00",
+    "tokens": [
       "BTC"
     ],
     "lang": "zh-CN"
