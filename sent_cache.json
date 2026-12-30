@@ -1,16 +1,5 @@
 [
   {
-    "id": "8d0fbc3165bcf4ea",
-    "title": "Solana:代币化股票 NVDAx 持有者达 25 万",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-21T16:04:21.417270+00:00",
-    "tokens": [
-      "SOL",
-      "KITE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "7f739a9ee9788076",
     "title": "Anthropic’s Claude AI Predicts a Monster Cardano Rally to $4.20: Could ADA Do It?",
     "source": "CryptoNews (全球快讯)",
@@ -5254,6 +5243,16 @@
       "XRP",
       "TAO",
       "BTC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "dc5c78e0d22741e6",
+    "title": "Largest Shiba Inu December Burner Revealed, It Is Not Coinbase",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-30T12:04:24.374739+00:00",
+    "tokens": [
+      "SHIB"
     ],
     "lang": "zh-TW"
   }
