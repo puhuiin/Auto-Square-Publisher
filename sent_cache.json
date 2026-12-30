@@ -1,17 +1,5 @@
 [
   {
-    "id": "c5a033571608f122",
-    "title": "规模仅占传统基金市场的 0.02%,DeFi 金库为何是被低估的链上生意?",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-21T14:24:20.711723+00:00",
-    "tokens": [
-      "USDC",
-      "ETH",
-      "KITE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "ff09a5007b36aa0d",
     "title": "某巨鲸高位买入2.5万枚ZEC,50天后持仓价值缩水至1608万美元",
     "source": "金色财经快讯 (聚合·RSSHub)",
@@ -5258,5 +5246,15 @@
       "TAO"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "bf24f6cb194e45f6",
+    "title": "Vadim:Bittensor 被盗相关功能被标为不可部署原型",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-30T09:44:25.045559+00:00",
+    "tokens": [
+      "TAO"
+    ],
+    "lang": "zh-TW"
   }
 ]
