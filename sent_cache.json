@@ -1,16 +1,5 @@
 [
   {
-    "id": "e27b4a0645b8e44d",
-    "title": "Coinbase Vendor Breach Exposes ID Numbers and Links to Customer Selfies",
-    "source": "Bitcoinist (比特币向)",
-    "sent_at": "2026-12-21T20:44:17.178022+00:00",
-    "tokens": [
-      "ID",
-      "KITE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "b59e80473567b14a",
     "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
     "source": "Cointelegraph (全球综合快讯)",
@@ -5243,6 +5232,17 @@
     "source": "BeInCrypto (山寨与行情)",
     "sent_at": "2026-12-30T17:04:43.770409+00:00",
     "tokens": [
+      "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "3b09b1425dc1fdb8",
+    "title": "Shiba Inu (SHIB) Attacker Drains 730,000 BONE, Sells Most of It for Just 2 ETH",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-30T17:24:53.788398+00:00",
+    "tokens": [
+      "SHIB",
       "ETH"
     ],
     "lang": "en"
