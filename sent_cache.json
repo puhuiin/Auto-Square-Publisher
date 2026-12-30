@@ -1,16 +1,5 @@
 [
   {
-    "id": "baad80c8dd37947b",
-    "title": "Top Crypto Gainers This Week: Venice Jumps 29% to Overtake Morpho",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-12-21T19:23:50.259779+00:00",
-    "tokens": [
-      "ENA",
-      "KITE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "ab25ea8da29d709d",
     "title": "BNB Price Struggles to Break $457. Can It Reach $500 Before the End of 2026?",
     "source": "NewsBTC (比特币与山寨)",
@@ -5246,6 +5235,16 @@
     "tokens": [
       "ETH",
       "UNI"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "173172a25629217e",
+    "title": "Hyperliquid Strategies再解质押24.59万枚HYPE,12月累计解质押达7500万美元",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2026-12-30T16:04:39.439399+00:00",
+    "tokens": [
+      "HYPE"
     ],
     "lang": "en"
   }
