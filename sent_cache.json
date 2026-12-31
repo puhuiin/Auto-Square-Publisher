@@ -1,16 +1,5 @@
 [
   {
-    "id": "a07fc2b1f59ec0a9",
-    "title": "Kraken 母公司 Payward 公布 xPO 首批发行方,Virgo 与 Abra 将通过代币化平台融资",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-22T14:24:41.521797+00:00",
-    "tokens": [
-      "SOL",
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "0ca9da053f9c8375",
     "title": "ZKsync启动紧急安全升级v0.34.2:以Airbender Prime替换依赖BN254的证明验证机制",
     "source": "金色财经快讯 (聚合·RSSHub)",
@@ -5229,5 +5218,17 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "9ef655922e320da1",
+    "title": "Arisk:Bittensor 攻击关联资金网络涉及至少 12 条链和 19 起事件",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-31T08:24:29.040522+00:00",
+    "tokens": [
+      "TAO",
+      "USDC",
+      "ETH"
+    ],
+    "lang": "zh-TW"
   }
 ]
