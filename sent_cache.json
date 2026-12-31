@@ -1,15 +1,5 @@
 [
   {
-    "id": "5a25747af2bb1ad7",
-    "title": "Santa Rally for Ethereum (ETH) Hinges on a Critical Development: Analyst",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-12-22T18:44:07.521601+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "4fd38578f2f5be94",
     "title": "数十亿美元数字资产转移至一次性钱包,Coinbase宣布进入Code Red",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5230,6 +5220,16 @@
     "sent_at": "2026-12-31T14:23:50.780801+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "6bfd4e1b835f89ea",
+    "title": "TON Strategy 启动 2.5 亿美元股票回购授权,计划 1 月起执行",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-31T14:44:34.964051+00:00",
+    "tokens": [
+      "GRAM"
     ],
     "lang": "en"
   }
