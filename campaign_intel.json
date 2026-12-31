@@ -24,21 +24,21 @@
       "reset_at": "2026-12-30T23:53:10.192830+00:00",
       "parked_until": "2026-12-31T06:24:01.444800+00:00"
     },
-    "CoinJournal (山寨异动)": {
-      "fails": 1,
-      "chain_at": "2026-12-31T02:44:12.993771+00:00",
-      "last_fail": "2026-12-31T02:44:12.993771+00:00"
-    },
     "ZyCrypto (新币与空投)": {
       "fails": 2,
       "chain_at": "2026-12-30T15:03:49.952664+00:00",
       "last_fail": "2026-12-31T02:23:55.995852+00:00",
       "reset_at": "2026-12-31T02:43:43.067317+00:00"
+    },
+    "CoinJournal (山寨异动)": {
+      "fails": 1,
+      "chain_at": "2026-12-31T02:44:12.993771+00:00",
+      "last_fail": "2026-12-31T02:44:12.993771+00:00"
     }
   },
   "_fallback_image": {
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
-    "date": "2026-10-18"
+    "date": "2026-10-18",
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
   "_llm_breaker": {
     "Preset-google": {
