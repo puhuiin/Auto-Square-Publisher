@@ -1,15 +1,5 @@
 [
   {
-    "id": "23974cf5bd0de1f3",
-    "title": "Michael Saylor:即使比特币明日跌至8美元,Strategy也不会被清算",
-    "source": "金色财经快讯 (聚合·RSSHub)",
-    "sent_at": "2026-12-22T11:24:05.368892+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "7b55999bf823337f",
     "title": "Bitget PoolX:锁仓 ETH 解锁 160 万枚 GEN 空投",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5229,5 +5219,15 @@
       "PEPE"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "459a2e0793de8d11",
+    "title": "某地址持有約 1403 萬美元 ZEC 空頭倉位,浮虧超 200 萬美元",
+    "source": "深潮TechFlow (中文/繁体)",
+    "sent_at": "2026-12-31T03:24:33.172646+00:00",
+    "tokens": [
+      "ZEC"
+    ],
+    "lang": "zh-CN"
   }
 ]
