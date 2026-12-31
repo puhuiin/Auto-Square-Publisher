@@ -1,27 +1,5 @@
 [
   {
-    "id": "04c643e14c5e6ae4",
-    "title": "持仓总量升至264.39万枚,DeFi Development Corp增持4950枚SOL",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-22T09:04:18.720041+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
-    "id": "d13eb00602f31d53",
-    "title": "HyperScale拟斥资150万美元采购1,000台DOGE和LTC矿机",
-    "source": "金色财经快讯 (聚合·RSSHub)",
-    "sent_at": "2026-12-22T10:24:18.142167+00:00",
-    "tokens": [
-      "DOGE",
-      "LTC",
-      "USDC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "6905cd4c7217ce97",
     "title": "Bitcoin ETFs are losing billions in a reversal even the dot-com crash failed to produce",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5228,6 +5206,27 @@
     "sent_at": "2026-12-31T01:27:36.239242+00:00",
     "tokens": [
       "ENA"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "7e6702f9b1f0e6e0",
+    "title": "星球早讯",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-31T01:44:45.625036+00:00",
+    "tokens": [
+      "TAO",
+      "ETH"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "420f6e7d30977459",
+    "title": "“1011内幕巨鲸”代理人:BTC真实抛压仍待辨别,传统指标难以准确追踪周期",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-31T01:46:48.172519+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-CN"
   }
