@@ -1,17 +1,5 @@
 [
   {
-    "id": "2e77a8a4cdcb1a5b",
-    "title": "BitMine secures 5% of ETH supply – Why its Ethereum bet isn’t over",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-12-22T11:04:10.703038+00:00",
-    "tokens": [
-      "ETH",
-      "BTC",
-      "USDC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "23974cf5bd0de1f3",
     "title": "Michael Saylor:即使比特币明日跌至8美元,Strategy也不会被清算",
     "source": "金色财经快讯 (聚合·RSSHub)",
@@ -5229,5 +5217,17 @@
       "ETH"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "cb56c85b59347e62",
+    "title": "4048万美元资产从币安转出,某巨鲸两个钱包提取5581枚PAXG和6625枚ETH",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-31T02:44:45.105837+00:00",
+    "tokens": [
+      "PAXG",
+      "ETH",
+      "PEPE"
+    ],
+    "lang": "zh-TW"
   }
 ]
