@@ -1,15 +1,5 @@
 [
   {
-    "id": "2f523d7aa6ef59f9",
-    "title": "比特币跌破 5 万美元,真正的威胁或许不是量子计算,而是美联储加息",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-23T01:44:05.925222+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "c1ea4931a3e0e3e6",
     "title": "Bitwise CIO:若宏观改善,牛市重启速度可能会比大多数人预期的更快",
     "source": "金色财经快讯 (聚合·RSSHub)",
@@ -5232,6 +5222,16 @@
     "sent_at": "2026-12-31T21:24:06.426447+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "49dbdfd4c0e99ef0",
+    "title": "DOGE extends losing streak as futures selling pressure builds",
+    "source": "CoinJournal (山寨异动)",
+    "sent_at": "2026-12-31T21:44:40.353381+00:00",
+    "tokens": [
+      "DOGE"
     ],
     "lang": "en"
   }
