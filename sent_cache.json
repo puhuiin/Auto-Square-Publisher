@@ -1,17 +1,5 @@
 [
   {
-    "id": "810edca81bd461fc",
-    "title": "Can PEPE Erase Shiba Inu’s $230M Lead Among the Top 3 Meme Coins?",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-12-22T13:44:15.905844+00:00",
-    "tokens": [
-      "PEPE",
-      "DOGE",
-      "SHIB"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "bc1af34da3f7f63d",
     "title": "BitMine 联合 Anchorage Digital、Coinbase 等成立后量子机构联盟,推动以太坊后量子迁移",
     "source": "深潮TechFlow (中文/简体)",
@@ -5229,5 +5217,17 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "4f8be09e47552382",
+    "title": "Meme币总市值2026年1月1日至11月24日下降48.4%,全年无新Meme币市值达10亿美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-31T07:24:17.289206+00:00",
+    "tokens": [
+      "DOGE",
+      "SHIB",
+      "PEPE"
+    ],
+    "lang": "zh-TW"
   }
 ]
