@@ -1,15 +1,5 @@
 [
   {
-    "id": "02d3a8455dc13f4f",
-    "title": "Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand",
-    "source": "Bitcoin Magazine (比特币核心)",
-    "sent_at": "2026-12-23T00:24:27.503251+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "4892fa9406542f9d",
     "title": "Coinbase加密市场2027年展望:持有者收益率或成代币估值标准,美联储或在下半年暂停加息甚至降息",
     "source": "金色财经快讯 (聚合·RSSHub)",
@@ -5232,6 +5222,16 @@
     "tokens": [
       "XRP",
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "9ef05ae1ac197c2f",
+    "title": "Dogecoin’s 61% Fall Leaves Bulls a Six Cent Test for 2027",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2026-12-31T19:44:07.661742+00:00",
+    "tokens": [
+      "DOGE"
     ],
     "lang": "en"
   }
