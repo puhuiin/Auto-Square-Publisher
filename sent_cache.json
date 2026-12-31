@@ -1,16 +1,5 @@
 [
   {
-    "id": "5e0bf7d219fc9b66",
-    "title": "ApeChain Launches App for Switch to Chainlink CCIP",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-22T18:04:24.894581+00:00",
-    "tokens": [
-      "USDC",
-      "LINK"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "3bd4b0d885bcf570",
     "title": "EMURGO and Yoroi Retire as Cardano Voting Delegates",
     "source": "The Defiant (DeFi 深度)",
@@ -5233,5 +5222,15 @@
       "SHIB"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "dbd68aafc60f68ba",
+    "title": "Dogecoin (DOGE) Was 'Fake Money' to Goat Simulator Devs, Co-Founder Billy Markus Says",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-31T14:04:50.931547+00:00",
+    "tokens": [
+      "DOGE"
+    ],
+    "lang": "en"
   }
 ]
