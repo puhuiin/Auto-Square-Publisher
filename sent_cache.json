@@ -1,15 +1,5 @@
 [
   {
-    "id": "788e46c8346a4e3c",
-    "title": "TON Strategy CFO兼COO与总法律顾问将于1月31日离任",
-    "source": "金色财经快讯 (聚合·RSSHub)",
-    "sent_at": "2026-12-22T16:24:34.221233+00:00",
-    "tokens": [
-      "GRAM"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "bc21a05d7fcc6bd4",
     "title": "Glassnode:比特币或在 4.1 万至 5.1 万美元区间整理",
     "source": "深潮TechFlow (中文/简体)",
@@ -5229,6 +5219,16 @@
     "sent_at": "2026-12-31T11:44:13.722931+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "18fc2c2967fd35ab",
+    "title": "Enormous Shiba Inu (SHIB) Outflow: 433 Billion Token Accumulation Spotted",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-31T12:04:12.712307+00:00",
+    "tokens": [
+      "SHIB"
     ],
     "lang": "zh-TW"
   }
