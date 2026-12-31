@@ -17,28 +17,28 @@
   "strategy_guidance": "优先追今日截止的 ICNT Alpha 交易竞赛，用“最后冲刺清单/任务复盘/抄作业”角度做短帖，开头点明时间节奏并引导读者在评论区交流完成进度。把 New Year Festival、Spot Trading Tournament S20、USD1 持仓活动与日常行情快讯绑定，每帖附一个可互动问题或任务拆解，引导读者参与评论/互动拿奖励，提升 Write2Earn 曝光。涉及合约或新产品时只做规则拆解与风险提示，不做收益暗示。",
   "last_updated": "2026-12-31T17:44:15.104573Z",
   "_feed_health": {
-    "金色财经快讯 (聚合·RSSHub)": {
-      "fails": 1,
-      "chain_at": "2026-12-31T16:03:49.405617+00:00",
-      "last_fail": "2026-12-31T17:44:33.084302+00:00",
-      "reset_at": "2026-12-31T18:23:51.373669+00:00"
-    },
     "ZyCrypto (新币与空投)": {
       "fails": 1,
       "chain_at": "2026-12-31T11:43:52.712118+00:00",
       "last_fail": "2026-12-31T18:03:50.663380+00:00",
-      "reset_at": "2026-12-31T18:23:50.670692+00:00"
+      "reset_at": "2026-12-31T18:43:31.346954+00:00"
+    },
+    "金色财经快讯 (聚合·RSSHub)": {
+      "fails": 1,
+      "chain_at": "2026-12-31T16:03:49.405617+00:00",
+      "last_fail": "2026-12-31T17:44:33.084302+00:00",
+      "reset_at": "2026-12-31T18:43:41.335009+00:00"
     }
   },
   "_fallback_image": {
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
-    "date": "2026-10-18"
+    "date": "2026-10-18",
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-12-31",
   "_publish_park": {},
   "_intel_refresh_fail": {},
-  "_img_rot": 2360,
+  "_img_rot": 2361,
   "_alert_state": {},
   "_risk_blocked": {
     "59c9313a0d31229b": "2026-10-15T02:05:13.455146+00:00",
