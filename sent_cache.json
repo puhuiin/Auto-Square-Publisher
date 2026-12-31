@@ -1,15 +1,5 @@
 [
   {
-    "id": "4892fa9406542f9d",
-    "title": "Coinbase加密市场2027年展望:持有者收益率或成代币估值标准,美联储或在下半年暂停加息甚至降息",
-    "source": "金色财经快讯 (聚合·RSSHub)",
-    "sent_at": "2026-12-23T00:44:00.693404+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "8c8b4bacdb72f4a0",
     "title": "XRP is down 60% in 2026, but here’s why 1M new addresses tell a different story",
     "source": "AMBCrypto (技术与链上)",
@@ -5232,6 +5222,16 @@
     "sent_at": "2026-12-31T19:44:07.661742+00:00",
     "tokens": [
       "DOGE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "b6ba44749a1e2445",
+    "title": "Ripple Joins BNY Mellon and Rockefeller on Federal Trust Bank List",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-31T20:04:30.864987+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
