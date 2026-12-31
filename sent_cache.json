@@ -1,16 +1,5 @@
 [
   {
-    "id": "0ca9da053f9c8375",
-    "title": "ZKsync启动紧急安全升级v0.34.2:以Airbender Prime替换依赖BN254的证明验证机制",
-    "source": "金色财经快讯 (聚合·RSSHub)",
-    "sent_at": "2026-12-22T14:44:03.001849+00:00",
-    "tokens": [
-      "ZK",
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "8f2d2665c0d2e7d3",
     "title": "Solana基金会设定2027年增长目标,RWA与稳定币规模分别达500亿美元和250亿美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5230,5 +5219,17 @@
       "ETH"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "016690269f3a99a3",
+    "title": "XT 广场正式上线:你的交易思路,值得被看见",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-31T09:44:16.855968+00:00",
+    "tokens": [
+      "BTC",
+      "ETH",
+      "SOL"
+    ],
+    "lang": "zh-CN"
   }
 ]
