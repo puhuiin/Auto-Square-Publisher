@@ -1,15 +1,5 @@
 [
   {
-    "id": "56134000cdb9c62e",
-    "title": "Anthropic’s Claude Publishes Notes Reviewing Bitcoin’s Proposed Quantum Cryptography Upgrade",
-    "source": "Bitcoin Magazine (比特币核心)",
-    "sent_at": "2026-12-22T21:24:07.762077+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "1a7e1599dc768e3d",
     "title": "Polymarket:比特币2028年底前激活抗量子数字签名共识升级概率84%",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5231,6 +5221,16 @@
     "sent_at": "2026-12-31T17:04:34.151461+00:00",
     "tokens": [
       "HYPE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "784c07056b540768",
+    "title": "Bittensor Hack Drains Five Wallets, Developers Secure 70,000 TAO",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2026-12-31T17:23:57.019722+00:00",
+    "tokens": [
+      "TAO"
     ],
     "lang": "en"
   }
