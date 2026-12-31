@@ -1,15 +1,5 @@
 [
   {
-    "id": "7628fbf1fd95a97d",
-    "title": "加密早报:英伟达制定应急继任计划,Anthropic 公开密码学研究笔记仓库",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-23T01:05:28.565668+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "4084b1e3050d721e",
     "title": "某巨鲸追涨买入4162.91亿枚PEPE,价值167万美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5232,6 +5222,16 @@
     "sent_at": "2026-12-31T20:24:31.250157+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "66eb602e0ee32eae",
+    "title": "CryptoQuant:比特币 2027 年最高或达 9.9 万美元",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-31T20:44:01.608773+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
