@@ -17,11 +17,6 @@
   "strategy_guidance": "优先追贴“Trade Futures & Win This December”：12 月仅剩两天，按“活动冲刺/抄作业”节奏拆任务清单、时间线与风险提示，并在快讯中带新上线 TradFi 永续与 Season 20 GENIUS 交易赛入口，引导读者参与评论/互动拿奖励。次优先追“Hold USD1（2027-01-01）”与 New Year Festival，把 USD1 持仓快讯、Earn NIGHT、USDT-USDC 转换和每日 Options 零行权费做成活动复盘/任务解读，统一挂 #Write2Earn #BinanceSquare #Futures #TradingTournament #NewYearFestival，只追当期活动热度，不将活动参与与交易获利暗示挂钩。",
   "last_updated": "2026-12-30T17:04:13.048746Z",
   "_feed_health": {
-    "CoinJournal (山寨异动)": {
-      "fails": 2,
-      "chain_at": "2026-12-31T02:44:12.993771+00:00",
-      "last_fail": "2026-12-31T03:24:10.686886+00:00"
-    },
     "金色财经快讯 (聚合·RSSHub)": {
       "fails": 3,
       "chain_at": "2026-12-29T15:44:05.727879+00:00",
@@ -33,7 +28,13 @@
       "fails": 2,
       "chain_at": "2026-12-30T15:03:49.952664+00:00",
       "last_fail": "2026-12-31T02:23:55.995852+00:00",
-      "reset_at": "2026-12-31T03:23:40.907704+00:00"
+      "reset_at": "2026-12-31T04:23:36.790707+00:00"
+    },
+    "CoinJournal (山寨异动)": {
+      "fails": 3,
+      "chain_at": "2026-12-31T02:44:12.993771+00:00",
+      "last_fail": "2026-12-31T04:24:06.913344+00:00",
+      "parked_until": "2026-12-31T10:24:06.913344+00:00"
     }
   },
   "_fallback_image": {
@@ -50,11 +51,11 @@
   "_article_sent_date": "2026-12-31",
   "_publish_park": {},
   "_intel_refresh_fail": {},
-  "_img_rot": 2338,
+  "_img_rot": 2339,
   "_alert_state": {},
   "_risk_blocked": {
-    "59c9313a0d31229b": "2026-10-15T02:05:13.455146+00:00",
-    "2bc19773f7e670f5": "2026-12-25T09:44:08.524638+00:00"
+    "2bc19773f7e670f5": "2026-12-25T09:44:08.524638+00:00",
+    "59c9313a0d31229b": "2026-10-15T02:05:13.455146+00:00"
   },
   "notes": "已剔除标题日期早于 2026-11-25 的竞赛与理财活动（RIVER 11-24、PIEVERSE 11-20、Binance Earn USDC/USDT 灵活产品 11-22、KII 11-18）；11-25 的 bStocks 新增抵押资产与新交易对、11-20 的 TradFi 永续合约为公告日，仅作背景使用。",
   "_floor_hits": {
