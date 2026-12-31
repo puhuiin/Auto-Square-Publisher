@@ -1,26 +1,5 @@
 [
   {
-    "id": "130666c8f69f9d9a",
-    "title": "Zcash Price Slips Below $600 After Wiping Out a 4 Day Rally",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-12-22T06:44:44.688756+00:00",
-    "tokens": [
-      "ZEC",
-      "KITE"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "8da5fcc152665320",
-    "title": "DexFi两个管理签名账户遭入侵,已确认856.97枚ETH被转至10个地址",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-22T07:04:27.242478+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "0fcb41bfcc2fcf2a",
     "title": "HTX Research|门罗币(XMR)深度研报:隐私赛道重估与强制隐私的结构性价值",
     "source": "深潮TechFlow (中文/简体)",
@@ -5235,6 +5214,26 @@
       "ZEC",
       "DOGE",
       "SHIB"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "10d755302dc99569",
+    "title": "Shibarium团队称攻击后已转移1460万枚BONE,足以覆盖质押用户约1100万枚BONE",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-31T00:44:18.287332+00:00",
+    "tokens": [
+      "SHIB"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "c17087dd4341c92f",
+    "title": "Anthropic 遭集体诉讼,被指借 Claude 桌面版隐藏程序采集用户硬件信息",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-31T00:48:18.048929+00:00",
+    "tokens": [
+      "ID"
     ],
     "lang": "zh-CN"
   }
