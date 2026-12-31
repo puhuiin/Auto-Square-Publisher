@@ -1,15 +1,5 @@
 [
   {
-    "id": "8cb903b88f9451d9",
-    "title": "Flare’s 148 million XRP vault reveals why backing and liquidity are different",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-23T00:07:57.810425+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "02d3a8455dc13f4f",
     "title": "Dhaval Joshi: AI’s Hidden Depreciation Risk Could Force the Fed’s Hand",
     "source": "Bitcoin Magazine (比特币核心)",
@@ -5231,6 +5221,17 @@
     "sent_at": "2026-12-31T19:04:30.318724+00:00",
     "tokens": [
       "ZEC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "043ff36af8c9d91d",
+    "title": "Ripple’s Big Year, Bitcoin’s Brutal Price Crash, Quantum Scare and Other Top Crypto Stories of 2026",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-31T19:24:15.950382+00:00",
+    "tokens": [
+      "XRP",
+      "BTC"
     ],
     "lang": "en"
   }
