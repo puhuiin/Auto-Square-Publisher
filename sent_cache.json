@@ -1,15 +1,5 @@
 [
   {
-    "id": "a8022e268b135e53",
-    "title": "Shiba Inu: Shibarium Explorer Still Down: Connectivity Error or Temporary Outage?",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-22T19:44:06.809277+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "5dae420545f48417",
     "title": "XRP Price Prediction: Is $0.72 Next After Two Failed Runs at $0.80?",
     "source": "Bitcoinist (比特币向)",
@@ -5230,6 +5220,16 @@
     "sent_at": "2026-12-31T15:24:17.301939+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "65afa23f854552a5",
+    "title": "StarkWare CEO敦促加快后量子迁移,测试网计划于1月17日上线",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-31T15:44:15.321841+00:00",
+    "tokens": [
+      "STRK"
     ],
     "lang": "en"
   }
