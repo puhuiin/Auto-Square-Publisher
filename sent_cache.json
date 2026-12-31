@@ -1,15 +1,5 @@
 [
   {
-    "id": "4391308e66b08d03",
-    "title": "Backpack 现已支持 200 个美股代码",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-22T22:24:13.244472+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "187c5ba2dfe77c06",
     "title": "Cardano targets AI payments with tools for agents to pay in ADA",
     "source": "ZyCrypto (新币与空投)",
@@ -5233,6 +5223,16 @@
     "tokens": [
       "DOGE",
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "7bb7038499f70fac",
+    "title": "Binance Platform Announces Asset Delistings in 2027: This Stablecoin Affected",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-31T18:24:13.165142+00:00",
+    "tokens": [
+      "TUSD"
     ],
     "lang": "en"
   }
