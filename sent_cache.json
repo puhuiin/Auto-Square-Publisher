@@ -1,15 +1,5 @@
 [
   {
-    "id": "8c8b4bacdb72f4a0",
-    "title": "XRP is down 60% in 2026, but here’s why 1M new addresses tell a different story",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-12-23T00:47:42.919394+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "7628fbf1fd95a97d",
     "title": "加密早报:英伟达制定应急继任计划,Anthropic 公开密码学研究笔记仓库",
     "source": "深潮TechFlow (中文/简体)",
@@ -5230,6 +5220,16 @@
     "title": "Ripple Joins BNY Mellon and Rockefeller on Federal Trust Bank List",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
     "sent_at": "2026-12-31T20:04:30.864987+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "27703ad896d05c7b",
+    "title": "XRP Ledger: 3 Million Threshold on the Verge of Breaking in the Next 24 Hours",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-31T20:24:31.250157+00:00",
     "tokens": [
       "XRP"
     ],
