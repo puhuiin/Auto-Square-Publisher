@@ -1,18 +1,5 @@
 [
   {
-    "id": "ea7d7f3f4a57aab2",
-    "title": "韩国散户加密美股投资大转向:Bitmine买盘缩水82.5%,Strategy登顶买入榜",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-22T04:44:00.445272+00:00",
-    "tokens": [
-      "USDC",
-      "ETH",
-      "BTC",
-      "KITE"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "157ab41bfd4a9e69",
     "title": "Gate CMO Kyle Chiu 于 Entrepreneur ME 发表专栏,探讨品牌长期价值与安全信任建设",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5236,6 +5223,16 @@
     "sent_at": "2026-12-30T23:53:38.093959+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "0e97c458e6aa6099",
+    "title": "某巨鲸疑似清仓2913枚ETH,20分钟前向币安充值价值462万美元的ETH",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-31T00:11:34.676220+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "zh-CN"
   }
