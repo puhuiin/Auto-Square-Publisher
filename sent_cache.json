@@ -1,15 +1,5 @@
 [
   {
-    "id": "d8793da37debe480",
-    "title": "Formation与DigiFT拟将SBI日本高股息股票基金代币引入Solana DeFi",
-    "source": "金色财经快讯 (聚合·RSSHub)",
-    "sent_at": "2026-12-22T17:24:02.885548+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "69abe4412653fbd9",
     "title": "Solana to Bring Blockchain Services to Mobile Plans in South Korea",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5229,6 +5219,18 @@
     "sent_at": "2026-12-31T12:44:10.723725+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "11de6441cb410ba6",
+    "title": "涉多链DeFi攻击地址再参与Meta Whale漏洞事件,累计涉及10起安全事件",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-31T13:04:14.083277+00:00",
+    "tokens": [
+      "POL",
+      "BNB",
+      "ETH"
     ],
     "lang": "zh-TW"
   }
