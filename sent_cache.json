@@ -1,16 +1,5 @@
 [
   {
-    "id": "357a35aab9ad049d",
-    "title": "受影响质押者可全额提回被盗前余额,Lavarage公布恢复方案",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-22T16:04:10.926821+00:00",
-    "tokens": [
-      "SOL",
-      "USDC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "788e46c8346a4e3c",
     "title": "TON Strategy CFO兼COO与总法律顾问将于1月31日离任",
     "source": "金色财经快讯 (聚合·RSSHub)",
@@ -5232,5 +5221,15 @@
       "ETH"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "171ae62e4f7bf45f",
+    "title": "Velocity Says It Went Offline and Returned User Funds",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2026-12-31T11:44:13.722931+00:00",
+    "tokens": [
+      "SOL"
+    ],
+    "lang": "zh-TW"
   }
 ]

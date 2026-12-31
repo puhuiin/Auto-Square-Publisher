@@ -21,7 +21,7 @@
       "fails": 1,
       "chain_at": "2026-12-31T06:43:37.014734+00:00",
       "last_fail": "2026-12-31T10:43:33.238220+00:00",
-      "reset_at": "2026-12-31T11:23:38.805558+00:00"
+      "reset_at": "2026-12-31T11:43:52.924567+00:00"
     },
     "金色财经快讯 (聚合·RSSHub)": {
       "fails": 3,
@@ -29,11 +29,16 @@
       "last_fail": "2026-12-31T09:43:54.349522+00:00",
       "reset_at": "2026-12-31T07:23:50.495760+00:00",
       "parked_until": "2026-12-31T15:43:54.349522+00:00"
+    },
+    "ZyCrypto (新币与空投)": {
+      "fails": 1,
+      "chain_at": "2026-12-31T11:43:52.712118+00:00",
+      "last_fail": "2026-12-31T11:43:52.712118+00:00"
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-12-31",
