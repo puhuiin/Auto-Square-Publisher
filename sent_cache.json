@@ -1,17 +1,5 @@
 [
   {
-    "id": "df6769d45680c6f8",
-    "title": "Anthropic’s Claude Ignites Bitcoin and Zcash Rally With Quantum Research",
-    "source": "Bitcoin.com (比特币主线与机构)",
-    "sent_at": "2026-12-23T00:04:32.402310+00:00",
-    "tokens": [
-      "BTC",
-      "ZEC",
-      "ONDO"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "8cb903b88f9451d9",
     "title": "Flare’s 148 million XRP vault reveals why backing and liquidity are different",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5233,6 +5221,16 @@
     "sent_at": "2026-12-31T18:44:00.844844+00:00",
     "tokens": [
       "SHIB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "47828b941819dfee",
+    "title": "Zcash targets January 2027 for post-quantum private payments",
+    "source": "CoinJournal (山寨异动)",
+    "sent_at": "2026-12-31T19:04:30.318724+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "en"
   }
