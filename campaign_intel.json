@@ -21,27 +21,25 @@
       "fails": 2,
       "chain_at": "2026-12-31T16:03:49.405617+00:00",
       "last_fail": "2026-12-31T20:23:46.137193+00:00",
-      "reset_at": "2026-12-31T20:43:36.656294+00:00"
+      "reset_at": "2026-12-31T20:59:16.805698+00:00"
+    },
+    "深潮TechFlow (中文/繁体)": {
+      "fails": 1,
+      "chain_at": "2026-12-31T20:59:32.197833+00:00",
+      "last_fail": "2026-12-31T20:59:32.197833+00:00"
     },
     "ZyCrypto (新币与空投)": {
       "fails": 1,
       "chain_at": "2026-12-31T11:43:52.712118+00:00",
       "last_fail": "2026-12-31T18:03:50.663380+00:00",
-      "reset_at": "2026-12-31T20:43:36.301572+00:00"
+      "reset_at": "2026-12-31T20:59:15.887559+00:00"
     }
   },
   "_fallback_image": {
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
-    "date": "2026-10-18"
+    "date": "2026-10-18",
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
-  "_llm_breaker": {
-    "Preset-google": {
-      "last_fail": "2026-12-31T20:04:11.835240+00:00",
-      "cooldown_until": "2026-12-31T20:44:11.835223+00:00",
-      "cleared_at": "2026-12-31T19:24:02.531734+00:00",
-      "fails": 3
-    }
-  },
+  "_llm_breaker": {},
   "_article_sent_date": "2026-12-31",
   "_publish_park": {},
   "_intel_refresh_fail": {},
