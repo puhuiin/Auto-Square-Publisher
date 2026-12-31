@@ -1,15 +1,5 @@
 [
   {
-    "id": "69abe4412653fbd9",
-    "title": "Solana to Bring Blockchain Services to Mobile Plans in South Korea",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-22T17:44:14.851192+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "5e0bf7d219fc9b66",
     "title": "ApeChain Launches App for Switch to Chainlink CCIP",
     "source": "The Defiant (DeFi 深度)",
@@ -5231,6 +5221,16 @@
       "POL",
       "BNB",
       "ETH"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "36693e4aada5cc2a",
+    "title": "2021 Shiba Inu Whale Breaks Silence, Moves $700,000 to Binance Before 2027",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-31T13:44:38.219940+00:00",
+    "tokens": [
+      "SHIB"
     ],
     "lang": "zh-TW"
   }
