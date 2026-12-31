@@ -1,29 +1,5 @@
 [
   {
-    "id": "3811a038ddd2eaea",
-    "title": "币安杠杆将于今日 17 时下架 INIT",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-22T08:04:22.504280+00:00",
-    "tokens": [
-      "INIT",
-      "USDC",
-      "KITE"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "d08324ee363cf327",
-    "title": "分析师Ignas:明年7月的反洗钱法规,或导致ZEC在欧盟市场被下架",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-22T08:44:16.007498+00:00",
-    "tokens": [
-      "ZEC",
-      "BTC",
-      "KITE"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "04c643e14c5e6ae4",
     "title": "持仓总量升至264.39万枚,DeFi Development Corp增持4950枚SOL",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5232,6 +5208,26 @@
     "sent_at": "2026-12-31T01:05:44.711521+00:00",
     "tokens": [
       "ONDO"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "d1900a66de75e53b",
+    "title": "美国HYPE、NEAR现货ETF单日合计净流入163.50万美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-31T01:24:12.624361+00:00",
+    "tokens": [
+      "HYPE"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "90a4ec4f81995905",
+    "title": "Ethena早期投资人的一个地址将4518.6万枚ENA转入OKX,价值579万美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-31T01:27:36.239242+00:00",
+    "tokens": [
+      "ENA"
     ],
     "lang": "zh-CN"
   }

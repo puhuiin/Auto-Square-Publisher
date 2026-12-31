@@ -17,18 +17,18 @@
   "strategy_guidance": "优先追贴“Trade Futures & Win This December”：12 月仅剩两天，按“活动冲刺/抄作业”节奏拆任务清单、时间线与风险提示，并在快讯中带新上线 TradFi 永续与 Season 20 GENIUS 交易赛入口，引导读者参与评论/互动拿奖励。次优先追“Hold USD1（2027-01-01）”与 New Year Festival，把 USD1 持仓快讯、Earn NIGHT、USDT-USDC 转换和每日 Options 零行权费做成活动复盘/任务解读，统一挂 #Write2Earn #BinanceSquare #Futures #TradingTournament #NewYearFestival，只追当期活动热度，不将活动参与与交易获利暗示挂钩。",
   "last_updated": "2026-12-30T17:04:13.048746Z",
   "_feed_health": {
+    "ZyCrypto (新币与空投)": {
+      "fails": 1,
+      "chain_at": "2026-12-30T15:03:49.952664+00:00",
+      "last_fail": "2026-12-31T00:43:53.842011+00:00",
+      "reset_at": "2026-12-31T01:23:37.921636+00:00"
+    },
     "金色财经快讯 (聚合·RSSHub)": {
       "fails": 3,
       "chain_at": "2026-12-29T15:44:05.727879+00:00",
       "last_fail": "2026-12-31T00:24:01.444800+00:00",
       "reset_at": "2026-12-30T23:53:10.192830+00:00",
       "parked_until": "2026-12-31T06:24:01.444800+00:00"
-    },
-    "ZyCrypto (新币与空投)": {
-      "fails": 1,
-      "chain_at": "2026-12-30T15:03:49.952664+00:00",
-      "last_fail": "2026-12-31T00:43:53.842011+00:00",
-      "reset_at": "2026-12-31T01:03:36.437417+00:00"
     }
   },
   "_fallback_image": {
@@ -37,15 +37,15 @@
   },
   "_llm_breaker": {
     "Preset-google": {
-      "cooldown_until": "2026-12-31T03:06:33.726921+00:00",
       "last_fail": "2026-12-30T23:06:33.726935+00:00",
+      "cooldown_until": "2026-12-31T03:06:33.726921+00:00",
       "fails": 6
     }
   },
   "_article_sent_date": "2026-12-31",
   "_publish_park": {},
   "_intel_refresh_fail": {},
-  "_img_rot": 2332,
+  "_img_rot": 2334,
   "_alert_state": {},
   "_risk_blocked": {
     "2bc19773f7e670f5": "2026-12-25T09:44:08.524638+00:00",
