@@ -17,11 +17,11 @@
   "strategy_guidance": "最紧迫的是“Trade Futures & Win This December”（今天为12月最后一天，按最后冲刺节奏优先追贴），用“任务冲刺清单/复盘/抄作业”角度拆解完成路径；次紧迫关注“Hold USD1”（2027-01-01截止）与 New Year Festival 的跨年收尾。日常快讯应挂接 Spot Trading Tournament Season 20、Futures/TradFi 新合约、Earn Holiday 与 Starter Pack 等未截止或公告类话题，配官方活动入口和互动问题，引导读者参与评论/互动拿奖励、追当期活动热度，不承诺任何交易收益。",
   "last_updated": "2026-12-31T05:24:06.294295Z",
   "_feed_health": {
-    "ZyCrypto (新币与空投)": {
+    "CryptoPotato (山寨币/Meme热点)": {
       "fails": 1,
-      "chain_at": "2026-12-31T11:43:52.712118+00:00",
-      "last_fail": "2026-12-31T13:03:49.875398+00:00",
-      "reset_at": "2026-12-31T12:43:40.536613+00:00"
+      "chain_at": "2026-12-31T06:43:37.014734+00:00",
+      "last_fail": "2026-12-31T10:43:33.238220+00:00",
+      "reset_at": "2026-12-31T13:03:49.947314+00:00"
     },
     "金色财经快讯 (聚合·RSSHub)": {
       "fails": 3,
@@ -30,16 +30,16 @@
       "reset_at": "2026-12-31T07:23:50.495760+00:00",
       "parked_until": "2026-12-31T15:43:54.349522+00:00"
     },
-    "CryptoPotato (山寨币/Meme热点)": {
+    "ZyCrypto (新币与空投)": {
       "fails": 1,
-      "chain_at": "2026-12-31T06:43:37.014734+00:00",
-      "last_fail": "2026-12-31T10:43:33.238220+00:00",
-      "reset_at": "2026-12-31T13:03:49.947314+00:00"
+      "chain_at": "2026-12-31T11:43:52.712118+00:00",
+      "last_fail": "2026-12-31T13:03:49.875398+00:00",
+      "reset_at": "2026-12-31T12:43:40.536613+00:00"
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-12-31",
