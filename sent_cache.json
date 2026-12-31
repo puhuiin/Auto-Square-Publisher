@@ -1,15 +1,5 @@
 [
   {
-    "id": "3bd4b0d885bcf570",
-    "title": "EMURGO and Yoroi Retire as Cardano Voting Delegates",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-22T18:24:22.314297+00:00",
-    "tokens": [
-      "ADA"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "5a25747af2bb1ad7",
     "title": "Santa Rally for Ethereum (ETH) Hinges on a Critical Development: Analyst",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5230,6 +5220,16 @@
     "sent_at": "2026-12-31T14:04:50.931547+00:00",
     "tokens": [
       "DOGE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "68bb9abc34b3c5da",
+    "title": "XRP Ledger Test Network Hits Record 14,185 Transactions per Second",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-31T14:23:50.780801+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "en"
   }
