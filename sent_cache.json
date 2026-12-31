@@ -1,15 +1,5 @@
 [
   {
-    "id": "6df3d32f068b8995",
-    "title": "美股多类股票上涨,包括Zcash概念、油轮运输概念",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-22T20:44:48.745696+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "eea476c83cdde058",
     "title": "Zcash Price Rallies 17% After Anthropic Praises Its Cryptographic Design",
     "source": "BeInCrypto (山寨与行情)",
@@ -5229,6 +5219,18 @@
     "sent_at": "2026-12-31T16:24:10.516449+00:00",
     "tokens": [
       "TRX"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "29300e5e21ea0a48",
+    "title": "过去 24 小时全网爆仓 7.85 亿美元,空单爆仓占比 71.5%",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2026-12-31T16:44:17.999456+00:00",
+    "tokens": [
+      "BTC",
+      "ETH",
+      "HYPE"
     ],
     "lang": "en"
   }
