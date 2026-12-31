@@ -1,15 +1,5 @@
 [
   {
-    "id": "2e70c01ad2243b0e",
-    "title": "Schiff Urges Saylor to Admit Bitcoin Failure to Avoid Bankruptcy",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-22T19:24:01.624399+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "a8022e268b135e53",
     "title": "Shiba Inu: Shibarium Explorer Still Down: Connectivity Error or Temporary Outage?",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5230,6 +5220,16 @@
     "sent_at": "2026-12-31T15:04:00.495703+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "ce5e7a344104ad8f",
+    "title": "币安被盗约63亿美元,2026年加密行业黑客损失截至12月14日达96亿美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-31T15:24:17.301939+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
