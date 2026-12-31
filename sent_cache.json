@@ -1,15 +1,5 @@
 [
   {
-    "id": "8f2d2665c0d2e7d3",
-    "title": "Solana基金会设定2027年增长目标,RWA与稳定币规模分别达500亿美元和250亿美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-22T15:05:11.136830+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "801e0d4f885ba486",
     "title": "TON Strategy 宣布高管过渡,CFO 兼 COO Sarah Olsen 与总法律顾问 Mary Marbach 将于 2027 年 1 月 31 日离任",
     "source": "深潮TechFlow (中文/简体)",
@@ -5231,5 +5221,15 @@
       "SOL"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "1fc701f3fe8e7420",
+    "title": "Zcash (ZEC) Becomes Whales' Favorite: $23 Million in 24 Hours",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2026-12-31T10:04:45.025932+00:00",
+    "tokens": [
+      "ZEC"
+    ],
+    "lang": "zh-TW"
   }
 ]
