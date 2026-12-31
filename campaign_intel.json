@@ -21,13 +21,13 @@
       "fails": 1,
       "chain_at": "2026-12-31T11:43:52.712118+00:00",
       "last_fail": "2026-12-31T11:43:52.712118+00:00",
-      "reset_at": "2026-12-31T12:23:37.187822+00:00"
+      "reset_at": "2026-12-31T12:43:40.536613+00:00"
     },
     "CryptoPotato (山寨币/Meme热点)": {
       "fails": 1,
       "chain_at": "2026-12-31T06:43:37.014734+00:00",
       "last_fail": "2026-12-31T10:43:33.238220+00:00",
-      "reset_at": "2026-12-31T12:23:36.933043+00:00"
+      "reset_at": "2026-12-31T12:43:40.048837+00:00"
     },
     "金色财经快讯 (聚合·RSSHub)": {
       "fails": 3,
@@ -38,14 +38,14 @@
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2026-12-31",
   "_publish_park": {},
   "_intel_refresh_fail": {},
-  "_img_rot": 2345,
+  "_img_rot": 2346,
   "_alert_state": {},
   "_risk_blocked": {
     "59c9313a0d31229b": "2026-10-15T02:05:13.455146+00:00",

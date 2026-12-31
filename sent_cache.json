@@ -1,15 +1,5 @@
 [
   {
-    "id": "593a7fce7f146abc",
-    "title": "Bitmax Shares Surge 30% as Firm Plans to Sell All Its Bitcoin",
-    "source": "Bitcoin.com (比特币主线与机构)",
-    "sent_at": "2026-12-22T17:04:12.821696+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "d8793da37debe480",
     "title": "Formation与DigiFT拟将SBI日本高股息股票基金代币引入Solana DeFi",
     "source": "金色财经快讯 (聚合·RSSHub)",
@@ -5229,6 +5219,16 @@
     "sent_at": "2026-12-31T12:24:36.875240+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "defafa9877951d9b",
+    "title": "Purpose Investments公布2026年最终年度资本利得与收益分配",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2026-12-31T12:44:10.723725+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "zh-TW"
   }
