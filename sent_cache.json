@@ -1,25 +1,5 @@
 [
   {
-    "id": "111fa88674fa9656",
-    "title": "巨鲸 6 日内从 OKX 提取近 2 万枚 ZEC",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-23T09:24:04.696732+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
-    "id": "74cad9738c5dd74a",
-    "title": "Dogecoin Issues Security Warning Following DOGE.GAY Bridge Hack",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-23T10:44:01.102475+00:00",
-    "tokens": [
-      "DOGE"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "9ad5b89a12fe3429",
     "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
     "source": "Decrypt (Web3/AI/Meme)",
@@ -5221,6 +5201,26 @@
     "sent_at": "2027-01-01T01:26:11.598175+00:00",
     "tokens": [
       "QNT"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "35dde100d6673592",
+    "title": "MicroStrategy's New Financial Experiment Puts MSTR Stock on the Line",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2027-01-01T01:43:56.633013+00:00",
+    "tokens": [
+      "STRK"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "84b9d2eb0f9687d0",
+    "title": "Cardano’s 63% Fall Nearly Tripled ADA Cost of a $1 Million Budget",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2027-01-01T01:48:03.175565+00:00",
+    "tokens": [
+      "ADA"
     ],
     "lang": "zh-CN"
   }
