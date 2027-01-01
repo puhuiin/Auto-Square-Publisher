@@ -1,15 +1,5 @@
 [
   {
-    "id": "ddce123f92f8e99c",
-    "title": "Coinbase 2027 展望:比特幣抗量子時間變短,ETF 能否重回買盤、AI 代理會不會用穩定幣付款成焦點",
-    "source": "BlockTempo (动区动趋中文/台湾繁体)",
-    "sent_at": "2026-12-23T16:04:29.184203+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "d546db1598ee70a8",
     "title": "How This DeFi Founder Lost Almost Everything to Leverage and Bad Decisions",
     "source": "CryptoPotato (山寨币/Meme热点)",
@@ -5225,5 +5215,15 @@
       "SHIB"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "92a6e4c88b6f7f11",
+    "title": "比特幣 2026 年跌 43%:現貨 ETF 首見年度淨流出",
+    "source": "BlockTempo (动区动趋中文/台湾繁体)",
+    "sent_at": "2027-01-01T11:03:52.603891+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
   }
 ]
