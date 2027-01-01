@@ -1,15 +1,5 @@
 [
   {
-    "id": "a430b59bd4c52173",
-    "title": "XRP net depositing wallets surge by 105% on Binance — Another wave of selling next?",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-12-23T22:23:55.519621+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "a7468e965e0ecae0",
     "title": "Sui Group Gets Nasdaq Warning Over $1 Minimum Bid",
     "source": "The Defiant (DeFi 深度)",
@@ -5222,6 +5212,16 @@
     "title": "Bitcoin options show little relief in sight after US jobs and inflation reports",
     "source": "CryptoSlate (新赛道与代币经济)",
     "sent_at": "2027-01-01T17:44:44.434389+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "21c627b207cbdb2b",
+    "title": "中本聪时代早期矿工转移1.54万枚比特币,价值约7.14亿美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2027-01-01T18:04:07.515515+00:00",
     "tokens": [
       "BTC"
     ],
