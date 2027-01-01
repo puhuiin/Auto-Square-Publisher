@@ -1,15 +1,5 @@
 [
   {
-    "id": "2bda511099ca29e8",
-    "title": "LayerZero 开启 ZRO 销毁:日交易量需增长 50 倍,才能抵消代币增发",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-24T01:29:28.810461+00:00",
-    "tokens": [
-      "ZRO"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "ba9598f82244e82e",
     "title": "Ondo 聯手日本 5 千億美元資管巨頭,探索 ETF 代幣化",
     "source": "BlockTempo (动区动趋中文/台湾繁体)",
@@ -5224,6 +5214,16 @@
     "sent_at": "2027-01-01T23:04:12.400917+00:00",
     "tokens": [
       "ZEC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "b2e285b084a9bf77",
+    "title": "Robert Kiyosaki Told Followers to Buy the Dip—Then Dumped All His Crypto in 2026",
+    "source": "Bitcoin.com (比特币主线与机构)",
+    "sent_at": "2027-01-01T23:23:52.876532+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-CN"
   }
