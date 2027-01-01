@@ -1,15 +1,5 @@
 [
   {
-    "id": "377652dd2ed879a8",
-    "title": "Evernode Exploit Drains Over 2,000 Accounts as EVR Token Plunges",
-    "source": "Bitcoin.com (比特币主线与机构)",
-    "sent_at": "2026-12-23T20:43:59.003668+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "104e38e97bf0d6fa",
     "title": "Zcash Foundation Urges Some ZEC Holders to Move Funds Immediately",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5224,6 +5214,16 @@
     "sent_at": "2027-01-01T16:04:00.728465+00:00",
     "tokens": [
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "81b2dad92ccd308d",
+    "title": "BNB Chain Releases Tech Roadmap for 2027: What's Inside?",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2027-01-01T16:24:33.226896+00:00",
+    "tokens": [
+      "BNB"
     ],
     "lang": "en"
   }
