@@ -1,15 +1,5 @@
 [
   {
-    "id": "7df7453bd0806cfe",
-    "title": "Polygon季度销毁8593.35万枚POL,2026年累计销毁近1.87亿枚",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-24T01:27:10.980157+00:00",
-    "tokens": [
-      "POL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "2bda511099ca29e8",
     "title": "LayerZero 开启 ZRO 销毁:日交易量需增长 50 倍,才能抵消代币增发",
     "source": "深潮TechFlow (中文/简体)",
@@ -5224,6 +5214,16 @@
     "sent_at": "2027-01-01T22:44:06.219307+00:00",
     "tokens": [
       "BNB"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "84c14e2fcf66d5d4",
+    "title": "Zcash Spot Netflows Drop 999% in Futures-Led Divergence at 2027’s Start",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2027-01-01T23:04:12.400917+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "zh-CN"
   }
