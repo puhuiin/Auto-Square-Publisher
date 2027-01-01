@@ -1,15 +1,5 @@
 [
   {
-    "id": "7a3ac88d04736ec3",
-    "title": "Over 500 Million XRP, 5 Directors: Ripple-Backed Evernorth Fixes Board Error in New SEC Filing",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-23T16:44:19.077269+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "fc5522657f5a280c",
     "title": "Can Zcash’s price hold on after Claude-authored research fuels 20% daily hike?",
     "source": "AMBCrypto (技术与链上)",
@@ -5225,5 +5215,15 @@
       "PEPE"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "74840919d867832d",
+    "title": "损失约1090万美元,Relay Protocol在EVM链上被利用,被盗资金已兑换为6662.8枚ETH",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2027-01-01T12:03:50.887582+00:00",
+    "tokens": [
+      "ETH"
+    ],
+    "lang": "zh-CN"
   }
 ]
