@@ -1,15 +1,5 @@
 [
   {
-    "id": "fc5522657f5a280c",
-    "title": "Can Zcash’s price hold on after Claude-authored research fuels 20% daily hike?",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-12-23T17:04:33.807615+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "d8af1c5ebe3925e5",
     "title": "Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t Invalidate Digital Assets",
     "source": "Bitcoin Magazine (比特币核心)",
@@ -5225,5 +5215,15 @@
       "ETH"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "7c7355e891ff95b7",
+    "title": "Brasil Bitcoin更新安全事件进展:未给客户造成损失,平台仍处于服务不可用状态",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2027-01-01T12:24:16.480963+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
   }
 ]
