@@ -1,15 +1,5 @@
 [
   {
-    "id": "ba9598f82244e82e",
-    "title": "Ondo 聯手日本 5 千億美元資管巨頭,探索 ETF 代幣化",
-    "source": "BlockTempo (动区动趋中文/台湾繁体)",
-    "sent_at": "2026-12-24T02:44:51.668498+00:00",
-    "tokens": [
-      "ONDO"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "6068775f4e844719",
     "title": "从 130 亿到 590 亿美元月支付额,稳定币过去三年发生了什么?",
     "source": "深潮TechFlow (中文/简体)",
@@ -5226,5 +5216,15 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "711644c4d8da4c1b",
+    "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+    "source": "Cointelegraph (全球综合快讯)",
+    "sent_at": "2027-01-01T23:44:21.603185+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
   }
 ]
