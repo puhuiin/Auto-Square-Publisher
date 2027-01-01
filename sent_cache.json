@@ -1,15 +1,5 @@
 [
   {
-    "id": "4f4d2ef50e644890",
-    "title": "Whales moved 1.06T PEPE in a month, but the price barely budged — Why?",
-    "source": "AMBCrypto (技术与链上)",
-    "sent_at": "2026-12-23T15:04:44.371922+00:00",
-    "tokens": [
-      "PEPE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "4e133cdadde188a2",
     "title": "21Shares从Coinbase Prime提取5.7939万枚HYPE,用于Hyperliquid Staking ETF",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5225,5 +5215,15 @@
       "TRX"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "9993ecd213fdfb6d",
+    "title": "XRP ETF investors face a cost that even a doubling in price cannot erase",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2027-01-01T08:44:17.535065+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-TW"
   }
 ]
