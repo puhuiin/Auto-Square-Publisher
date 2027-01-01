@@ -1,15 +1,5 @@
 [
   {
-    "id": "e18d056a8569ada1",
-    "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
-    "source": "Decrypt (Web3/AI/Meme)",
-    "sent_at": "2026-12-23T14:45:31.636110+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "4f4d2ef50e644890",
     "title": "Whales moved 1.06T PEPE in a month, but the price barely budged — Why?",
     "source": "AMBCrypto (技术与链上)",
@@ -5225,5 +5215,15 @@
       "BTC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "486bb95efe0bf43d",
+    "title": "Tron's Justin Sun Reveals His $100 Billion Mistake",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2027-01-01T08:04:10.647173+00:00",
+    "tokens": [
+      "TRX"
+    ],
+    "lang": "zh-CN"
   }
 ]
