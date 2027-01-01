@@ -17,36 +17,30 @@
   "strategy_guidance": "优先追贴今天截止的 Hold USD1 活动（2027-01-01），用“最后一天冲刺/活动复盘/抄作业”角度拆解参与路径和互动话题，并串联 January Referral Tournament、New Year Festival、Spot Trading Tournament Season 20 等未截止活动，围绕 #TradingTournament #NewYearFestival #USD1 提升曝光。日常快讯可结合新上线 TradFi 永续与 bStocks 交易对资讯做背景解读，引导读者参与评论/互动拿奖励、追当期活动热度；涉及合约与产品只做资讯与玩法说明，不承诺交易收益。",
   "last_updated": "2027-01-01T18:24:06.926861Z",
   "_feed_health": {
-    "CryptoPotato (山寨币/Meme热点)": {
-      "fails": 1,
-      "chain_at": "2027-01-01T14:43:33.118747+00:00",
-      "last_fail": "2027-01-01T14:43:33.118747+00:00",
-      "reset_at": "2027-01-01T18:43:32.281485+00:00"
+    "金色财经快讯 (聚合·RSSHub)": {
+      "fails": 2,
+      "chain_at": "2027-01-01T14:23:48.734480+00:00",
+      "last_fail": "2027-01-01T19:03:53.415629+00:00",
+      "reset_at": "2027-01-01T18:43:39.941602+00:00"
     },
     "CryptoNews (全球快讯)": {
       "fails": 1,
       "chain_at": "2027-01-01T15:23:43.455028+00:00",
       "last_fail": "2027-01-01T15:23:43.455028+00:00",
-      "reset_at": "2027-01-01T18:43:32.779407+00:00"
+      "reset_at": "2027-01-01T19:03:36.271236+00:00"
     },
-    "金色财经快讯 (聚合·RSSHub)": {
-      "fails": 2,
-      "chain_at": "2027-01-01T14:23:48.734480+00:00",
-      "last_fail": "2027-01-01T17:44:08.728143+00:00",
-      "reset_at": "2027-01-01T18:43:39.941602+00:00"
+    "CryptoPotato (山寨币/Meme热点)": {
+      "fails": 1,
+      "chain_at": "2027-01-01T14:43:33.118747+00:00",
+      "last_fail": "2027-01-01T14:43:33.118747+00:00",
+      "reset_at": "2027-01-01T19:03:36.117969+00:00"
     }
   },
   "_fallback_image": {
     "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
     "date": "2026-10-18"
   },
-  "_llm_breaker": {
-    "Preset-opencsg-agentic": {
-      "fails": 2,
-      "last_fail": "2027-01-01T18:24:18.629092+00:00",
-      "cooldown_until": "2027-01-01T18:44:18.629073+00:00"
-    }
-  },
+  "_llm_breaker": {},
   "_article_sent_date": "2027-01-01",
   "_publish_park": {},
   "_intel_refresh_fail": {},
