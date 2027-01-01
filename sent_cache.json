@@ -1,15 +1,5 @@
 [
   {
-    "id": "7689726743e5350f",
-    "title": "Mystery Whale Amasses $150M in Zcash as ZEC Price Skyrockets Over 40%",
-    "source": "Bitcoin.com (比特币主线与机构)",
-    "sent_at": "2026-12-23T12:04:43.292138+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "d8e3cd77a9fae007",
     "title": "Lookonchain:Paribu 热钱包被盗约 1358 万美元",
     "source": "深潮TechFlow (中文/简体)",
@@ -5220,5 +5210,15 @@
       "ZEC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "ccfb9643fe6e0153",
+    "title": "5个新创建钱包从Flowdesk、BitGo和FalconX提取54.7479万枚HYPE,价值3867万美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2027-01-01T03:43:59.713224+00:00",
+    "tokens": [
+      "HYPE"
+    ],
+    "lang": "zh-CN"
   }
 ]
