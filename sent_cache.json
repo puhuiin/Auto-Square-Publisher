@@ -1,15 +1,5 @@
 [
   {
-    "id": "8d0196dc57532714",
-    "title": "Aster提出 $ASTER代币经济模型升级提案,拟强化结构性通缩",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-24T00:06:25.920620+00:00",
-    "tokens": [
-      "ASTER"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "24940148b8191ce4",
     "title": "Zcash基金会建议停止部署新的FROST多签方案,敦促相关用户尽快转移ZEC",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5224,6 +5214,16 @@
     "sent_at": "2027-01-01T20:04:10.004793+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "bf402d0507b3b6f2",
+    "title": "Shiba Inu's (SHIB) 2027 Dilemma: 1.7 Million Holders, Few Buyers",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2027-01-01T20:23:52.947931+00:00",
+    "tokens": [
+      "SHIB"
     ],
     "lang": "en"
   }
