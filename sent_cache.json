@@ -1,26 +1,5 @@
 [
   {
-    "id": "88a447a06a1f7ebc",
-    "title": "一句“最精密”,被炒成了超级利好",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-23T08:24:01.915821+00:00",
-    "tokens": [
-      "ZEC",
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
-    "id": "9f9d440b41afa5bc",
-    "title": "Asset Management One 与 Ondo 签署 ETF 代币化合...",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-23T09:04:13.246689+00:00",
-    "tokens": [
-      "ONDO"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "111fa88674fa9656",
     "title": "巨鲸 6 日内从 OKX 提取近 2 万枚 ZEC",
     "source": "深潮TechFlow (中文/简体)",
@@ -5224,5 +5203,25 @@
       "UNI"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "946ae8475aafc671",
+    "title": "Bitcoin’s Biggest Critic Dismisses Viral Bitcoin Recovery Expectations",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2027-01-01T01:24:09.348686+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "11459b739b1450ab",
+    "title": "QNT Quadrupled in a Week. A Return to $155 May Hang on How Banks Pay",
+    "source": "Bitcoinist (比特币向)",
+    "sent_at": "2027-01-01T01:26:11.598175+00:00",
+    "tokens": [
+      "QNT"
+    ],
+    "lang": "zh-CN"
   }
 ]
