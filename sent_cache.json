@@ -1,15 +1,5 @@
 [
   {
-    "id": "a8c1ec70b1dbef1b",
-    "title": "Solana:链上应用收入在 2026 年 11 个月中有 10 个月领先其他链",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-23T23:04:17.055989+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "8a072f14ae7de936",
     "title": "Zcash Opens Polls on Proposed Sapling Freeze for Jan. 12",
     "source": "The Defiant (DeFi 深度)",
@@ -5224,6 +5214,16 @@
     "sent_at": "2027-01-01T18:25:09.548850+00:00",
     "tokens": [
       "ADA"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "eb079a29e9b03f4b",
+    "title": "Why IRS relief may leave overseas Ethereum ETF investors with the same staking payout",
+    "source": "CryptoSlate (新赛道与代币经济)",
+    "sent_at": "2027-01-01T19:44:03.525645+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "en"
   }
