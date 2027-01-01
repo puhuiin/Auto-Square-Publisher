@@ -1,17 +1,5 @@
 [
   {
-    "id": "61388ce7654f43fd",
-    "title": "星球晚讯",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-23T11:45:20.416827+00:00",
-    "tokens": [
-      "ZEC",
-      "ETH",
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "7689726743e5350f",
     "title": "Mystery Whale Amasses $150M in Zcash as ZEC Price Skyrockets Over 40%",
     "source": "Bitcoin.com (比特币主线与机构)",
@@ -5222,5 +5210,15 @@
       "DOGE"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "83ec57e3e262948c",
+    "title": "ZEC 巨鯨爆倉後再加碼:空單衝上 1.9 萬枚",
+    "source": "BlockTempo (动区动趋中文/台湾繁体)",
+    "sent_at": "2027-01-01T03:04:28.489105+00:00",
+    "tokens": [
+      "ZEC"
+    ],
+    "lang": "zh-TW"
   }
 ]
