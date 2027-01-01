@@ -18,29 +18,29 @@
   "strategy_guidance": "最紧迫的是 Hold USD1 活动，截止日为今天 2027-01-01，优先用“活动冲刺+规则拆解+抄作业”角度追贴，提示读者关注参与路径与评论区互动拿奖励。日常快讯可把 New Year Festival、Spot Trading Tournament Season 20、January Referral Tournament 与 Futures 新合约及新 bStocks 公告做组合选题，持续追当期活动热度并引导合规互动；话术只强调互动奖励与曝光，不暗示参加活动会带来交易收益。",
   "last_updated": "2027-01-01T06:04:11.166306Z",
   "_feed_health": {
+    "ZyCrypto (新币与空投)": {
+      "fails": 1,
+      "chain_at": "2027-01-01T02:43:54.471531+00:00",
+      "last_fail": "2027-01-01T08:43:54.158147+00:00",
+      "reset_at": "2027-01-01T10:23:27.567426+00:00"
+    },
+    "CoinJournal (山寨异动)": {
+      "fails": 1,
+      "chain_at": "2027-01-01T06:44:03.883748+00:00",
+      "last_fail": "2027-01-01T06:44:03.883748+00:00",
+      "reset_at": "2027-01-01T10:23:27.845332+00:00"
+    },
     "金色财经快讯 (聚合·RSSHub)": {
       "fails": 3,
       "chain_at": "2027-01-01T04:43:53.527587+00:00",
       "last_fail": "2027-01-01T07:43:51.485615+00:00",
       "reset_at": "2027-01-01T06:04:12.515482+00:00",
       "parked_until": "2027-01-01T13:43:51.485615+00:00"
-    },
-    "CoinJournal (山寨异动)": {
-      "fails": 1,
-      "chain_at": "2027-01-01T06:44:03.883748+00:00",
-      "last_fail": "2027-01-01T06:44:03.883748+00:00",
-      "reset_at": "2027-01-01T10:03:31.270344+00:00"
-    },
-    "ZyCrypto (新币与空投)": {
-      "fails": 1,
-      "chain_at": "2027-01-01T02:43:54.471531+00:00",
-      "last_fail": "2027-01-01T08:43:54.158147+00:00",
-      "reset_at": "2027-01-01T10:03:31.127618+00:00"
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2027-01-01",
@@ -52,7 +52,7 @@
     }
   },
   "_intel_refresh_fail": {},
-  "_img_rot": 2378,
+  "_img_rot": 2379,
   "_alert_state": {},
   "_risk_blocked": {
     "59c9313a0d31229b": "2026-10-15T02:05:13.455146+00:00",

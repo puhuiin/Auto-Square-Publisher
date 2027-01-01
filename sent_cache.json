@@ -1,15 +1,5 @@
 [
   {
-    "id": "03712a2419a78b02",
-    "title": "21Shares 从 Coinbase Prime 提取约 57939 枚 HYPE",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-23T15:44:45.399022+00:00",
-    "tokens": [
-      "HYPE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "ddce123f92f8e99c",
     "title": "Coinbase 2027 展望:比特幣抗量子時間變短,ETF 能否重回買盤、AI 代理會不會用穩定幣付款成焦點",
     "source": "BlockTempo (动区动趋中文/台湾繁体)",
@@ -5225,5 +5215,15 @@
       "SOL"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "7187f0bd68e5a090",
+    "title": "SHIB Developer Reveals 2026 Quiet Developments, but It Is Still Not Everything",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2027-01-01T10:23:53.410336+00:00",
+    "tokens": [
+      "SHIB"
+    ],
+    "lang": "zh-TW"
   }
 ]
