@@ -1,15 +1,5 @@
 [
   {
-    "id": "8a072f14ae7de936",
-    "title": "Zcash Opens Polls on Proposed Sapling Freeze for Jan. 12",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-24T00:04:42.858894+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "8d0196dc57532714",
     "title": "Aster提出 $ASTER代币经济模型升级提案,拟强化结构性通缩",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5224,6 +5214,16 @@
     "sent_at": "2027-01-01T19:44:03.525645+00:00",
     "tokens": [
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "82340ba356af64d1",
+    "title": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+    "source": "Decrypt (Web3/AI/Meme)",
+    "sent_at": "2027-01-01T20:04:10.004793+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
