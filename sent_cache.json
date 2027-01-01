@@ -1,16 +1,5 @@
 [
   {
-    "id": "9ad5b89a12fe3429",
-    "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
-    "source": "Decrypt (Web3/AI/Meme)",
-    "sent_at": "2026-12-23T11:04:52.512367+00:00",
-    "tokens": [
-      "ZEC",
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "1ceda47b365ba261",
     "title": "Shiba Inu’s Shibarium Clears First Gasless SHIB Payment for AI Agents via x402",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5221,6 +5210,16 @@
     "sent_at": "2027-01-01T01:48:03.175565+00:00",
     "tokens": [
       "ADA"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "5a5a9ac1fef5c329",
+    "title": "Why Dogecoin traders should watch out for THESE key short-term price targets",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2027-01-01T02:04:09.218509+00:00",
+    "tokens": [
+      "DOGE"
     ],
     "lang": "zh-CN"
   }
