@@ -1,16 +1,5 @@
 [
   {
-    "id": "af6c095c3eea2ffd",
-    "title": "XRP has $52 million in Christmas options and just $206,000 for New Year’s Day",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-23T20:04:18.399149+00:00",
-    "tokens": [
-      "XRP",
-      "USDC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "890eb3d90e356ba3",
     "title": "Shiba Inu Completes First Gasless x402 Payment on Shibarium Network",
     "source": "BeInCrypto (山寨与行情)",
@@ -5225,6 +5214,16 @@
     "sent_at": "2027-01-01T15:24:46.966876+00:00",
     "tokens": [
       "DOGE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "89e399042f7feda6",
+    "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+    "source": "Decrypt (Web3/AI/Meme)",
+    "sent_at": "2027-01-01T15:44:05.200710+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
