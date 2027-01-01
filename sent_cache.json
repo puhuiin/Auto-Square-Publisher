@@ -1,15 +1,5 @@
 [
   {
-    "id": "c7905c5ed1af8b4f",
-    "title": "SHIB Burners Go Quiet: 0 Shiba Inu Tokens Burned in 24 Hours",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-23T14:04:30.107179+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "6d7103c152af736b",
     "title": "Dogecoin stays below $0.05 despite $13 million in spot inflows",
     "source": "CoinJournal (山寨异动)",
@@ -5221,6 +5211,18 @@
       "WLD",
       "ARB",
       "ZEC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "7366af9902da8155",
+    "title": "Adam Back怒批部分山寨币项目炒作密码学优势:比特币从未采用韦伊配对",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2027-01-01T07:04:06.976949+00:00",
+    "tokens": [
+      "BTC",
+      "ETH",
+      "ARB"
     ],
     "lang": "zh-CN"
   }
