@@ -35,15 +35,15 @@
     "date": "2026-10-18"
   },
   "_llm_breaker": {
-    "Preset-opencsg-agentic": {
-      "cooldown_until": "2027-01-01T22:23:44.218956+00:00",
-      "fails": 3,
-      "last_fail": "2027-01-01T21:43:44.218979+00:00"
-    },
     "Preset-google": {
-      "cooldown_until": "2027-01-01T23:23:43.794282+00:00",
+      "last_fail": "2027-01-01T22:03:43.794299+00:00",
       "fails": 4,
-      "last_fail": "2027-01-01T22:03:43.794299+00:00"
+      "cooldown_until": "2027-01-01T23:23:43.794282+00:00"
+    },
+    "Preset-opencsg-agentic": {
+      "last_fail": "2027-01-01T21:43:44.218979+00:00",
+      "fails": 3,
+      "cooldown_until": "2027-01-01T22:23:44.218956+00:00"
     }
   },
   "_article_sent_date": "2027-01-01",
