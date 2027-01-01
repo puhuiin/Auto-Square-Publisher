@@ -1,15 +1,5 @@
 [
   {
-    "id": "6e2b7fce7b2253dc",
-    "title": "XRP’s Quantum Security Gets a Major Boost as Ripple Accelerates Plans",
-    "source": "CryptoPotato (山寨币/Meme热点)",
-    "sent_at": "2026-12-23T19:24:00.967394+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "56d75807ad89de9f",
     "title": "Charles Hoskinson Declares ‘GPT Is Finally Running on ADA’ as Cardano Scores Unexpected AI Spotlight",
     "source": "ZyCrypto (新币与空投)",
@@ -5224,6 +5214,17 @@
       "BTC",
       "XRP",
       "USDC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "6e81722b7eb9ed13",
+    "title": "Polymarket部分充值渠道暂时不可用,因第三方服务商故障",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2027-01-01T15:04:12.778152+00:00",
+    "tokens": [
+      "SOL",
+      "TRX"
     ],
     "lang": "en"
   }
