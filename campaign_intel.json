@@ -17,23 +17,17 @@
   "strategy_guidance": "优先追贴今天截止的 Hold USD1 活动（2027-01-01），用“最后一天冲刺/活动复盘/抄作业”角度拆解参与路径和互动话题，并串联 January Referral Tournament、New Year Festival、Spot Trading Tournament Season 20 等未截止活动，围绕 #TradingTournament #NewYearFestival #USD1 提升曝光。日常快讯可结合新上线 TradFi 永续与 bStocks 交易对资讯做背景解读，引导读者参与评论/互动拿奖励、追当期活动热度；涉及合约与产品只做资讯与玩法说明，不承诺交易收益。",
   "last_updated": "2027-01-01T18:24:06.926861Z",
   "_feed_health": {
-    "CryptoNews (全球快讯)": {
+    "CryptoPotato (山寨币/Meme热点)": {
       "fails": 1,
-      "chain_at": "2027-01-01T15:23:43.455028+00:00",
-      "last_fail": "2027-01-01T15:23:43.455028+00:00",
-      "reset_at": "2027-01-01T21:03:37.840755+00:00"
+      "chain_at": "2027-01-01T14:43:33.118747+00:00",
+      "last_fail": "2027-01-01T20:23:33.863754+00:00",
+      "reset_at": "2027-01-01T21:23:32.343297+00:00"
     },
     "金色财经快讯 (聚合·RSSHub)": {
       "fails": 2,
       "chain_at": "2027-01-01T14:23:48.734480+00:00",
       "last_fail": "2027-01-01T20:43:48.648027+00:00",
-      "reset_at": "2027-01-01T21:03:48.133587+00:00"
-    },
-    "CryptoPotato (山寨币/Meme热点)": {
-      "fails": 1,
-      "chain_at": "2027-01-01T14:43:33.118747+00:00",
-      "last_fail": "2027-01-01T20:23:33.863754+00:00",
-      "reset_at": "2027-01-01T21:03:37.740863+00:00"
+      "reset_at": "2027-01-01T21:23:32.934786+00:00"
     }
   },
   "_fallback_image": {
@@ -41,15 +35,15 @@
     "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
   "_llm_breaker": {
-    "Preset-opencsg-agentic": {
-      "cooldown_until": "2027-01-01T21:23:59.911981+00:00",
-      "fails": 2,
-      "last_fail": "2027-01-01T21:03:59.911997+00:00"
-    },
     "Preset-google": {
+      "last_fail": "2027-01-01T21:04:01.052416+00:00",
       "cooldown_until": "2027-01-01T21:44:01.052370+00:00",
-      "fails": 3,
-      "last_fail": "2027-01-01T21:04:01.052416+00:00"
+      "fails": 3
+    },
+    "Preset-opencsg-agentic": {
+      "last_fail": "2027-01-01T21:03:59.911997+00:00",
+      "cooldown_until": "2027-01-01T21:23:59.911981+00:00",
+      "fails": 2
     }
   },
   "_article_sent_date": "2027-01-01",
