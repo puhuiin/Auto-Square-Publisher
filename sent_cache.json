@@ -1,15 +1,5 @@
 [
   {
-    "id": "56d75807ad89de9f",
-    "title": "Charles Hoskinson Declares ‘GPT Is Finally Running on ADA’ as Cardano Scores Unexpected AI Spotlight",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-12-23T19:44:31.874085+00:00",
-    "tokens": [
-      "ADA"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "af6c095c3eea2ffd",
     "title": "XRP has $52 million in Christmas options and just $206,000 for New Year’s Day",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5225,6 +5215,16 @@
     "tokens": [
       "SOL",
       "TRX"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "3f19e53c6ed17cf3",
+    "title": "Dogecoin Closes 2026 With Unusual Death Cross: Potential 2027 Scenarios",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2027-01-01T15:24:46.966876+00:00",
+    "tokens": [
+      "DOGE"
     ],
     "lang": "en"
   }
