@@ -1,15 +1,5 @@
 [
   {
-    "id": "4e133cdadde188a2",
-    "title": "21Shares从Coinbase Prime提取5.7939万枚HYPE,用于Hyperliquid Staking ETF",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-23T15:24:16.098209+00:00",
-    "tokens": [
-      "HYPE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "03712a2419a78b02",
     "title": "21Shares 从 Coinbase Prime 提取约 57939 枚 HYPE",
     "source": "深潮TechFlow (中文/简体)",
@@ -5225,5 +5215,15 @@
       "XRP"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "eed790e35395820f",
+    "title": "Anthropic’s Claude AI Predicts a Monster Bull Run for Solana SOL: Could It Hit $190?",
+    "source": "CryptoNews (全球快讯)",
+    "sent_at": "2027-01-01T10:04:19.040578+00:00",
+    "tokens": [
+      "SOL"
+    ],
+    "lang": "zh-CN"
   }
 ]
