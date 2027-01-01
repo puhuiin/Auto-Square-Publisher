@@ -1,15 +1,5 @@
 [
   {
-    "id": "24940148b8191ce4",
-    "title": "Zcash基金会建议停止部署新的FROST多签方案,敦促相关用户尽快转移ZEC",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-24T00:24:20.611883+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "4495a2618bd9adae",
     "title": "Coinbase to Suspend Trading in BLUR, DOLO and Three Others",
     "source": "The Defiant (DeFi 深度)",
@@ -5224,6 +5214,16 @@
     "sent_at": "2027-01-01T20:23:52.947931+00:00",
     "tokens": [
       "SHIB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "cb83e75a32ac8eee",
+    "title": "Gram Foundation 与 Telegram 正式确立合作关系",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2027-01-01T20:44:04.939854+00:00",
+    "tokens": [
+      "GRAM"
     ],
     "lang": "en"
   }
