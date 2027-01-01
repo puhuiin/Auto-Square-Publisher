@@ -1,15 +1,5 @@
 [
   {
-    "id": "d1a7511fb956245a",
-    "title": "CoinDesk:约 71% 的 ZEC 位于透明地址",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-23T21:24:10.160216+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "1b1fa533bd8d4eb2",
     "title": "21shares宣布关闭并清算六只美国上市ETF",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5224,6 +5214,18 @@
     "sent_at": "2027-01-01T16:44:12.344805+00:00",
     "tokens": [
       "SOL"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "6ac019dbf26f2699",
+    "title": "Solana Leads XRP in Yearly ETF Flow",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2027-01-01T17:04:26.710332+00:00",
+    "tokens": [
+      "XRP",
+      "SOL",
+      "BTC"
     ],
     "lang": "en"
   }
