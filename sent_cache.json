@@ -1,15 +1,5 @@
 [
   {
-    "id": "6d7103c152af736b",
-    "title": "Dogecoin stays below $0.05 despite $13 million in spot inflows",
-    "source": "CoinJournal (山寨异动)",
-    "sent_at": "2026-12-23T14:24:34.094827+00:00",
-    "tokens": [
-      "DOGE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "e18d056a8569ada1",
     "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
     "source": "Decrypt (Web3/AI/Meme)",
@@ -5225,5 +5215,15 @@
       "ARB"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "ea5ebf8bf6661c53",
+    "title": "Brasil Bitcoin Pledges No Customer Losses After Breach",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2027-01-01T07:47:08.606425+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
   }
 ]
