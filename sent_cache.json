@@ -1,15 +1,5 @@
 [
   {
-    "id": "73a40e9d27fa7a3c",
-    "title": "False Alarm for XRP? Binance Wallet Dominance Hits 48% as Whale Deposits Sink to Six-Year Low",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-23T18:24:10.125579+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "96a4eb71b466926b",
     "title": "Shiba Inu (SHIB) Finally Breaks 85 Trillion Milestone",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5223,5 +5213,15 @@
       "SOL"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "0dce27a6bfa2364f",
+    "title": "数据:Hyperliquid Q4收入达2.485亿美元,环比增长35%",
+    "source": "金色财经快讯 (聚合·RSSHub)",
+    "sent_at": "2027-01-01T14:04:04.177169+00:00",
+    "tokens": [
+      "HYPE"
+    ],
+    "lang": "en"
   }
 ]
