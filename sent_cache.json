@@ -1,15 +1,5 @@
 [
   {
-    "id": "92637d2257e25973",
-    "title": "Four Pillars:复盘 12 家机构 2026 加密年度展望,哪些预测成真了?",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-23T13:24:46.048474+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "c7905c5ed1af8b4f",
     "title": "SHIB Burners Go Quiet: 0 Shiba Inu Tokens Burned in 24 Hours",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5221,5 +5211,17 @@
       "ETH"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "d4028a4226fe5dc6",
+    "title": "WLD’s Price Disconnect, Binance Life’s Telegram Frenzy, and Arbitrum’s Dormant Tokens: Crypto’s Latest Red Flags",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2027-01-01T06:44:22.397132+00:00",
+    "tokens": [
+      "WLD",
+      "ARB",
+      "ZEC"
+    ],
+    "lang": "zh-CN"
   }
 ]
