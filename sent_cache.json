@@ -1,15 +1,5 @@
 [
   {
-    "id": "1ceda47b365ba261",
-    "title": "Shiba Inu’s Shibarium Clears First Gasless SHIB Payment for AI Agents via x402",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-23T11:24:03.367387+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "61388ce7654f43fd",
     "title": "星球晚讯",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5218,6 +5208,16 @@
     "title": "Why Dogecoin traders should watch out for THESE key short-term price targets",
     "source": "AMBCrypto (技术与链上)",
     "sent_at": "2027-01-01T02:04:09.218509+00:00",
+    "tokens": [
+      "DOGE"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "70b38c96aa1a58d7",
+    "title": "PeckShield:加密行业12月遭攻击损失2.06亿美元,环比下降25%",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2027-01-01T02:44:10.632433+00:00",
     "tokens": [
       "DOGE"
     ],
