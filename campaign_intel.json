@@ -2,62 +2,55 @@
   "active_tags": [
     "#Write2Earn",
     "#BinanceSquare",
+    "#TradingTournament",
     "#NewYearFestival",
-    "#SpotTradingTournament",
-    "#Futures"
+    "#USD1"
   ],
   "incentivized_tokens": [
+    "$BNB",
     "$USD1",
     "$GENIUS",
     "$NIGHT",
-    "$BNB",
-    "$U",
     "$USDC",
     "$USDT"
   ],
-  "strategy_guidance": "最紧迫的是 Hold USD1 活动，截止日为今天 2027-01-01，优先用“活动冲刺+规则拆解+抄作业”角度追贴，提示读者关注参与路径与评论区互动拿奖励。日常快讯可把 New Year Festival、Spot Trading Tournament Season 20、January Referral Tournament 与 Futures 新合约及新 bStocks 公告做组合选题，持续追当期活动热度并引导合规互动；话术只强调互动奖励与曝光，不暗示参加活动会带来交易收益。",
-  "last_updated": "2027-01-01T06:04:11.166306Z",
+  "strategy_guidance": "优先追贴今天截止的 Hold USD1 活动（2027-01-01），用“最后一天冲刺/活动复盘/抄作业”角度拆解参与路径和互动话题，并串联 January Referral Tournament、New Year Festival、Spot Trading Tournament Season 20 等未截止活动，围绕 #TradingTournament #NewYearFestival #USD1 提升曝光。日常快讯可结合新上线 TradFi 永续与 bStocks 交易对资讯做背景解读，引导读者参与评论/互动拿奖励、追当期活动热度；涉及合约与产品只做资讯与玩法说明，不承诺交易收益。",
+  "last_updated": "2027-01-01T18:24:06.926861Z",
   "_feed_health": {
-    "CryptoPotato (山寨币/Meme热点)": {
-      "fails": 1,
-      "chain_at": "2027-01-01T14:43:33.118747+00:00",
-      "last_fail": "2027-01-01T14:43:33.118747+00:00",
-      "reset_at": "2027-01-01T18:03:34.710564+00:00"
+    "金色财经快讯 (聚合·RSSHub)": {
+      "fails": 2,
+      "chain_at": "2027-01-01T14:23:48.734480+00:00",
+      "last_fail": "2027-01-01T17:44:08.728143+00:00",
+      "reset_at": "2027-01-01T18:24:08.108506+00:00"
     },
     "CryptoNews (全球快讯)": {
       "fails": 1,
       "chain_at": "2027-01-01T15:23:43.455028+00:00",
       "last_fail": "2027-01-01T15:23:43.455028+00:00",
-      "reset_at": "2027-01-01T18:03:34.852068+00:00"
+      "reset_at": "2027-01-01T18:24:07.841566+00:00"
     },
-    "金色财经快讯 (聚合·RSSHub)": {
-      "fails": 2,
-      "chain_at": "2027-01-01T14:23:48.734480+00:00",
-      "last_fail": "2027-01-01T17:44:08.728143+00:00",
-      "reset_at": "2027-01-01T18:03:34.956804+00:00"
+    "CryptoPotato (山寨币/Meme热点)": {
+      "fails": 1,
+      "chain_at": "2027-01-01T14:43:33.118747+00:00",
+      "last_fail": "2027-01-01T14:43:33.118747+00:00",
+      "reset_at": "2027-01-01T18:24:07.902902+00:00"
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
   "_llm_breaker": {
-    "Preset-google": {
-      "last_fail": "2027-01-01T18:03:51.585601+00:00",
-      "cleared_at": "2027-01-01T17:44:26.331775+00:00",
-      "cooldown_until": "2027-01-01T18:23:51.585585+00:00",
-      "fails": 2
-    },
     "Preset-opencsg-agentic": {
-      "fails": 1,
-      "cooldown_until": "2027-01-01T18:13:50.373957+00:00",
-      "last_fail": "2027-01-01T18:03:50.373970+00:00"
+      "cooldown_until": "2027-01-01T18:44:18.629073+00:00",
+      "last_fail": "2027-01-01T18:24:18.629092+00:00",
+      "fails": 2
     }
   },
   "_article_sent_date": "2027-01-01",
   "_publish_park": {},
   "_intel_refresh_fail": {},
-  "_img_rot": 2394,
+  "_img_rot": 2395,
   "_alert_state": {},
   "_risk_blocked": {
     "2bc19773f7e670f5": "2026-12-25T09:44:08.524638+00:00",

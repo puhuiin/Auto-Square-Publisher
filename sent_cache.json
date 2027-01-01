@@ -1,15 +1,5 @@
 [
   {
-    "id": "a7468e965e0ecae0",
-    "title": "Sui Group Gets Nasdaq Warning Over $1 Minimum Bid",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-23T22:44:10.385583+00:00",
-    "tokens": [
-      "SUI"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "a8c1ec70b1dbef1b",
     "title": "Solana:链上应用收入在 2026 年 11 个月中有 10 个月领先其他链",
     "source": "深潮TechFlow (中文/简体)",
@@ -5224,6 +5214,16 @@
     "sent_at": "2027-01-01T18:04:07.515515+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "6fb33e5a067caa27",
+    "title": "Cardano Hit With 439% Liquidation Imbalance as 2027 Begins on the Wrong Foot for Bulls",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2027-01-01T18:25:09.548850+00:00",
+    "tokens": [
+      "ADA"
     ],
     "lang": "en"
   }
