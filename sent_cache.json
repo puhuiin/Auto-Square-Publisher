@@ -1,15 +1,5 @@
 [
   {
-    "id": "c5f9d98b64cc9e32",
-    "title": "Bitcoin’s Quantum Relief Rally Fades as US Inflation Hits 3.4%",
-    "source": "Bitcoin.com (比特币主线与机构)",
-    "sent_at": "2026-12-23T18:04:02.500338+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "73a40e9d27fa7a3c",
     "title": "False Alarm for XRP? Binance Wallet Dominance Hits 48% as Whale Deposits Sink to Six-Year Low",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5221,6 +5211,16 @@
     "sent_at": "2027-01-01T13:24:22.862567+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "d08600450b099aa5",
+    "title": "Solana生态Meme币SIR市值突破180万美元,24H涨超420%",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2027-01-01T13:44:07.287752+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "zh-TW"
   }
