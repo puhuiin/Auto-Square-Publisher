@@ -1,15 +1,5 @@
 [
   {
-    "id": "f59b271897bc75f4",
-    "title": "Ten wallets held 97.2% of Solana’s tokenized Treasuries as the market nearly tripled",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-23T17:44:02.906419+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "c5f9d98b64cc9e32",
     "title": "Bitcoin’s Quantum Relief Rally Fades as US Inflation Hits 3.4%",
     "source": "Bitcoin.com (比特币主线与机构)",
@@ -5221,6 +5211,16 @@
     "sent_at": "2027-01-01T13:03:58.767771+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "fc530c2f522a972a",
+    "title": "比特币2027年开盘低于5万美元,2026年全年下跌43.6%",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2027-01-01T13:24:22.862567+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "zh-TW"
   }
