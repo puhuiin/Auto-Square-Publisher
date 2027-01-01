@@ -1,15 +1,5 @@
 [
   {
-    "id": "890eb3d90e356ba3",
-    "title": "Shiba Inu Completes First Gasless x402 Payment on Shibarium Network",
-    "source": "BeInCrypto (山寨与行情)",
-    "sent_at": "2026-12-23T20:24:42.212947+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "377652dd2ed879a8",
     "title": "Evernode Exploit Drains Over 2,000 Accounts as EVR Token Plunges",
     "source": "Bitcoin.com (比特币主线与机构)",
@@ -5224,6 +5214,16 @@
     "sent_at": "2027-01-01T15:44:05.200710+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "54b322c352c87910",
+    "title": "以太坊抗量子测试网orb-devnet-2上线,目前运行200个节点",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2027-01-01T16:04:00.728465+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "en"
   }
