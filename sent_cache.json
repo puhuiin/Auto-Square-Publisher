@@ -1,17 +1,5 @@
 [
   {
-    "id": "d8af1c5ebe3925e5",
-    "title": "Morgan Stanley Strategist Says Bitcoin Is ‘Somewhat Behind’ on Quantum Prep, but AI and Quantum Risks Don’t Invalidate Digital Assets",
-    "source": "Bitcoin Magazine (比特币核心)",
-    "sent_at": "2026-12-23T17:24:32.874900+00:00",
-    "tokens": [
-      "BTC",
-      "ETH",
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "f59b271897bc75f4",
     "title": "Ten wallets held 97.2% of Solana’s tokenized Treasuries as the market nearly tripled",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5223,6 +5211,16 @@
     "sent_at": "2027-01-01T12:24:16.480963+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-TW"
+  },
+  {
+    "id": "a4ead4f45112bf8f",
+    "title": "Ripple’s 1 Billion XRP Unlock: What’s Behind Unusual Delay?",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2027-01-01T13:03:58.767771+00:00",
+    "tokens": [
+      "XRP"
     ],
     "lang": "zh-TW"
   }
