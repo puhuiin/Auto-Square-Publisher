@@ -1,15 +1,5 @@
 [
   {
-    "id": "3055f9c9b82cf93c",
-    "title": "价值约1.82亿美元,TON生态储备地址向GRAM基金会转移2.4822亿枚GRAM",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-24T11:24:23.849725+00:00",
-    "tokens": [
-      "GRAM"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "f144b73aac3ec417",
     "title": "Compound机构USDC市场存款及抵押品供应总额突破8000万美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5222,6 +5212,16 @@
     "tokens": [
       "API3",
       "BTC",
+      "ZEC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "3e0d424e2f1c7668",
+    "title": "Zcash’s Shielded Transaction Share More Than Doubles",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2027-01-02T07:24:21.033356+00:00",
+    "tokens": [
       "ZEC"
     ],
     "lang": "zh-CN"
