@@ -1,15 +1,5 @@
 [
   {
-    "id": "1195bd01f4a79f99",
-    "title": "花旗向美 SEC 提交申请拟推出挂钩贝莱德比特币 ETF 的结构化债券",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-24T05:24:18.402109+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "e11255ec3aadfe81",
     "title": "星球午讯",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5222,6 +5212,16 @@
     "sent_at": "2027-01-02T00:43:57.707290+00:00",
     "tokens": [
       "API3"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "7eefdddcac9f7031",
+    "title": "Does Solana’s RWA adoption success mean well for SOL’s price in 2027?",
+    "source": "AMBCrypto (技术与链上)",
+    "sent_at": "2027-01-02T01:03:51.977346+00:00",
+    "tokens": [
+      "SOL"
     ],
     "lang": "zh-CN"
   }
