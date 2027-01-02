@@ -1,15 +1,5 @@
 [
   {
-    "id": "6b04d5742d98e112",
-    "title": "Blockworks联创发布2027预测:年底比特币价格可达8.5万美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-24T12:04:07.521134+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "e8237139073be7e8",
     "title": "监测:Arthur Hayes 相关山寨币持仓账面浮盈约 160.9 万美元",
     "source": "深潮TechFlow (中文/简体)",
@@ -5224,5 +5214,15 @@
       "UNI"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "fe7e4a662ed6135b",
+    "title": "Ripple Price Analysis: XRP Bulls Lose Momentum – How Bad Could It Get?",
+    "source": "CryptoPotato (山寨币/Meme热点)",
+    "sent_at": "2027-01-02T08:24:06.972823+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-CN"
   }
 ]
