@@ -28,29 +28,29 @@
       "last_fail": "2027-01-02T03:03:33.511415+00:00",
       "reset_at": "2027-01-02T04:03:56.127418+00:00"
     },
+    "CoinJournal (山寨异动)": {
+      "fails": 3,
+      "chain_at": "2027-01-02T03:04:04.090119+00:00",
+      "last_fail": "2027-01-02T04:04:26.245941+00:00",
+      "parked_until": "2027-01-02T10:04:26.245941+00:00"
+    },
     "金色财经快讯 (聚合·RSSHub)": {
       "fails": 3,
       "chain_at": "2027-01-01T14:23:48.734480+00:00",
       "last_fail": "2027-01-01T23:03:50.923297+00:00",
       "reset_at": "2027-01-01T22:03:39.872430+00:00",
       "parked_until": "2027-01-02T05:03:50.923297+00:00"
-    },
-    "CoinJournal (山寨异动)": {
-      "fails": 3,
-      "chain_at": "2027-01-02T03:04:04.090119+00:00",
-      "last_fail": "2027-01-02T04:04:26.245941+00:00",
-      "parked_until": "2027-01-02T10:04:26.245941+00:00"
     }
   },
   "_fallback_image": {
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
-    "date": "2026-10-18"
+    "date": "2026-10-18",
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
   "_llm_breaker": {
     "Preset-opencsg-agentic": {
-      "cooldown_until": "2027-01-02T07:04:17.079067+00:00",
+      "last_fail": "2027-01-02T03:04:17.079083+00:00",
       "fails": 6,
-      "last_fail": "2027-01-02T03:04:17.079083+00:00"
+      "cooldown_until": "2027-01-02T07:04:17.079067+00:00"
     }
   },
   "_article_sent_date": "2027-01-02",
