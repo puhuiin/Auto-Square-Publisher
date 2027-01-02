@@ -15,11 +15,12 @@
   "strategy_guidance": "围绕仍在进行的 Binance New Year Festival、Spot Trading Tournament Season 20（$GENIUS）、Binance Earn Holiday Season（$NIGHT）和 Word of the Day（$BNB）做快讯二创：日常行情/新合约公告先用一句话连接到当期活动，再给官方入口、任务拆解和风险提示，引导读者参与评论/互动拿 Write to Earn 奖励。优先把 New Year Festival 作为新年档主线，按活动冲刺、复盘、抄作业角度连续追贴；Season 20 做交易赛任务拆解与榜单复盘，合约与 TradFi 永续上新只作产品背景与教程解读。只追未截止或无日期活动，不追旧季/旧节日，且不承诺任何投资回报。",
   "last_updated": "2027-01-02T06:44:14.794283Z",
   "_feed_health": {
-    "CryptoPotato (山寨币/Meme热点)": {
-      "fails": 1,
-      "chain_at": "2027-01-02T13:23:48.433404+00:00",
-      "last_fail": "2027-01-02T14:03:31.724054+00:00",
-      "reset_at": "2027-01-02T18:23:28.679762+00:00"
+    "金色财经快讯 (聚合·RSSHub)": {
+      "fails": 3,
+      "chain_at": "2027-01-02T08:23:50.780519+00:00",
+      "last_fail": "2027-01-02T16:23:49.291226+00:00",
+      "reset_at": "2027-01-02T15:43:34.017255+00:00",
+      "parked_until": "2027-01-02T22:23:49.291226+00:00"
     },
     "CryptoSlate (新赛道与代币经济)": {
       "fails": 3,
@@ -27,25 +28,18 @@
       "last_fail": "2027-01-02T14:43:45.403078+00:00",
       "parked_until": "2027-01-02T20:43:45.403078+00:00"
     },
-    "金色财经快讯 (聚合·RSSHub)": {
-      "fails": 3,
-      "chain_at": "2027-01-02T08:23:50.780519+00:00",
-      "last_fail": "2027-01-02T16:23:49.291226+00:00",
-      "reset_at": "2027-01-02T15:43:34.017255+00:00",
-      "parked_until": "2027-01-02T22:23:49.291226+00:00"
+    "CryptoPotato (山寨币/Meme热点)": {
+      "fails": 1,
+      "chain_at": "2027-01-02T13:23:48.433404+00:00",
+      "last_fail": "2027-01-02T14:03:31.724054+00:00",
+      "reset_at": "2027-01-02T18:43:31.610983+00:00"
     }
   },
   "_fallback_image": {
     "date": "2026-10-18",
     "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
-  "_llm_breaker": {
-    "Preset-opencsg-agentic": {
-      "last_fail": "2027-01-02T18:03:46.055594+00:00",
-      "cooldown_until": "2027-01-02T18:43:46.055578+00:00",
-      "fails": 3
-    }
-  },
+  "_llm_breaker": {},
   "_article_sent_date": "2027-01-02",
   "_publish_park": {},
   "_intel_refresh_fail": {},

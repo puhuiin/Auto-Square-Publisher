@@ -1,15 +1,5 @@
 [
   {
-    "id": "f15b7512c943c6ea",
-    "title": "XRP ETF split could cash out investors with fewer than 10 shares",
-    "source": "CryptoSlate (新赛道与代币经济)",
-    "sent_at": "2026-12-24T19:24:09.311717+00:00",
-    "tokens": [
-      "XRP"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "52ceb7698fd39272",
     "title": "Solana’s $1,000 target in focus as analyst eyes $30-$50 accumulation",
     "source": "ZyCrypto (新币与空投)",
@@ -5209,6 +5199,16 @@
     "sent_at": "2027-01-02T18:04:00.171196+00:00",
     "tokens": [
       "HYPE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "8cb9c438ea3f056b",
+    "title": "Study Flags Ethereum Finality Risk in Prolonged Splits",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2027-01-02T18:44:14.128032+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "en"
   }
