@@ -1,15 +1,5 @@
 [
   {
-    "id": "ca853f2ab136b860",
-    "title": "Pepe Price Loses $0.000004. Could a Short Squeeze Win It Back?",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-12-24T09:44:04.856185+00:00",
-    "tokens": [
-      "PEPE"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "4d57205b912f7a0f",
     "title": "Blockaid:Butter Network 遭攻击,约 179 个授权钱包被盗约 280 万美元,攻击仍在持续",
     "source": "深潮TechFlow (中文/简体)",
@@ -5223,5 +5213,17 @@
       "BTC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "f9b99d878a57c5fd",
+    "title": "Shiba Inu (SHIB), Dogecoin (DOGE), PEPE, BONK: Are Meme Coins Over Yet?",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2027-01-02T06:24:00.303544+00:00",
+    "tokens": [
+      "SHIB",
+      "DOGE",
+      "PEPE"
+    ],
+    "lang": "zh-TW"
   }
 ]
