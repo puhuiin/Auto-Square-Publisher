@@ -1,15 +1,5 @@
 [
   {
-    "id": "d24f5b63da6a9b17",
-    "title": "Bitcoin Whales on Gate.io? A $641 Million Surge Raises Questions",
-    "source": "NewsBTC (比特币与山寨)",
-    "sent_at": "2026-12-24T16:44:02.935895+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "41a3e69b1c1511b1",
     "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
     "source": "The Block (机构与政策)",
@@ -5214,6 +5204,16 @@
     "sent_at": "2027-01-02T15:24:03.181503+00:00",
     "tokens": [
       "SHIB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "85eea3c0eebdf2c9",
+    "title": "Bitcoin Price Slides 5% as Iran Strikes Rattle Global Risk Sentiment",
+    "source": "Bitcoin.com (比特币主线与机构)",
+    "sent_at": "2027-01-02T15:44:40.172828+00:00",
+    "tokens": [
+      "BTC"
     ],
     "lang": "en"
   }
