@@ -1,15 +1,5 @@
 [
   {
-    "id": "aa1031b0fc8a7863",
-    "title": "Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027",
-    "source": "Bitcoin Magazine (比特币核心)",
-    "sent_at": "2026-12-24T19:04:18.949049+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "f15b7512c943c6ea",
     "title": "XRP ETF split could cash out investors with fewer than 10 shares",
     "source": "CryptoSlate (新赛道与代币经济)",
@@ -5207,6 +5197,16 @@
     "title": "Crude Oil Beats HYPE by $117 Million in Hyperliquid Trading Volume",
     "source": "NewsBTC (比特币与山寨)",
     "sent_at": "2027-01-02T17:44:14.428181+00:00",
+    "tokens": [
+      "HYPE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "3c69330116524da0",
+    "title": "Hyperliquid’s WTI Perpetual Jumps 11.5% in Weekend Trade",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2027-01-02T18:04:00.171196+00:00",
     "tokens": [
       "HYPE"
     ],
