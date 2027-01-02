@@ -1,15 +1,5 @@
 [
   {
-    "id": "0ad98cb1c7bf4d4b",
-    "title": "Hylo聘请ZeroShadow追踪攻击者,并向FBI网络犯罪投诉中心提交投诉",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-24T09:24:31.545775+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "ca853f2ab136b860",
     "title": "Pepe Price Loses $0.000004. Could a Short Squeeze Win It Back?",
     "source": "NewsBTC (比特币与山寨)",
@@ -5220,6 +5210,16 @@
     "sent_at": "2027-01-02T04:04:55.101720+00:00",
     "tokens": [
       "XRP",
+      "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "f6ad2ae51c62e7e7",
+    "title": "Will the Fed Burst the AI Bubble? Tom Lee Bets on a Different Ending",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2027-01-02T05:03:53.582308+00:00",
+    "tokens": [
       "BTC"
     ],
     "lang": "zh-CN"
