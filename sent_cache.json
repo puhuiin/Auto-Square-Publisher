@@ -1,15 +1,5 @@
 [
   {
-    "id": "17760059b93ad232",
-    "title": "Hyperliquid Strategies 发起解除质押约 90.37 万枚 HYPE",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-24T16:24:26.895166+00:00",
-    "tokens": [
-      "HYPE"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "d24f5b63da6a9b17",
     "title": "Bitcoin Whales on Gate.io? A $641 Million Surge Raises Questions",
     "source": "NewsBTC (比特币与山寨)",
@@ -5214,6 +5204,16 @@
       "USDC",
       "ENA",
       "HYPE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "3fc12ee93f092fc7",
+    "title": "104 Billion SHIB in 24 Hours: Shiba Inu on Track for First 2027 Rally",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2027-01-02T15:24:03.181503+00:00",
+    "tokens": [
+      "SHIB"
     ],
     "lang": "en"
   }
