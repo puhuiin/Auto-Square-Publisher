@@ -1,15 +1,5 @@
 [
   {
-    "id": "9467532063dffeb9",
-    "title": "Onyx Halts Bridge After Exploit Involving Over 6B XCN",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-24T18:24:11.009558+00:00",
-    "tokens": [
-      "ETH"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "d6c856e62228a170",
     "title": "Zcash Jumped 28% in a Day. How Much ZEC Is Really Private?",
     "source": "Bitcoinist (比特币向)",
@@ -5209,6 +5199,16 @@
     "sent_at": "2027-01-02T17:04:12.991685+00:00",
     "tokens": [
       "DOGE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "ce4e54b5adf77713",
+    "title": "Aave V4 Takes 8% of Borrowing-Interest Revenue, TokenLogic Says",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2027-01-02T17:23:57.641314+00:00",
+    "tokens": [
+      "AAVE"
     ],
     "lang": "en"
   }
