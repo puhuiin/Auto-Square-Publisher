@@ -1,15 +1,5 @@
 [
   {
-    "id": "d8d916674d8c8ded",
-    "title": "比特币2026年五个跌幅最大的交易日,12月占三席,2月5日下跌13.98%居首",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-24T07:42:47.965821+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "87080d1cbceea32d",
     "title": "Bitcoin’s 5 Worst Trading Days of 2026: Quantum Panic, Fed Fears and Market Meltdowns",
     "source": "Bitcoin.com (比特币主线与机构)",
@@ -5220,6 +5210,16 @@
     "sent_at": "2027-01-02T01:43:57.684115+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "7ce37fedf385f487",
+    "title": "ZODL创始人:因Zcash安全投票问题受到施压,相关方试图影响投票结果",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2027-01-02T02:23:57.074426+00:00",
+    "tokens": [
+      "ZEC"
     ],
     "lang": "zh-CN"
   }
