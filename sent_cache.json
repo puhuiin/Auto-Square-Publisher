@@ -1,15 +1,5 @@
 [
   {
-    "id": "1aa39a2d4e705657",
-    "title": "英国比特币持有者2026年12月31日后或面临提款限制",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-24T20:24:02.019336+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "82d203de5f0d2fee",
     "title": "Can XLM Pull Off Another 468% Rally and Break $0.64?",
     "source": "NewsBTC (比特币与山寨)",
@@ -5210,6 +5200,16 @@
     "tokens": [
       "BTC",
       "GENIUS"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "63ad98db11a68e06",
+    "title": "Lido后量子迁移进入落地实施阶段,1月4日开启相关治理投票",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2027-01-02T21:23:57.444012+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "en"
   }
