@@ -1,15 +1,5 @@
 [
   {
-    "id": "52ceb7698fd39272",
-    "title": "Solana’s $1,000 target in focus as analyst eyes $30-$50 accumulation",
-    "source": "ZyCrypto (新币与空投)",
-    "sent_at": "2026-12-24T19:44:04.380699+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "37be264a82c394a5",
     "title": "SOL 突破 60 美元,24 小时涨幅 0.66%",
     "source": "深潮TechFlow (中文/简体)",
@@ -5207,6 +5197,16 @@
     "title": "Study Flags Ethereum Finality Risk in Prolonged Splits",
     "source": "The Defiant (DeFi 深度)",
     "sent_at": "2027-01-02T18:44:14.128032+00:00",
+    "tokens": [
+      "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "600f9dcc3506ff83",
+    "title": "Ethereum’s Staking Entry Queue Drops to Nearly Zero",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2027-01-02T19:04:17.806781+00:00",
     "tokens": [
       "ETH"
     ],
