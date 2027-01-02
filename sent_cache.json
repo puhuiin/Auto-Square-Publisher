@@ -1,15 +1,5 @@
 [
   {
-    "id": "5f4eb70dee601a38",
-    "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
-    "source": "The Block (机构与政策)",
-    "sent_at": "2026-12-24T08:44:20.731469+00:00",
-    "tokens": [
-      "ONDO"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "0ad98cb1c7bf4d4b",
     "title": "Hylo聘请ZeroShadow追踪攻击者,并向FBI网络犯罪投诉中心提交投诉",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5220,6 +5210,17 @@
     "sent_at": "2027-01-02T03:23:04.968550+00:00",
     "tokens": [
       "ZEC"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "91e383429139ee0e",
+    "title": "Ripple Accelerates XRP Quantum Defense as US Deadline Moves Up 8 Years",
+    "source": "Bitcoin.com (比特币主线与机构)",
+    "sent_at": "2027-01-02T04:04:55.101720+00:00",
+    "tokens": [
+      "XRP",
+      "BTC"
     ],
     "lang": "zh-CN"
   }
