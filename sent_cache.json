@@ -1,15 +1,5 @@
 [
   {
-    "id": "93de1959afbd2204",
-    "title": "美股盘中:三大股指扩大涨幅,道指涨约 0.8%,Strategy 涨约 7.6%",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-24T18:04:17.487221+00:00",
-    "tokens": [
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "9467532063dffeb9",
     "title": "Onyx Halts Bridge After Exploit Involving Over 6B XCN",
     "source": "The Defiant (DeFi 深度)",
@@ -5209,6 +5199,16 @@
     "sent_at": "2027-01-02T16:44:12.598456+00:00",
     "tokens": [
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "99b14cc1923f15e5",
+    "title": "Grayscale Breaks Dogecoin ETFs' Bearish Trends After Months of Extreme Weakness",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2027-01-02T17:04:12.991685+00:00",
+    "tokens": [
+      "DOGE"
     ],
     "lang": "en"
   }
