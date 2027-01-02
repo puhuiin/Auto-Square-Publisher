@@ -28,7 +28,7 @@
       "fails": 1,
       "chain_at": "2027-01-01T14:43:33.118747+00:00",
       "last_fail": "2027-01-02T00:04:00.004572+00:00",
-      "reset_at": "2027-01-02T01:03:34.224853+00:00"
+      "reset_at": "2027-01-02T01:23:39.367676+00:00"
     }
   },
   "_fallback_image": {
@@ -37,20 +37,15 @@
   },
   "_llm_breaker": {
     "Preset-opencsg-agentic": {
-      "last_fail": "2027-01-02T00:04:08.016274+00:00",
+      "fails": 5,
       "cooldown_until": "2027-01-02T02:44:08.016254+00:00",
-      "fails": 5
-    },
-    "Preset-google": {
-      "last_fail": "2027-01-02T00:43:41.590001+00:00",
-      "cooldown_until": "2027-01-02T01:23:41.589983+00:00",
-      "fails": 3
+      "last_fail": "2027-01-02T00:04:08.016274+00:00"
     }
   },
   "_article_sent_date": "2027-01-02",
   "_publish_park": {},
   "_intel_refresh_fail": {},
-  "_img_rot": 2405,
+  "_img_rot": 2406,
   "_alert_state": {},
   "_risk_blocked": {
     "59c9313a0d31229b": "2026-10-15T02:05:13.455146+00:00",
