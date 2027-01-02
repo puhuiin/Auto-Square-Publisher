@@ -23,23 +23,23 @@
       "last_fail": "2027-01-02T14:43:45.403078+00:00",
       "parked_until": "2027-01-02T20:43:45.403078+00:00"
     },
+    "CryptoPotato (山寨币/Meme热点)": {
+      "fails": 1,
+      "chain_at": "2027-01-02T13:23:48.433404+00:00",
+      "last_fail": "2027-01-02T14:03:31.724054+00:00",
+      "reset_at": "2027-01-02T19:43:35.883448+00:00"
+    },
     "金色财经快讯 (聚合·RSSHub)": {
       "fails": 3,
       "chain_at": "2027-01-02T08:23:50.780519+00:00",
       "last_fail": "2027-01-02T16:23:49.291226+00:00",
       "reset_at": "2027-01-02T15:43:34.017255+00:00",
       "parked_until": "2027-01-02T22:23:49.291226+00:00"
-    },
-    "CryptoPotato (山寨币/Meme热点)": {
-      "fails": 1,
-      "chain_at": "2027-01-02T13:23:48.433404+00:00",
-      "last_fail": "2027-01-02T14:03:31.724054+00:00",
-      "reset_at": "2027-01-02T19:23:42.535363+00:00"
     }
   },
   "_fallback_image": {
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
-    "date": "2026-10-18"
+    "date": "2026-10-18",
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2027-01-02",
