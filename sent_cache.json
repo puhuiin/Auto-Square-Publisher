@@ -1,16 +1,5 @@
 [
   {
-    "id": "72246a83be965373",
-    "title": "Blockchain of the Year 2026: Hyperliquid, Zcash Among Rare Bright Spots Amid Crypto Decline",
-    "source": "Bitcoin.com (比特币主线与机构)",
-    "sent_at": "2026-12-24T15:04:15.359412+00:00",
-    "tokens": [
-      "ZEC",
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "bf95b41f25dbd1d7",
     "title": "Hyperliquid 12个月收入7.48亿美元,超过以太坊、Solana、BNB Chain合计",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5218,5 +5207,15 @@
       "ZEC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "7f390130436db957",
+    "title": "Bitcoin ETF Selling Falls 75%. Is a Relief Coming?",
+    "source": "BeInCrypto (山寨与行情)",
+    "sent_at": "2027-01-02T14:04:21.325326+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "en"
   }
 ]
