@@ -1,15 +1,5 @@
 [
   {
-    "id": "0f1dc3b98ff3c3aa",
-    "title": "'Shibarium’s Fine': SHIB Developer Reveals Why Some Wallet Transfers Are Stuck",
-    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
-    "sent_at": "2026-12-24T16:04:22.160567+00:00",
-    "tokens": [
-      "SHIB"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "17760059b93ad232",
     "title": "Hyperliquid Strategies 发起解除质押约 90.37 万枚 HYPE",
     "source": "深潮TechFlow (中文/简体)",
@@ -5212,6 +5202,18 @@
     "sent_at": "2027-01-02T14:44:18.032677+00:00",
     "tokens": [
       "SHIB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "5cf74d49c3bd384e",
+    "title": "Arthur Hayes从交易所收到8330万美元USDC,此前向交易所及做市商充值1041万美元山寨币并预计获利129.5万美元",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2027-01-02T15:04:26.542447+00:00",
+    "tokens": [
+      "USDC",
+      "ENA",
+      "HYPE"
     ],
     "lang": "en"
   }
