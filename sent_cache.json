@@ -1,15 +1,5 @@
 [
   {
-    "id": "d6c856e62228a170",
-    "title": "Zcash Jumped 28% in a Day. How Much ZEC Is Really Private?",
-    "source": "Bitcoinist (比特币向)",
-    "sent_at": "2026-12-24T18:44:05.397469+00:00",
-    "tokens": [
-      "ZEC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "aa1031b0fc8a7863",
     "title": "Shawn Owen: Next Fed Print “Inevitable” — Bitcoin Investing Outlook 2027",
     "source": "Bitcoin Magazine (比特币核心)",
@@ -5209,6 +5199,16 @@
     "sent_at": "2027-01-02T17:23:57.641314+00:00",
     "tokens": [
       "AAVE"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "3edaa646f7c19fef",
+    "title": "Crude Oil Beats HYPE by $117 Million in Hyperliquid Trading Volume",
+    "source": "NewsBTC (比特币与山寨)",
+    "sent_at": "2027-01-02T17:44:14.428181+00:00",
+    "tokens": [
+      "HYPE"
     ],
     "lang": "en"
   }
