@@ -17,12 +17,6 @@
   "strategy_guidance": "优先追踪‘Binance New Year Festival’与‘Spot Trading Tournament Season 20’，利用新年节点引导用户参与 $GENIUS 交易与点亮活动。结合 TradFi 合约与 bStocks（如 $NVDA）的上线热度，通过分享年度回顾故事激发社区互动，从而提升曝光并获取 Write to Earn 奖励。",
   "last_updated": "2027-01-02T19:03:53.719257Z",
   "_feed_health": {
-    "CryptoSlate (新赛道与代币经济)": {
-      "fails": 3,
-      "chain_at": "2027-01-02T14:03:48.079745+00:00",
-      "last_fail": "2027-01-02T14:43:45.403078+00:00",
-      "parked_until": "2027-01-02T20:43:45.403078+00:00"
-    },
     "金色财经快讯 (聚合·RSSHub)": {
       "fails": 3,
       "chain_at": "2027-01-02T08:23:50.780519+00:00",
@@ -32,8 +26,8 @@
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
   "_llm_breaker": {},
   "_article_sent_date": "2027-01-02",
