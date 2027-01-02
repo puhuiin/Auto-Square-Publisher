@@ -1,15 +1,5 @@
 [
   {
-    "id": "d9a3a5f6e01ee795",
-    "title": "Butter Network Exploit Reaches Tron, Blockaid Says",
-    "source": "The Defiant (DeFi 深度)",
-    "sent_at": "2026-12-24T14:04:24.030469+00:00",
-    "tokens": [
-      "TRX"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "83f051b24b9cc052",
     "title": "Injective提交IIP-729提案,拟上线首个公开后量子测试网Frontier",
     "source": "金色财经快讯 (聚合·RSSHub)",
@@ -5219,5 +5209,15 @@
       "XRP"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "9fd229ad28a840c1",
+    "title": "TON’s Gram Falls to Lowest Price Since October 2021",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2027-01-02T12:03:57.127664+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
   }
 ]
