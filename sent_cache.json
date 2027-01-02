@@ -1,17 +1,5 @@
 [
   {
-    "id": "e8237139073be7e8",
-    "title": "监测:Arthur Hayes 相关山寨币持仓账面浮盈约 160.9 万美元",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-24T12:24:21.628606+00:00",
-    "tokens": [
-      "ZEC",
-      "ENA",
-      "HYPE"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "46b18ab876a7ebc8",
     "title": "StarkWare CEO预测2027年Starknet将转向纯哈希密码学",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5224,5 +5212,15 @@
       "XRP"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "14286629439bd2ef",
+    "title": "套现约2亿美元,两家上市公司合计清仓约3543枚比特币",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2027-01-02T09:04:33.619947+00:00",
+    "tokens": [
+      "BTC"
+    ],
+    "lang": "zh-TW"
   }
 ]
