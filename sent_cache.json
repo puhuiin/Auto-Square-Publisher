@@ -1,17 +1,5 @@
 [
   {
-    "id": "e588387f3ac3acb6",
-    "title": "Binance将BB、JOE、MANTRA等8个代币纳入监控标签",
-    "source": "金色财经快讯 (聚合·RSSHub)",
-    "sent_at": "2026-12-24T04:44:11.756290+00:00",
-    "tokens": [
-      "BB",
-      "JOE",
-      "MANTRA"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "1195bd01f4a79f99",
     "title": "花旗向美 SEC 提交申请拟推出挂钩贝莱德比特币 ETF 的结构化债券",
     "source": "深潮TechFlow (中文/简体)",
@@ -5224,6 +5212,16 @@
     "sent_at": "2027-01-02T00:23:45.827063+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "zh-CN"
+  },
+  {
+    "id": "961e4a429d6b5084",
+    "title": "API3宣布结束DeFi业务,预言机服务将于2027年2月28日停止更新",
+    "source": "Odaily星球日报 (中文快讯)",
+    "sent_at": "2027-01-02T00:43:57.707290+00:00",
+    "tokens": [
+      "API3"
     ],
     "lang": "zh-CN"
   }
