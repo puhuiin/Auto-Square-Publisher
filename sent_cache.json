@@ -1,17 +1,5 @@
 [
   {
-    "id": "f144b73aac3ec417",
-    "title": "Compound机构USDC市场存款及抵押品供应总额突破8000万美元",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-24T11:44:22.181965+00:00",
-    "tokens": [
-      "USDC",
-      "ETH",
-      "BTC"
-    ],
-    "lang": "zh-TW"
-  },
-  {
     "id": "6b04d5742d98e112",
     "title": "Blockworks联创发布2027预测:年底比特币价格可达8.5万美元",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5225,5 +5213,16 @@
       "ZEC"
     ],
     "lang": "zh-CN"
+  },
+  {
+    "id": "9b52c3cbee0e4267",
+    "title": "监测:Arthur Hayes 地址向交易平台转入 HYPE、UNI 等代币",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2027-01-02T08:04:00.623823+00:00",
+    "tokens": [
+      "HYPE",
+      "UNI"
+    ],
+    "lang": "zh-TW"
   }
 ]
