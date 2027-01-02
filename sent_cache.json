@@ -1,17 +1,5 @@
 [
   {
-    "id": "c2a64fac3967f4e7",
-    "title": "Onyx阻止另外6笔合计3.54亿枚XCN提款,已拦截99.85%被盗XCN",
-    "source": "Odaily星球日报 (中文快讯)",
-    "sent_at": "2026-12-24T15:44:32.164714+00:00",
-    "tokens": [
-      "USDC",
-      "ETH",
-      "HBAR"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "0f1dc3b98ff3c3aa",
     "title": "'Shibarium’s Fine': SHIB Developer Reveals Why Some Wallet Transfers Are Stuck",
     "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
@@ -5214,6 +5202,16 @@
     "tokens": [
       "SOL",
       "BNB"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "28405df531df9ea2",
+    "title": "Shiba Inu Sees Strange 84,188% Burn Rate Surge: Here Is How Much SHIB Burned",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2027-01-02T14:44:18.032677+00:00",
+    "tokens": [
+      "SHIB"
     ],
     "lang": "en"
   }
