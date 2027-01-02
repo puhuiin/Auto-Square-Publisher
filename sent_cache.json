@@ -1,15 +1,5 @@
 [
   {
-    "id": "37be264a82c394a5",
-    "title": "SOL 突破 60 美元,24 小时涨幅 0.66%",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-24T20:04:03.842797+00:00",
-    "tokens": [
-      "SOL"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "1aa39a2d4e705657",
     "title": "英国比特币持有者2026年12月31日后或面临提款限制",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5209,6 +5199,17 @@
     "sent_at": "2027-01-02T19:04:17.806781+00:00",
     "tokens": [
       "ETH"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "a4776f588060da75",
+    "title": "Bitcoin Mining Difficulty Ends 2026 Lower in First Annual Drop on Record",
+    "source": "ZyCrypto (新币与空投)",
+    "sent_at": "2027-01-02T21:03:58.563611+00:00",
+    "tokens": [
+      "BTC",
+      "GENIUS"
     ],
     "lang": "en"
   }
