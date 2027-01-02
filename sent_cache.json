@@ -1,16 +1,5 @@
 [
   {
-    "id": "43cee3e75ff93a1a",
-    "title": "火币 HTX 正式上线 TRON 美股代币,进一步连接波场生态与传统资本市场",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-24T14:44:24.589940+00:00",
-    "tokens": [
-      "TRX",
-      "BTC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "72246a83be965373",
     "title": "Blockchain of the Year 2026: Hyperliquid, Zcash Among Rare Bright Spots Amid Crypto Decline",
     "source": "Bitcoin.com (比特币主线与机构)",
@@ -5219,5 +5208,15 @@
       "BTC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "1584bf74fe86c8df",
+    "title": "ZEC 期货持仓量为 19.2 亿美元,24 小时按币计下降 11.14%",
+    "source": "深潮TechFlow (中文/简体)",
+    "sent_at": "2027-01-02T13:03:45.229279+00:00",
+    "tokens": [
+      "ZEC"
+    ],
+    "lang": "zh-CN"
   }
 ]
