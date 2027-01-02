@@ -1,17 +1,5 @@
 [
   {
-    "id": "771524c4fa503679",
-    "title": "XRP 和 SOL 主导 2026 年山寨币 ETF 资金流",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-24T17:44:05.811296+00:00",
-    "tokens": [
-      "XRP",
-      "SOL",
-      "ZEC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "93de1959afbd2204",
     "title": "美股盘中:三大股指扩大涨幅,道指涨约 0.8%,Strategy 涨约 7.6%",
     "source": "深潮TechFlow (中文/简体)",
@@ -5211,6 +5199,16 @@
     "sent_at": "2027-01-02T16:24:24.480762+00:00",
     "tokens": [
       "XRP"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "993c8abc20e62970",
+    "title": "Want $5 Million? Ethereum Challenges Hackers to Break Quantum Code",
+    "source": "U.Today (Meme币/DOGE/SHIB/SOL/XRP热点)",
+    "sent_at": "2027-01-02T16:44:12.598456+00:00",
+    "tokens": [
+      "ETH"
     ],
     "lang": "en"
   }
