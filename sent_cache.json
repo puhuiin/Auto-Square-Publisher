@@ -1,17 +1,5 @@
 [
   {
-    "id": "41a3e69b1c1511b1",
-    "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
-    "source": "The Block (机构与政策)",
-    "sent_at": "2026-12-24T17:04:10.420219+00:00",
-    "tokens": [
-      "XRP",
-      "SOL",
-      "ZEC"
-    ],
-    "lang": "en"
-  },
-  {
     "id": "7cb95cc42598e8e8",
     "title": "“2026加密圣诞树”亮相:VVV年内涨幅1870.39%高居榜首,TRUMP跌幅达84.06%垫底",
     "source": "Odaily星球日报 (中文快讯)",
@@ -5214,6 +5202,17 @@
     "sent_at": "2027-01-02T15:44:40.172828+00:00",
     "tokens": [
       "BTC"
+    ],
+    "lang": "en"
+  },
+  {
+    "id": "3f9b102f7793832a",
+    "title": "The Great Bitcoin ATM Retreat of 2026: How 12,327 Machines Disappeared",
+    "source": "Bitcoin.com (比特币主线与机构)",
+    "sent_at": "2027-01-02T16:04:20.349849+00:00",
+    "tokens": [
+      "BTC",
+      "GENIUS"
     ],
     "lang": "en"
   }
