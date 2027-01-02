@@ -45,9 +45,9 @@
   },
   "_llm_breaker": {
     "Preset-opencsg-agentic": {
-      "fails": 7,
+      "cooldown_until": "2027-01-02T11:23:40.188398+00:00",
       "last_fail": "2027-01-02T07:23:40.188415+00:00",
-      "cooldown_until": "2027-01-02T11:23:40.188398+00:00"
+      "fails": 7
     }
   },
   "_article_sent_date": "2027-01-02",
