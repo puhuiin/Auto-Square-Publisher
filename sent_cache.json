@@ -1,17 +1,5 @@
 [
   {
-    "id": "cd683806f7dbad07",
-    "title": "下月连关八只产品,华尔街的加密 ETF 为什么卖不动了?",
-    "source": "深潮TechFlow (中文/简体)",
-    "sent_at": "2026-12-24T13:45:20.021594+00:00",
-    "tokens": [
-      "HYPE",
-      "DOGE",
-      "BTC"
-    ],
-    "lang": "zh-CN"
-  },
-  {
     "id": "d9a3a5f6e01ee795",
     "title": "Butter Network Exploit Reaches Tron, Blockaid Says",
     "source": "The Defiant (DeFi 深度)",
@@ -5221,5 +5209,15 @@
       "BTC"
     ],
     "lang": "zh-TW"
+  },
+  {
+    "id": "5b4f219c6cb682cd",
+    "title": "Bitwise Targets Jan. 11 for XRP ETP Retail Trading on Borsa Italiana",
+    "source": "The Defiant (DeFi 深度)",
+    "sent_at": "2027-01-02T11:24:17.977244+00:00",
+    "tokens": [
+      "XRP"
+    ],
+    "lang": "zh-CN"
   }
 ]
