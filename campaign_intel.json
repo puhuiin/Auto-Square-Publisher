@@ -15,6 +15,12 @@
   "strategy_guidance": "围绕仍在进行的 Binance New Year Festival、Spot Trading Tournament Season 20（$GENIUS）、Binance Earn Holiday Season（$NIGHT）和 Word of the Day（$BNB）做快讯二创：日常行情/新合约公告先用一句话连接到当期活动，再给官方入口、任务拆解和风险提示，引导读者参与评论/互动拿 Write to Earn 奖励。优先把 New Year Festival 作为新年档主线，按活动冲刺、复盘、抄作业角度连续追贴；Season 20 做交易赛任务拆解与榜单复盘，合约与 TradFi 永续上新只作产品背景与教程解读。只追未截止或无日期活动，不追旧季/旧节日，且不承诺任何投资回报。",
   "last_updated": "2027-01-02T06:44:14.794283Z",
   "_feed_health": {
+    "CoinJournal (山寨异动)": {
+      "fails": 3,
+      "chain_at": "2027-01-02T03:04:04.090119+00:00",
+      "last_fail": "2027-01-02T04:04:26.245941+00:00",
+      "parked_until": "2027-01-02T10:04:26.245941+00:00"
+    },
     "CryptoNews (全球快讯)": {
       "fails": 1,
       "chain_at": "2027-01-02T04:03:56.542399+00:00",
@@ -25,23 +31,17 @@
       "fails": 2,
       "chain_at": "2027-01-02T08:23:50.780519+00:00",
       "last_fail": "2027-01-02T09:03:48.847136+00:00"
-    },
-    "CoinJournal (山寨异动)": {
-      "fails": 3,
-      "chain_at": "2027-01-02T03:04:04.090119+00:00",
-      "last_fail": "2027-01-02T04:04:26.245941+00:00",
-      "parked_until": "2027-01-02T10:04:26.245941+00:00"
     }
   },
   "_fallback_image": {
-    "date": "2026-10-18",
-    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg"
+    "url": "https://public.bnbstatic.com/image/pgc/20261018/b435d0bcc4364a0c97d2651d113ac10e.jpg",
+    "date": "2026-10-18"
   },
   "_llm_breaker": {
     "Preset-opencsg-agentic": {
-      "fails": 7,
+      "last_fail": "2027-01-02T07:23:40.188415+00:00",
       "cooldown_until": "2027-01-02T11:23:40.188398+00:00",
-      "last_fail": "2027-01-02T07:23:40.188415+00:00"
+      "fails": 7
     }
   },
   "_article_sent_date": "2027-01-02",
